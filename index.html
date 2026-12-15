@@ -19,7 +19,8 @@
 <div class="two"><div class="field"><label for="niche">NICHE</label><select id="niche"><option>Education</option><option>Finance</option><option>Motivation</option><option>Technology</option><option>Facts</option><option>Entertainment</option><option>Business</option><option>Lifestyle</option><option>Gaming</option></select></div><div class="field"><label for="lang">LANGUAGE</label><select id="lang"><option>Hinglish</option><option>Hindi</option><option>English</option></select></div></div>
 <div class="two"><div class="field"><label for="duration">VIDEO LENGTH</label><select id="duration"><option value="30">30 seconds</option><option value="45" selected>45 seconds</option><option value="60">60 seconds</option></select></div><div class="field"><label for="style">VIDEO STYLE</label><select id="style"><option>Fast-paced and punchy</option><option>Storytelling</option><option>Educational</option><option>Cinematic</option><option>Conversational</option></select></div></div>
 <div class="field"><label for="audience">TARGET AUDIENCE (OPTIONAL)</label><input id="audience" placeholder="e.g. students, beginners, young professionals"></div>
-<button class="primary" id="generate">✦ Build my Shorts package</button><p class="sub" style="text-align:center;margin:10px 0 0">Free starter mode · No API key needed</p>
+<div class="field"><label for="apiKey">GEMINI API KEY (OPTIONAL — FOR REAL AI)</label><input id="apiKey" type="password" autocomplete="off" placeholder="Paste your own Gemini API key"><div class="sub" style="margin-top:6px">Key stays in this browser tab only; it is not saved or sent to ViralCut servers. <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener" style="color:#c8baff">Get a key from Google AI Studio ↗</a></div></div>
+<button class="primary" id="generate">✦ Build my Shorts package</button><p class="sub" id="modeHint" style="text-align:center;margin:10px 0 0">No key? Free template mode works without sign-in. Add your own key to use Gemini AI.</p><p class="sub" id="aiStatus" role="status" aria-live="polite" style="text-align:center;margin:7px 0 0"></p>
 </section>
 <section class="card result"><div class="cardhead"><div><h2>✧ Your creator pack</h2><div class="sub">Your generated content appears here.</div></div><span class="pill">STEP 02</span></div>
 <div class="empty" id="empty"><div><div class="orb">✦</div><strong>Your next Short starts here</strong><p class="sub">Enter a topic and tap “Build my Shorts package”.</p></div></div>
@@ -41,7 +42,7 @@
 </main><div class="toast" id="toast">Copied to clipboard</div>
 <script>
 const $=id=>document.getElementById(id);let packageText={};
-function build(){const topic=$('topic').value.trim();if(!topic){$('topic').focus();toast('Please enter your video topic first');return}
+function buildTemplate(){const topic=$('topic').value.trim();if(!topic){$('topic').focus();toast('Please enter your video topic first');return}
 const niche=$('niche').value,lang=$('lang').value,d=Number($('duration').value),style=$('style').value,audience=$('audience').value.trim()||'curious viewers';
 const isHi=lang!=='English',isHing=lang==='Hinglish';
 const hook=isHi?(isHing?'Ek minute rukna — '+topic+' ke baare mein ye baat shayad tumhe nahi pata!':'एक मिनट रुकिए — '+topic+' के बारे में यह बात शायद आपको नहीं पता!'):'Stop scrolling — here is what you need to know about '+topic+'.';
@@ -55,7 +56,38 @@ const desc=topic+' — a quick '+niche.toLowerCase()+' explainer for '+audience+
 const shots='1. HOOK: Tight close-up; bold on-screen text matching the first line.\n2. CONTEXT: Show the topic as a clean title card or relevant B-roll.\n3. EXPLANATION: Use 2–3 quick visual cuts; highlight key words with captions.\n4. EXAMPLE: Show one relatable example or simple visual.\n5. CTA: End on a direct question; leave a little pause for readability.\n\nEDITING: '+style+'. Keep captions readable, cut dead air, use licensed audio, and check every factual claim.';
 const extras='THUMBNAIL TEXT\n'+topic.split(' ').slice(0,5).join(' ').toUpperCase()+'?\n\nPINNED COMMENT\nWhat do you think about '+topic+'? Share your experience or question below.';
 packageText={hook,script,titles,desc,shots,extras};for(const k in packageText)$(k).textContent=packageText[k];$('empty').style.display='none';$('output').style.display='block';$('output').scrollIntoView({behavior:'smooth',block:'start'});toast('Your starter package is ready');}
+async function build(){
+ const key=$('apiKey').value.trim();
+ const topic=$('topic').value.trim();
+ if(!topic){$('topic').focus();toast('Please enter your video topic first');return}
+ if(!key){buildTemplate();return}
+ const button=$('generate');button.disabled=true;button.textContent='✦ Creating with Gemini…';$('aiStatus').textContent='Connecting to Gemini AI…';
+ const prompt = `Create a complete, high-quality YouTube Shorts content package. Return ONLY valid JSON with exactly these string keys: hook, script, titles, desc, shots, extras.
+Topic: ${topic}
+Niche: ${$('niche').value}
+Language: ${$('lang').value}
+Duration: ${$('duration').value} seconds
+Style: ${$('style').value}
+Target audience: ${$('audience').value.trim() || 'curious viewers'}
+Requirements: Write naturally for spoken delivery. Match the selected language (Hinglish means natural Roman Hindi + English, Hindi means Devanagari, English means English). Make the opening hook specific and curiosity-driven, not generic. The script must fit the duration and include realistic timestamps, a clear value section, concrete examples, and a natural CTA. Do not invent statistics, sources, quotes or factual claims. If facts are uncertain, flag them for verification. titles must contain 3 distinct title options. desc must include a concise description and relevant hashtags. shots must include a practical shot list, on-screen text and editing notes. extras must include thumbnail text and a pinned comment. Avoid clickbait that misrepresents the topic.`;
+ try{
+  const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent',{
+   method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},
+   body:JSON.stringify({systemInstruction:{parts:[{text:'You are ViralCut Studio, an expert YouTube Shorts producer and scriptwriter. Follow the user brief precisely. Output only valid JSON.'}]},contents:[{role:'user',parts:[{text:prompt}]}],generationConfig:{temperature:0.8,maxOutputTokens:4096,responseMimeType:'application/json'}})
+  });
+  const data=await response.json();
+  if(!response.ok){const message=data?.error?.message||'Gemini request failed.';throw new Error(message)}
+  const raw=data?.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('').trim();
+  if(!raw)throw new Error('Gemini returned an empty response. Please try again.');
+  const result=JSON.parse(raw);
+  const keys=['hook','script','titles','desc','shots','extras'];
+  if(keys.some(k=>typeof result[k]!=='string'||!result[k].trim()))throw new Error('AI response format was incomplete. Please try again.');
+  packageText={};for(const k of keys){packageText[k]=result[k];$(k).textContent=result[k]}
+  $('empty').style.display='none';$('output').style.display='block';$('aiStatus').textContent='✓ Generated with Gemini AI';$('output').scrollIntoView({behavior:'smooth',block:'start'});toast('AI creator package is ready');
+ }catch(error){$('aiStatus').textContent='AI error: '+error.message;toast('AI generation failed — check key and try again')}
+ finally{button.disabled=false;button.textContent='✦ Build my Shorts package'}
+}
 function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1800)}
 async function copyText(txt){try{await navigator.clipboard.writeText(txt);toast('Copied to clipboard')}catch(e){const t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();toast('Copied to clipboard')}}
-$('generate').addEventListener('click',build);document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copyText(packageText[b.dataset.copy]||'')));$('copyall').addEventListener('click',()=>copyText(Object.entries(packageText).map(([k,v])=>k.toUpperCase()+'\n'+v).join('\n\n')));
+$('generate').addEventListener('click',build);$('apiKey').addEventListener('input',()=>{$('modeHint').textContent=$('apiKey').value.trim()?'Gemini AI mode enabled for your next generation.':'No key? Free template mode works without sign-in.';$('aiStatus').textContent=''});document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copyText(packageText[b.dataset.copy]||'')));$('copyall').addEventListener('click',()=>copyText(Object.entries(packageText).map(([k,v])=>k.toUpperCase()+'\n'+v).join('\n\n')));
 </script></body></html>
