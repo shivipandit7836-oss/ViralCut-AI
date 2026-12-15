@@ -83,5 +83,6 @@ jobs:
             echo "No trend changes to commit."
           else
             git commit -m "Refresh India live trend snapshot"
+            git pull --rebase origin main
             git push
           fi
