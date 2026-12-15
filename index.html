@@ -10,7 +10,7 @@
 .trend-results{display:grid;gap:10px;margin-top:14px}.trend-item{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:11px;border:1px solid #303951;border-radius:12px;background:#0b0f1a}.trend-item img{width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.trend-item a{color:#e9e5ff;text-decoration:none;font-weight:750;font-size:13px}.trend-meta{color:#9ba5bd;font-size:11px;margin-top:5px}.trend-stats{color:#c9c2e8;font-size:11px;margin-top:5px}.trend-note{color:#f2d39a;font-size:11px;margin-top:10px}.trend-actions{display:flex;gap:8px;flex-wrap:wrap}.trend-actions .secondary{flex:1}\n@media(max-width:760px){.shell{padding:12px 13px 40px}.layout{grid-template-columns:1fr}.hero{padding:13px 0 20px}.card{padding:16px;border-radius:17px}.below{grid-template-columns:1fr}.top{padding-bottom:15px}.result{min-height:220px}.empty{height:190px}}@media(max-width:380px){.two{grid-template-columns:1fr}.hero h1{letter-spacing:-1.4px}}
 
 .live-trend{padding:12px;border:1px solid #303951;border-radius:12px;background:#0b0f1a}.live-trend-top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}.live-trend a{color:#e9e5ff;text-decoration:none;font-weight:750;font-size:14px}.live-traffic{color:#7ce0b1;font-size:11px;font-weight:800;white-space:nowrap}.live-meta{color:#9ba5bd;font-size:11px;margin-top:6px}.live-news{margin-top:8px;font-size:11px}.live-news a{font-weight:600;color:#b9a5ff}
-</style>
+.video-placeholder{border:1px solid var(--line);border-radius:12px;padding:12px}</style>
 </head>
 <body><main class="shell">
 <header class="top"><div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M8 5v14l11-7z"/></svg></div>ViralCut <span class="grad">Studio</span></div><span class="pill">FREE CREATOR TOOLKIT</span></header>
@@ -35,6 +35,7 @@
 <div class="outrow" style="margin-top:17px"><h3>Thumbnail text + pinned comment</h3><button class="secondary" data-copy="extras">Copy</button></div><div class="outbox" id="extras"></div>
 <button class="secondary" id="copyall" style="width:100%;margin-top:13px">Copy complete package</button>
 <div class="two" style="margin-top:9px"><button class="secondary" id="saveDraft" type="button">Save draft</button><button class="secondary" id="downloadTxt" type="button">Download .txt</button></div>
+<div style="margin-top:14px;border-top:1px solid #293149;padding-top:14px"><h3 style="margin:0 0 8px">🎬 Create an actual video</h3><p class="sub">Turn your script into an animated vertical video with moving text scenes. Free browser rendering; exports WebM.</p><button class="primary" id="renderVideo" type="button">▶ Render my Shorts video</button><p class="sub" id="renderStatus" role="status" style="margin:8px 0"></p><a id="videoDownload" class="secondary" hidden download="viralcut-short.webm" style="display:block;text-align:center;text-decoration:none;margin-top:8px">⬇ Download video</a><video id="videoPreview" controls playsinline style="display:none;width:100%;max-height:420px;margin-top:12px;border-radius:12px;background:#000"></video></div>
 <div style="margin-top:18px;border-top:1px solid #293149;padding-top:14px"><div class="outrow"><h3 style="margin:0">Saved drafts on this device</h3><button class="secondary" id="clearDrafts" type="button">Clear</button></div><div id="draftList" class="sub">No saved drafts yet.</div></div>
 </div></section></div>
 <section class="below">
@@ -109,4 +110,42 @@ $('topic').addEventListener('input',updateTrendLinks);$('niche').addEventListene
 async function loadLiveTrends(){const btn=$('refreshLiveTrends');btn.disabled=true;btn.textContent='Refreshing…';$('liveTrendStatus').textContent='Checking the latest India trend snapshot…';$('liveTrendResults').innerHTML='';$('liveTrendSummary').innerHTML='';try{const base='https://raw.githubusercontent.com/shivipandit7836-oss/ViralCut-AI/main/data/trends-in.json';let data=null,lastError=null;for(const url of [base, 'https://cdn.jsdelivr.net/gh/shivipandit7836-oss/ViralCut-AI@main/data/trends-in.json']){try{const res=await fetch(url+'?ts='+Date.now(),{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);data=await res.json();break}catch(err){lastError=err}}if(!data)throw new Error('Trend data could not be loaded. Check your internet and try again. '+(lastError?lastError.message:''));const items=Array.isArray(data.trends)?data.trends:[];if(!items.length)throw new Error('No trend items in the latest snapshot. Try again shortly.');const fetched=new Date(data.fetched_at);if(Number.isNaN(fetched.getTime()))throw new Error('Trend snapshot has an invalid update time.');const ageMinutes=Math.max(0,Math.floor((Date.now()-fetched.getTime())/60000));const stale=ageMinutes>90;const ageText=ageMinutes<1?'just now':ageMinutes<60?ageMinutes+' min ago':Math.floor(ageMinutes/60)+' hr '+(ageMinutes%60)+' min ago';$('liveTrendStatus').textContent=(stale?'⚠ DATA STALE · ':'Last updated: ')+fetched.toLocaleString()+' · '+ageText+' · '+items.length+' topics'+(stale?' — automatic refresh may be delayed.':'');$('liveTrendSummary').innerHTML='<div class="live-trend"><div class="live-meta">COUNTRY</div><strong>🇮🇳 India</strong></div><div class="live-trend"><div class="live-meta">DATA SOURCE</div><strong>Google Trends</strong><div class="live-meta">Snapshot age: '+ageText+'</div></div>';items.forEach((t,i)=>{const card=document.createElement('article');card.className='live-trend';const top=document.createElement('div');top.className='live-trend-top';const title=document.createElement('a');title.href='https://trends.google.com/trends/explore?geo=IN&q='+encodeURIComponent(t.title);title.target='_blank';title.rel='noopener';title.textContent=(i+1)+'. '+t.title;const traffic=document.createElement('span');traffic.className='live-traffic';traffic.textContent=t.traffic||'Trending';top.append(title,traffic);const meta=document.createElement('div');meta.className='live-meta';meta.textContent='Detected: '+(t.published_at?new Date(t.published_at).toLocaleString():'Recently');card.append(top,meta);if(t.news&&t.news.length){const news=document.createElement('div');news.className='live-news';news.textContent='Related coverage: ';t.news.slice(0,2).forEach((n,j)=>{if(j)news.append(' · ');const a=document.createElement('a');a.href=n.url;a.target='_blank';a.rel='noopener';a.textContent=n.title;news.append(a)});card.append(news)}$('liveTrendResults').append(card)});const topic=$('topic').value.trim();$('trendYouTubeSearch').href='https://www.youtube.com/results?search_query='+encodeURIComponent((topic||items.slice(0,3).map(x=>x.title).join(' '))+' YouTube Shorts');$('trendGoogleExplore').href='https://trends.google.com/trends/explore?geo=IN&q='+encodeURIComponent(topic||items.slice(0,3).map(x=>x.title).join(','));}catch(e){$('liveTrendStatus').textContent=e.message;$('liveTrendResults').textContent='Use the Google Trends link above while the next snapshot is being prepared.'}finally{btn.disabled=false;btn.textContent='↻ Refresh trends'}}
 $('refreshLiveTrends').addEventListener('click',loadLiveTrends);loadLiveTrends();
 $('generate').addEventListener('click',build);$('apiKey').addEventListener('input',()=>{$('modeHint').textContent=$('apiKey').value.trim()?'Gemini AI mode enabled for your next generation.':'No key? Free template mode works without sign-in.';$('aiStatus').textContent=''});document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copyText(packageText[b.dataset.copy]||'')));$('copyall').addEventListener('click',()=>copyText(Object.entries(packageText).map(([k,v])=>k.toUpperCase()+'\n'+v).join('\n\n')));
+
+async function renderShortVideo(){
+ if(!packageText.script){toast('Pehle Shorts package generate karo');return}
+ const btn=$('renderVideo'),status=$('renderStatus'),download=$('videoDownload'),preview=$('videoPreview');
+ if(!window.MediaRecorder||!HTMLCanvasElement.prototype.captureStream){status.textContent='This browser does not support video recording. Try Chrome on Android or desktop.';return}
+ btn.disabled=true;btn.textContent='Rendering video…';download.hidden=true;preview.style.display='none';
+ try{
+  const canvas=document.createElement('canvas');canvas.width=720;canvas.height=1280;const ctx=canvas.getContext('2d');
+  const raw=packageText.script.split(/\\n+/).map(x=>x.replace(/^\\[[^\\]]+\\]\\s*/,'').replace(/^(HOOK|VALUE|CTA)\\s*$/i,'').trim()).filter(x=>x.length>12);
+  const lines=raw.length?raw:[packageText.hook,packageText.script,packageText.extras];
+  const chunks=[];lines.forEach(line=>{const words=line.split(/\\s+/);let part='';for(const w of words){if((part+' '+w).trim().length>52){chunks.push(part);part=w}else part=(part+' '+w).trim()}if(part)chunks.push(part)});
+  const scenes=chunks.slice(0,12);if(!scenes.length)throw new Error('Script text is empty.');
+  const stream=canvas.captureStream(30);const mime=MediaRecorder.isTypeSupported('video/webm;codecs=vp9')?'video/webm;codecs=vp9':'video/webm';const recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:2500000});const parts=[];
+  recorder.ondataavailable=e=>{if(e.data&&e.data.size)parts.push(e.data)};
+  const done=new Promise((resolve,reject)=>{recorder.onstop=()=>resolve(new Blob(parts,{type:'video/webm'}));recorder.onerror=()=>reject(new Error('Browser video recording failed.'))});
+  const duration= Math.max(2,Math.min(5,Number($('duration').value)/scenes.length));const total=Math.ceil(duration*scenes.length*10);
+  recorder.start();
+  for(let i=0;i<scenes.length;i++){
+   const start=performance.now();while(performance.now()-start<duration*1000){
+    const t=(performance.now()-start)/(duration*1000),hue=(i*37+245)%360;
+    const g=ctx.createLinearGradient(0,0,720,1280);g.addColorStop(0,'hsl('+hue+',55%,13%)');g.addColorStop(1,'hsl('+(hue+65)+',65%,25%)');ctx.fillStyle=g;ctx.fillRect(0,0,720,1280);
+    ctx.globalAlpha=.12;ctx.fillStyle='#fff';for(let n=0;n<8;n++){ctx.beginPath();ctx.arc((n*137+i*41)%800,((n*211+performance.now()*.025)%1400),40+n*8,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;
+    ctx.fillStyle='#bca8ff';ctx.font='bold 24px Arial';ctx.textAlign='center';ctx.fillText('VIRALCUT STUDIO',360,105);
+    ctx.fillStyle='#fff';ctx.textAlign='center';ctx.textBaseline='middle';const words=scenes[i].split(' ');let rows=[],row='';for(const word of words){if((row+' '+word).trim().length>22){rows.push(row);row=word}else row=(row+' '+word).trim()}if(row)rows.push(row);
+    const lineH=62,offset=640-(rows.length*lineH)/2+Math.sin(t*Math.PI)*12;ctx.font='800 49px Arial';rows.forEach((r,j)=>ctx.fillText(r,360,offset+j*lineH,640));
+    ctx.fillStyle='#ffffffaa';ctx.font='bold 20px Arial';ctx.fillText('FOLLOW FOR MORE',360,1120);
+    ctx.fillStyle='#ffffff33';ctx.fillRect(55,1180,610,8);ctx.fillStyle='#ff8dbb';ctx.fillRect(55,1180,610*((i+t)/scenes.length),8);
+    ctx.fillStyle='#fff';ctx.font='20px Arial';ctx.fillText((i+1)+' / '+scenes.length,360,1225);
+    await new Promise(r=>setTimeout(r,100));
+   }
+   status.textContent='Rendering scene '+(i+1)+' of '+scenes.length+'…';
+  }
+  recorder.stop();const blob=await done;stream.getTracks().forEach(t=>t.stop());const url=URL.createObjectURL(blob);download.href=url;download.hidden=false;preview.src=url;preview.style.display='block';status.textContent='Video ready! '+(blob.size/1024/1024).toFixed(1)+' MB · WebM format';download.click();toast('Your video is ready');
+ }catch(e){status.textContent='Video render error: '+e.message}
+ finally{btn.disabled=false;btn.textContent='▶ Render my Shorts video'}
+}
+$('renderVideo').addEventListener('click',renderShortVideo);
+
 </script></body></html>
