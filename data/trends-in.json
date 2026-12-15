@@ -2,8 +2,27 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-15T21:39:18.593849+00:00",
+  "fetched_at": "2026-12-15T22:00:00.026705+00:00",
   "trends": [
+    {
+      "title": "kashmir weather",
+      "traffic": "500+",
+      "published_at": "Tue, 15 Dec 2026 13:30:00 -0800",
+      "news": [
+        {
+          "title": "Cold wave conditions in Kashmir intensify",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/cold-wave-conditions-in-kashmir-intensify/article71817873.ece"
+        },
+        {
+          "title": "At Minus 4.5 Degrees Celsius, Srinagar Records Coldest Night Of Season",
+          "url": "https://www.ndtv.com/india-news/at-minus-4-5-degrees-celsius-srinagar-records-coldest-night-of-season-12465743"
+        },
+        {
+          "title": "\"Cold, Dry Weather to Prevail Across Kashmir; Light Rain, Snow Likely at Many Places on Dec 16\" : MeT",
+          "url": "https://risingkashmir.com/weather/colddryweatherkashmir-12910495"
+        }
+      ]
+    },
     {
       "title": "joão cancelo",
       "traffic": "200+",
@@ -24,40 +43,40 @@
       ]
     },
     {
+      "title": "orian goren",
+      "traffic": "1000+",
+      "published_at": "Tue, 15 Dec 2026 13:00:00 -0800",
+      "news": [
+        {
+          "title": "Latest breakthrough Barcelona talent handed first-team debut vs Real Zaragoza",
+          "url": "https://getfootballnewsspain.com/latest-barcelona-breakthrough-talent-handed-first-team-debut-vs-real-zaragoza/"
+        },
+        {
+          "title": "Flick weighs Campos and Goren for Copa after Sub-17 World Cup",
+          "url": "https://www.tufutbolero.com/en/news/flick-weighs-campos-and-goren-for-copa-after-sub-17-world-60c14a"
+        },
+        {
+          "title": "Barcelona Weighs Bisiwu Debut as Laporta Reveals Yamal Bid",
+          "url": "https://beritajejaring.co.id/en/barcelona-bisiwu-yamal-transfer-strategy"
+        }
+      ]
+    },
+    {
       "title": "fa cup",
       "traffic": "100+",
       "published_at": "Tue, 15 Dec 2026 13:00:00 -0800",
       "news": [
         {
-          "title": "FA Cup tie date set, Van Dijk doubt & another FSG exit – Latest Liverpool FC News",
-          "url": "https://www.thisisanfield.com/2026/12/fa-cup-tie-date-van-dijk-doubt-slot-latest-lfc-news/"
-        },
-        {
           "title": "Liverpool confirms time and date for FA Cup game with Nottingham Forest",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/breaking-forest-fa-cup-confirmed-35044280"
+          "url": "https://www.newsbreak.com/liverpool-com-1900785/5062832505827-liverpool-confirms-time-and-date-for-fa-cup-game-with-nottingham-forest"
         },
         {
           "title": "Forest make welcome decision over Liverpool FA Cup ticket prices",
           "url": "https://onefootball.com/en/news/forest-make-welcome-decision-over-liverpool-fa-cup-ticket-prices-43968328"
-        }
-      ]
-    },
-    {
-      "title": "barcelona vs",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 12:40:00 -0800",
-      "news": [
-        {
-          "title": "Gol de Gabriel Jesús: mira el espectacular centro de João Cancelo para adelantar al Barcelona ante Zaragoza",
-          "url": "https://www.365scores.com/es/news/gabriel-jesus-gol-barcelona-zaragoza/"
         },
         {
-          "title": "Cancelo se reivindica con un 'hat-trick' de asistencias",
-          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263569/cancelo-reivindica-hat-trick-asistencias.html"
-        },
-        {
-          "title": "Cancelo tiene un guante: recital con hat-trick de asistencias",
-          "url": "https://www.sport.es/es/noticias/barca/cancelo-guante-recital-hat-trick-137530613"
+          "title": "FA Cup tie date set, Van Dijk doubt & another FSG exit – Latest Liverpool FC News",
+          "url": "https://www.thisisanfield.com/2026/12/fa-cup-tie-date-van-dijk-doubt-slot-latest-lfc-news/"
         }
       ]
     },
@@ -75,8 +94,27 @@
           "url": "https://www.sportsdunia.com/esports/efootball-european-club-championship-potw-pack-17-december-2026"
         },
         {
-          "title": "When and where to watch Zaragoza v FC Barcelona",
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona"
+          "title": "BARÇA LIVE | Zaragoza v Barça",
+          "url": "https://www.fcbarcelona.com/en/news/4624395/barca-live-zaragoza-v-barca"
+        }
+      ]
+    },
+    {
+      "title": "fcb",
+      "traffic": "1000+",
+      "published_at": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "news": [
+        {
+          "title": "Barça steal the show with three awards at the Golden Boy Gala",
+          "url": "https://www.fcbarcelona.com/en/club/news/4623709/barca-steal-the-show-with-three-awards-at-the-golden-boy-gala"
+        },
+        {
+          "title": "Flick and Deco to the fore: Laporta sends emotional message after European honour",
+          "url": "https://www.goal.com/en-in/news/flick-and-deco-to-the-fore-laporta-sends-emotional-message-after-european-honour/blt388204698580d1cf"
+        },
+        {
+          "title": "Pau Cubarsi tips Barcelona team-mates to win 2027 Golden Boy award",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/140895/pau-cubarsi-tips-team-mates-to-win-2027-golden-boy-award"
         }
       ]
     },
@@ -90,12 +128,12 @@
           "url": "https://www.cricinfo.com/story/daryll-cullinan-on-whether-kagiso-rabada-can-surpass-both-allan-donald-and-dale-steyn-1566029"
         },
         {
-          "title": "Edgar Allan “Tim” Holden",
-          "url": "https://www.cassville-democrat.com/2026/12/15/edgar-allan-tim-holden/"
-        },
-        {
           "title": "Obituary for Allan J. MacDonald, Jr.",
           "url": "https://www.burroughsfh.com/obituary/Allan-MacDonaldJr"
+        },
+        {
+          "title": "Allan J. MacDonald Jr. Obituary (1934 - 2026) - Pawleys Island, SC",
+          "url": "https://obits.postandcourier.com/us/obituaries/myrtle-beach/name/allan-macdonald-obituary?id=63213103"
         }
       ]
     },
@@ -124,16 +162,16 @@
       "published_at": "Tue, 15 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "Louisville vs. Utah (14 Feb, 2027) Live Score",
-          "url": "https://www.espn.in/soccer/match?gameId=401943840&action=summary"
+          "title": "Angel City vs. Washington (12 Feb, 2027) Live Score",
+          "url": "https://www.espn.in/soccer/match/_/gameId/401943800/washington-spirit-angel-city-fc"
+        },
+        {
+          "title": "Portland vs. Kansas City (Feb 13, 2027) Live Score",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401943796/kansas-city-current-portland-thorns-fc"
         },
         {
           "title": "Jazz 120-119 Lakers (Dec 10, 2026) Box Score",
           "url": "https://www.espn.in/nba/boxscore/_/gameId/401937115"
-        },
-        {
-          "title": "Angel City vs. Washington (12 Feb, 2027) Live Score",
-          "url": "https://www.espn.in/soccer/match/_/gameId/401943800/washington-spirit-angel-city-fc"
         }
       ]
     },
@@ -147,50 +185,12 @@
           "url": "https://in.investing.com/news/stock-market-news/why-is-sweetgreen-stock-rallying-today-93CH-5758943"
         },
         {
-          "title": "Sweetgreen (SG) Brings Its Menu to Meta's Muse AI Agent for Ordering",
-          "url": "https://www.gurufocus.com/news/9257410/sweetgreen-sg-brings-its-menu-to-metas-muse-ai-agent-for-ordering"
+          "title": "Sweetgreen (SG) Adds Ordering Through Meta’s Muse AI Agent",
+          "url": "https://www.tradingview.com/news/tradingview:2f7a55eb2dd8c:0-sweetgreen-sg-adds-ordering-through-meta-s-muse-ai-agent/"
         },
         {
           "title": "Sweetgreen Integrates with Muse for Proactive Agentic Ordering",
           "url": "https://www.businesswire.com/news/home/20261211208676/en/Sweetgreen-Integrates-with-Muse-for-Proactive-Agentic-Ordering"
-        }
-      ]
-    },
-    {
-      "title": "bologna vs palermo",
-      "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "LIVE Bologna-Palermo 1-1: Gabrielloni sfrutta un assist di Gomes e sigla il pari a porta vuota",
-          "url": "https://www.gazzetta.it/Calcio/Coppa-Italia/15-12-2026/bologna-palermo-live-risultato-e-gol-in-diretta-coppa-italia.shtml"
-        },
-        {
-          "title": "Ancora l’infausto Manganiello in coppa",
-          "url": "https://pianetanapoli.it/ancora-linfausto-manganiello-in-coppa/"
-        },
-        {
-          "title": "Coppa Italia: Osti: \"I nostri tifosi non meritavano di non essere presenti\" Video",
-          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/osti-i-nostri-tifosi-non-meritavano-di-non-essere-presenti_F313474502028C02"
-        }
-      ]
-    },
-    {
-      "title": "aditya roy kapoor",
-      "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "‘I’m A Lesbian With No Ribs’: Disha Patani’s Candid Remark on Koffee With Karan 9 Leaves Aditya Roy Kapur and Tara Sutaria Amused",
-          "url": "https://dpiff.in/news/disha-patani-koffee-with-karan-9-weirdest-rumour/"
-        },
-        {
-          "title": "Is Disha Patani A Lesbian With 'No Ribs'?",
-          "url": "https://www.rediff.com/movies/report/disha-patani-reveals-weirdest-rumour-about-herself-on-koffee-with-karan/20261214.htm"
-        },
-        {
-          "title": "Koffee With Karan 9 Promo: Karan Johar Takes A Dig At Aditya Roy Kapur’s Dating Life",
-          "url": "https://www.idiva.com/entertainment/tv/koffee-with-karan-9-promo-karan-johar-takes-a-dig-at-aditya-roy-kapur-dating-life-tara-sutaria-disha-patani/18099238"
         }
       ]
     }
