@@ -2,6 +2,197 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": null,
-  "trends": []
+  "fetched_at": "2026-12-15T21:39:18.593849+00:00",
+  "trends": [
+    {
+      "title": "joão cancelo",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 13:10:00 -0800",
+      "news": [
+        {
+          "title": "Should Hansi Flick convert Joao Cancelo into a left winger at Barcelona?",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140881/hansi-flick-convert-joao-cancelo-into-a-left-winger-at-barcelona"
+        },
+        {
+          "title": "‘So good’ – Out-of-favour Barcelona star hailed after Málaga romp",
+          "url": "https://getfootballnewsspain.com/so-good-out-of-favour-barcelona-star-hailed-after-malaga-romp/"
+        },
+        {
+          "title": "Another Barcelona star tested in new role during Málaga clash",
+          "url": "https://getfootballnewsspain.com/another-barcelona-star-tested-in-new-role-during-malaga-clash/"
+        }
+      ]
+    },
+    {
+      "title": "fa cup",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 13:00:00 -0800",
+      "news": [
+        {
+          "title": "FA Cup tie date set, Van Dijk doubt & another FSG exit – Latest Liverpool FC News",
+          "url": "https://www.thisisanfield.com/2026/12/fa-cup-tie-date-van-dijk-doubt-slot-latest-lfc-news/"
+        },
+        {
+          "title": "Liverpool confirms time and date for FA Cup game with Nottingham Forest",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/breaking-forest-fa-cup-confirmed-35044280"
+        },
+        {
+          "title": "Forest make welcome decision over Liverpool FA Cup ticket prices",
+          "url": "https://onefootball.com/en/news/forest-make-welcome-decision-over-liverpool-fa-cup-ticket-prices-43968328"
+        }
+      ]
+    },
+    {
+      "title": "barcelona vs",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "Gol de Gabriel Jesús: mira el espectacular centro de João Cancelo para adelantar al Barcelona ante Zaragoza",
+          "url": "https://www.365scores.com/es/news/gabriel-jesus-gol-barcelona-zaragoza/"
+        },
+        {
+          "title": "Cancelo se reivindica con un 'hat-trick' de asistencias",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263569/cancelo-reivindica-hat-trick-asistencias.html"
+        },
+        {
+          "title": "Cancelo tiene un guante: recital con hat-trick de asistencias",
+          "url": "https://www.sport.es/es/noticias/barca/cancelo-guante-recital-hat-trick-137530613"
+        }
+      ]
+    },
+    {
+      "title": "karim adeyemi",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "eFootball POTW Worldwide 17 December 2026: Top Attackers Up For Grabs",
+          "url": "https://www.sportsdunia.com/esports/efootball-potw-worldwide-17-december-2026"
+        },
+        {
+          "title": "eFootball European Club Championship POTW 17 December 2026: Check Who's Coming",
+          "url": "https://www.sportsdunia.com/esports/efootball-european-club-championship-potw-pack-17-december-2026"
+        },
+        {
+          "title": "When and where to watch Zaragoza v FC Barcelona",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona"
+        }
+      ]
+    },
+    {
+      "title": "allan",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 12:20:00 -0800",
+      "news": [
+        {
+          "title": "Who is South Africa's greatest fast bowler: Allan Donald, Dale Steyn or Kagiso Rabada?",
+          "url": "https://www.cricinfo.com/story/daryll-cullinan-on-whether-kagiso-rabada-can-surpass-both-allan-donald-and-dale-steyn-1566029"
+        },
+        {
+          "title": "Edgar Allan “Tim” Holden",
+          "url": "https://www.cassville-democrat.com/2026/12/15/edgar-allan-tim-holden/"
+        },
+        {
+          "title": "Obituary for Allan J. MacDonald, Jr.",
+          "url": "https://www.burroughsfh.com/obituary/Allan-MacDonaldJr"
+        }
+      ]
+    },
+    {
+      "title": "lucknow weather",
+      "traffic": "1000+",
+      "published_at": "Tue, 15 Dec 2026 12:20:00 -0800",
+      "news": [
+        {
+          "title": "UP Weather Alert: संभल समेत 6 जिलों में कोहरे और ठंड का 'डबल अटैक', अगले 3 दिन के लिए ऑरेंज अलर्ट जारी",
+          "url": "https://www.jagran.com/uttar-pradesh/sambhal-city-up-weather-alert-orange-alert-for-dense-fog-and-cold-wave-in-sambhal-moradabad-bareilly-rampur-40468714.html"
+        },
+        {
+          "title": "यूपी में बर्फीली हवाओं से गिरा पारा, 35 जिलों में कोहरे और शीत दिवस की चेतावनी",
+          "url": "https://www.abplive.com/states/up-uk/up-weather-15-december-imd-predicts-dense-fog-and-cold-day-alert-in-many-districts-3227250"
+        },
+        {
+          "title": "दिल्ली-NCR में बारिश से बदला मौसम, अगले दो दिनों में पड़ेगी कड़ाके की ठंड",
+          "url": "https://www.aajtak.in/india/news/story/rain-delhi-ncr-changes-weather-alert-for-temperature-to-drop-in-two-days-ntc-dhrj-rpti-2719880-2026-12-11"
+        }
+      ]
+    },
+    {
+      "title": "fc cartagena vs sevilla",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Louisville vs. Utah (14 Feb, 2027) Live Score",
+          "url": "https://www.espn.in/soccer/match?gameId=401943840&action=summary"
+        },
+        {
+          "title": "Jazz 120-119 Lakers (Dec 10, 2026) Box Score",
+          "url": "https://www.espn.in/nba/boxscore/_/gameId/401937115"
+        },
+        {
+          "title": "Angel City vs. Washington (12 Feb, 2027) Live Score",
+          "url": "https://www.espn.in/soccer/match/_/gameId/401943800/washington-spirit-angel-city-fc"
+        }
+      ]
+    },
+    {
+      "title": "muse",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Why is Sweetgreen stock rallying today? By Investing.com",
+          "url": "https://in.investing.com/news/stock-market-news/why-is-sweetgreen-stock-rallying-today-93CH-5758943"
+        },
+        {
+          "title": "Sweetgreen (SG) Brings Its Menu to Meta's Muse AI Agent for Ordering",
+          "url": "https://www.gurufocus.com/news/9257410/sweetgreen-sg-brings-its-menu-to-metas-muse-ai-agent-for-ordering"
+        },
+        {
+          "title": "Sweetgreen Integrates with Muse for Proactive Agentic Ordering",
+          "url": "https://www.businesswire.com/news/home/20261211208676/en/Sweetgreen-Integrates-with-Muse-for-Proactive-Agentic-Ordering"
+        }
+      ]
+    },
+    {
+      "title": "bologna vs palermo",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "LIVE Bologna-Palermo 1-1: Gabrielloni sfrutta un assist di Gomes e sigla il pari a porta vuota",
+          "url": "https://www.gazzetta.it/Calcio/Coppa-Italia/15-12-2026/bologna-palermo-live-risultato-e-gol-in-diretta-coppa-italia.shtml"
+        },
+        {
+          "title": "Ancora l’infausto Manganiello in coppa",
+          "url": "https://pianetanapoli.it/ancora-linfausto-manganiello-in-coppa/"
+        },
+        {
+          "title": "Coppa Italia: Osti: \"I nostri tifosi non meritavano di non essere presenti\" Video",
+          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/osti-i-nostri-tifosi-non-meritavano-di-non-essere-presenti_F313474502028C02"
+        }
+      ]
+    },
+    {
+      "title": "aditya roy kapoor",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "‘I’m A Lesbian With No Ribs’: Disha Patani’s Candid Remark on Koffee With Karan 9 Leaves Aditya Roy Kapur and Tara Sutaria Amused",
+          "url": "https://dpiff.in/news/disha-patani-koffee-with-karan-9-weirdest-rumour/"
+        },
+        {
+          "title": "Is Disha Patani A Lesbian With 'No Ribs'?",
+          "url": "https://www.rediff.com/movies/report/disha-patani-reveals-weirdest-rumour-about-herself-on-koffee-with-karan/20261214.htm"
+        },
+        {
+          "title": "Koffee With Karan 9 Promo: Karan Johar Takes A Dig At Aditya Roy Kapur’s Dating Life",
+          "url": "https://www.idiva.com/entertainment/tv/koffee-with-karan-9-promo-karan-johar-takes-a-dig-at-aditya-roy-kapur-dating-life-tara-sutaria-disha-patani/18099238"
+        }
+      ]
+    }
+  ]
 }
