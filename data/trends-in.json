@@ -2,43 +2,81 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-15T22:00:00.026705+00:00",
+  "fetched_at": "2026-12-15T23:14:44.826663+00:00",
   "trends": [
     {
-      "title": "kashmir weather",
-      "traffic": "500+",
-      "published_at": "Tue, 15 Dec 2026 13:30:00 -0800",
+      "title": "खिलाड़ी",
+      "traffic": "2000+",
+      "published_at": "Tue, 15 Dec 2026 15:00:00 -0800",
       "news": [
         {
-          "title": "Cold wave conditions in Kashmir intensify",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/cold-wave-conditions-in-kashmir-intensify/article71817873.ece"
+          "title": "आईपीएल छोड़कर पाकिस्तान सुपर लीग में क्यों जा रहे हैं दुनिया के बड़े खिलाड़ी?",
+          "url": "https://www.bbc.com/hindi/articles/cr78208p0v80o"
         },
         {
-          "title": "At Minus 4.5 Degrees Celsius, Srinagar Records Coldest Night Of Season",
-          "url": "https://www.ndtv.com/india-news/at-minus-4-5-degrees-celsius-srinagar-records-coldest-night-of-season-12465743"
+          "title": "IPL से रिटायरमेंट का ऐलान, PSL में करोड़ों का करार... विदेशी खिलाड़ियों की 'चालाकी'!",
+          "url": "https://www.aajtak.in/sports/cricket/story/ipl-retirement-foreign-players-psl-sunil-gavaskar-bcci-ban-bmsp-dskc-2722104-2026-12-15"
         },
         {
-          "title": "\"Cold, Dry Weather to Prevail Across Kashmir; Light Rain, Snow Likely at Many Places on Dec 16\" : MeT",
-          "url": "https://risingkashmir.com/weather/colddryweatherkashmir-12910495"
+          "title": "IPL ठुकराकर PSL जाने वाले प्लेयर्स को माइकल क्लार्क ने दी चेतावनी, कहा- पैसे मिलेंगे या नहीं, पहले पक्का कर",
+          "url": "https://www.indiatv.in/sports/cricket/michael-clarke-warning-to-players-choosing-psl-over-ipl-said-make-sure-you-are-going-to-get-your-money-2026-12-15-1259878"
         }
       ]
     },
     {
-      "title": "joão cancelo",
-      "traffic": "200+",
+      "title": "k",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 14:10:00 -0800",
+      "news": [
+        {
+          "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+          "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html"
+        },
+        {
+          "title": "Principal Financial restores some account access after extended outage",
+          "url": "https://www.washingtonpost.com/business/2026/12/15/principal-financial-restores-some-account-access-after-extended-outage/"
+        },
+        {
+          "title": "Principal's 401(k) outage has lasted almost two weeks. Cybersecurity pros say that's the new normal.",
+          "url": "https://www.businessinsider.com/why-cyberattack-disruptions-are-stretching-longer-principal-outage-2026-12"
+        }
+      ]
+    },
+    {
+      "title": "copa del rey games",
+      "traffic": "100+",
       "published_at": "Tue, 15 Dec 2026 13:10:00 -0800",
       "news": [
         {
-          "title": "Should Hansi Flick convert Joao Cancelo into a left winger at Barcelona?",
-          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140881/hansi-flick-convert-joao-cancelo-into-a-left-winger-at-barcelona"
+          "title": "Why is there no VAR in Barcelona’s Copa del Rey game against Real Zaragoza today?",
+          "url": "https://en.as.com/soccer/why-is-there-no-var-in-barcelonas-copa-del-rey-game-against-real-zaragoza-today-f202612-n/"
         },
         {
-          "title": "‘So good’ – Out-of-favour Barcelona star hailed after Málaga romp",
-          "url": "https://getfootballnewsspain.com/so-good-out-of-favour-barcelona-star-hailed-after-malaga-romp/"
+          "title": "Disastrous rating for Real Madrid-Osasuna referee after glaring error",
+          "url": "https://www.newsbreak.com/news/5067986279088-disastrous-rating-for-real-madrid-osasuna-referee-after-glaring-error"
         },
         {
-          "title": "Another Barcelona star tested in new role during Málaga clash",
-          "url": "https://getfootballnewsspain.com/another-barcelona-star-tested-in-new-role-during-malaga-clash/"
+          "title": "Referee appointed for Barcelona vs Real Zaragoza i… | Yalla Shoot",
+          "url": "https://www.ysscores.com/en/news/14122782/referee-appointed-for-barcelona-vs-real-zaragoza-in-copa-del-rey"
+        }
+      ]
+    },
+    {
+      "title": "efl",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 13:10:00 -0800",
+      "news": [
+        {
+          "title": "Chesterfield and EFL clubs await vote on crucial new financial deal",
+          "url": "https://www.derbyshiretimes.co.uk/sport/football/chesterfield-fc/chesterfield-and-efl-clubs-await-vote-on-crucial-new-financial-settlement-with-premier-league-9507757"
+        },
+        {
+          "title": "Colchester United v Port Vale Bet Builder: 16/1 treble for Tuesday’s contest",
+          "url": "https://news.bet365.com/en-gb/article/football-colchester-united-port-vale-bet-builder-tips/2026121417293969985"
+        },
+        {
+          "title": "Watch Colchester United vs Port Vale live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-gb/news/live-stream-online-tv-where-to-watch-colchester-united-v-port-vale/blt8849b73eeab5df04"
         }
       ]
     },
@@ -48,16 +86,16 @@
       "published_at": "Tue, 15 Dec 2026 13:00:00 -0800",
       "news": [
         {
-          "title": "Latest breakthrough Barcelona talent handed first-team debut vs Real Zaragoza",
-          "url": "https://getfootballnewsspain.com/latest-barcelona-breakthrough-talent-handed-first-team-debut-vs-real-zaragoza/"
+          "title": "Orian Goren makes FC Barcelona debut",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4624465/orian-goren-makes-fc-barcelona-debut"
         },
         {
-          "title": "Flick weighs Campos and Goren for Copa after Sub-17 World Cup",
-          "url": "https://www.tufutbolero.com/en/news/flick-weighs-campos-and-goren-for-copa-after-sub-17-world-60c14a"
+          "title": "In Copa del Rey: Debut appearance for Oriyan Goren in Barcelona jersey",
+          "url": "https://www.ynetnews.com/article/8ge868n7c"
         },
         {
-          "title": "Barcelona Weighs Bisiwu Debut as Laporta Reveals Yamal Bid",
-          "url": "https://beritajejaring.co.id/en/barcelona-bisiwu-yamal-transfer-strategy"
+          "title": "Orian Goren debuts for Barcelona aged 17 in the Copa",
+          "url": "https://www.tufutbolero.com/en/news/orian-goren-debuts-for-barcelona-aged-17-in-the-copa-8b9bfb"
         }
       ]
     },
@@ -67,16 +105,35 @@
       "published_at": "Tue, 15 Dec 2026 13:00:00 -0800",
       "news": [
         {
-          "title": "Liverpool confirms time and date for FA Cup game with Nottingham Forest",
-          "url": "https://www.newsbreak.com/liverpool-com-1900785/5062832505827-liverpool-confirms-time-and-date-for-fa-cup-game-with-nottingham-forest"
+          "title": "United to play Dulwich Hamlet in Women's FA Cup",
+          "url": "https://www.manutd.com/en/news/united-to-play-dulwich-hamlet-in-womens-fa-cup"
         },
         {
-          "title": "Forest make welcome decision over Liverpool FA Cup ticket prices",
-          "url": "https://onefootball.com/en/news/forest-make-welcome-decision-over-liverpool-fa-cup-ticket-prices-43968328"
+          "title": "Addicks drawn at home in the FA Cup",
+          "url": "https://www.cafc.co.uk/news/addicks-drawn-home-fa-cup-0"
         },
         {
-          "title": "FA Cup tie date set, Van Dijk doubt & another FSG exit – Latest Liverpool FC News",
-          "url": "https://www.thisisanfield.com/2026/12/fa-cup-tie-date-van-dijk-doubt-slot-latest-lfc-news/"
+          "title": "Saints draw Arsenal in Women's FA Cup",
+          "url": "https://www.southamptonfc.com/en/news/article/saints-draw-arsenal-in-womens-fa-cup"
+        }
+      ]
+    },
+    {
+      "title": "t",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "Stock Market Today: Dow Erases 2026 Gains — Live Updates",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026"
+        },
+        {
+          "title": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
+          "url": "https://finance.yahoo.com/markets/article/the-sp-500-is-having-its-fourth-worst-start-to-december-since-1950-but-history-says-a-santa-claus-rally-could-still-be-coming-125014042.html"
         }
       ]
     },
@@ -94,8 +151,8 @@
           "url": "https://www.sportsdunia.com/esports/efootball-european-club-championship-potw-pack-17-december-2026"
         },
         {
-          "title": "BARÇA LIVE | Zaragoza v Barça",
-          "url": "https://www.fcbarcelona.com/en/news/4624395/barca-live-zaragoza-v-barca"
+          "title": "When and where to watch Zaragoza v FC Barcelona",
+          "url": "https://www.fcbarcelona.com/en/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona"
         }
       ]
     },
@@ -134,63 +191,6 @@
         {
           "title": "Allan J. MacDonald Jr. Obituary (1934 - 2026) - Pawleys Island, SC",
           "url": "https://obits.postandcourier.com/us/obituaries/myrtle-beach/name/allan-macdonald-obituary?id=63213103"
-        }
-      ]
-    },
-    {
-      "title": "lucknow weather",
-      "traffic": "1000+",
-      "published_at": "Tue, 15 Dec 2026 12:20:00 -0800",
-      "news": [
-        {
-          "title": "UP Weather Alert: संभल समेत 6 जिलों में कोहरे और ठंड का 'डबल अटैक', अगले 3 दिन के लिए ऑरेंज अलर्ट जारी",
-          "url": "https://www.jagran.com/uttar-pradesh/sambhal-city-up-weather-alert-orange-alert-for-dense-fog-and-cold-wave-in-sambhal-moradabad-bareilly-rampur-40468714.html"
-        },
-        {
-          "title": "यूपी में बर्फीली हवाओं से गिरा पारा, 35 जिलों में कोहरे और शीत दिवस की चेतावनी",
-          "url": "https://www.abplive.com/states/up-uk/up-weather-15-december-imd-predicts-dense-fog-and-cold-day-alert-in-many-districts-3227250"
-        },
-        {
-          "title": "दिल्ली-NCR में बारिश से बदला मौसम, अगले दो दिनों में पड़ेगी कड़ाके की ठंड",
-          "url": "https://www.aajtak.in/india/news/story/rain-delhi-ncr-changes-weather-alert-for-temperature-to-drop-in-two-days-ntc-dhrj-rpti-2719880-2026-12-11"
-        }
-      ]
-    },
-    {
-      "title": "fc cartagena vs sevilla",
-      "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "Angel City vs. Washington (12 Feb, 2027) Live Score",
-          "url": "https://www.espn.in/soccer/match/_/gameId/401943800/washington-spirit-angel-city-fc"
-        },
-        {
-          "title": "Portland vs. Kansas City (Feb 13, 2027) Live Score",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401943796/kansas-city-current-portland-thorns-fc"
-        },
-        {
-          "title": "Jazz 120-119 Lakers (Dec 10, 2026) Box Score",
-          "url": "https://www.espn.in/nba/boxscore/_/gameId/401937115"
-        }
-      ]
-    },
-    {
-      "title": "muse",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "Why is Sweetgreen stock rallying today? By Investing.com",
-          "url": "https://in.investing.com/news/stock-market-news/why-is-sweetgreen-stock-rallying-today-93CH-5758943"
-        },
-        {
-          "title": "Sweetgreen (SG) Adds Ordering Through Meta’s Muse AI Agent",
-          "url": "https://www.tradingview.com/news/tradingview:2f7a55eb2dd8c:0-sweetgreen-sg-adds-ordering-through-meta-s-muse-ai-agent/"
-        },
-        {
-          "title": "Sweetgreen Integrates with Muse for Proactive Agentic Ordering",
-          "url": "https://www.businesswire.com/news/home/20261211208676/en/Sweetgreen-Integrates-with-Muse-for-Proactive-Agentic-Ordering"
         }
       ]
     }
