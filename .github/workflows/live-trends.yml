@@ -1,0 +1,87 @@
+name: Refresh India live trends
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/live-trends.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-trends-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Fetch public Google Trends RSS
+        run: |
+          python - <<'PY'
+          import datetime, json, urllib.request, xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          url = "https://trends.google.com/trending/rss?geo=IN"
+          request = urllib.request.Request(url, headers={"User-Agent": "ViralCutStudio/1.0 (+https://github.com/shivipandit7836-oss/ViralCut-AI)"})
+          with urllib.request.urlopen(request, timeout=30) as response:
+              xml_data = response.read()
+
+          root = ET.fromstring(xml_data)
+          ns = {
+              "ht": "https://trends.google.com/trending/rss",
+          }
+          channel = root.find("channel")
+          trends = []
+          if channel is not None:
+              for item in channel.findall("item"):
+                  title = (item.findtext("title") or "").strip()
+                  if not title:
+                      continue
+                  traffic = item.findtext("{https://trends.google.com/trending/rss}approx_traffic") or "Trending"
+                  published = item.findtext("pubDate") or ""
+                  news = []
+                  for child in item:
+                      if child.tag.endswith("news_item"):
+                          ntitle = child.findtext("{https://trends.google.com/trending/rss}news_item_title") or ""
+                          nurl = child.findtext("{https://trends.google.com/trending/rss}news_item_url") or ""
+                          if ntitle and nurl:
+                              news.append({"title": ntitle.strip(), "url": nurl.strip()})
+                  trends.append({
+                      "title": title,
+                      "traffic": traffic.strip(),
+                      "published_at": published,
+                      "news": news[:3],
+                  })
+
+          payload = {
+              "country": "IN",
+              "source": "Google Trends",
+              "source_url": url,
+              "fetched_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              "trends": trends,
+          }
+          if not trends:
+              raise SystemExit("Google Trends RSS returned no trend items; keeping previous snapshot.")
+          path = Path("data/trends-in.json")
+          path.parent.mkdir(parents=True, exist_ok=True)
+          path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Saved {len(trends)} India trends.")
+          PY
+      - name: Commit updated snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trends-in.json
+          if git diff --cached --quiet; then
+            echo "No trend changes to commit."
+          else
+            git commit -m "Refresh India live trend snapshot"
+            git push
+          fi
