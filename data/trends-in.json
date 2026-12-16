@@ -2,195 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-16T09:50:19.976024+00:00",
+  "fetched_at": "2026-12-16T10:48:04.260787+00:00",
   "trends": [
     {
-      "title": "rohit sharma",
-      "traffic": "100000+",
-      "published_at": "Wed, 16 Dec 2026 01:20:00 -0800",
+      "title": "అక్కినేని నాగ చైతన్య",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 02:30:00 -0800",
       "news": [
+        {
+          "title": "Megaverse: అవును టబుకు ఇల్లు కొనిపెట్టా: చిరు షోలో నాగ్‌",
+          "url": "https://www.eenadu.net/telugu-news/movies/nagarjuna-spoke-about-relationship-with-tabu-in-megaverse/0209/126228444"
+        },
+        {
+          "title": "సామ్- చై విడాకులపై నాగ్ సీరియస్.. నా ఫ్యామిలీ గురించి చర్చించేందుకు వాడెవడు..",
+          "url": "https://www.chitrajyothy.com/2026/tollywood/chiranjeevis-megaverse-promo-out-nagarjuna-naga-chaitanya-and-akhil-bring-family-banter-ahead-of-dec-18-netflix-premiere-rtm-78166.html"
+        },
+        {
+          "title": "టబుకి ఇల్లు కొనిచ్చిన నాగార్జున.. చిరంజీవి ముందు ఒప్పుకున్న ‘కింగ్’",
+          "url": "https://telugu.oneindia.com/entertainment/nagarjuna-bought-a-house-for-tabu-the-king-admits-it-in-front-of-chiranjeevi-519417.html"
+        }
+      ]
+    },
+    {
+      "title": "bangladesh",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 02:30:00 -0800",
+      "news": [
+        {
+          "title": "Bangladesh war of 1971: History, India’s role and more",
+          "url": "https://www.thehindu.com/news/international/revisiting-the-bangladesh-war-of-1971/article71819503.ece"
+        },
+        {
+          "title": "Bangladesh Marks Victory Day Amid Turmoil Over Sheikh Hasina's Anticipated Return",
+          "url": "https://www.ndtv.com/world-news/bangladesh-marks-victory-day-amid-turmoil-over-sheikh-hasinas-anticipated-return-12471784"
+        },
+        {
+          "title": "55 years after liberation, Bangladesh divided over legacy of 1971 war",
+          "url": "https://www.rediff.com/news/report/bangladesh-victory-day-political-shifts-and-historical-narratives/20261216.htm"
+        }
+      ]
+    },
+    {
+      "title": "abhijeet sawant",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 02:30:00 -0800",
+      "news": [
+        {
+          "title": "Bigg Boss 20: Arijit Singh Backs Friend Qazi Touqeer Ahead Of Grand Finale, “You Will Win”",
+          "url": "https://www.missmalini.com/bigg-boss-20-arijit-singh-backs-friend-qazi-touqeer-ahead-of-grand-finale-you-will-win"
+        },
+        {
+          "title": "Bigg Boss 20: Who will win the reality show's grand finale? Arijit Singh makes a big prediction about one",
+          "url": "https://m.economictimes.com/entertainment/bollywood/bigg-boss-20-who-will-win-the-reality-shows-grand-finale-arijit-singh-makes-a-big-prediction-about-one-contestant-heres-what-he-said/articleshow/136754167.cms"
+        },
+        {
+          "title": "‘He always had the knack for winning hearts’: Abhijeet Sawant on Qazi Touqeer’s Bigg Boss 20 popularity",
+          "url": "https://www.livemint.com/entertainment/he-always-had-the-knack-for-winning-hearts-abhijeet-sawant-on-qazi-touqeer-s-bigg-boss-20-popularity-11797374107842.html"
+        }
+      ]
+    },
+    {
+      "title": "dan lawrence",
+      "traffic": "10000+",
+      "published_at": "Wed, 16 Dec 2026 02:20:00 -0800",
+      "news": [
+        {
+          "title": "SA vs ENG: Dan Lawrence braced for the Wanderers' examination by pace",
+          "url": "https://www.cricbuzz.com/cricket-news/141278/sa-vs-eng-dan-lawrence-braced-for-the-wanderers-examination-by-pace-cricbuzzcom"
+        },
+        {
+          "title": "Home-spun Lawrence faces test of his allround credentials",
+          "url": "https://www.cricinfo.com/story/sa-vs-eng-home-spun-lawrence-faces-test-of-his-allround-credentials-1567017"
+        },
+        {
+          "title": "The Wanderers is not what it used to be, and is not a Proteas fortress",
+          "url": "https://www.timeslive.co.za/sport/cricket/2026-12-15-the-wanderers-is-not-what-it-used-to-be-and-is-not-a-proteas-fortress/"
+        }
+      ]
+    },
+    {
+      "title": "भारत राष्ट्रीय क्रिकेट संघ वि श्रीलंका",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview"
+        },
+        {
+          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+          "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html"
+        },
+        {
+          "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
+          "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm"
+        }
+      ]
+    },
+    {
+      "title": "scorecard",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "Full scorecard: India inns",
+          "url": "https://m.rediff.com/match/score/10861225"
+        },
         {
           "title": "Cricbuzz Live: SL opt to bowl | Washington and Siraj IN",
           "url": "https://www.cricbuzz.com/cricket-videos/224163/cricbuzz-live-sl-opt-to-bowl-washington-and-siraj-in"
         },
         {
-          "title": "IND vs SL 2026, 1st ODI: Fall of Wickets",
-          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-1st-odi-fall-of-wickets-0w02kn"
-        },
-        {
-          "title": "India vs Sri Lanka Live Score, 2nd ODI: Rohit Sharma, Shubman Gill attack upfront as India aim for imposing score",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-2nd-odi-2026-match-today-scorecard-virat-kohli-chinnaswamy-stadium-weather-forecast-live-streaming/liveblog/136778355.cms"
+          "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview"
         }
       ]
     },
     {
-      "title": "david baker",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 01:20:00 -0800",
-      "news": [
-        {
-          "title": "AI finds errors in Nobel winner's Nature paper, flags fraud in over 500 other research",
-          "url": "https://www.indiatoday.in/science/story/ai-finds-errors-in-nobel-winner-david-bakers-nature-paper-flags-fraud-in-over-500-other-research-3062268-2026-12-16"
-        },
-        {
-          "title": "AI finds fake data in a Nobel Prize winner's research paper | It raises concerns about accuracy of research | Inshorts",
-          "url": "https://inshorts.com/en/news/ai-finds-fake-data-in-a-nobel-prize-winner-s-research-paper-1797340401766"
-        },
-        {
-          "title": "A.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers",
-          "url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html"
-        }
-      ]
-    },
-    {
-      "title": "incred holdings",
+      "title": "rohit sharma total centuries",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 01:20:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 02:10:00 -0800",
       "news": [
         {
-          "title": "InCred IPO Makes Stock Market Debut, Shares Jump 6%. What Investors Should Know",
-          "url": "https://www.ndtv.com/business-news/incred-ipo-makes-stock-market-debut-shares-jump-6-what-investors-should-know-12471868"
+          "title": "Rohit slams 49th hundred as opener, equals world record | To follow the match live | Inshorts",
+          "url": "https://inshorts.com/en/news/rohit-slams-49th-hundred-as-opener--equals-world-record-1797416620264"
         },
         {
-          "title": "InCred Holdings, Veritas Finance make subdued stock market debut",
-          "url": "https://www.thehindubusinessline.com/markets/incred-holdings-veritas-finance-make-subdued-stock-market-debut/article71821002.ece"
+          "title": "Can Rohit Sharma break Sachin Tendulkar’s 49 ODI hundreds record? Exploring the possibilities",
+          "url": "https://khelnow.com/cricket/can-rohit-sharma-break-sachin-49-tons-202612"
         },
         {
-          "title": "InCred Holdings vs Poonawalla Fincorp: Which is the Better NBFC Stock?",
-          "url": "https://www.equitymaster.com/detail.asp?date=12/16/2026&story=2&title=InCred-Holdings-vs-Poonawalla-Fincorp-Which-is-the-Better-NBFC-Stock"
+          "title": "Rohit Sharma joins David Warner in elite list after back-to-back ODI tons against Sri Lanka",
+          "url": "https://www.crictracker.com/cricket-news/rohit-sharma-joins-david-warner-in-elite-list-after-back-to-back-odi-tons-against-sri-lanka-3874/"
         }
       ]
     },
     {
-      "title": "hdfc bank",
+      "title": "kartik chadha",
       "traffic": "1000+",
-      "published_at": "Wed, 16 Dec 2026 01:20:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 02:00:00 -0800",
       "news": [
         {
-          "title": "HDFC Bank share price target raised by Bernstein, retains lender as top pick among bank stocks",
-          "url": "https://m.economictimes.com/markets/stocks/news/hdfc-bank-share-price-target-raised-by-bernstein-retains-lender-as-top-pick-among-bank-stocks/articleshow/136777348.cms"
+          "title": "IPL 2027 auction: Who is Karthik Chadha, uncapped leg-spinner bought by Punjab Kings for Rs. 65 lakh?",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/karthik-chadha-ipl-auction-2027-sold-bought-money/article71821052.ece"
         },
         {
-          "title": "Bernstein upgrades Kotak, downgrades Axis, IndusInd; check top picks",
-          "url": "https://www.cnbctv18.com/market/bernstein-upgrades-kotak-downgrades-axis-indusind-check-top-picks-20055580.htm"
+          "title": "Punjab Kings’ Rs 65 lakh leggie Kartik Chadha could have joined the IAS, never got less than 90%",
+          "url": "https://indianexpress.com/article/sports/cricket/ipl-2027-auction-kartik-chadha-ias-officer-pbks-65-lakh-11007158/"
         },
         {
-          "title": "Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target...",
-          "url": "https://www.moneycontrol.com/news/business/markets/bernstein-sees-strong-2027-for-indian-banks-hdfc-bank-icici-bank-top-preferred-picks-check-target-prices-14105173.html"
+          "title": "IPL 2027 auction: Who is Karthik Chadha, uncapped leg-spinner bought by Punjab Kings for Rs. 65 lakh?",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/karthik-chadha-ipl-auction-2027-sold-bought-money/article71821052.ece"
         }
       ]
     },
     {
-      "title": "ಭಾರತ ವಿರುದ್ಧ ಶ್ರೀಲಂಕಾ",
+      "title": "ആലിയ ഭട്ട്",
       "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 01:20:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 02:00:00 -0800",
       "news": [
         {
-          "title": "ನೋವು, ಅವಮಾನ ಮರೆಯಲು ಬೆಂಗಳೂರಿಗೆ ಬಂದ ವಿರಾಟ್ ಕೊಹ್ಲಿ, ರೋಹಿತ್ ಶರ್ಮಾ",
-          "url": "https://kannada.asianetnews.com/bengaluru-urban/ind-vs-sl-2nd-odi-virat-kohli-rohit-sharma-arrive-in-bengaluru-ahead-of-chinnaswamy-clash/articleshow-qm5hfcg"
+          "title": "‘റാഹ പറഞ്ഞത് കയ്യടിക്കാനായിരുന്നു...’ ആ ചെറിയ സംഭവം അച്ഛനിൽ ഉണ്ടാക്കിയത് വൻ മാറ്റം! അനുഭവം പങ്കുവച്ച് ആലിയ ഭട്ട്",
+          "url": "https://www.manoramaonline.com/kids/parenting/2026/12/16/alia-bhatt-raha-kapoor-mahesh-bhatt-emotional-moment.html"
         },
         {
-          "title": "IND vs SL 2nd ODI Match: ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣ ಸುತ್ತ ಸಂಚಾರ ನಿರ್ಬಂಧ, ಎಲ್ಲಿ ಪಾರ್ಕಿಂಗ್, ಎಲ್ಲಿ ನೋ ಪಾರ್ಕಿಂಗ್? ಇಲ್ಲಿ",
-          "url": "https://kannada.timesnownews.com/news/ind-vs-sl-2nd-odi-match-bengaluru-city-police-impose-traffic-restrictions-around-chinnaswamy-stadium-where-to-park-and-where-to-no-parking-here-are-the-details-article-156680812"
+          "title": "'മറവി കൂടി, ബ്രേക്ക് ഇല്ലാത്ത കാർ പോലെ മനസ്സ്'; ആലിയ ഭട്ട്",
+          "url": "https://www.mediaoneonline.com/entertainment/mind-is-like-a-car-347623"
         },
         {
-          "title": "ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧದ ಪಂದ್ಯಕ್ಕೆ ಬೆಂಗಳೂರಿಗೆ ಆಗಮಿಸಿದ ಟೀಮ್ ಇಂಡಿಯಾ ಆಟಗಾರರು",
-          "url": "https://www.vijayavani.net/sports/team-india-players-arrive-in-bengaluru-for-the-match-against-sri-lanka"
+          "title": "മകളുടെ ജനനശേഷം മനസ്സിന് വിശ്രമമില്ലാത്ത അവസ്ഥ; എ.ഡി.എച്ച്.ഡി ഉണ്ടെന്ന് ആലിയ ഭട്ട് | Madhyamam",
+          "url": "https://www.madhyamam.com/entertainment/celebrities/alia-bhatt-opens-up-on-adhd-1582402"
         }
       ]
     },
     {
-      "title": "dilshan madushanka",
-      "traffic": "5000+",
-      "published_at": "Wed, 16 Dec 2026 01:10:00 -0800",
+      "title": "jammu and kashmir vs mumbai",
+      "traffic": "20000+",
+      "published_at": "Wed, 16 Dec 2026 02:00:00 -0800",
       "news": [
+        {
+          "title": "JK vs MUM, Group B, Vijay Hazare Trophy Elite 2026-27 - Scorecard",
+          "url": "https://www.cricbuzz.com/live-cricket-scorecard/165610/jk-vs-mum-group-b-vijay-hazare-trophy-elite-2026-27"
+        },
         {
           "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/151613/player/15067/bowling"
+          "url": "https://www.cricbuzz.com/player-match-performance/match/178343/player/8351/batting?inningsId=1"
         },
         {
-          "title": "IND vs SL : रोहित-विराटची शतकं व्यर्थ, भारताच्या पराभवाला सर्वाधिक जबाबदार कोण?",
-          "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-sl-1st-odi-team-india-defeated-reason-against-sri-lanka-poor-batting-excepted-rohit-sharma-and-virat-kohli-bowling/articleshow/136708553.cms"
-        },
-        {
-          "title": "Rohit Sharma : सचिन तेंडुलकरचा विक्रम मोडण्यासाठी रोहितला फक्त एवढ्या धावांची गरज; आज इतिहास घडणार?",
-          "url": "https://www.tv9marathi.com/photo-gallery/india-vs-sri-lanka-2nd-odi-rohit-sharma-needs-37-runs-to-break-sachin-tendulkars-record-in-bengaluru-1829610.html"
-        }
-      ]
-    },
-    {
-      "title": "tejasvi dahiya",
-      "traffic": "1000+",
-      "published_at": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "IPL chatter: Hebbar, Tiwari, Dahiya could trigger bidding wars",
-          "url": "https://www.cricinfo.com/cricket-videos/ipl-chatter-hebbar-tiwari-dahiya-could-trigger-bidding-wars-1566588"
-        },
-        {
-          "title": "Six Appeal: Released from KKR, Tejasvi Dahiya eyes a second go at IPL",
-          "url": "https://indianexpress.com/article/sports/cricket/tejasvi-dahiya-kkr-ipl-auction-vijay-hazare-trophy-11006333/"
-        },
-        {
-          "title": "Which IPL Team Will Get The Explosive Wicket-Keeper Batter? | Videos",
-          "url": "https://www.hindustantimes.com/videos/which-ipl-team-will-get-the-explosive-wicket-keeper-batter-101796980789650.html"
-        }
-      ]
-    },
-    {
-      "title": "కారు",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "Best Selling 7 Seater Car: తక్కువ ధరలో 6 ఎయిర్‌బ్యాగ్స్, 26 కిమీ మైలేజ్.. ఇండియాలో నంబర్ వన్ 7 సీటర్ కారు ఇదే",
-          "url": "https://telugu.asianetnews.com/gallery/cars/maruti-suzuki-ertiga-becomes-best-selling-7-seater-car-in-november-2026-price-and-full-details-hazeflw"
-        },
-        {
-          "title": "Auto Sales: కార్లు స్పీడ్ పెంచాయి.. ఆటోలు దూసుకెళ్లాయి.. బైకులు మాత్రం కాస్త స్లో అయ్యాయి",
-          "url": "https://www.hmtvlive.com/telugu-news/autonews/india-auto-sales-november-2026-passenger-vehicle-dispatch-up-55-225428"
-        },
-        {
-          "title": "November 2026 Car Sales: టాటా నెక్సాన్‌కు షాక్.. నెం.1 స్థానాన్ని కైవసం చేసుకున్న మారుతి సుజుకి బ్రెజ్జా",
-          "url": "https://ntvtelugu.com/automobiles/november-2026-sub-4m-suv-sales-brezza-tata-nexon-1045188.html"
-        }
-      ]
-    },
-    {
-      "title": "बिहार",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "कांग्रेस-RJD में दरार के बीच तेज प्रताप का तेजस्वी को पैगाम, बोले- हताश मत हो छोटे भाई, मैं आपके साथ हूं",
-          "url": "https://www.aajtak.in/india/news/story/tej-pratap-yadav-emotional-message-to-tejashwi-amid-congress-rjd-alliance-tension-ntc-dhrj-rpti-2722745-2026-12-16"
-        },
-        {
-          "title": "'पोल-खोल शुरू करेंगे तो मुंह दिखाने लायक नहीं बचेंगे', तेजस्वी की बैठक के बाद कांग्रेस पर बरसे RJD नेता",
-          "url": "https://www.jagran.com/bihar/patna-city-rjd-unfazed-by-congress-alliance-threats-in-bihar-40469979.html"
-        },
-        {
-          "title": "कांग्रेस-RJD गठबंधन बचाने के लिए दी आपसी संवाद की सलाह, क्रॉस वोटिंग पर कार्रवाई की मांग",
-          "url": "https://www.bhaskar.com/local/bihar/patna/news/tej-pratap-yadav-letter-tejashwi-yadav-bihar-rjd-congress-alliance-140000519.html"
-        }
-      ]
-    },
-    {
-      "title": "কুণাল ঘোষ",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 01:00:00 -0800",
-      "news": [
-        {
-          "title": "কুণালের বাড়িতে ফের হামলা, সাঁটা হল যুব মোর্চার পোস্টার! বিধায়কের দাবি, ‘ফোন করে বিজেপি নেতারা বলছেন, জড়িত নন’",
-          "url": "https://www.anandabazar.com/west-bengal/kolkata/kalighat-aligned-tmc-mla-kunal-ghoshs-house-and-club-attacked-allegations-levelled-against-bjp-dgtl/cid/1733046"
-        },
-        {
-          "title": "Kunal Ghosh: কুণাল ঘোষের জন্য এক ঝুড়ি পচা সিঙাড়া, কেন?",
-          "url": "https://tv9bangla.com/videos/rotten-samosas-left-outside-kunal-ghoshs-house-after-samosa-jibe-1368138.html"
-        },
-        {
-          "title": "‘বাংলার পরিস্থিতি উদ্বেগজনক,’ অভিষেকের উপর হামলা, কুণালকে নিশানায় পুলিশের ভূমিকায় সরব মমতা",
-          "url": "https://www.thewall.in/west-bengal/mamata-banerjee-slams-target-on-abhishek-banerjee-and-kunal-ghoshs-residence-criticises-police-role/tid/211907"
+          "title": "Kuwait vs UAE Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
+          "url": "https://www.thestatszone.com/kuwait-vs-uae-preview-prediction-icc-men-s-cricket-world-cup-qualifier-play-off-round-robin-250784"
         }
       ]
     }
