@@ -2,182 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-16T13:54:05.803987+00:00",
+  "fetched_at": "2026-12-16T14:49:14.651222+00:00",
   "trends": [
     {
-      "title": "pathum nissanka ipl 2027",
+      "title": "vande bharat express",
+      "traffic": "2000+",
+      "published_at": "Wed, 16 Dec 2026 06:30:00 -0800",
+      "news": [
+        {
+          "title": "Jammu-Srinagar corridor set for third Vande Bharat Express service from December 17",
+          "url": "https://www.telegraphindia.com/india/jammu-srinagar-corridor-set-for-third-vande-bharat-express-service-from-december-17/cid/2194352"
+        },
+        {
+          "title": "Indian Railways Set To Introduce Third Jammu Tawi-Srinagar Vande Bharat On Thursday",
+          "url": "https://www.dailyexcelsior.com/indian-railways-set-to-introduce-third-jammu-tawi-srinagar-vande-bharat-on-thursday/"
+        },
+        {
+          "title": "Jammu-Srinagar Route To Get One More Vande Bharat Soon. What You Can Expect",
+          "url": "https://www.ndtv.com/travel/jammu-srinagar-route-to-get-one-more-vande-bharat-soon-what-you-can-expect-12466161"
+        }
+      ]
+    },
+    {
+      "title": "மன்னிப்பு",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 05:40:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 06:30:00 -0800",
       "news": [
         {
-          "title": "PSL 2027 — Pathum Nissanka joins Pakistan Super League, will still be available for IPL auction",
-          "url": "https://sportstar.thehindu.com/cricket/psl-2027-pathum-nissanka-joins-pakistan-super-league-karachi-kings-yet-available-for-ipl-2027-auction/article71816634.ece"
+          "title": "மன்னிப்பு கோரினார் திமுக எம்எல்ஏ: அரசு மருத்துவமனையில் 2 நாள் சேவை செய்ய உத்தரவு",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/dmk-mla-apologises-ordered-to-serve-2-days-in-government-hospital/4404992"
         },
         {
-          "title": "IPL Buzz",
-          "url": "https://theshillongtimes.com/2026/12/16/ipl-buzz/"
+          "title": "மன்னிப்பு கேட்ட திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன்; சமூக சேவை செய்ய நீதிமன்றம் உத்தரவு!",
+          "url": "https://www.nakkheeran.in/24-by-7-news/dmk-mla-vasantham-karthikeyan-apologizes-court-orders-him-perform-community-service-12914847"
         },
         {
-          "title": "Sri Lanka Star To Be Part Of IPL Auction Despite Signing Pakistan Super League Deal: Report",
-          "url": "https://sports.ndtv.com/ipl-2027/sri-lanka-star-pathum-nissanka-to-be-part-of-ipl-auction-despite-signing-pakistan-super-league-deal-report-12465056"
+          "title": "வசந்தம் கார்த்திகேயனை தற்போதைக்கு கைது செய்ய மாட்டோம்: உயர் நீதிமன்றத்தில் காவல்துறை உறுதி",
+          "url": "https://www.hindutamil.in/news/tamilnadu/police-told-the-high-court-they-wont-arrest-vasantham-karthikeyan-right-now"
         }
       ]
     },
     {
-      "title": "அவெஞ்சர்ஸ்: எண்ட்கேம்",
+      "title": "తుమ్మల నాగేశ్వరరావు",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 05:40:00 -0800",
-      "news": []
+      "published_at": "Wed, 16 Dec 2026 06:30:00 -0800",
+      "news": [
+        {
+          "title": "రైతులకు రాయితీపై సూక్ష్మసేద్య పరికరాలు: తుమ్మల",
+          "url": "https://www.eenadu.net/telugu-news/telangana/general/1899/126228783"
+        },
+        {
+          "title": "దరఖాస్తు చేసుకున్న రైతులందరికీ రాయితీపై పరికరాలు.. మంత్రి తుమ్మల కీలక ప్రకటన",
+          "url": "https://telugu.samayam.com/telangana/news/telangana-to-provide-micro-irrigation-equipment-to-all-eligible-farmers-who-applied-says-tummala-nageswara-rao/articleshow/136781853.cms"
+        },
+        {
+          "title": "సద్వినియోగం చేసుకోవాలి..",
+          "url": "https://www.sakshi.com/telugu-news/nagarkurnool/2987943"
+        }
+      ]
     },
     {
-      "title": "தீபக் சஹார்",
+      "title": "ജോളി ജോസഫ്",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 05:30:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "ஐபிஎல் மினி ஏலம்: லக்னௌ சூப்பர் ஜெயண்ட்ஸ் அணியில் இணைந்த தீபக் சஹார்!",
-          "url": "https://www.dinamani.com/sports/cricket/2026/Dec/16/ipl-mini-auction-deepak-chahar-joins-the-lucknow-super-giants-squad"
+          "title": "Kerala High Court Paves Way For Release Of 'Anali' Web Series Allegedly Based On Koodathayi Murder Case",
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-anali-web-series-hotstar-release-koodathayi-murder-jolly-joseph-562835"
         },
         {
-          "title": "IPL 2027: சிஎஸ்கே அணிக்கு திரும்பினார் துசார் தேஷ்பாண்டே.. இவரை மீண்டும் எடுக்க காரணம் என்ன?",
-          "url": "https://tamil.mykhel.com/cricket/csk-bought-tushar-deshpande-who-is-highest-wicktaker-for-the-team-in-ipl-2023-and-2024-128851.html"
+          "title": "Green light for 'Anali': Kerala HC overturns trial court ban on series inspired by Koodathayi case",
+          "url": "https://thesouthfirst.com/keralam/green-light-for-anali-kerala-hc-overturns-trial-court-ban-on-series-inspired-by-koodathayi-case/"
         },
         {
-          "title": "CSK இந்த 2 பவுலர்களை வாங்குவது உறுதி.. ரகசியம் சொன்ன முன்னாள் வீரர்! \n\n#csk #ipl2027 #miniauction #zeetamilnews",
-          "url": "https://www.facebook.com/ZeeTamilNews/photos/csk-%E0%AE%87%E0%AE%A8%E0%AF%8D%E0%AE%A4-2-%E0%AE%AA%E0%AE%B5%E0%AF%81%E0%AE%B2%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%88-%E0%AE%B5%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B5%E0%AE%A4%E0%AF%81-%E0%AE%89%E0%AE%B1%E0%AF%81%E0%AE%A4%E0%AE%BF-%E0%AE%B0%E0%AE%95%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D-%E0%AE%9A%E0%AF%8A%E0%AE%A9%E0%AF%8D%E0%AE%A9-%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AE%BE%E0%AE%B3%E0%AF%8D-%E0%AE%B5%E0%AF%80%E0%AE%B0%E0%AE%B0%E0%AF%8D-csk-ipl2027-mi/1867998072001509/"
+          "title": "Kerala High Court clears release of Koodathayi killings-inspired web series 'Anali' on JioHotstar",
+          "url": "https://www.barandbench.com/news/litigation/kerala-high-court-clears-release-of-koodathayi-killings-inspired-web-series-anali-on-jiohotstar"
         }
       ]
     },
     {
-      "title": "grand theft auto vi",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 05:30:00 -0800",
-      "news": [
-        {
-          "title": "One year of GTA 6 could do for PS5 what Sony couldn't in six as analyst expects millions of PS4 gamers to upgrade",
-          "url": "https://www.notebookcheck.net/One-year-of-GTA-6-could-do-for-PS5-what-Sony-couldn-t-in-six-as-analyst-expects-millions-of-PS4-gamers-to-upgrade.1479663.0.html"
-        },
-        {
-          "title": "How Much Money Has GTA 6 Made So Far? December 2026 Sales Update",
-          "url": "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/"
-        },
-        {
-          "title": "gizmo-gta-6-playstation-portal-india",
-          "url": "https://www.gizmotimes.com/gaming/gta-6-playstation-portal-india-remote-play/56520/attachment/gizmo-gta-6-playstation-portal-india"
-        }
-      ]
-    },
-    {
-      "title": "odisha vs sc delhi",
-      "traffic": "5000+",
-      "published_at": "Wed, 16 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "Odisha FC Chase Breakthrough As Sporting Club Delhi Visit Kalinga",
-          "url": "https://www.indiansuperleague.com/news/odisha-fc-chase-breakthrough-as-sporting-club-delhi-visit-kalinga"
-        },
-        {
-          "title": "Odisha vs Delhi Preview & Prediction",
-          "url": "https://www.thestatszone.com/odisha-vs-delhi-preview-prediction-250867"
-        },
-        {
-          "title": "Odisha FC vs SC Delhi (Men's) — Preview, Indian Super League",
-          "url": "https://www.indiasportshub.com/scores/6ad24972a19bb1936ade6e48"
-        }
-      ]
-    },
-    {
-      "title": "richard gleeson",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "PBKS purse up to INR 24.6 Cr after Jansen withdrawal, Shedge trade",
-          "url": "https://www.cricbuzz.com/cricket-news/141290/pbks-purse-up-to-inr-246-cr-after-jansen-withdrawal-shedge-trade-cricbuzzcom"
-        },
-        {
-          "title": "PBKS LIVE Squad updates, IPL Auction 2027: Punjab Kings buys Akash, Boult, Tejasvi; list of players",
-          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/pbks-live-updates-ipl-auction-2027-list-of-players-bought-slots-purse-remaining/article71820913.ece"
-        },
-        {
-          "title": "Marco Jansen’s fee restored to Punjab Kings ahead of IPL 2027 auction",
-          "url": "https://theprint.in/sport/marco-jansens-fee-restored-to-punjab-kings-ahead-of-ipl-2027-auction/3126027/"
-        }
-      ]
-    },
-    {
-      "title": "पथुम निसांका",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "हैरी ब्रूक को PSL से मिला था 92 करोड़ रुपये का ऑफर, लेकिन नहीं मिली खेलने की परमिशन",
-          "url": "https://www.indiatv.in/sports/cricket/harry-brook-misses-out-on-mega-psl-contract-worth-rs-92-crore-after-ecb-says-no-2026-12-15-1259800"
-        },
-        {
-          "title": "IPL से बैन, PSL में 90 करोड़ का ऑफर... फिर भी हैरी ब्रूक को ECB ने नहीं खेलने दिया",
-          "url": "https://www.aajtak.in/sports/cricket/story/harry-brook-90-crore-psl-deal-ecb-rejects-request-ipl-ban-bmsp-dskc-2722152-2026-12-15"
-        },
-        {
-          "title": "हैरी ब्रूक का हुआ करोड़ों का नुकसान, ECB ने नहीं दी PSL में खेलने की मंजूरी; ये है वजह",
-          "url": "https://www.jagran.com/cricket/headlines-harry-brook-will-not-play-in-psl-as-ecb-rejects-multi-million-deal-request-ipl-40469222.html"
-        }
-      ]
-    },
-    {
-      "title": "వర్షం",
-      "traffic": "5000+",
-      "published_at": "Wed, 16 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "మార్చి నుంచే వడగాలులు.. రాబోయే వర్షాకాలంపై ఎల్ నినో రిపోర్ట్",
-          "url": "https://www.v6velugu.com/el-ni%C3%B1o-effect-warmer-winters-scorching-summers-in-india-in-2027-"
-        },
-        {
-          "title": "Year Ender 2026: ఎల్‌ నినోకు తోడుగా వణికించిన విపత్తులు!",
-          "url": "https://www.sakshi.com/telugu-news/international/year-ender-extreme-weather-wreaks-havoc-across-world-2989244"
-        },
-        {
-          "title": "మే నాటికి బలహీనపడనున్న ‘ఎల్‌నినో’.. దేశంలో వర్షాలపై IMD చీఫ్ తీపికబురు",
-          "url": "https://www.dishadaily.com/weatherupdates/el-nio-to-weaken-by-may-imd-chief-shares-good-news-regarding-rainfall-in-the-country-608803"
-        }
-      ]
-    },
-    {
-      "title": "shamar joseph",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "उमरान मलिक आयपीएल २०२७ लिलावात अनसोल्ड",
-          "url": "https://maharashtradesha.com/umran-malik-unsold-ipl-2027/"
-        },
-        {
-          "title": "आयपीएल 2027 लिलावात कुलदीप सेन अनसोल्ड; 75 लाखांच्या मूळ किमतीवर कोणीही लावली नाही बोली",
-          "url": "https://maharashtradesha.com/kuldeep-sen-unsold-ipl-2027/"
-        },
-        {
-          "title": "आयपीएल २०२७ च्या मिनी लिलावात भारतीय लेग-स्पिनर मयंक मार्कंडे अनसोल्ड",
-          "url": "https://maharashtradesha.com/mayank-markande-unsold-ipl-2027/"
-        }
-      ]
-    },
-    {
-      "title": "कर्ज माफी",
+      "title": "ರೋಹಿತ್ ಶರ್ಮಾ",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 05:10:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "शीतकालीन सत्र के बीच कर्जमाफी के लिए किसानों का अनोखा प्रदर्शन, टावर पर चढ़कर लगाए 'इंकलाब जिंदाबाद' के नारे",
-          "url": "https://www.aajtak.in/india/maharashtra/story/nagpur-farmers-climb-bsnl-tower-near-vidhan-bhavan-demand-loan-waiver-lcldm-smsr-2723031-2026-12-16"
+          "title": "ಚಿನ್ನದಂಥ ಅವಕಾಶ ಮಿಸ್ ಮಾಡಿಕೊಂಡ ರೋಹಿತ್ ಶರ್ಮಾ, ಕೇವಲ 21 ರನ್‌ಗಳಿಂದ 4ನೇ ದ್ವಿಶತಕ ಕಳೆದುಕೊಂಡ ಹಿಟ್‌ಮ್ಯಾನ್",
+          "url": "https://kannada.asianetnews.com/cricket-sports/rohit-sharma-misses-golden-opportunity-falls-21-runs-short-of-4th-double-century/articleshow-q9fsoee"
         },
         {
-          "title": "नागपुर में विधान भवन के बाहर अपनी मांगों को लेकर प्रदर्शन कर रहे कुछ लोग BSNL टावर पर चढ़ गए। इन लोगों का दावा है कि वे किसान हैं।\n\n#Nagpur #Maharashtra #FarmersProtest #BSNLTower #VidhanBhavan",
-          "url": "https://www.facebook.com/zeebusinessonline/videos/%E0%A4%A8%E0%A4%BE%E0%A4%97%E0%A4%AA%E0%A5%81%E0%A4%B0-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%AD%E0%A4%B5%E0%A4%A8-%E0%A4%95%E0%A5%87-%E0%A4%AC%E0%A4%BE%E0%A4%B9%E0%A4%B0-%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%80-%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A5%8B-%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A4%B0-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8-%E0%A4%95%E0%A4%B0-%E0%A4%B0%E0%A4%B9%E0%A5%87-%E0%A4%95%E0%A5%81%E0%A4%9B-%E0%A4%B2%E0%A5%8B%E0%A4%97-bsnl-%E0%A4%9F%E0%A4%BE/1834275330959151/"
+          "title": "ರೋಹಿತ್ ಶರ್ಮಾ ವಿಶ್ವ ದಾಖಲೆ: ಕ್ರಿಸ್ ಗೇಯ್ಲ್ ದಾಖಲೆ ಧೂಳಿಪಟ; ಬೆಂಗಳೂರಿನಲ್ಲಿ 600ನೇ ಸಿಕ್ಸರ್‌ ಸಿಡಿಸಿ ದಾಖಲೆ!",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/16/rohit-sharma-makes-history-first-opener-to-hit-600-intl-sixes-and-chinnaswamy-record"
         },
         {
-          "title": "नागपुर में सरकारी मदद की मांग को लेकर बीएसएनएल टावर पर चढ़े तीन किसान",
-          "url": "https://hindi.theprint.in/india/three-farmers-climbed-a-bsnl-tower-in-nagpur-demanding-government-help/1088164/"
+          "title": "IPL Auction: ಹೈದರಾಬಾದ್‌ ತಂಡ ಸೇರಿದ ಉಡುಪಿ ಹುಡುಗ ಅಭಿಲಾಷ್‌ ಶೆಟ್ಟಿ",
+          "url": "https://udayavani.com/sports-news/ipl-auction-udupi-boy-abhilash-shetty-joined-hyderabad-team-388624?lang=kn"
+        }
+      ]
+    },
+    {
+      "title": "thor",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-betting-suspended-plot-leaks-1236975682/"
+        },
+        {
+          "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
+          "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers"
+        },
+        {
+          "title": "Avengers: Doomsday Ending Explained - How This Bleak Marvel Movie Sets Up Secret Wars",
+          "url": "https://www.ign.com/articles/avengers-doomsday-ending-explained-post-credits-scene-secret-wars"
+        }
+      ]
+    },
+    {
+      "title": "দার্জিলিং",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "বন্‌ধ প্রত্যাহার পাহাড়ে! হাই কোর্টের নির্দেশের পর ঘোষণা বিক্রমআদি রাইয়ের, পর্যটকদের উদ্বেগের অবসান",
+          "url": "https://www.anandabazar.com/west-bengal/north-bengal/announcement-of-the-withdrawal-of-the-bandh-in-darjeeling-and-the-hill-region-dgtld/cid/1733477"
+        },
+        {
+          "title": "পর্যটন মরশুমে স্বস্তি ফিরল পাহাড়ে, আদালতের নির্দেশের পর প্রত্যাহার অনির্দিষ্টকালের বনধ",
+          "url": "https://www.thewall.in/west-bengal/relief-returns-to-the-hills-during-the-tourist-season-indefinite-shutdown-lifted-after-court-order/tid/212066"
+        },
+        {
+          "title": "পাহাড়ে ফের আলাদা রাজ্যের দাবি, গোর্খাল্যান্ড ইস্যুতে অনির্দিষ্টকালের বনধের ডাক",
+          "url": "https://www.sangbadpratidin.in/bengal/indefinite-bandh-called-in-the-hills-over-the-gorkhaland-issue/pid/1475293/"
+        }
+      ]
+    },
+    {
+      "title": "bengal cricket team vs karnataka cricket team",
+      "traffic": "2000+",
+      "published_at": "Wed, 16 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Vijay Hazare Trophy 2026-27: Full list of results from Round 1",
+          "url": "https://sportstar.thehindu.com/cricket/vijay-hazare-trophy-round-1-today-full-list-of-results-highlights/article71815385.ece"
+        },
+        {
+          "title": "Vijay Hazare Trophy FAQs: The when, the where, and Sooryavanshi, Jaiswal and Pant",
+          "url": "https://www.cricinfo.com/story/vijay-hazare-trophy-faqs-vaibhav-sooryavanshi-yashasvi-jaiswal-rishabh-pant-headline-odi-audition-1566808"
+        },
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/165590/player/11641/batting"
+        }
+      ]
+    },
+    {
+      "title": "bribery",
+      "traffic": "1000+",
+      "published_at": "Wed, 16 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Rs 10,000 Bribe Trap Leads CBI To Rs 2 Crore Cash At Officer's House",
+          "url": "https://www.ndtv.com/india-news/rs-10-000-bribe-trap-leads-cbi-to-rs-2-crore-cash-at-officers-house-12473204"
+        },
+        {
+          "title": "Regional Mines Controller Arrested, Rs 2.06 Crore Seized By CBI",
+          "url": "https://www.rediff.com/news/report/cbi-arrests-raipur-mines-officer-seizes-over-rs-2-crore/20261216.htm"
+        },
+        {
+          "title": "CBI arrests IBM senior mining official in Raipur, recovers Rs 2.06 crore cash from residence",
+          "url": "https://timesofindia.indiatimes.com/india/cbi-arrests-senior-mining-official-and-a-middle-man-over-bribe-recovers-over-rs-2-crore-from-residence/articleshow/136789905.cms"
+        }
+      ]
+    },
+    {
+      "title": "tara sutaria",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Is Disha Patani A Lesbian With 'No Ribs'?",
+          "url": "https://www.rediff.com/movies/report/disha-patani-reveals-weirdest-rumour-about-herself-on-koffee-with-karan/20261214.htm"
+        },
+        {
+          "title": "Koffee With Karan 9 Promo: Karan Johar Takes A Dig At Aditya Roy Kapur’s Dating Life",
+          "url": "https://www.idiva.com/entertainment/tv/koffee-with-karan-9-promo-karan-johar-takes-a-dig-at-aditya-roy-kapur-dating-life-tara-sutaria-disha-patani/18099238"
+        },
+        {
+          "title": "Disha Patani addresses Talwiinder dating rumours, says Tiger remains a close friend",
+          "url": "https://www.indiatoday.in/movies/celebrities/story/disha-patani-talwiinder-dating-rumours-tiger-shroff-friendship-3062695-2026-12-16"
         }
       ]
     }
