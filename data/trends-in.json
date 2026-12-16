@@ -2,43 +2,100 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-16T20:38:22.115379+00:00",
+  "fetched_at": "2026-12-16T21:36:29.165716+00:00",
   "trends": [
+    {
+      "title": "doomsday post credit scene",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 13:20:00 -0800",
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ Post-Credits Scene Is Exclusive to Infinity Vision Screenings, Disney Confirms",
+          "url": "https://www.imdb.com/news/ni66156806/?ref_=nwc_art_perm"
+        },
+        {
+          "title": "'Avengers: Doomsday' post-credits scene will play only at some theaters. A spoiler-free way to tell if your screening includes it.",
+          "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-post-credits-scene-will-play-only-at-some-theaters-how-to-tell-if-your-ticket-includes-it-103312069.html"
+        },
+        {
+          "title": "Avengers: Doomsday Ending and Post-Credits Scene Explained",
+          "url": "https://www.cultr.com/news/avengers-doomsday-ending-and-post-credits-scene-explained/"
+        }
+      ]
+    },
+    {
+      "title": "james mcconnell",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "Britain League Cup Soccer",
+          "url": "https://www.idahopress.com/sports/national/britain-league-cup-soccer/image_a4a045bb-1009-5358-8bb2-f42c2775f691.html"
+        },
+        {
+          "title": "Britain League Cup Soccer",
+          "url": "https://www.idahopress.com/sports/national/britain-league-cup-soccer/image_17940509-d4a9-57fd-be1d-d32596442505.html"
+        },
+        {
+          "title": "Britain League Cup Soccer",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/britain-league-cup-soccer/image_163e23bf-beb7-5828-9be9-e25195be8338.html"
+        }
+      ]
+    },
+    {
+      "title": "uefa women's champions league",
+      "traffic": "100+",
+      "published_at": "Wed, 16 Dec 2026 12:30:00 -0800",
+      "news": [
+        {
+          "title": "Licensable picture: UEFA Women's Champions League - Bayern Munich v FC Barcelona",
+          "url": "https://www.reutersconnect.com/item/uefa-womens-champions-league-bayern-munich-v-fc-barcelona/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxTDlTRVE"
+        },
+        {
+          "title": "Licensable picture: UEFA Women's Champions League - OL Lyonnes v BK Hacken",
+          "url": "https://www.reutersconnect.com/item/uefa-womens-champions-league-ol-lyonnes-v-bk-hacken/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxSzRQQ1g"
+        },
+        {
+          "title": "Licensable picture: UEFA Women's Champions League - OL Lyonnes v BK Hacken",
+          "url": "https://www.reutersconnect.com/item/uefa-womens-champions-league-ol-lyonnes-v-bk-hacken/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxSVFIQjY"
+        }
+      ]
+    },
     {
       "title": "rayo majadahonda vs osasuna",
       "traffic": "200+",
       "published_at": "Wed, 16 Dec 2026 12:00:00 -0800",
       "news": [
         {
-          "title": "Rayo Majadahonda - Osasuna, en directo: ¡Dubasin llama a la puerta del gol!",
-          "url": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/16/rayo-majadahonda-osasuna-directo-copa-no-admite-errores-846107-32.html"
-        },
-        {
-          "title": "Tarsi: Este formato de Copa es súper ilusionante para los equipos más pequeños. Sabemos que será un partido complicado ante un primera, pero nosotros jugamos delante de nuestra gente.",
-          "url": "https://www.rayomajadahonda.com/post/tarsi-este-formato-de-copa-es-s%C3%BAper-ilusionante-para-los-equipos-m%C3%A1s-peque%C3%B1os-sabemos-que-ser%C3%A1-un"
+          "title": "Rayo Majadahonda - Osasuna en directo | Última hora de Copa del Rey en vivo hoy",
+          "url": "https://www.marca.com/futbol/copa-del-rey/majadahonda-osasuna/2026/12/16/01_0105_20261216_11106_450-directo.html"
         },
         {
           "title": "Jagoba Arrasate: “El equipo está convencido de que mañana es un día importante”",
           "url": "https://www.osasuna.es/ruedaprensa-rayomajadahondaosasuna-jagobaarrasate-copadelrey-previa"
+        },
+        {
+          "title": "Tarsi: Este formato de Copa es súper ilusionante para los equipos más pequeños. Sabemos que será un partido complicado ante un primera, pero nosotros jugamos delante de nuestra gente.",
+          "url": "https://www.rayomajadahonda.com/post/tarsi-este-formato-de-copa-es-s%C3%BAper-ilusionante-para-los-equipos-m%C3%A1s-peque%C3%B1os-sabemos-que-ser%C3%A1-un"
         }
       ]
     },
     {
-      "title": "european union trade deal",
-      "traffic": "1000+",
-      "published_at": "Wed, 16 Dec 2026 11:40:00 -0800",
+      "title": "florence pugh",
+      "traffic": "100+",
+      "published_at": "Wed, 16 Dec 2026 12:00:00 -0800",
       "news": [
         {
-          "title": "EU-India: Council greenlights signature of historic free trade agreement",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+          "title": "ELLE Exclusive: Florence Pugh On 'Dune: Part Three' And The Women Navigating An Empire Built By Men",
+          "url": "https://elle.in/life-culture/entertainment/florence-pugh-on-dune-part-three-12898704"
         },
         {
-          "title": "Prime Minister’s meeting with the Prime Minister of the Kingdom of Belgium",
-          "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-s-meeting-with-the-prime-minister-of-the-kingdom-of-belgium-16th-december-twenty-twenty-six"
+          "title": "Dune: Part Three Director Denis Villeneuve Gave Florence Pugh One Crucial Note For Irulan",
+          "url": "https://www.slashfilm.com/2345637/florence-pugh-irulan-dune-part-three-director-note/"
         },
         {
-          "title": "\"New Markets, More Jobs\": PM Modi After Signing Free Trade Deal With EU",
-          "url": "https://www.ndtv.com/india-news/new-markets-more-jobs-pm-modi-after-signing-free-trade-deal-with-eu-12474385"
+          "title": "Chat with the Stars",
+          "url": "https://www.yahoo.com/news/videos/chat-stars-211525461.html"
         }
       ]
     },
@@ -48,149 +105,92 @@
       "published_at": "Wed, 16 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "Team news: Maanum makes 200th appearance",
-          "url": "https://www.arsenal.com/news/team-news-maanum-makes-200th-appearance-asKOv8U7WWAf"
+          "title": "Inter Milan vs Arsenal: UEFA Women's Champions League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cm782gwvxx6wt"
         },
         {
           "title": "Inter Milan Women v Arsenal Preview",
           "url": "https://arseblog.news/2026/12/inter-milan-women-v-arsenal-preview/"
         },
         {
-          "title": "Inter Women vs. Arsenal at the Brianteo: the complete guide",
-          "url": "https://onefootball.com/en/news/inter-women-vs-arsenal-at-the-brianteo-the-complete-guide-43964753"
+          "title": "Team news: Maanum makes 200th appearance",
+          "url": "https://www.arsenal.com/news/team-news-maanum-makes-200th-appearance-asKOv8U7WWAf"
         }
       ]
     },
     {
       "title": "efl",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "EFL Cup: Bournemouth have hope against rampant Liverpool, while Palace win",
+          "url": "https://www.bbc.com/sport/football/live/cmj4r5ex5r2yt"
+        },
+        {
+          "title": "League Cup Predictions: Opta Supercomputer Projections Ahead of 2026-27 Quarter-Finals",
+          "url": "https://theanalyst.com/articles/league-cup-predictions-2026-27-quarter-finals-opta-supercomputer"
+        },
+        {
+          "title": "EFL Cup Quarter-Final Predictions: Our Tips and Score Calls for All Four Ties",
+          "url": "https://www.squawka.com/en/news/previews/efl-cup-quarter-final-predictions-tips-2026/"
+        }
+      ]
+    },
+    {
+      "title": "european union trade deal",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "EU-India: Council greenlights signature of historic free trade agreement",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+        },
+        {
+          "title": "Prime Minister meets with the President of the European Parliament",
+          "url": "https://www.narendramodi.in/prime-minister-narendra-modi-meets-with-the-president-of-the-european-parliament-16th-december-twenty-twenty-six"
+        },
+        {
+          "title": "India-EU FTA signed, car import duties to come down",
+          "url": "https://www.autocarindia.com/industry/india-eu-fta-signed-car-import-duties-to-come-down-441604"
+        }
+      ]
+    },
+    {
+      "title": "doomsday cast",
       "traffic": "100+",
       "published_at": "Wed, 16 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "Man City will still qualify for Europe if they win EFL Cup",
-          "url": "https://www.bbc.com/sport/football/articles/c6lyw05nr03eo"
+          "title": "Robert Downey Jr. And Susan Downey Combined Net Worth: How Rich Is The Actor-Producer Duo?",
+          "url": "https://www.augustman.com/sg/entertainment/film-tv/robert-downey-jr-wife-susan-downey-combined-net-worth/"
         },
         {
-          "title": "How Man City could play in the Championship and Europe next season",
-          "url": "https://www.standard.co.uk/sport/football/how-man-city-championship-europe-next-season-b1309284.html"
+          "title": "Robert Downey Jr. reportedly due $100m for two Avengers films",
+          "url": "https://periskopi.com/en/2026/12/robert-downey-jr-reportedly-due-100m-for-two-avengers-films-536437"
         },
         {
-          "title": "Why Manchester City can still play in Europe next season",
-          "url": "https://www.bbc.com/sport/football/videos/cwkgmjmk5mrdo"
+          "title": "The Highest Paid Avengers: Doomsday Cast Member Shouldn’t Surprise You…",
+          "url": "https://stylecaster.com/lists/how-much-avengers-doomsday-cast-make/"
         }
       ]
     },
     {
       "title": "napoli vs fiorentina",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published_at": "Wed, 16 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Napoli-Fiorentina, la diretta del match di Coppa Italia dal ‘Maradona’",
-          "url": "https://www.lanazione.it/firenze/sport/fiorentina/napoli-fiorentina-la-diretta-xrjqpbmk"
+          "title": "LIVE Napoli-Fiorentina 0-1: ancora super De Gea su Alisson",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml"
         },
         {
-          "title": "Coppa Italia: Vanoli: \"Teniamo molto alla Coppa Italia\" Video",
-          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/vanoli-teniamo-molto-alla-coppa-italia_F313474502029C03"
+          "title": "Rafa Marin a Mediaset: “Non ci spieghiamo perché stiamo faticando”",
+          "url": "https://pianetanapoli.it/rafa-marin-a-mediaset-non-ci-spieghiamo-perche-stiamo-faticando/"
         },
         {
-          "title": "Le scelte di Allegri per la sfida contro la Viola",
-          "url": "https://pianetanapoli.it/le-scelte-di-allegri-per-la-sfida-contro-la-viola/"
-        }
-      ]
-    },
-    {
-      "title": "real sociedad",
-      "traffic": "100+",
-      "published_at": "Wed, 16 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Udinese seek January striker: Dovbyk talks and Lucca return on agenda",
-          "url": "https://www.goal.com/en-in/news/udinese-seek-january-striker-dovbyk-talks-and-lucca-return-on-agenda/blt8b50ebe78a319403"
-        },
-        {
-          "title": "Dovbyk in talks to join Valencia on loan",
-          "url": "https://sports.yahoo.com/soccer/articles/dovbyk-talks-join-valencia-loan-173300604.html"
-        },
-        {
-          "title": "Dovbyk’s future remains uncertain, Udinese come forward",
-          "url": "https://romapress.net/dovbyks-future-remains-uncertain-udinese-come-forward/"
-        }
-      ]
-    },
-    {
-      "title": "arosa vs atlético",
-      "traffic": "2000+",
-      "published_at": "Wed, 16 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "El Atlético viaja a Galicia sin Grimaldo, Julián Alvarez, Sorloth, Lookman y Baena",
-          "url": "https://www.marca.com/futbol/atletico/2026/12/16/atletico-viaja-galicia-grimaldo-julian-alvarez-sorloth-lookman-baena.html"
-        },
-        {
-          "title": "Simeone alinea un once con rotaciones condicionado por las bajas",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/"
-        },
-        {
-          "title": "Descubre las alineaciones titulares del Arosa-Atlético de Madrid",
-          "url": "https://www.atleticodemadrid.com/noticias/descubre-las-alineaciones-titulares-del-arosa-atletico-de-madrid"
-        }
-      ]
-    },
-    {
-      "title": "roma vs real madrid",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Licensable picture: EU-India summit at the European Council, in Brussels",
-          "url": "https://www.reutersconnect.com/item/eu-india-summit-at-the-european-council-in-brussels/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjY5UEFKWk0xQg"
-        },
-        {
-          "title": "Licensable picture: Aftermath of an explosion at Chinakuri No. 3 coal mine near Asansol",
-          "url": "https://www.reutersconnect.com/item/aftermath-of-an-explosion-at-chinakuri-no-3-coal-mine-near-asansol/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlY4UEE3OFVKWQ"
-        },
-        {
-          "title": "Licensable picture: EU-India summit at the European Council, in Brussels",
-          "url": "https://www.reutersconnect.com/item/eu-india-summit-at-the-european-council-in-brussels/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjY5UEFQREc3Mg"
-        }
-      ]
-    },
-    {
-      "title": "liverpool vs bournemouth",
-      "traffic": "10000+",
-      "published_at": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Liverpool vs Bournemouth: League Cup stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/ckj0532ndnrpt"
-        },
-        {
-          "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live"
-        },
-        {
-          "title": "Team news: Confirmed Liverpool line-up v AFC Bournemouth",
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-afc-bournemouth"
-        }
-      ]
-    },
-    {
-      "title": "chris hemsworth",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Chris Hemsworth says his daughter is ‘unimpressed’ by the ‘fanfare’ of ‘Avengers: Doomsday’",
-          "url": "https://ew.com/chris-hemsworth-daughter-is-unimpressed-by-fanfare-of-avengers-doomsday-12378306"
-        },
-        {
-          "title": "‘Not Interested’: A Surprising Avengers: Doomsday Star Was Forced to Reprise Their MCU Role",
-          "url": "https://www.newsbreak.com/comingsoon-1584027/5069936231736-not-interested-a-surprising-avengers-doomsday-star-was-forced-to-reprise-their-mcu-role"
-        },
-        {
-          "title": "‘You Quiz’ to ‘Epikase’... All-Out Promotional Push in Korea for ‘Avengers: Doomsday,’ Which Opens Today (the 16th)",
-          "url": "https://www.mk.co.kr/en/entertain/12235549"
+          "title": "Rigore revocato contro il Napoli e calcio d'angolo negato alla Fiorentina, Beto e Vanoli ammoniti: caos in Coppa Italia",
+          "url": "https://www.corrieredellosport.it/foto/calcio/coppa-italia/2026/12/16-153350209/rigore_revocato_contro_il_napoli_e_calcio_d_angolo_negato_alla_fiorentina_beto_e_vanoli_ammoniti_caos_in_coppa_italia"
         }
       ]
     }
