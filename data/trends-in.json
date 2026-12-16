@@ -2,164 +2,145 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-16T04:43:23.124442+00:00",
+  "fetched_at": "2026-12-16T05:40:19.151991+00:00",
   "trends": [
     {
-      "title": "travancore devaswom board",
-      "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 20:30:00 -0800",
+      "title": "jiohotstar",
+      "traffic": "10000+",
+      "published_at": "Tue, 15 Dec 2026 21:20:00 -0800",
       "news": [
         {
-          "title": "Sabarimala restricts 'Aravana' sales to 50 tins per pilgrim amid fears of resale",
-          "url": "https://www.ap7am.com/en/141494/sabarimala-restricts-aravana-sales-to-50-tins-per-pilgrim-amid-fears-of-resale"
+          "title": "Latest Malayalam, Tamil, Telugu, Kannada OTT releases of the week: Aakasamlo Oka Tara to O.M, new movies a",
+          "url": "https://m.economictimes.com/entertainment/ott/latest-malayalam-tamil-telugu-kannada-ott-releases-of-the-week-aakasamlo-oka-tara-to-o-m-operation-mole-new-movies-and-shows-on-netflix-jiohotstar-prime-video-and-more/articleshow/136774712.cms"
         },
         {
-          "title": "Sabarimala: Kerala High Court Directs Expedited Digitalisation Of Pilgrim Services; Notes Plans For...",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-rollout-of-digital-systems-for-sabarimala-virtual-queue-module-562578"
+          "title": "O.M Operation Mole OTT Release Date: When And Where To Watch Dhanush, Mammootty's Spy Thriller",
+          "url": "https://www.news18.com/movies/regional-cinema/o-m-operation-mole-ott-release-date-when-and-where-to-watch-dhanush-mammoottys-spy-thriller-ws-l-10468430.html"
         },
         {
-          "title": "Sabarimala's aravana overtakes Tirupati laddu in single-day sales",
-          "url": "https://www.newindianexpress.com/states/kerala/2026/Dec/16/sabarimalas-aravana-overtakes-tirupati-laddu-in-single-day-sales"
+          "title": "Dhanush and Mammootty's O.M: Operation Mole to arrive on OTT soon: Release date, Netflix platform and cast details",
+          "url": "https://www.livemint.com/entertainment/dhanush-and-mammoottys-o-m-operation-mole-to-arrive-on-ott-soon-release-date-netflix-platform-and-cast-details-11797341934447.html"
         }
       ]
     },
     {
-      "title": "sun pharma share price",
+      "title": "jio hotstar",
+      "traffic": "1000+",
+      "published_at": "Tue, 15 Dec 2026 21:20:00 -0800",
+      "news": [
+        {
+          "title": "Latest OTT releases (December 14-December 20): 22 new movies and TV shows on Netflix, Prime Video, JioHotstar and more",
+          "url": "https://www.vogue.in/content/latest-ott-releases-streaming-netflix-prime-video-jiohotstar-december-14-december-20-2026"
+        },
+        {
+          "title": "Netflix to Hotstar: 10 new releases on OTT this week (Dec 14-20)",
+          "url": "https://www.siasat.com/netflix-to-hotstar-10-new-releases-on-ott-this-week-dec-14-20-3600873/"
+        },
+        {
+          "title": "OTT & Theatrical Releases This Week (December 14-20): Avengers Doomsday, Call Me Bae 2, Dune 3 And 6 More",
+          "url": "https://www.idiva.com/entertainment/bollywood/ott-theatrical-releases-this-week-december-14-20-avengers-doomsday-call-me-bae-2-dune-3/18099246"
+        }
+      ]
+    },
+    {
+      "title": "హ్యాకర్",
       "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 20:30:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 21:20:00 -0800",
       "news": [
         {
-          "title": "Form 4 Organon & Co.: Carrie Smith Cox (Director, Executive Chair) For: 11 December",
-          "url": "https://in.investing.com/news/stock-market-news/form-4-organon--co-carrie-smith-cox-director-executive-chair-for-11-december-93CH-5759683"
+          "title": "Cyberattack: 31 నిమిషాల్లోనే హ్యాకింగ్‌.. అతిపెద్ద సూపర్‌మార్కెట్‌ ఖాళీ..",
+          "url": "https://www.eenadu.net/telugu-news/world/hacked-in-31-minutes/0801/126229007"
         },
         {
-          "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
-          "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html"
+          "title": "Woolworths cyberattack : సైబర్ దాడితో ఆస్ట్రేలియాలో సూపర్ మార్కెట్లకు భారీ దెబ్బ",
+          "url": "https://www.telugupost.com/international/woolworths-australia-cyberattack-food-shortage-1627830"
         },
         {
-          "title": "Sun Pharma shares rally 5% in 3 days, near record high; here's why",
-          "url": "https://www.business-standard.com/markets/news/sun-pharma-shares-rally-5-in-3-days-near-record-high-here-s-why-126121500439_1.html"
+          "title": "ఆస్ట్రేలియాను వణికిస్తున్న సైబర్ దాడులు.. సంక్షోభంలో ప్రముఖ సంస్థలు",
+          "url": "https://www.ap7am.com/tn/890401/cyberattacks-shake-australia-as-major-companies-face-severe-crisis"
         }
       ]
     },
     {
-      "title": "stock market cresh",
+      "title": "विधान भवन नागपूर",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 20:20:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 21:10:00 -0800",
       "news": [
         {
-          "title": "Want Income for Life? These 3 Healthcare Stocks Have Raised Their Payouts Through Every Kind of Market",
-          "url": "https://www.fool.com/investing/2026/12/08/want-income-for-life-these-3-healthcare-stocks-have-raised-their-payouts-through-every-kind-of-market/"
+          "title": "नागपुर में बनेगा नया विधान भवन, आज शाम 4.30 बजे CM फडणवीस करेंगे भूमिपूजन; क्या होगा पुरानी ऐतिहासिक इमारत का?",
+          "url": "https://navbharatlive.com/maharashtra/nagpur/nagpur-new-vidhan-bhavan-bhumi-pujan-11-5-lakh-square-feet-project-mgb06"
         },
         {
-          "title": "If a Stock Market Crash Is Coming, This Dividend King Could Be the Smartest Place to Park Your Money",
-          "url": "https://www.sharewise.com/us/news_articles/If_a_Stock_Market_Crash_Is_Coming_This_Dividend_King_Could_Be_the_Smartest_Place_to_Park_Your_Money_TheMotleyFool_20261214_1820"
+          "title": "नागपुर में बनेगा आधुनिक विधान भवन परिसर, बुधवार को रखी जाएगी आधारशिला",
+          "url": "https://www.ibc24.in/maharashtra/nagpur/a-modern-vidhan-bhavan-complex-will-be-built-in-nagpur-with-the-foundation-stone-laid-on-wednesday-3862748.html"
         },
         {
-          "title": "Want $5,800 In Passive Income? Invest $100,000 In Each of These 4 Healthcare Stocks",
-          "url": "https://finance.yahoo.com/healthcare/articles/want-5-800-passive-income-181746922.html"
+          "title": "महाराष्ट्र: परिसीमन से पहले ही सरकार तैयार, नागपुर में बनेगा नया विधान भवन; अगले हफ्ते फडणवीस करेंगे भूमिपूजन",
+          "url": "https://www.amarujala.com/india-news/maharashtra-government-prepares-ahead-of-delimitation-new-vidhan-bhavan-to-come-up-in-nagpur-fadnavis-perform-2026-12-11"
         }
       ]
     },
     {
-      "title": "bank of maharashtra news",
+      "title": "dune 3 reviews",
+      "traffic": "500+",
+      "published_at": "Tue, 15 Dec 2026 21:10:00 -0800",
+      "news": [
+        {
+          "title": "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacular Action",
+          "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
+        },
+        {
+          "title": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆",
+          "url": "https://www.bbc.com/culture/article/20261209-dune-part-three-review"
+        },
+        {
+          "title": "‘Dune: Part Three’ is more soap opera than space opera",
+          "url": "https://www.bostonglobe.com/2026/12/09/arts/dune-part-three-review/"
+        }
+      ]
+    },
+    {
+      "title": "rinku singh",
+      "traffic": "2000+",
+      "published_at": "Tue, 15 Dec 2026 21:00:00 -0800",
+      "news": [
+        {
+          "title": "UP:4/0 (1.0) | Live Cricket Score | UP vs KER | vijay hazare trophy 2026/27 | Cricket Scoreboard",
+          "url": "https://sports.ndtv.com/cricket/up-vs-ker-scorecard-live-cricket-score-vijay-hazare-trophy-2026-27-match-34-upkl12162026272840"
+        },
+        {
+          "title": "Is UP vs Kerala Live Streaming Available? Know How to Watch Rinku Singh, Bhuvneshwar Kumar",
+          "url": "https://www.sportsdunia.com/cricket-news/up-vs-kerala-vht-live-streaming-elite-group-d-2026-27"
+        },
+        {
+          "title": "Should you buy a home at 25? What young Indians should consider before committing to a 20-year or 30-year home loan",
+          "url": "https://www.livemint.com/money/personal-finance/should-you-buy-a-home-at-25-what-young-indians-should-consider-before-committing-to-a-20-year-or-30-year-home-loan-11797180799470.html"
+        }
+      ]
+    },
+    {
+      "title": "ರಾಶಿ",
+      "traffic": "500+",
+      "published_at": "Tue, 15 Dec 2026 21:00:00 -0800",
+      "news": [
+        {
+          "title": "ದಿನ ಭವಿಷ್ಯ 16 ಡಿಸೆಂಬರ್ 2026: ಇಂದಿನಿಂದ ಧನುರ್ಮಾಸ ಆರಂಭ: ಈ ರಾಶಿಗೆ ವಿಘ್ನವಿನಾಯಕನ ಅನುಗ್ರಹದಿಂದ ವಿಘ್ನಗಳೆಲ್ಲಾ ದೂರ",
+          "url": "https://vijaykarnataka.com/astrology/daily/horoscope-16-december-2026-dina-rashi-bhavishya-these-zodiac-signs-blessed-with-good-fortune/articleshow/136761718.cms"
+        },
+        {
+          "title": "ಡಿಸೆಂಬರ್ 16ರ ರಾಶಿಭವಿಷ್ಯ: ಈ 4 ರಾಶಿಯವರಿಗೆ ಇಂದು ಅದೃಷ್ಟದ ಬಲ, ಹಣಕಾಸಿನ ವಿಚಾರದಲ್ಲಿ ಶುಭಸುದ್ದಿ",
+          "url": "https://kannada.asianetnews.com/daily-horoscope/december16-2026-daily-horoscope-kannada-suh/articleshow-ontdsty"
+        },
+        {
+          "title": "Daily horoscope 16-12-2026 ಬುಧ‌ವಾರ: ಮಾತಿನಲ್ಲಿ .ತಪ್ಪದಂತೆ ಎಚ್ಚರಿಕೆ ಇರಲಿ...",
+          "url": "https://udayavani.com/rashi-phala/daily-horoscope-16-12-2026-620859?lang=kn"
+        }
+      ]
+    },
+    {
+      "title": "omar abdullah",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 20:20:00 -0800",
-      "news": [
-        {
-          "title": "Bank of Maharashtra Notification 2026 Out For 500 Generalist Officer Vacancies, Check Eligibility and Apply Online Process",
-          "url": "https://www.adda247.com/exams/bank/bank-of-maharashtra-generalist-officer-recruitment-2027/"
-        },
-        {
-          "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 Out for 500 Vacancies, Apply Online",
-          "url": "https://www.bankersadda.com/bank-of-maharashtra-generalist-officer-recruitment-2026/"
-        },
-        {
-          "title": "Bank Of Maharashtra Recruitment 2026: 500 Officer Posts, Apply From December 16",
-          "url": "https://www.ndtv.com/education/bank-of-maharashtra-recruitment-2026-notification-out-for-500-generalist-officer-posts-apply-from-december-16-12467856"
-        }
-      ]
-    },
-    {
-      "title": "manvanth kumar",
-      "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 20:20:00 -0800",
-      "news": [
-        {
-          "title": "Manvanth Kumar: Karnataka’s young crisis manager eyes bigger achievements",
-          "url": "https://theprint.in/sport/manvanth-kumar-karnatakas-young-crisis-manager-eyes-bigger-achievements/3125363/"
-        },
-        {
-          "title": "Perfect Specimen: Why Manvanth Kumar Is The All-Rounder Talent To Watch Out For",
-          "url": "https://www.news18.com/cricket/perfect-specimen-why-manvanth-kumar-is-the-all-rounder-talent-to-watch-out-for-ws-l-10466922.html"
-        },
-        {
-          "title": "Manvanth Kumar: The ₹ 30 lakh Karnataka all-rounder who could solve one of IPL's most expensive problems",
-          "url": "https://www.hindustantimes.com/cricket/manvanth-kumar-the-30-lakh-karnataka-allrounder-who-could-solve-one-of-ipls-most-expensive-problems-101796553346374.html"
-        }
-      ]
-    },
-    {
-      "title": "ಪ್ರಜಾವಾಣಿ",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 20:20:00 -0800",
-      "news": [
-        {
-          "title": "caricature competition winner | ಬೆಂಗಳೂರು: ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ವ್ಯಂಗ್ಯಚಿತ್ರ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ಹೆಂಕಿ ರೇಜಾಗೆ ಮೊದಲ ಸ್ಥಾನ",
-          "url": "https://www.prajavani.net/art-culture/art/indonesian-artist-henky-reja-wins-dk-shivakumar-caricature-contest-4466231"
-        },
-        {
-          "title": "ರಫ್ತು ಹೆಚ್ಚಳಕ್ಕೆ ಸುಗಮ ಹಾದಿ: ಭಾರತ-ಅಮೆರಿಕ ಮಧ್ಯಂತರ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದ ಒಳನೋಟ!",
-          "url": "https://kannada.asianetnews.com/world-news/proposed-interim-trade-agreement-between-india-and-the-united-states-aim-to-provide-import-duty-exemptions-mrq/articleshow-eteozp2"
-        },
-        {
-          "title": "Watch | ಭಾರತ-ಅಮೆರಿಕ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ; ಮೋದಿ-ಟ್ರಂಪ್ ಆತ್ಮೀಯ ಕ್ಷಣಗಳು...",
-          "url": "https://www.kannadaprabha.com/videos/2026/Dec/15/india-us-ink-historic-trade-deal-as-in-presence-of-pm-modi-president-trump"
-        }
-      ]
-    },
-    {
-      "title": "insat-3ds",
-      "traffic": "5000+",
-      "published_at": "Tue, 15 Dec 2026 20:10:00 -0800",
-      "news": [
-        {
-          "title": "Intense cloud activity seen building up over Indian Ocean | Isolated heavy rainfall possible over Tamil Nadu | Inshorts",
-          "url": "https://inshorts.com/en/news/intense-cloud-activity-seen-building-up-over-indian-ocean-1797334836415"
-        },
-        {
-          "title": "Isro satellite spots new system building up in Indian Ocean after twin cyclones",
-          "url": "https://www.indiatoday.in/science/story/isro-satellite-spots-new-system-building-up-in-indian-ocean-after-twin-cyclones-3061608-2026-12-15"
-        },
-        {
-          "title": "Fresh low-pressure area likely over Bay of Bengal; rain alert for coastal TN",
-          "url": "https://newstodaynet.com/2026/12/12/fresh-low-pressure-area-likely-over-bay-of-bengal-rain-alert-for-coastal-tn/"
-        }
-      ]
-    },
-    {
-      "title": "avesh khan",
-      "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 20:10:00 -0800",
-      "news": [
-        {
-          "title": "IPL 2027 Auction: Most expensive buy? Who gets Ben Stokes? Rahane answers",
-          "url": "https://www.cricbuzz.com/cricket-videos/224001/ipl-2027-auction-most-expensive-buy-who-gets-ben-stokes-rahane-answers"
-        },
-        {
-          "title": "Captaincy hunt adds heft to Ben Stokes’ impending IPL return | Cricket",
-          "url": "https://www.hindustantimes.com/cricket/captaincy-hunt-adds-heft-to-stokes-impending-ipl-return-101797329726599.html"
-        },
-        {
-          "title": "Why could Ben Stokes, Deepak Chahar & Avesh attract big IPL bids? | IPL 2027 auction is scheduled for December 16 | Inshorts",
-          "url": "https://inshorts.com/en/news/why-could-ben-stokes--deepak-chahar---avesh-attract-big-ipl-bids--1797335595753"
-        }
-      ]
-    },
-    {
-      "title": "lt governor nominates 5 j&k",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 20:10:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 21:00:00 -0800",
       "news": [
         {
           "title": "Political Storm In J&K After Governor Nominates 5 'Terror Victims' To Assembly",
@@ -170,27 +151,38 @@
           "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-l-g-manoj-singa-fills-5-nominated-seats-in-assembly-pushes-seat-strength-to-95/article71819320.ece"
         },
         {
-          "title": "Cong says LG's nomination of 5 members to JK Assembly unconstitutional, will explore legal remedies",
-          "url": "https://www.newindianexpress.com/india/2026/Dec/15/cong-says-lgs-nomination-of-5-members-to-jk-assembly-unconstitutional-will-explore-legal-remedies"
+          "title": "‘Who is NC truly afraid of?’ LoP Sharma",
+          "url": "https://risingkashmir.com/politics/says-party-fears-assembly-voice-for-long-ignored-communities-12913191"
         }
       ]
     },
     {
-      "title": "अकेडमी पुरस्कार",
+      "title": "tata ipl auction",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 20:00:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 21:00:00 -0800",
       "news": [
         {
-          "title": "99TH OSCARS® SHORTLISTS IN 12 AWARD CATEGORIES ANNOUNCED",
-          "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
+          "title": "IPL 2027 auction players list",
+          "url": "https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-player-list"
         },
         {
-          "title": "‘The Odyssey,’ Taylor Swift Make the Oscar Shortlists",
-          "url": "https://www.nytimes.com/2026/12/15/movies/oscar-shortlist-odyssey-taylor-swift.html"
+          "title": "TATA IPL 2027 Player Auction List Announced",
+          "url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced"
         },
         {
-          "title": "Oscar Shortlists 2027 -- All The Movies In 12 Categories",
-          "url": "https://deadline.com/lists/oscar-shortlists-2027/"
+          "title": "From Raj Limbani to Azharuddeen, five Syed Mushtaq Ali Trophy performers who could be on IPL teams' radar",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/from-raj-limbani-to-azharuddeen-five-syed-mushtaq-ali-trophy-performers-who-could-be-on-ipl-teams-radar-in-auction/articleshow/136517793.cms"
+        }
+      ]
+    },
+    {
+      "title": "jammu and kashmir cricket team vs mumbai cricket team match scorecard",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 21:00:00 -0800",
+      "news": [
+        {
+          "title": "JAM:0/0 (0.0) | Live Cricket Score | JAM vs MUM | vijay hazare trophy 2026/27 | Cricket Scoreboard",
+          "url": "https://sports.ndtv.com/cricket/jam-vs-mum-scorecard-live-cricket-score-vijay-hazare-trophy-2026-27-match-24-jkmu12162026272787"
         }
       ]
     }
