@@ -2,49 +2,163 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-16T19:36:29.766479+00:00",
+  "fetched_at": "2026-12-16T20:38:22.115379+00:00",
   "trends": [
     {
-      "title": "roma vs real madrid",
+      "title": "rayo majadahonda vs osasuna",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 11:20:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 12:00:00 -0800",
       "news": [
         {
-          "title": "Watch Roma vs Real Madrid Femenino live today: TV channel and live stream",
-          "url": "https://www.goal.com/en-gb/news/watch-roma-vs-real-madrid-femenino-live-today-tv-channel-and-live-stream/blt73a4f52d615f5489"
+          "title": "Rayo Majadahonda - Osasuna, en directo: ¡Dubasin llama a la puerta del gol!",
+          "url": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/16/rayo-majadahonda-osasuna-directo-copa-no-admite-errores-846107-32.html"
         },
         {
-          "title": "Paris Saint-Germain vs Juventus Turin prediction – Odds & stats – 16 December 2026",
-          "url": "https://www.wincomparator.com/predictions/paris-saint-germain-juventus-women-8804047/"
+          "title": "Tarsi: Este formato de Copa es súper ilusionante para los equipos más pequeños. Sabemos que será un partido complicado ante un primera, pero nosotros jugamos delante de nuestra gente.",
+          "url": "https://www.rayomajadahonda.com/post/tarsi-este-formato-de-copa-es-s%C3%BAper-ilusionante-para-los-equipos-m%C3%A1s-peque%C3%B1os-sabemos-que-ser%C3%A1-un"
         },
         {
-          "title": "Roma vs Real Madrid Preview: Team News & Prediction | 2026-27 UEFA Women's Champions League | League Phase",
-          "url": "https://www.thestatszone.com/roma-vs-real-madrid-preview-team-news-prediction-2026-27-uefa-womens-champions-league-league-phase-250760"
+          "title": "Jagoba Arrasate: “El equipo está convencido de que mañana es un día importante”",
+          "url": "https://www.osasuna.es/ruedaprensa-rayomajadahondaosasuna-jagobaarrasate-copadelrey-previa"
+        }
+      ]
+    },
+    {
+      "title": "european union trade deal",
+      "traffic": "1000+",
+      "published_at": "Wed, 16 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "EU-India: Council greenlights signature of historic free trade agreement",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+        },
+        {
+          "title": "Prime Minister’s meeting with the Prime Minister of the Kingdom of Belgium",
+          "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-s-meeting-with-the-prime-minister-of-the-kingdom-of-belgium-16th-december-twenty-twenty-six"
+        },
+        {
+          "title": "\"New Markets, More Jobs\": PM Modi After Signing Free Trade Deal With EU",
+          "url": "https://www.ndtv.com/india-news/new-markets-more-jobs-pm-modi-after-signing-free-trade-deal-with-eu-12474385"
+        }
+      ]
+    },
+    {
+      "title": "inter vs arsenal",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Team news: Maanum makes 200th appearance",
+          "url": "https://www.arsenal.com/news/team-news-maanum-makes-200th-appearance-asKOv8U7WWAf"
+        },
+        {
+          "title": "Inter Milan Women v Arsenal Preview",
+          "url": "https://arseblog.news/2026/12/inter-milan-women-v-arsenal-preview/"
+        },
+        {
+          "title": "Inter Women vs. Arsenal at the Brianteo: the complete guide",
+          "url": "https://onefootball.com/en/news/inter-women-vs-arsenal-at-the-brianteo-the-complete-guide-43964753"
+        }
+      ]
+    },
+    {
+      "title": "efl",
+      "traffic": "100+",
+      "published_at": "Wed, 16 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Man City will still qualify for Europe if they win EFL Cup",
+          "url": "https://www.bbc.com/sport/football/articles/c6lyw05nr03eo"
+        },
+        {
+          "title": "How Man City could play in the Championship and Europe next season",
+          "url": "https://www.standard.co.uk/sport/football/how-man-city-championship-europe-next-season-b1309284.html"
+        },
+        {
+          "title": "Why Manchester City can still play in Europe next season",
+          "url": "https://www.bbc.com/sport/football/videos/cwkgmjmk5mrdo"
+        }
+      ]
+    },
+    {
+      "title": "napoli vs fiorentina",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Napoli-Fiorentina, la diretta del match di Coppa Italia dal ‘Maradona’",
+          "url": "https://www.lanazione.it/firenze/sport/fiorentina/napoli-fiorentina-la-diretta-xrjqpbmk"
+        },
+        {
+          "title": "Coppa Italia: Vanoli: \"Teniamo molto alla Coppa Italia\" Video",
+          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/vanoli-teniamo-molto-alla-coppa-italia_F313474502029C03"
+        },
+        {
+          "title": "Le scelte di Allegri per la sfida contro la Viola",
+          "url": "https://pianetanapoli.it/le-scelte-di-allegri-per-la-sfida-contro-la-viola/"
+        }
+      ]
+    },
+    {
+      "title": "real sociedad",
+      "traffic": "100+",
+      "published_at": "Wed, 16 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Udinese seek January striker: Dovbyk talks and Lucca return on agenda",
+          "url": "https://www.goal.com/en-in/news/udinese-seek-january-striker-dovbyk-talks-and-lucca-return-on-agenda/blt8b50ebe78a319403"
+        },
+        {
+          "title": "Dovbyk in talks to join Valencia on loan",
+          "url": "https://sports.yahoo.com/soccer/articles/dovbyk-talks-join-valencia-loan-173300604.html"
+        },
+        {
+          "title": "Dovbyk’s future remains uncertain, Udinese come forward",
+          "url": "https://romapress.net/dovbyks-future-remains-uncertain-udinese-come-forward/"
         }
       ]
     },
     {
       "title": "arosa vs atlético",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published_at": "Wed, 16 Dec 2026 11:20:00 -0800",
       "news": [
         {
-          "title": "Sin Julián Álvarez y con el Cuti Romero, los convocados del Atlético de Madrid para la Copa del Rey :: Olé - ole.com.ar",
-          "url": "https://www.ole.com.ar/futbol-internacional/espana/julianalvarez-cutiromero-convocados-copadelrey-espana-atleticodemadrid_0_BN068bl86D.html"
+          "title": "El Atlético viaja a Galicia sin Grimaldo, Julián Alvarez, Sorloth, Lookman y Baena",
+          "url": "https://www.marca.com/futbol/atletico/2026/12/16/atletico-viaja-galicia-grimaldo-julian-alvarez-sorloth-lookman-baena.html"
         },
         {
-          "title": "Dónde ver Arosa vs Atlético de Madrid: canales y streaming de la Copa del Rey",
-          "url": "https://www.365scores.com/es/news/donde-ver-arosa-vs-atletico-de-madrid/"
+          "title": "Simeone alinea un once con rotaciones condicionado por las bajas",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/"
         },
         {
-          "title": "El Atlético, con un once muy reconocible en A Lomba",
-          "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261216/1004263928/atletico-once-reconocible-lomba.html"
+          "title": "Descubre las alineaciones titulares del Arosa-Atlético de Madrid",
+          "url": "https://www.atleticodemadrid.com/noticias/descubre-las-alineaciones-titulares-del-arosa-atletico-de-madrid"
+        }
+      ]
+    },
+    {
+      "title": "roma vs real madrid",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 11:20:00 -0800",
+      "news": [
+        {
+          "title": "Licensable picture: EU-India summit at the European Council, in Brussels",
+          "url": "https://www.reutersconnect.com/item/eu-india-summit-at-the-european-council-in-brussels/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjY5UEFKWk0xQg"
+        },
+        {
+          "title": "Licensable picture: Aftermath of an explosion at Chinakuri No. 3 coal mine near Asansol",
+          "url": "https://www.reutersconnect.com/item/aftermath-of-an-explosion-at-chinakuri-no-3-coal-mine-near-asansol/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlY4UEE3OFVKWQ"
+        },
+        {
+          "title": "Licensable picture: EU-India summit at the European Council, in Brussels",
+          "url": "https://www.reutersconnect.com/item/eu-india-summit-at-the-european-council-in-brussels/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjY5UEFQREc3Mg"
         }
       ]
     },
     {
       "title": "liverpool vs bournemouth",
-      "traffic": "2000+",
+      "traffic": "10000+",
       "published_at": "Wed, 16 Dec 2026 11:10:00 -0800",
       "news": [
         {
@@ -52,145 +166,31 @@
           "url": "https://www.bbc.com/sport/football/live/ckj0532ndnrpt"
         },
         {
-          "title": "Liverpool vs Bournemouth LIVE! Carabao Cup quarter-final match updates, news, score and how to stream and watch",
-          "url": "https://www.skysports.com/football/live-blog/13624374/liverpool-vs-bournemouth-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch"
+          "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live"
         },
         {
-          "title": "LFC injury update: Virgil van Dijk, Ryan Gravenberch and Wataru Endo",
-          "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo"
+          "title": "Team news: Confirmed Liverpool line-up v AFC Bournemouth",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-afc-bournemouth"
         }
       ]
     },
     {
       "title": "chris hemsworth",
-      "traffic": "100+",
-      "published_at": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Chris Hemsworth and Elsa Pataky’s $50m Byron Bay mansion amid marriage split rumours",
-          "url": "https://www.realestate.com.au/news/chris-hemsworth-and-elsa-patakys-50m-byron-bay-mansion-amid-marriage-split-rumours/"
-        },
-        {
-          "title": "Chris Hemsworth and Wife Elsa Pataky Walk Their First Red Carpet in Over a Year",
-          "url": "https://www.instyle.com/chris-hemsworth-elsa-pataky-walk-first-red-carpet-over-year-avengers-doomsday-12382062"
-        },
-        {
-          "title": "Chris Hemsworth: the reason behind the rumors of his crisis with Elsa Pataky",
-          "url": "https://www.mundoamerica.com/celebrity/2026/12/15/6b212500e4d4d8152b8b45a3.html"
-        }
-      ]
-    },
-    {
-      "title": "girona fc",
-      "traffic": "100+",
-      "published_at": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Quique: \"El Girona nos va a meter una apretada importantísima\"",
-          "url": "https://onefootball.com/en/video/quique-el-girona-nos-va-a-meter-una-apretada-importantisima-43968645"
-        },
-        {
-          "title": "Watch Girona vs Deportivo Alaves live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-gb/news/live-stream-online-tv-where-to-watch-girona-v-deportivo-alaves/blt65afdd7161862e88"
-        },
-        {
-          "title": "Girona seeks the Copa del Rey round of 16 against Alavés",
-          "url": "https://www.gironafc.cat/en/news/girona-seeks-the-copa-del-rey-round-of-16-against-alaves"
-        }
-      ]
-    },
-    {
-      "title": "jaipur temperature",
-      "traffic": "100+",
-      "published_at": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Cold wave, frost warning in parts of Rajasthan as mercury dips to 0.1 degrees Celsius",
-          "url": "https://theprint.in/india/cold-wave-frost-warning-in-parts-of-rajasthan-as-mercury-dips-to-0-1-degrees-celsius/3125971/"
-        },
-        {
-          "title": "Fatehpur records 0.9 deg C as cold wave grips parts of Rajasthan",
-          "url": "https://www.theweek.in/wire-updates/national/2026/12/15/fatehpur-records-0-9-deg-c-as-cold-wave-grips-parts-of-rajasthan.html"
-        },
-        {
-          "title": "Severe cold wave hits Shekhawati, Fatehpur records -0.4°C",
-          "url": "https://timesofindia.indiatimes.com/city/jaipur/severe-cold-wave-hits-shekhawati-fatehpur-records-0-4c/articleshow/136767807.cms"
-        }
-      ]
-    },
-    {
-      "title": "bigg boss 20 winner",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 10:50:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 11:10:00 -0800",
       "news": [
         {
-          "title": "Qazi, Scout, Gullu: Predict Bigg Boss 20 Winner!",
-          "url": "https://www.rediff.com/movies/report/qazi-scout-gullu-predict-the-bigg-boss-20-winner/20261215.htm"
+          "title": "Chris Hemsworth says his daughter is ‘unimpressed’ by the ‘fanfare’ of ‘Avengers: Doomsday’",
+          "url": "https://ew.com/chris-hemsworth-daughter-is-unimpressed-by-fanfare-of-avengers-doomsday-12378306"
         },
         {
-          "title": "Bigg Boss 20 Grand Finale On December 20: Timings Confirmed, Qazi Touqeer And ScoutOP Lead Voting Trends",
-          "url": "https://www.ndtvprofit.com/entertainment/bigg-boss-20-grand-finale-on-december-20-timings-confirmed-qazi-touqeer-and-scoutop-lead-voting-trends-12471842"
+          "title": "‘Not Interested’: A Surprising Avengers: Doomsday Star Was Forced to Reprise Their MCU Role",
+          "url": "https://www.newsbreak.com/comingsoon-1584027/5069936231736-not-interested-a-surprising-avengers-doomsday-star-was-forced-to-reprise-their-mcu-role"
         },
         {
-          "title": "From a secret marriage and divorce within months to Roadies rejection and Kaira Anu controversy: Lesser-known facts about Bigg Boss 20's Gullu",
-          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/from-a-secret-marriage-and-divorce-within-months-to-roadies-rejection-and-kaira-anu-controversy-lesser-known-facts-about-bigg-boss-20s-gullu/photostory/136724433.cms"
-        }
-      ]
-    },
-    {
-      "title": "palace vs sunderland",
-      "traffic": "2000+",
-      "published_at": "Wed, 16 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "Crystal Palace vs Sunderland: League Cup stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cq20xjg545d4t"
-        },
-        {
-          "title": "Liverpool and Bournemouth in urgent need of a win and an opportunity Everton cannot miss - Carabao Cup talking points",
-          "url": "https://www.skysports.com/football/news/13623728/man-city-must-avoid-cupset-against-bradford-and-an-opportunity-everton-cannot-miss-carabao-cup-talking-points"
-        },
-        {
-          "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
-          "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland"
-        }
-      ]
-    },
-    {
-      "title": "ramayana movie",
-      "traffic": "2000+",
-      "published_at": "Wed, 16 Dec 2026 10:30:00 -0800",
-      "news": [
-        {
-          "title": "Ramayana Box Office Collection Day 42",
-          "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_42"
-        },
-        {
-          "title": "Ramayana: Part One becomes Highest Grossing Bollywood film in India surpassing Dhurandhar: The Revenge",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/ramayana-part-one-becomes-highest-grossing-bollywood-film-in-india-surpassing-dhurandhar-the-revenge-1406957"
-        },
-        {
-          "title": "Ramayana Box Office Collection Day 41: Mythological epic sees another 21.4% jump ahead of OTT release",
-          "url": "https://www.livemint.com/entertainment/ramayana-box-office-collection-day-41-mythological-epic-sees-another-21-4-jump-ahead-of-ott-release-11797384547852.html"
-        }
-      ]
-    },
-    {
-      "title": "international league t20",
-      "traffic": "2000+",
-      "published_at": "Wed, 16 Dec 2026 10:30:00 -0800",
-      "news": [
-        {
-          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/175463/mie-vs-dcp-eliminator-international-league-t20-2026"
-        },
-        {
-          "title": "ILT20 2026: Eliminator, MIE vs DCP Match Prediction – Who will win today’s match between MI Emirates vs Dubai Capitals?",
-          "url": "https://www.crictracker.com/cricket-match-predictions/ilt20-2026-eliminator-mie-vs-dcp-match-prediction-who-will-win-todays-match-between-mi-emirates-vs-dubai-capitals/"
-        },
-        {
-          "title": "Dubai Capitals vs MI Emirates ILT20 2026 Match 28, Dream 11 Prediction Fantasy Cricket",
-          "url": "https://bdcrictime.com/dubai-capitals-vs-mi-emirates-ilt20-2026-match-28-dream-11-prediction-fantasy-cricket"
+          "title": "‘You Quiz’ to ‘Epikase’... All-Out Promotional Push in Korea for ‘Avengers: Doomsday,’ Which Opens Today (the 16th)",
+          "url": "https://www.mk.co.kr/en/entertain/12235549"
         }
       ]
     }
