@@ -2,191 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-16T02:44:49.549916+00:00",
+  "fetched_at": "2026-12-16T03:39:48.470602+00:00",
   "trends": [
     {
-      "title": "விஜய்",
+      "title": "ಗೌತಮ್ ಗಂಭೀರ್",
+      "traffic": "500+",
+      "published_at": "Tue, 15 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "'ಈಗ ಅವರಿಗೆ ಮಿತಿಗಳು ಏನೆಂದು ತಿಳಿದಿವೆ': ಹೊಸ ಮಾರ್ಗಸೂಚಿಗಳ ಕುರಿತು BCCI ಕಾರ್ಯದರ್ಶಿ ದೇವಜಿತ್ ಸೈಕಿಯಾ",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/15/they-know-the-boundaries-now-bccis-new-media-guidelines-just-a-reminder-of-existing-contractual-rules-says-devajit-saikia"
+        },
+        {
+          "title": "ಗಂಭೀರ್ ವಿರುದ್ಧದ ಟೀಕೆಗಳ ನಡುವೆ ಜಹೀರ್ ಖಾನ್ ಖಡಕ್ ಮಾತು; ಕೋಚ್ ಹುದ್ದೆಯ ಅಸಲಿ ಸವಾಲುಗಳ ರಿವೀಲ್",
+          "url": "https://kannada.oneindia.com/news/sports/zaheer-khan-reacts-to-gautam-gambhir-controversy-explains-the-challenges-of-being-a-coach-viral-477515.html"
+        },
+        {
+          "title": "IND vs SL: ಗಂಭೀರ್‌ಗೆ ಹ್ಯಾಂಡ್‌ಶೇಕ್ ಮಾಡಿ ಮಾತಾಡದೆ ದೂರ ಸರಿದ ಕೊಹ್ಲಿ",
+          "url": "https://www.prajavani.net/sports/cricket/virat-kohli-gautam-gambhir-handshake-video-visakhapatnam-practice-4456046"
+        }
+      ]
+    },
+    {
+      "title": "तीव्र गति रेल",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 19:20:00 -0800",
       "news": [
         {
-          "title": "“இந்த சம்பவமே இறுதி உதாரணமாக இருக்கட்டும்” - அமைச்சர் ஆதவ் அர்ஜுனா!",
-          "url": "https://www.nakkheeran.in/24-by-7-news/minister-adhav-arjuna-says-let-this-incident-be-the-final-example-12912665"
+          "title": "बुलेट ट्रेन के लिए जापान की पुरानी ट्रेनें नहीं लेगा भारत, नए मॉडल का इंतजार",
+          "url": "https://www.abplive.com/utility-news/mumbai-ahmedabad-bullet-train-india-will-not-accept-japan-e-3-e-5-older-trains-bullet-train-project-3226938"
         },
         {
-          "title": "“திருமங்கலம் சம்பவத்தில் கைது நடவடிக்கை வெறும் கண்துடைப்பு அல்ல” - ஆதவ் அர்ஜுனா",
-          "url": "https://www.hindutamil.in/news/tamilnadu/tvk-members-must-remain-vigilant-and-dignified-on-the-journey-toward-change-says-aadhav-arjuna"
+          "title": "भारत में नहीं दौड़ेगी जापान की बुलेट ट्रेन, E10 सीरीज पर फोकस; 2034 तक डिलीवरी की संभावना",
+          "url": "https://www.jagran.com/news/national-india-eyes-japan-e10-series-for-mumbai-ahmedabad-bullet-train-delivery-by-2034-40468428.html"
         },
         {
-          "title": "TVK | Chennai | இளைஞரை காலில் விழவைத்த விவகாரம் - Ex.தவெக நிர்வாகிக்கு நேர்ந்த கதி",
-          "url": "https://www.thanthitv.com/news/tamilnadu/the-incident-involving-a-youth-being-made-to-fall-at-someones-feet-the-fate-that-befell-a-former-tvk-functionary"
+          "title": "जापान में दौड़ी भारत की पहली बुलेट ट्रेन! मुंबई और अहमदाबाद के बीच जल्द भरेगी रफ्तार, VIDEO वायरल",
+          "url": "https://navbharatlive.com/world/japan-red-e5-shinkansen-bullet-train-gets-new-look-ahead-of-india-testing-aks03"
         }
       ]
     },
     {
-      "title": "weather jammu",
-      "traffic": "1000+",
-      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "title": "bcci",
+      "traffic": "500+",
+      "published_at": "Tue, 15 Dec 2026 19:20:00 -0800",
       "news": [
         {
-          "title": "Cold wave conditions in Kashmir intensify",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/cold-wave-conditions-in-kashmir-intensify/article71817873.ece"
+          "title": "Life ban as players, no post-retirement income from Indian cricket for late IPL pullouts | Cricket",
+          "url": "https://www.hindustantimes.com/cricket/life-ban-as-players-no-post-retirement-income-from-indian-cricket-for-late-ipl-pullouts-101797367122573.html"
         },
         {
-          "title": "At Minus 4.5 Degrees Celsius, Srinagar Records Coldest Night Of Season",
-          "url": "https://www.ndtv.com/india-news/at-minus-4-5-degrees-celsius-srinagar-records-coldest-night-of-season-12465743"
+          "title": "'Make sure you're going to get your money': Michael Clarke's warning to players choosing PSL over IPL",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/make-sure-youre-going-to-get-your-money-michael-clarkes-warning-to-players-choosing-psl-over-ipl/articleshow/136752499.cms"
         },
         {
-          "title": "Mercury Dips, Kashmir Braces For More Snow",
-          "url": "https://kashmirobserver.net/2026/12/14/kashmir-shivers-as-gulmarg-records-minus-9-degrees-celsius/"
+          "title": "Sustainability could be area of concern for PSL, says evaluator",
+          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/15/sustainability-could-be-area-of-concern-for-psl-says-evaluator"
         }
       ]
     },
     {
-      "title": "president of sri lanka",
-      "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
-      "news": [
-        {
-          "title": "Tamil Nadu's MDMK, Congress, TVK And BJP Ally PMK Oppose Sri Lankan President As Republic Day 2027 Chief Gu",
-          "url": "https://www.news18.com/world/tamil-nadus-mdmk-congress-tvk-and-bjp-ally-pmk-oppose-sri-lankan-president-as-republic-day-2027-chief-guest-ws-lrt-10468919.html"
-        },
-        {
-          "title": "Republic Day Invite To Sri Lankan President Sparks Row In Tamil Nadu",
-          "url": "https://www.ndtv.com/india-news/republic-day-invite-to-sri-lankan-president-anura-kumara-dissanayake-sparks-political-row-in-tamil-nadu-12465529"
-        },
-        {
-          "title": "Congress MP, BJP ally from TN protest against Sri Lanka President as Republic Day chief guest",
-          "url": "https://www.indiatoday.in/india/story/sri-lanka-president-anura-kumara-dissanayake-2027-republic-day-chief-guest-tamil-nadu-congress-mdmk-pmk-itspc-3061892-2026-12-15"
-        }
-      ]
-    },
-    {
-      "title": "cbi",
-      "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
-      "news": [
-        {
-          "title": "'Virat Kohli' Code Word, A Bribe Demand, And 3 Central Officials In CBI Net",
-          "url": "https://www.ndtv.com/india-news/3-enforcement-officials-in-cbi-net-sought-90-lakh-bribe-code-virat-kohli-12468582"
-        },
-        {
-          "title": "CBI Arrests Three ED Officials for Allegedly Demanding ₹1 Crore Bribe",
-          "url": "https://www.ssbcrack.com/2026/12/cbi-arrests-three-ed-officials-for-allegedly-demanding-%E2%82%B91-crore-bribe.html"
-        },
-        {
-          "title": "CBI arrests 3 ED officers on extortion complaint. ‘Virat Kohli 657’ was code for Rs 90 lakh bribe",
-          "url": "https://theprint.in/india/virat-kohli-657-as-code-for-rs-90-lakh-bribe-cbi-arrests-3-ed-officers-on-businessmans-complaint/3127567/"
-        }
-      ]
-    },
-    {
-      "title": "daredevil born again season 3",
+      "title": "carlsberg india ipo 2026",
       "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 19:20:00 -0800",
       "news": [
         {
-          "title": "Daredevil: Born Again Season 3 Will Close Out The Show ‘On Our Terms’, Says Charlie Cox",
-          "url": "https://www.empireonline.com/tv/news/daredevil-born-again-season-3-close-out-the-show-on-our-terms-charlie-cox-exclusive/"
+          "title": "Carlsberg’s India Business Seeks $2.65 Billion Valuation in IPO",
+          "url": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93"
         },
         {
-          "title": "Charlie Cox's Daredevil Suits Up in First Look at 'Daredevil: Born Again' Season 3",
-          "url": "https://movieweb.com/daredevil-born-again-season-3-first-look-image/"
+          "title": "Carlsberg seeks $2.65 billion valuation in India's fast-growing beer market",
+          "url": "https://www.reuters.com/world/india/carlsberg-india-sets-ipo-price-band-404-425-rupees-per-share-2026-12-14/"
         },
         {
-          "title": "Charlie Cox Daredevil Recasting: Why the Actor Is at Peace",
-          "url": "https://25yearslatersite.com/tv/news/charlie-cox-says-a-daredevil-recast-doesn-t-worry-him/"
+          "title": "Carlsberg India IPO: 5 Things to Know Before Investing in the IPO",
+          "url": "https://www.equitymaster.com/detail.asp?date=12/15/2026&story=6&title=Carlsberg-India-IPO-5-Things-to-Know-Before-Investing-in-the-IPO"
         }
       ]
     },
     {
-      "title": "സിം",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "title": "மழை",
+      "traffic": "500+",
+      "published_at": "Tue, 15 Dec 2026 19:10:00 -0800",
       "news": [
         {
-          "title": "ജനുവരി 1 മുതൽ വാട്സാപ്പിന് സിം കാർഡ് നിർബന്ധം; അറിയേണ്ട 10 കാര്യങ്ങൾ",
-          "url": "https://www.manoramaonline.com/technology/technology-news/2026/12/15/whatsapp-sim-binding-rule-2027.html"
+          "title": "தமிழகத்தில் அடுத்த 4 நாள்களுக்கு வறண்ட வானிலை",
+          "url": "https://www.dinamani.com/all-editions/edition-chennai/chennai/2026/Dec/14/dry-weather-in-tamil-nadu-for-the-next-4-days"
         },
         {
-          "title": "How the govt’s new SIM-binding rules will affect your WhatsApp",
-          "url": "https://azhimukham.com/how-the-govts-new-sim-binding-rules-will-affect-your-whatsapp/"
+          "title": "திருநெல்வேலியில் கனமழை; தென்காசி, தூத்துக்குடி, குமரியில் இன்று மிதமான மழைக்கு வாய்ப்பு",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/heavy-rainfall-in-tirunelveli-moderate-rainfall-likely-in-tenkasi-thoothukudi-kumari-today/4404019"
         },
         {
-          "title": "ജനുവരി മുതൽ വാട്‌സ്ആപ്പ് ഉപയോഗിക്കാൻ പുതിയ നിബന്ധനകൾ;ആർക്കൊക്കെയാണ് നിയന്ത്രണങ്ങൾ ബാധകമാകുക?",
-          "url": "https://www.reporterlive.com/wheel-and-tech/tech/2026/12/12/what-are-the-new-terms-for-using-whatsapp-starting-from-january"
+          "title": "வளிமண்டல சுழற்சி! தமிழகத்தில் இன்று மேற்கு தொடர்ச்சி மலை மாவட்டங்களில் மழை கொட்டும்! வானிலை அப்டேட்",
+          "url": "https://tamil.oneindia.com/weather/rain-update-atmospheric-circulation-rain-likely-today-in-the-districts-along-the-western-ghats-in-853665.html"
         }
       ]
     },
     {
-      "title": "प्रेमानंद महाराज",
+      "title": "ఆనంద్ మహీంద్రా",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 19:10:00 -0800",
       "news": [
         {
-          "title": "खान सर ने प्रेमानंद महाराज के बारे में क्या कहा? सोशल मीडिया पर वायरल ये Videos",
-          "url": "https://www.aajtak.in/religion/news/story/khan-sir-accident-premanand-maharaj-controversy-vrindavan-experience-viral-videos-tvisu-dskc-2722243-2026-12-15"
+          "title": "భారత్‌పై అమెరికన్ టూరిస్ట్ పోస్ట్ వైరల్... స్పందించిన సింధు, ఆనంద్ మహీంద్రా",
+          "url": "https://www.ap7am.com/tn/890282/american-tourist-viral-post-on-india-pv-sindhu-and-anand-mahindra-respond"
         },
         {
-          "title": "प्रेमानंद महाराज का 5 साल में कितनी बार हुआ डायलिसिस, किसे कहा कि वो पाप करेंगे और भोगना मुझे पड़ेगा",
-          "url": "https://navbharatlive.com/uttar-pradesh/how-many-times-has-premanand-maharaj-undergone-dialysis-in-the-last-5-years-pap-bhogna-statement-sdr12"
+          "title": "Video: భోజనం వద్దంటే వినరు.. చాయ్ తాగాల్సిందే! భారతీయులపై అమెరికన్ కామెంట్",
+          "url": "https://tv9telugu.com/world/american-tourist-shares-15-surprising-things-about-india-pv-sindhu-and-anand-mahindra-react-1980703.html"
         },
         {
-          "title": "13 साल में संन्यास, भिक्षा नहीं मिली तो भूखे सोए: प्रेमानंद महाराज अब पैसों के झमेले में कैसे उलझे; दो धड़े...",
-          "url": "https://www.bhaskar.com/bhaskar-khaas/bhaskar-explainer/news/premanand-maharaj-kelikunj-ashram-dispute-76-crore-fd-youtube-earnings-yamuna-vihar-kunj-139980481.html"
+          "title": "వెయ్యేళ్ల చరిత్ర.. అద్భుతమైన నిర్మాణం.. ఆనంద్ మహీంద్రాను ఆకట్టుకున్న ఆలయం",
+          "url": "https://www.andhrajyothy.com/2026/lifestyle/travel/world-highest-shiva-temple-anand-mahindra-on-uttarakhand-tourism-sj-1585552.html"
         }
       ]
     },
     {
-      "title": "एकता कपूर",
+      "title": "सुनीता आहूजा",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 19:10:00 -0800",
       "news": [
         {
-          "title": "एकता कपूर की बालाजी टेलीफिल्म्स के बाहर फायरिंग, लॉरेंस गैंग ने ली जिम्मेदारी, लिखा- ये अश्लील फिल्म बनाते हैं",
-          "url": "https://www.aajtak.in/india/maharashtra/story/balaji-telefilms-office-firing-andheri-west-ntc-vhrw-rpti-2722610-2026-12-15"
+          "title": "Sunita Ahuja Bollywood Debut: बड़ी फिल्म को तरस रहे गोविंदा, 58 की उम्र में पत्नी सुनीता ने मारी बॉलीवुड में एंट्री, फर्स्ट लुक में छाईं",
+          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/govidna-wife-sunita-ahuja-bollywood-debut-first-look-hero-ki-horrorine-yashvardhan-ahuja-become-hero-tmovh-dskc-2722596-2026-12-15"
         },
         {
-          "title": "मुंबई में बालाजी टेलीफिल्म्स के ऑफिस पर फायरिंग, गेट पर चलाईं गोलियां, मौके पर पहुंची पुलिस",
-          "url": "https://www.indiatv.in/entertainment/bollywood/firing-at-balaji-telefilms-office-in-mumbai-gunshots-fired-at-gate-police-reach-spot-2026-12-15-1259914"
+          "title": "गोविंदा की पत्नी सुनीता आहूजा ने रामलला के किए दर्शन, बेटे के सफल फिल्मी करियर के लिए प्रार्थना की",
+          "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-actor-govinda-wife-sunita-ahuja-ramlala-darshan-in-ayodhya-pray-for-son-successful-career-40470335.html"
         },
         {
-          "title": "एकता कपूर के ऑफिस पर गोलीबारी का वीडियो आया सामने, चंद सेकेंड में हुई कई राउंड फायरिंग | जांच में पुलिस को सोशल मीडिया पोस्ट के... | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%8F%E0%A4%95%E0%A4%A4--%E0%A4%95%E0%A4%AA-%E0%A4%B0-%E0%A4%95--%E0%A4%91%E0%A4%AB-%E0%A4%B8-%E0%A4%AA%E0%A4%B0-%E0%A4%97-%E0%A4%B2-%E0%A4%AC-%E0%A4%B0--%E0%A4%95--%E0%A4%B5-%E0%A4%A1-%E0%A4%AF--%E0%A4%86%E0%A4%AF--%E0%A4%B8-%E0%A4%AE%E0%A4%A8---%E0%A4%9A-%E0%A4%A6-%E0%A4%B8-%E0%A4%95--%E0%A4%A1-%E0%A4%AE---%E0%A4%B9-%E0%A4%88-%E0%A4%95%E0%A4%88-%E0%A4%B0-%E0%A4%89-%E0%A4%A1-%E0%A4%AB-%E0%A4%AF%E0%A4%B0--%E0%A4%97-1797384904399"
+          "title": "बेटे यशवर्धन की डेब्यू फिल्म के प्रमोशन में क्यों नहीं पहुंचीं सुनीता? गोविंदा",
+          "url": "https://www.abplive.com/entertainment/bollywood/govinda-and-yashvardhan-movie-promotion-sunita-ahuja-on-skipping-said-main-travel-kar-rahi-thi-3227208"
         }
       ]
     },
     {
-      "title": "पुलिस",
-      "traffic": "2000+",
-      "published_at": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "title": "दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 19:10:00 -0800",
       "news": [
         {
-          "title": "Army Deserter Helped Route Grenade for Sirsa Police Station Attack: NIA",
-          "url": "https://www.thereportingtimes.com/army-deserter-helped-route-grenade-for-sirsa-police-station-attack-nia/"
+          "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
+          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview"
         },
         {
-          "title": "Army deserter ran narco-weapons network, facilitated grenade delivery for Sirsa attack: NIA",
-          "url": "https://www.tribuneindia.com/news/haryana/army-deserter-ran-narco-weapons-network-facilitated-grenade-delivery-for-sirsa-women-police-station-attack-nia/"
+          "title": "This Indian team is known to respond to challenges: Amol Muzumdar",
+          "url": "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr"
+        },
+        {
+          "title": "Mashimbyi wants a winning culture",
+          "url": "https://www.ofm.co.za/article/cricket/344368/mashimbyi-wants-a-winning-culture"
         }
       ]
     },
     {
-      "title": "matt crooks",
+      "title": "తిరుప్పరంకుండ్రం",
       "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 19:10:00 -0800",
       "news": [
         {
-          "title": "Matt Crooks, Oli McBurnie celebrate Hull goals with Jamie O'Hara masks",
-          "url": "https://www.espn.in/football/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham"
+          "title": "Supreme Court: మీ కలెక్టర్‌ అసలేమనుకుంటున్నారు? తమిళనాడు ప్రభుత్వంపై సుప్రీం మండిపాటు",
+          "url": "https://www.eenadu.net/telugu-news/india/sc-files-contempt-case-against-tamil-nadu-top-cop-13-others-in-deepathoon-matter/0701/126228334"
         },
         {
-          "title": "Hull City 2-0 Tottenham analysis: How can you not be entertained?",
-          "url": "https://www.bbc.com/sport/football/articles/cqe9kln7ed21o"
+          "title": "Deepathoon controversy: తిరుప్పరంకుండ్రం దీపం వివాదం.. డీజీపీ సహా 14 మందిపై ధిక్కరణ కేసు",
+          "url": "https://telugu.newsbytesapp.com/news/india/deepathoon-controversy-sc-initiates-contempt-proceedings-against-tn-dgp-others/story"
         },
         {
-          "title": "Jamie O'Hara reacts to viral mask celebrations by Hull City's Oli McBurnie and Matt Crooks",
-          "url": "https://www.skysports.com/football/news/13624071/jamie-ohara-reacts-to-viral-mask-celebrations-by-hull-citys-oli-mcburnie-and-matt-crooks"
+          "title": "Thiruparankundram dargah flag : తిరుపరంకుండ్రం కొండపై దర్గా జెండా ఎగురవేతకు సుప్రీంకోర్టు నో! | Hindustan Times Telugu",
+          "url": "https://www.hindustantimes.com/telugu/news/supreme-court-bars-meat-animal-sacrifice-at-madurai-hill-restricts-dargah-flag-hoisting-261796886779315.html"
+        }
+      ]
+    },
+    {
+      "title": "cboe volatility index",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 19:10:00 -0800",
+      "news": [
+        {
+          "title": "VIX Closed Friday at 23.25, Down 11.36% as Oil Eased",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closed-friday-at-23-25-down-11-36-prozent-as-oil-eased/70670862"
+        },
+        {
+          "title": "The 'VIX' just did something it hasn't done in 40 years",
+          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+        },
+        {
+          "title": "Wall Street's 'Fear Gauge' Just Did Something It's Only Done 2 Other Times Since 1990. Here's What History Says Comes Next.",
+          "url": "https://www.nasdaq.com/articles/wall-streets-fear-gauge-just-did-something-its-only-done-2-other-times-1990-heres-what"
         }
       ]
     }
