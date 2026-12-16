@@ -2,182 +2,191 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-16T01:58:25.095671+00:00",
+  "fetched_at": "2026-12-16T02:44:49.549916+00:00",
   "trends": [
     {
-      "title": "திசம்பர் 16",
+      "title": "விஜய்",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 17:40:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "மேஷம் முதல் மீனம் வரை: இன்றைய ராசிபலன் 16 டிசம்பர் 2026",
-          "url": "https://www.hindutamil.in/news/astrology/daily-horoscope/daily-horoscope-326"
+          "title": "“இந்த சம்பவமே இறுதி உதாரணமாக இருக்கட்டும்” - அமைச்சர் ஆதவ் அர்ஜுனா!",
+          "url": "https://www.nakkheeran.in/24-by-7-news/minister-adhav-arjuna-says-let-this-incident-be-the-final-example-12912665"
         },
         {
-          "title": "மகரம் - இன்றைய ராசி பலன் (16.12.2026)",
-          "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/15/daily-predictions-4334"
+          "title": "“திருமங்கலம் சம்பவத்தில் கைது நடவடிக்கை வெறும் கண்துடைப்பு அல்ல” - ஆதவ் அர்ஜுனா",
+          "url": "https://www.hindutamil.in/news/tamilnadu/tvk-members-must-remain-vigilant-and-dignified-on-the-journey-toward-change-says-aadhav-arjuna"
         },
         {
-          "title": "Today Rasi Palan | இன்று இந்த ராசியினருக்கு அதிர்ஷ்ட மழை பொழியும்.. டிச., 16, 2026!",
-          "url": "https://tamil.news18.com/photogallery/spiritual/daily-horoscope-daily-horoscope-today-rasi-palan-16-12-2026-predicted-by-astrologer-chirag-anu-2275755.html"
+          "title": "TVK | Chennai | இளைஞரை காலில் விழவைத்த விவகாரம் - Ex.தவெக நிர்வாகிக்கு நேர்ந்த கதி",
+          "url": "https://www.thanthitv.com/news/tamilnadu/the-incident-involving-a-youth-being-made-to-fall-at-someones-feet-the-fate-that-befell-a-former-tvk-functionary"
         }
       ]
     },
     {
-      "title": "অভিযোগ",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 17:40:00 -0800",
+      "title": "weather jammu",
+      "traffic": "1000+",
+      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "ডিবির ওপর হামলা চালিয়ে ১৮ মামলার আসামিকে ছিনিয়ে নেওয়ার অভিযোগ যুবদল নেতার বিরুদ্ধে",
-          "url": "https://newsnow24.com/chattogram/SpfkA2ONW8"
+          "title": "Cold wave conditions in Kashmir intensify",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/cold-wave-conditions-in-kashmir-intensify/article71817873.ece"
         },
         {
-          "title": "ডিবি পুলিশের ওপর হা’মলা চালিয়ে ১৮ মামলার আসামি ছিনিয়ে নেওয়ার অভিযোগ যুবদল নেতার বিরুদ্ধে",
-          "url": "https://www.ittefaq.com.bd/826554/%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E2%80%99%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A7%A7%E0%A7%AE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BF"
+          "title": "At Minus 4.5 Degrees Celsius, Srinagar Records Coldest Night Of Season",
+          "url": "https://www.ndtv.com/india-news/at-minus-4-5-degrees-celsius-srinagar-records-coldest-night-of-season-12465743"
         },
         {
-          "title": "কুমিল্লার ব্রাহ্মণপাড়ায় ১৮ মামলার আসামিকে ডিবির কাছ থেকে ছিনিয়ে নেওয়ার অভিযোগ",
-          "url": "https://starnews.com.bd/country/31448/accused-in-18-cases-allegedly-snatched-from-db-police-in-cumillas-brahmanpara.html"
+          "title": "Mercury Dips, Kashmir Braces For More Snow",
+          "url": "https://kashmirobserver.net/2026/12/14/kashmir-shivers-as-gulmarg-records-minus-9-degrees-celsius/"
         }
       ]
     },
     {
-      "title": "mohammed siraj",
+      "title": "president of sri lanka",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 17:40:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "'I want to protect Miyan': Morne Morkel explains Mohammed Siraj's continued absence",
-          "url": "https://www.ap7am.com/en/141496/i-want-to-protect-miyan-morne-morkel-explains-mohammed-sirajs-continued-absence"
+          "title": "Tamil Nadu's MDMK, Congress, TVK And BJP Ally PMK Oppose Sri Lankan President As Republic Day 2027 Chief Gu",
+          "url": "https://www.news18.com/world/tamil-nadus-mdmk-congress-tvk-and-bjp-ally-pmk-oppose-sri-lankan-president-as-republic-day-2027-chief-guest-ws-lrt-10468919.html"
         },
         {
-          "title": "Saba Karim surprised by Siraj's omission, says India need him alongside Bumrah",
-          "url": "https://www.ptinews.com/story/sports/saba-karim-surprised-by-siraj-s-omission-says-india-need-him-alongside-bumrah/4357051"
+          "title": "Republic Day Invite To Sri Lankan President Sparks Row In Tamil Nadu",
+          "url": "https://www.ndtv.com/india-news/republic-day-invite-to-sri-lankan-president-anura-kumara-dissanayake-sparks-political-row-in-tamil-nadu-12465529"
         },
         {
-          "title": "Morne Morkel backs Gurnoor Brar to deliver, insists Siraj in selection plans",
-          "url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-2nd-odi-morne-morkel-press-conference-comments-gurnoor-brar-siraj-selection/article71818452.ece"
+          "title": "Congress MP, BJP ally from TN protest against Sri Lanka President as Republic Day chief guest",
+          "url": "https://www.indiatoday.in/india/story/sri-lanka-president-anura-kumara-dissanayake-2027-republic-day-chief-guest-tamil-nadu-congress-mdmk-pmk-itspc-3061892-2026-12-15"
         }
       ]
     },
     {
-      "title": "बढ़ती ठंड और शीतलहर के कारण सीतापुर, बरेली और लखीमपुर खीरी में छुट्टियां घोषित",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 17:40:00 -0800",
-      "news": []
-    },
-    {
-      "title": "തീവണ്ടി",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "എറണാകുളം – കൊല്ലം റൂട്ടിൽ പുതിയ മെമു ഇല്ല; ആ പ്രചാരണം ശരിയല്ലെന്നു ദക്ഷിണ റെയിൽവേ",
-          "url": "https://www.manoramaonline.com/district-news/kottayam/2026/12/14/ernakulam-kottayam-memu-train-update.html"
-        },
-        {
-          "title": "പു​തി​യ മെ​മു സ​ർ​വീ​സ് അ​നു​വ​ദി​ച്ചു",
-          "url": "https://www.deepika.com/district-news/kottayam/railways-with-a-new-year-gift/new-memu-service-sanctioned-229742"
-        },
-        {
-          "title": "ട്രെയിൻ യാത്രക്കാർക്ക് റെയിൽവേയുടെ പുതുവർഷ സമ്മാനം; 16 കോച്ചുകളും പുത്തൻ മെമുവും, അഞ്ച് ജില്ലക്കാർക്ക് നേട്ടം",
-          "url": "https://www.keralakaumudi.com/kerala/general/new-memu-train-service-ernakulam-kottayam-1836771"
-        }
-      ]
-    },
-    {
-      "title": "తెలంగాణ రాష్ట్ర పోలీస్",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "కానిస్టేబుల్‌ పరీక్షకు పటిష్ట భద్రత",
-          "url": "https://www.sakshi.com/telugu-news/bhadradri/2988519"
-        },
-        {
-          "title": "telangana News: ఈనెల 20న కానిస్టేబుల్‌ ప్రాథమిక రాత పరీక్ష",
-          "url": "https://www.eenadu.net/telugu-news/telangana/constable-preliminary-written-exam-on-the-20th-of-this-month/1801/126225101"
-        },
-        {
-          "title": "SI Preliminary Key : ఎస్ఐ ఉద్యోగాల ప్రిలిమినరీ రాత పరీక్ష ప్రాథమిక కీ విడుదల.. ఇలా చూడండి | Hindustan Times Telugu",
-          "url": "https://www.hindustantimes.com/telugu/telangana/tgprb-telangana-si-written-exam-preliminary-answer-key-released-heres-how-to-check-it-261796823254669.html"
-        }
-      ]
-    },
-    {
-      "title": "मार्कस स्टोइनिस",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "IPL ऑक्शन से ठीक पहले पंजाब किंग्स की बढ़ी टेंशन! दिग्गज खिलाड़ी हुआ चोटिल, क्या बिगड़ जाएगा PBKS का गणित?",
-          "url": "https://www.aajtak.in/sports/cricket/story/marcus-stoinis-is-out-for-all-of-bbl-16-with-a-hamstring-injury-as-multiple-injuries-ravage-the-club-aksp-dskc-2722524-2026-12-15"
-        },
-        {
-          "title": "पंजाब किंग्स को BCCI से मिली बड़ी राहत, मार्को येनसन के 7 करोड़ रुपये ऑक्शन पर्स में लौटे",
-          "url": "https://www.indiatv.in/sports/cricket/bcci-restored-marco-jansen-ipl-fee-to-punjab-kings-salary-cap-ipl-2027-auction-2026-12-14-1259676"
-        },
-        {
-          "title": "IPL 2027 ऑक्शन से पहले पंजाब किंग्स को बड़ी राहत, PBKS के पर्स में हुआ इजाफा",
-          "url": "https://www.jagran.com/cricket/headlines-relief-for-punjab-kings-after-marco-jansen-exit-purse-up-to-25-6-crore-ipl-2027-auction-40468462.html"
-        }
-      ]
-    },
-    {
-      "title": "షారుఖ్ ఖాన్",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "King Trailer: ప్రతీకారమనే అగ్ని... మనల్ని కాల్చేస్తుంది",
-          "url": "https://www.eenadu.net/telugu-news/movies/king-shahrukh-khan-trailer-released/0299/126228622"
-        },
-        {
-          "title": "King Trailer Review: కింగ్ మూవీ ట్రైలర్ రివ్యూ",
-          "url": "https://telugu.filmibeat.com/bollywood/king-trailer-review-shah-rukh-khan-impresses-with-action-and-emotions-180047.html"
-        },
-        {
-          "title": "షారుఖ్ ‘కింగ్’ ట్రైలర్ వచ్చేసింది.. యాక్షన్, రొమాన్స్‌తో ఫ్యాన్స్‌కు ఫుల్ మీల్స్!",
-          "url": "https://telugu.oneindia.com/entertainment/shah-rukh-khan-king-trailer-out-action-deepika-romance-suhana-and-abhishek-bachchan-in-dec-24-rel-519301.html"
-        }
-      ]
-    },
-    {
-      "title": "ಶ್ರೀಲಂಕಾ ಕ್ರಿಕೆಟ್ ತಂಡ",
-      "traffic": "100+",
-      "published_at": "Tue, 15 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "ನೋವು, ಅವಮಾನ ಮರೆಯಲು ಬೆಂಗಳೂರಿಗೆ ಬಂದ ವಿರಾಟ್ ಕೊಹ್ಲಿ, ರೋಹಿತ್ ಶರ್ಮಾ",
-          "url": "https://kannada.asianetnews.com/bengaluru-urban/ind-vs-sl-2nd-odi-virat-kohli-rohit-sharma-arrive-in-bengaluru-ahead-of-chinnaswamy-clash/articleshow-qm5hfcg"
-        },
-        {
-          "title": "ನಾಳೆ ಭಾರತ-ಶ್ರೀಲಂಕಾ ಏಕದಿನ ಪಂದ್ಯ: ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣ ಸುತ್ತಮುತ್ತ ಬಿಗಿ ಭದ್ರತೆ",
-          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/15/bengaluru-police-gear-up-for-indiasri-lanka-match-at-chinnaswamy-stadium"
-        },
-        {
-          "title": "ಚಿನ್ನಸ್ವಾಮಿಯಲ್ಲಿ ಕಣಕ್ಕಿಳಿಯಲಿದ್ದಾರೆಯೇ ಸಿರಾಜ್ ?: ಬೌಲಿಂಗ್ ಕೋಚ್ ಸುಳಿವು",
-          "url": "https://www.prajavani.net/sports/cricket/siraj-name-is-definitely-on-the-cards-bowling-coach-morkel-on-pacer-chance-4465387"
-        }
-      ]
-    },
-    {
-      "title": "temperature in delhi",
+      "title": "cbi",
       "traffic": "200+",
-      "published_at": "Tue, 15 Dec 2026 17:30:00 -0800",
+      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "Daily weather tracker: Fresh snowfall forecast in Himalayas as cold wave and fog grip northern India",
-          "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-snowfall-forecast-in-himalayas-as-cold-wave-and-fog-grip-northern-india"
+          "title": "'Virat Kohli' Code Word, A Bribe Demand, And 3 Central Officials In CBI Net",
+          "url": "https://www.ndtv.com/india-news/3-enforcement-officials-in-cbi-net-sought-90-lakh-bribe-code-virat-kohli-12468582"
         },
         {
-          "title": "Delhi Weather: Minimum Temperature To Hover Around 6-8 Degrees Celsius On Wednesday",
-          "url": "https://www.ndtv.com/delhi-news/delhi-weather-minimum-temperature-to-hover-around-6-8-degrees-celsius-on-wednesday-12466684"
+          "title": "CBI Arrests Three ED Officials for Allegedly Demanding ₹1 Crore Bribe",
+          "url": "https://www.ssbcrack.com/2026/12/cbi-arrests-three-ed-officials-for-allegedly-demanding-%E2%82%B91-crore-bribe.html"
         },
         {
-          "title": "Weather tomorrow, December 16: Heavy rain in Tamil Nadu, Kerala and Northeast likely; fog warning issued a",
-          "url": "https://m.economictimes.com/news/new-updates/weather-tomorrow-heavy-rain-in-tamil-nadu-kerala-and-northeast-likely-fog-warning-issued-across-north-india-check-state-wise-forecast/articleshow/136756216.cms"
+          "title": "CBI arrests 3 ED officers on extortion complaint. ‘Virat Kohli 657’ was code for Rs 90 lakh bribe",
+          "url": "https://theprint.in/india/virat-kohli-657-as-code-for-rs-90-lakh-bribe-cbi-arrests-3-ed-officers-on-businessmans-complaint/3127567/"
+        }
+      ]
+    },
+    {
+      "title": "daredevil born again season 3",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "Daredevil: Born Again Season 3 Will Close Out The Show ‘On Our Terms’, Says Charlie Cox",
+          "url": "https://www.empireonline.com/tv/news/daredevil-born-again-season-3-close-out-the-show-on-our-terms-charlie-cox-exclusive/"
+        },
+        {
+          "title": "Charlie Cox's Daredevil Suits Up in First Look at 'Daredevil: Born Again' Season 3",
+          "url": "https://movieweb.com/daredevil-born-again-season-3-first-look-image/"
+        },
+        {
+          "title": "Charlie Cox Daredevil Recasting: Why the Actor Is at Peace",
+          "url": "https://25yearslatersite.com/tv/news/charlie-cox-says-a-daredevil-recast-doesn-t-worry-him/"
+        }
+      ]
+    },
+    {
+      "title": "സിം",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "ജനുവരി 1 മുതൽ വാട്സാപ്പിന് സിം കാർഡ് നിർബന്ധം; അറിയേണ്ട 10 കാര്യങ്ങൾ",
+          "url": "https://www.manoramaonline.com/technology/technology-news/2026/12/15/whatsapp-sim-binding-rule-2027.html"
+        },
+        {
+          "title": "How the govt’s new SIM-binding rules will affect your WhatsApp",
+          "url": "https://azhimukham.com/how-the-govts-new-sim-binding-rules-will-affect-your-whatsapp/"
+        },
+        {
+          "title": "ജനുവരി മുതൽ വാട്‌സ്ആപ്പ് ഉപയോഗിക്കാൻ പുതിയ നിബന്ധനകൾ;ആർക്കൊക്കെയാണ് നിയന്ത്രണങ്ങൾ ബാധകമാകുക?",
+          "url": "https://www.reporterlive.com/wheel-and-tech/tech/2026/12/12/what-are-the-new-terms-for-using-whatsapp-starting-from-january"
+        }
+      ]
+    },
+    {
+      "title": "प्रेमानंद महाराज",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "news": [
+        {
+          "title": "खान सर ने प्रेमानंद महाराज के बारे में क्या कहा? सोशल मीडिया पर वायरल ये Videos",
+          "url": "https://www.aajtak.in/religion/news/story/khan-sir-accident-premanand-maharaj-controversy-vrindavan-experience-viral-videos-tvisu-dskc-2722243-2026-12-15"
+        },
+        {
+          "title": "प्रेमानंद महाराज का 5 साल में कितनी बार हुआ डायलिसिस, किसे कहा कि वो पाप करेंगे और भोगना मुझे पड़ेगा",
+          "url": "https://navbharatlive.com/uttar-pradesh/how-many-times-has-premanand-maharaj-undergone-dialysis-in-the-last-5-years-pap-bhogna-statement-sdr12"
+        },
+        {
+          "title": "13 साल में संन्यास, भिक्षा नहीं मिली तो भूखे सोए: प्रेमानंद महाराज अब पैसों के झमेले में कैसे उलझे; दो धड़े...",
+          "url": "https://www.bhaskar.com/bhaskar-khaas/bhaskar-explainer/news/premanand-maharaj-kelikunj-ashram-dispute-76-crore-fd-youtube-earnings-yamuna-vihar-kunj-139980481.html"
+        }
+      ]
+    },
+    {
+      "title": "एकता कपूर",
+      "traffic": "200+",
+      "published_at": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "news": [
+        {
+          "title": "एकता कपूर की बालाजी टेलीफिल्म्स के बाहर फायरिंग, लॉरेंस गैंग ने ली जिम्मेदारी, लिखा- ये अश्लील फिल्म बनाते हैं",
+          "url": "https://www.aajtak.in/india/maharashtra/story/balaji-telefilms-office-firing-andheri-west-ntc-vhrw-rpti-2722610-2026-12-15"
+        },
+        {
+          "title": "मुंबई में बालाजी टेलीफिल्म्स के ऑफिस पर फायरिंग, गेट पर चलाईं गोलियां, मौके पर पहुंची पुलिस",
+          "url": "https://www.indiatv.in/entertainment/bollywood/firing-at-balaji-telefilms-office-in-mumbai-gunshots-fired-at-gate-police-reach-spot-2026-12-15-1259914"
+        },
+        {
+          "title": "एकता कपूर के ऑफिस पर गोलीबारी का वीडियो आया सामने, चंद सेकेंड में हुई कई राउंड फायरिंग | जांच में पुलिस को सोशल मीडिया पोस्ट के... | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%8F%E0%A4%95%E0%A4%A4--%E0%A4%95%E0%A4%AA-%E0%A4%B0-%E0%A4%95--%E0%A4%91%E0%A4%AB-%E0%A4%B8-%E0%A4%AA%E0%A4%B0-%E0%A4%97-%E0%A4%B2-%E0%A4%AC-%E0%A4%B0--%E0%A4%95--%E0%A4%B5-%E0%A4%A1-%E0%A4%AF--%E0%A4%86%E0%A4%AF--%E0%A4%B8-%E0%A4%AE%E0%A4%A8---%E0%A4%9A-%E0%A4%A6-%E0%A4%B8-%E0%A4%95--%E0%A4%A1-%E0%A4%AE---%E0%A4%B9-%E0%A4%88-%E0%A4%95%E0%A4%88-%E0%A4%B0-%E0%A4%89-%E0%A4%A1-%E0%A4%AB-%E0%A4%AF%E0%A4%B0--%E0%A4%97-1797384904399"
+        }
+      ]
+    },
+    {
+      "title": "पुलिस",
+      "traffic": "2000+",
+      "published_at": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "news": [
+        {
+          "title": "Army Deserter Helped Route Grenade for Sirsa Police Station Attack: NIA",
+          "url": "https://www.thereportingtimes.com/army-deserter-helped-route-grenade-for-sirsa-police-station-attack-nia/"
+        },
+        {
+          "title": "Army deserter ran narco-weapons network, facilitated grenade delivery for Sirsa attack: NIA",
+          "url": "https://www.tribuneindia.com/news/haryana/army-deserter-ran-narco-weapons-network-facilitated-grenade-delivery-for-sirsa-women-police-station-attack-nia/"
+        }
+      ]
+    },
+    {
+      "title": "matt crooks",
+      "traffic": "100+",
+      "published_at": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "news": [
+        {
+          "title": "Matt Crooks, Oli McBurnie celebrate Hull goals with Jamie O'Hara masks",
+          "url": "https://www.espn.in/football/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham"
+        },
+        {
+          "title": "Hull City 2-0 Tottenham analysis: How can you not be entertained?",
+          "url": "https://www.bbc.com/sport/football/articles/cqe9kln7ed21o"
+        },
+        {
+          "title": "Jamie O'Hara reacts to viral mask celebrations by Hull City's Oli McBurnie and Matt Crooks",
+          "url": "https://www.skysports.com/football/news/13624071/jamie-ohara-reacts-to-viral-mask-celebrations-by-hull-citys-oli-mcburnie-and-matt-crooks"
         }
       ]
     }
