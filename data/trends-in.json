@@ -2,24 +2,119 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T21:36:11.417995+00:00",
+  "fetched_at": "2026-12-17T22:33:40.829759+00:00",
   "trends": [
     {
-      "title": "mark zuckerberg",
+      "title": "in",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 14:20:00 -0800",
+      "news": [
+        {
+          "title": "Epstein Files Live Updates: House Debates Before Vote on Overriding Trump’s Veto",
+          "url": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto"
+        },
+        {
+          "title": "Republicans dumbstruck by Trump decision to veto Epstein bill",
+          "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/"
+        },
+        {
+          "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+          "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+        }
+      ]
+    },
+    {
+      "title": "सोने चांदी",
       "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 14:20:00 -0800",
+      "news": [
+        {
+          "title": "Gold-Silver Big Change: शेयर बाजार सुस्त... लेकिन सोना-चांदी में पलट गया खेल, देख लें सुबह का भाव",
+          "url": "https://www.aajtak.in/business/utility/story/gold-silver-price-big-change-amid-stock-market-crash-check-10-gram-24-karat-gold-rate-update-tutc-dskc-2723806-2026-12-17"
+        },
+        {
+          "title": "सोना चढ़ा, फ्यूचर्स 2% से अधिक उछले; कमजोर डॉलर और टेक रैली का असर",
+          "url": "https://hi.investing.com/news/commodities-news/article-793359"
+        },
+        {
+          "title": "Gold Silver Price Today: सोने-चांदी के भाव ने दिया झटका, सिल्वर 3000 रुपये के करीब उछला, गोल्ड भी हुआ महंगा...",
+          "url": "https://hindi.news18.com/news/business/latest-gold-rate-today-17-dec-silver-prices-up-check-latest-sone-chandi-ka-bhav-11063448.html"
+        }
+      ]
+    },
+    {
+      "title": "bangladesh vs new zealand",
+      "traffic": "1000+",
+      "published_at": "Thu, 17 Dec 2026 13:40:00 -0800",
+      "news": [
+        {
+          "title": "Match Predictions: Bangladesh Women Tour of New Zealand 2026 - 1st ODI Match - New Zealand Women vs Bangladesh Women - December 17th",
+          "url": "https://www.cricketworld.com/match-predictions-bangladesh-women-tour-of-new-zealand-2026-1st-odi-match-new-zealand-women-vs-bangladesh-women-december-17th/114851.htm"
+        },
+        {
+          "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
+          "url": "https://www.cricinfo.com/series/bangladesh-women-tour-of-new-zealand-2026-27-1539518/new-zealand-women-vs-bangladesh-women-3rd-t20i-1539523/match-report"
+        },
+        {
+          "title": "Cricket: In Izzy Sharp, the White Ferns have found their next big hitter",
+          "url": "https://www.rnz.co.nz/news/sport/3225877/cricket-in-izzy-sharp-the-white-ferns-have-found-their-next-big-hitter"
+        }
+      ]
+    },
+    {
+      "title": "micron share price",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 13:20:00 -0800",
+      "news": [
+        {
+          "title": "Micron beats on earnings as revenue more than quadruples",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        },
+        {
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
+        },
+        {
+          "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
+        }
+      ]
+    },
+    {
+      "title": "mark zuckerberg",
+      "traffic": "200+",
       "published_at": "Thu, 17 Dec 2026 12:50:00 -0800",
       "news": [
         {
-          "title": "Aww! One week after #MarkZuckerberg announced he and his wife #PriscillaChan were expecting their fourth child, he has announced that baby boy Leo has arrived! Congrats 💙SWIPE ✍🏽 #TSRStaffAS",
-          "url": "https://www.instagram.com/p/DhEBhF-mM1u/"
+          "title": "The Zuckerbergs welcome their fourth baby with another Roman-inspired name",
+          "url": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12"
         },
         {
           "title": "Mark Zuckerberg and wife Priscilla Chan welcome baby No. 4",
           "url": "https://pagesix.com/2026/12/17/parents/mark-zuckerberg-and-wife-priscilla-chan-welcome-baby-no-4/"
         },
         {
-          "title": "The Zuckerbergs welcome their fourth baby with another Roman-inspired name",
-          "url": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12"
+          "title": "Aww! One week after #MarkZuckerberg announced he and his wife #PriscillaChan were expecting their fourth child, he has announced that baby boy Leo has arrived! Congrats 💙SWIPE ✍🏽 #TSRStaffAS",
+          "url": "https://www.instagram.com/p/DhEBhF-mM1u/"
+        }
+      ]
+    },
+    {
+      "title": "wi w vs pak w live score",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "Playing XI - AUS vs NZ 2nd Test | New Zealand tour of Australia Squad",
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-playing-xi"
+        },
+        {
+          "title": "Cricket Video - SA vs ENG, 1st Test 2026/27 Highlights",
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-videos"
+        },
+        {
+          "title": "Ball by Ball Commentary & Live Score - WI-W vs PAK-W, 2nd T20I",
+          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-2nd-t20i-1564609/ball-by-ball-commentary"
         }
       ]
     },
@@ -44,7 +139,7 @@
     },
     {
       "title": "crvena zvezda vs trabzonspor",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Thu, 17 Dec 2026 12:40:00 -0800",
       "news": [
         {
@@ -63,12 +158,12 @@
     },
     {
       "title": "oscar naasei",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Thu, 17 Dec 2026 12:30:00 -0800",
       "news": [
         {
           "title": "\"Barefoot, with a mother who sold charcoal\": the fairytale story of Oscar Naasei, Mourinho's latest weapon",
-          "url": "https://www.goal.com/en/news/barefoot-with-a-mother-who-sold-charcoal-the-fairytale-story-of-oscar-naasei-mourinho-s-latest-weapon/blt47f2a00890b9de82"
+          "url": "https://www.goal.com/en-in/news/barefoot-with-a-mother-who-sold-charcoal-the-fairytale-story-of-oscar-naasei-mourinho-s-latest-weapon/blt47f2a00890b9de82"
         },
         {
           "title": "Real Madrid trio to be handed rare starts in Copa del Rey",
@@ -96,101 +191,6 @@
         {
           "title": "« Pieds nus, avec une mère vendeuse de charbon » : l'histoire digne d'un conte d'Oscar Naasei, nouvelle arme de Mourinho",
           "url": "https://fr.news.yahoo.com/sport/pieds-nus-m%C3%A8re-vendeuse-charbon-131125228.html"
-        }
-      ]
-    },
-    {
-      "title": "scarlett johansson",
-      "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "Scarlett Johansson Says She Joined ‘The Batman: Part II’ to Work With Robert Pattinson",
-          "url": "https://www.thewrap.com/creative-content/movies/scarlett-johansson-joined-the-batman-part-2-cast-robert-pattinson/"
-        },
-        {
-          "title": "Scarlett Johansson May Play a Far Darker Batman Villain Than Poison Ivy",
-          "url": "https://www.mensjournal.com/news/scarlett-johansson-may-play-a-far-darker-batman-villain-than-poison-ivy"
-        },
-        {
-          "title": "Scarlett Johansson \"Can't Say Much\" About Her The Batman 2 Character But Does Reveal How She Landed The Role",
-          "url": "https://www.imdb.com/news/ni66157179/?ref_=nmnw_art_perm"
-        }
-      ]
-    },
-    {
-      "title": "atalanta vs mjällby",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "Atalanta vs Mjällby: UEFA Conference League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cmj4rkkxeprdt"
-        },
-        {
-          "title": "Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
-        },
-        {
-          "title": "🔥 Scamacca nets early: scrappy goal, Atalanta lead in Conference League!",
-          "url": "https://onefootball.com/en/news/scamacca-nets-early-scrappy-goal-atalanta-lead-in-conference-league-43980529"
-        }
-      ]
-    },
-    {
-      "title": "cricket ipl 2027 auction",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "Top Uncapped Buys in TATA IPL Auction 2027",
-          "url": "https://www.iplt20.com/videos/s-top-uncapped-buys-in-tata-ipl-auction-2027-lh3ugb"
-        },
-        {
-          "title": "Cricbuzz Live: How did the teams fare? | IPL 2027 Auction Special review",
-          "url": "https://www.cricbuzz.com/cricket-videos/224402/cricbuzz-live-how-did-the-teams-fare-ipl-2027-auction-special-review"
-        },
-        {
-          "title": "IPL 2027 | IPL Auction 2027 live updates sold unsold players list all teams mi csk rcb kkr dc pbks rr gt srh lsg",
-          "url": "https://www.telegraphindia.com/sports/cricket/ipl-auction-2027-live-updates-sold-unsold-players-list-all-teams-mi-csk-rcb-kkr-dc-pbks-rr-gt-srh-lsg/cid/2194646"
-        }
-      ]
-    },
-    {
-      "title": "real ávila vs real madrid lineups",
-      "traffic": "2000+",
-      "published_at": "Thu, 17 Dec 2026 11:40:00 -0800",
-      "news": [
-        {
-          "title": "Dutch goals return to Real Madrid after 16 years",
-          "url": "https://www.goal.com/en-in/news/dutch-goals-return-to-real-madrid-after-16-years/blt3e31ae9a16206a72"
-        },
-        {
-          "title": "What about Vinicius? Mourinho names Real Madrid squad for Copa del Rey clash with Avila",
-          "url": "https://www.goal.com/en-in/news/what-about-vinicius-mourinho-names-real-madrid-squad-for-copa-del-rey-clash-with-avila/blt8ab1339eb7dbdae9"
-        },
-        {
-          "title": "Avila striker: I've received messages asking me not to score against Real Madrid",
-          "url": "https://www.goal.com/en-in/news/avila-striker-i-ve-received-messages-asking-me-not-to-score-against-real-madrid/blt6756f2c722ac481a"
-        }
-      ]
-    },
-    {
-      "title": "ajax vs getafe",
-      "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Ajax vs Getafe: UEFA Conference League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c68j4nnl1v07t"
-        },
-        {
-          "title": "Míchel rings the changes and makes Ter Stegen decision",
-          "url": "https://www.goal.com/en-in/news/michel-rings-the-changes-and-makes-ter-stegen-decision/bltb4097f5b670949f2"
-        },
-        {
-          "title": "AFC Ajax Amsterdam vs Getafe Prediction and Betting Tips | December 17th 2026",
-          "url": "https://www.sportskeeda.com/football/afc-ajax-amsterdam-vs-getafe-prediction-betting-tips-december-17th-2026"
         }
       ]
     }
