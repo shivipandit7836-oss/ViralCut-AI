@@ -2,8 +2,141 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T15:38:19.783247+00:00",
+  "fetched_at": "2026-12-17T16:39:11.829496+00:00",
   "trends": [
+    {
+      "title": "fabrizio romano",
+      "traffic": "1000+",
+      "published_at": "Thu, 17 Dec 2026 08:20:00 -0800",
+      "news": [
+        {
+          "title": "Man Utd transfer news: January window plans, Bruno Fernandes future and potential outgoings analysed",
+          "url": "https://www.skysports.com/football/news/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed"
+        },
+        {
+          "title": "Can the January transfer window save desperate Manchester United?",
+          "url": "https://www.nytimes.com/athletic/7861553/2026/12/14/manchester-united-pochettino-january-window-relegation/"
+        },
+        {
+          "title": "The Appeal of Antonee Robinson: Why Man Utd Are Targeting USMNT Left Back",
+          "url": "https://www.si.com/soccer/antonee-robinson-why-man-utd-targeting-usmnt-left-back"
+        }
+      ]
+    },
+    {
+      "title": "upcoming marvel movies",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 08:20:00 -0800",
+      "news": [
+        {
+          "title": "Who Is Doctor Doom And Why Does He Matter So Much?",
+          "url": "https://editorial.rottentomatoes.com/article/who-is-doctor-doom-and-why-does-he-matter-so-much/"
+        },
+        {
+          "title": "How the Russos Brought Doom to Life in ‘Avengers: Doomsday’: ‘We Just Love Him From the Comics’",
+          "url": "https://www.marvel.com/articles/movies/avengers-doomsday-joe-anthony-russo-interview"
+        },
+        {
+          "title": "Avengers: Doomsday: Why Robert Downey Jr.'s Doctor Doom is more terrifying when he is not being evil?",
+          "url": "https://m.economictimes.com/entertainment/hollywood/avengers-doomsday-why-robert-downey-jr-s-doctor-doom-is-more-terrifying-when-he-is-not-being-evil/articleshow/136788701.cms"
+        }
+      ]
+    },
+    {
+      "title": "asansol",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "news": [
+        {
+          "title": "top news of the day December 17 2026",
+          "url": "https://www.thehindu.com/news/top-news-of-the-day-december-17-2026/article71826923.ece"
+        },
+        {
+          "title": "Centre to undertake safety audit of all mines across country: Union Minister Reddy",
+          "url": "https://government.economictimes.indiatimes.com/news/governance/centre-to-undertake-safety-audit-of-all-mines-across-country-union-minister-reddy/136826134"
+        },
+        {
+          "title": "Prime Minister condoles the loss of lives in the mishap in Asansol, West Bengal",
+          "url": "https://www.narendramodi.in/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-the-mishap-in-asansol-west-bengal-611198"
+        }
+      ]
+    },
+    {
+      "title": "bigg boss 20 voting",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "news": [
+        {
+          "title": "Bigg Boss 20 Finale Voting: How to Vote Online for Your Favourite Contestant",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-voting-online-how-to-vote-voting-lines-closing-time-11008785/"
+        },
+        {
+          "title": "Bigg Boss 20 winner prediction: Scout OP vs Qazi Touqeer, who has the stronger chance of winning the title",
+          "url": "https://m.economictimes.com/entertainment/ott/bigg-boss-20-winner-prediction-scout-op-vs-qazi-touqeer-who-has-the-stronger-chance-of-winning-the-title/articleshow/136816629.cms"
+        },
+        {
+          "title": "Qazi, Scout, Gullu: Predict Bigg Boss 20 Winner!",
+          "url": "https://www.rediff.com/movies/report/qazi-scout-gullu-predict-the-bigg-boss-20-winner/20261215.htm"
+        }
+      ]
+    },
+    {
+      "title": "एचटीईटी",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 07:50:00 -0800",
+      "news": [
+        {
+          "title": "हरियाणा स्पेशल TET फॉर्म 18 दिसंबर से भरें | Tap to know more | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%B9%E0%A4%B0-%E0%A4%AF-%E0%A4%A3--%E0%A4%B8-%E0%A4%AA-%E0%A4%B6%E0%A4%B2-tet-%E0%A4%AB-%E0%A4%B0-%E0%A4%AE-18-%E0%A4%A6-%E0%A4%B8-%E0%A4%AC%E0%A4%B0-%E0%A4%B8--%E0%A4%AD%E0%A4%B0---1797484701184"
+        },
+        {
+          "title": "Special HTET 2027: हरियाणा स्पेशल टीईटी फॉर्म 21 दिसंबर तक भरने का मौका, इस डेट को होगा एग्जाम",
+          "url": "https://www.jagran.com/news/education-special-htet-2027-opportunity-to-fill-out-the-haryana-special-tet-form-until-december-21-exam-to-be-held-on-this-date-40471704.html"
+        },
+        {
+          "title": "हरियाणा में सेवारत शिक्षकों के लिए 10 जनवरी को होगी विशेष एचटेट परीक्षा",
+          "url": "https://www.amarujala.com/video/haryana/bhiwani/video-a-special-htet-examination-will-be-held-on-january-10-for-teachers-serving-in-haryana-2026-12-17"
+        }
+      ]
+    },
+    {
+      "title": "लियाम लिविंगस्टोन",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 07:40:00 -0800",
+      "news": [
+        {
+          "title": "'कमेंट नहीं करुंगा...', IPL से PSL पहुंचे लियाम लिविंगस्टोन का छलका दर्द, संन्यास की वजह बताई",
+          "url": "https://www.aajtak.in/sports/cricket/story/liam-livingstone-ipl-retirement-reason-psl-2027-tspok-dskc-2724277-2026-12-17"
+        },
+        {
+          "title": "आईपीएल 2027: लियाम लिविंगस्टोन ने आईपीएल से संन्यास की पुष्टि की, फैसले का कारण भी बताया; लिखा लंबा पोस्ट",
+          "url": "https://www.amarujala.com/cricket/cricket-news/liam-livingstone-confirms-ipl-retirement-explains-call-in-lengthy-social-media-post-2026-12-17"
+        },
+        {
+          "title": "कराची किंग्स ने उड़ाया CSK का मजाक! लिविंग्सटन को PSL में जोड़कर लिए सोशल मीडिया पर मजे | The Lallantop",
+          "url": "https://www.thelallantop.com/sports/post/karachi-kings-mock-csk-after-signing-liam-livingstone-ipl-to-psl"
+        }
+      ]
+    },
+    {
+      "title": "al-hilal vs abha",
+      "traffic": "2000+",
+      "published_at": "Thu, 17 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "Second meeting: Inzaghi takes on Ben Zekri ahead of Al-Hilal v Abha clash",
+          "url": "https://www.goal.com/en-in/news/second-meeting-inzaghi-takes-on-ben-zekri-ahead-of-al-hilal-v-abha-clash/blt521a664fdce9852a"
+        },
+        {
+          "title": "Al-Hilal Saudi FC vs Abha - Prediction, where to watch, kick-off time and line-ups 17-12-2026",
+          "url": "https://onefootball.com/en/betting/predictions/al-hilal-saudi-fc-vs-abha-17-12-2026"
+        },
+        {
+          "title": "Al Hilal vs Abha Preview & Prediction",
+          "url": "https://www.thestatszone.com/al-hilal-vs-abha-preview-prediction-251012"
+        }
+      ]
+    },
     {
       "title": "कोयला",
       "traffic": "2000+",
@@ -18,10 +151,16 @@
           "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-the-mishap-in-asansol-west-bengal"
         },
         {
-          "title": "रोज खतरों से खेलते हैं माइनर्स... जमीन से सैकड़ों फीट नीचे ऐसे निकलता है कोयला",
-          "url": "https://www.aajtak.in/science/story/india-coal-mining-process-underground-opencast-methods-deepest-mine-accidents-dskc-2723969-2026-12-17"
+          "title": "खदान में फंसे लोगों का इंतजार, 5 दिन बाद भी ढीला पड़ा रेस्क्यू ऑपरेशन",
+          "url": "https://www.aajtak.in/short-videos/video/families-wait-as-mine-rescue-operation-slows-down-after-five-days-ytvd-2724349-2026-12-17"
         }
       ]
+    },
+    {
+      "title": "श्रुती मराठे",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 07:20:00 -0800",
+      "news": []
     },
     {
       "title": "phil salt",
@@ -37,147 +176,8 @@
           "url": "https://kannada.asianetnews.com/cricket-sports/dinesh-karthik-reveals-rcb-ipl-2027-auction-strategy-five-players-kvn/articleshow-uszgms9"
         },
         {
-          "title": "IPL Auction 2027 | ಮೈಸೂರಿನ ಯುವಪ್ರತಿಭೆಗೆ ಮಣೆ ಹಾಕಿದ RCB – 30 ಲಕ್ಷಕ್ಕೆ ಬಿಕರಿಯಾದ ಮನ್ವಂತ್",
-          "url": "https://publictv.in/ipl-auction-2027-who-is-manvanth-kumar-22-year-old-allrounder-joins-defending-champions-rcb-ipl-2027/"
-        }
-      ]
-    },
-    {
-      "title": "श्रुती मराठे",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 07:20:00 -0800",
-      "news": []
-    },
-    {
-      "title": "ऋतिक रोशन",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 07:10:00 -0800",
-      "news": [
-        {
-          "title": "King के ट्रेलर पर आया ऋतिक रोशन का रिएक्शन, शाहरुख खान की तारीफ में पढ़े कसीदे, सुहाना के लिए लिखी खास बात",
-          "url": "https://www.indiatv.in/entertainment/bollywood/hrithik-roshan-reacts-to-the-king-trailer-heaps-praise-on-shah-rukh-khan-and-shares-special-note-for-suhana-khan-2026-12-17-1260187"
-        },
-        {
-          "title": "Abhay Verma Latest News, Updates in Hindi | अभय वर्मा के समाचार और अपडेट",
-          "url": "https://www.aajtak.in/topic/abhay-verma"
-        },
-        {
-          "title": "'किंग' के लिए शाहरुख-सुहाना से लेकर अभिषेक बच्चन तक, किसे मिली कितनी फीस? | प्रॉफिट शेयरिंग का भी हिस्सा होंगे शाहरुख: रिपोर्ट्स | Inshorts",
-          "url": "https://inshorts.com/hi/news/-%E0%A4%95--%E0%A4%97--%E0%A4%95--%E0%A4%B2-%E0%A4%8F-%E0%A4%B6-%E0%A4%B9%E0%A4%B0-%E0%A4%96-%E0%A4%B8-%E0%A4%B9-%E0%A4%A8--%E0%A4%B8--%E0%A4%B2-%E0%A4%95%E0%A4%B0-%E0%A4%85%E0%A4%AD-%E0%A4%B7-%E0%A4%95-%E0%A4%AC%E0%A4%9A-%E0%A4%9A%E0%A4%A8-%E0%A4%A4%E0%A4%95--%E0%A4%95-%E0%A4%B8--%E0%A4%AE-%E0%A4%B2--%E0%A4%95-%E0%A4%A4%E0%A4%A8--%E0%A4%AB-%E0%A4%B8--1797506605000"
-        }
-      ]
-    },
-    {
-      "title": "noor ahmad",
-      "traffic": "5000+",
-      "published_at": "Thu, 17 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "How the squads stack up after the IPL 2027 auction",
-          "url": "https://www.cricinfo.com/story/how-the-squads-stack-up-after-the-ipl-2027-auction-1567296"
-        },
-        {
-          "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
-          "url": "https://www.cricbuzz.com/cricket-videos/224443/csks-ipl-auction-review-do-avesh-tushar-bolster-their-bowling"
-        },
-        {
-          "title": "Nathan Smith joins the TATA IPL: He goes to CSK for INR 2 Crore",
-          "url": "https://www.iplt20.com/videos/s-nathan-smith-joins-the-tata-ipl-he-goes-to-csk-for-inr-2-crore-hcercq"
-        }
-      ]
-    },
-    {
-      "title": "faf du plessis",
-      "traffic": "2000+",
-      "published_at": "Thu, 17 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "Finn Allen: Allen's 114 trumps Du Plessis' ton as Knight Riders book maiden Qualifier 1 berth",
-          "url": "https://www.ap7am.com/en/141446/allens-114-trumps-du-plessis-ton-as-knight-riders-book-maiden-qualifier-1-berth"
-        },
-        {
-          "title": "ADKR vs DCP Dream11 Prediction, Match 30, ILT20 Fantasy Cricket Tips, Playing XI, Pitch Report & Injury Updates for ILT20 2026",
-          "url": "https://www.crictracker.com/fantasy-cricket-tips/dream11-adkr-vs-dcp-dream11-prediction-match-30-ilt20-fantasy-cricket-tips-playing-xi-pitch-report-injury-updates-for-ilt20-2026/"
-        },
-        {
-          "title": "Finn Allen’s 114 leads Abu Dhabi Knight Riders to Qualifier 1",
-          "url": "https://thenewsmill.com/2026/12/finn-allens-114-leads-abu-dhabi-knight-riders-to-qualifier-1/"
-        }
-      ]
-    },
-    {
-      "title": "tom curran rcb",
-      "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "IPL 2027 Auction: How the teams fared - Part I",
-          "url": "https://www.cricbuzz.com/cricket-news/141316/ipl-2027-player-auction-how-the-teams-fared-part-i-mi-rcb-gt-lsg-kkr"
-        },
-        {
-          "title": "Shahrukh Khan's ‘surreal journey’ from IPL ball boy to RCB player comes full circle",
-          "url": "https://www.telegraphindia.com/sports/cricket/shahrukh-khans-surreal-journey-from-ipl-ball-boy-to-rcb-player-comes-full-circle/cid/2194844"
-        },
-        {
-          "title": "‘Sharing dressing room with Virat Kohli will give lot of insights: Shahrukh Khan",
-          "url": "https://www.ap7am.com/en/141626/sharing-dressing-room-with-virat-kohli-will-give-lot-of-insights-shahrukh-khan"
-        }
-      ]
-    },
-    {
-      "title": "তারেক রহমান",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "Tarique Rahman: নতুন বছরেই ভারতে আসছেন তারেক রহমান? হাসিনাকে ঘিরে জটের মধ্যেই ঢাকার বড় বার্তা!",
-          "url": "https://bangla.asianetnews.com/international/world-news/bangladesh-and-india-are-holding-discussions-on-tarique-rahman-possible-visit-to-new-delhi-in-the-new-year/articleshow-u392oq0"
-        },
-        {
-          "title": "মধ্যরাতে ফুরোল গঙ্গার জলবণ্টন চুক্তির মেয়াদ! এই প্রথম নয়, অতীতেও ১০ বছর শুখা মরসুম ‘চুক্তিহীন’ কাটিয়েছে দিল্লি-ঢাকা",
-          "url": "https://www.anandabazar.com/india/ganges-water-treaty-is-going-to-lapse-after-12-december-but-it-will-not-be-for-the-first-time-dgtl/cid/1732602"
-        },
-        {
-          "title": "বিহার-পশ্চিমবঙ্গের স্বার্থ বুঝেই গঙ্গা নিয়ে নতুন হিসাব ভারতের, দিল্লির বৈঠকে নির্ধারিত হতে পারে বাংলাদেশের ভবিষ্যৎ | Hindustan Times Bangla",
-          "url": "https://www.hindustantimes.com/bangla/news/india-is-recalibrating-its-approach-to-the-ganges-taking-into-account-the-interests-of-bihar-and-west-bengal-bangladesh-271797306188136.html"
-        }
-      ]
-    },
-    {
-      "title": "sri lanka cricket match",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/151624/player/14251/batting?inningsId=2"
-        },
-        {
-          "title": "Cult hero Wellalage demonstrates his batting ceiling",
-          "url": "https://www.cricinfo.com/story/ind-vs-sl-2nd-odi-cult-hero-dunith-wellalage-demonstrates-his-batting-ceiling-1567394"
-        },
-        {
-          "title": "IND vs SL 2026, 2nd ODI: Wanindu Hasaranga Wicket",
-          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-2nd-odi-wanindu-hasaranga-wicket-ov1i2"
-        }
-      ]
-    },
-    {
-      "title": "lottery sambad lottery sambad",
-      "traffic": "5000+",
-      "published_at": "Thu, 17 Dec 2026 06:50:00 -0800",
-      "news": [
-        {
-          "title": "Nagaland Sambad Lottery Result Today, 17-12-2026 LIVE: Dear Night 6PM, 8PM Thursday Lucky Draw Winners List",
-          "url": "https://www.goodreturns.in/personal-finance/nagaland-sambad-lottery-result-today-17-12-2026-live-dear-night-6pm-8pm-thursday-lucky-draw-winne-1554823.html"
-        },
-        {
-          "title": "Nagaland State Lottery Sambad Dear Prestige Tuesday result f",
-          "url": "https://www.easternmirrornagaland.com/nagaland-state-lottery-sambad-dear-prestige-tuesday-result-for-december-15-2026"
-        },
-        {
-          "title": "Nagaland Dear Lottery Result Today, December 17, 2026: Rs 1 Crore First Prize; Check Out 6 PM And 8 PM Winning Numbers",
-          "url": "https://newsable.asianetnews.com/india/nagaland-dear-lottery-result-today-december-17-2026-rs-1-crore-first-prize-check-out-6-pm-and-8-pm-winning-numbers-articleshow-wutghuw"
+          "title": "'RCB ಅಭಿಮಾನಿಗಳು ನಿಜಕ್ಕೂ ಅದ್ಭುತ': IPL ಆರಂಭವಾದಾಗ 'ಬಾಲ್ ಬಾಯ್' ಆಗಿದ್ದೆ, ಈಗ ಆಟಗಾರನಾಗಿ ಉತ್ಸುಕನಾಗಿದ್ದೇನೆ- ಶಾರುಖ್ ಖಾನ್",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/17/from-ipl-ball-boy-to-rcb-player-shahrukh-khan-calls-20-year-journey-surreal-excited-to-share-dressing-room-with-virat-kohli"
         }
       ]
     }
