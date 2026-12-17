@@ -2,11 +2,163 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T19:39:25.025782+00:00",
+  "fetched_at": "2026-12-17T20:35:41.332384+00:00",
   "trends": [
     {
-      "title": "panathinaikos vs brighton",
+      "title": "madrid match",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 12:20:00 -0800",
+      "news": [
+        {
+          "title": "Mourinho surprise lights up Real Madrid line-up against Avila",
+          "url": "https://www.goal.com/en-in/news/mourinho-surprise-lights-up-real-madrid-line-up-against-avila/blt120ad7613a440248"
+        },
+        {
+          "title": "Live Blog: Real Ávila vs Real Madrid | Copa del Rey",
+          "url": "https://www.beinsports.com/en-us/soccer/copa-del-rey/articles/live-blog-real-%C3%A1vila-vs-real-madrid-copa-del-rey-2026-12-17"
+        },
+        {
+          "title": "Confirmed: Real Madrid squad list to face Real Avila | Copa del Rey",
+          "url": "https://sports.yahoo.com/soccer/articles/confirmed-real-madrid-squad-list-105900892.html"
+        }
+      ]
+    },
+    {
+      "title": "real madrid match",
       "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Real Madrid : Mbappé, Bellingham et Courtois absents en Copa del Rey",
+          "url": "https://www.footmercato.net/a2655601343422168526-real-madrid-mbappe-bellingham-et-courtois-absents-en-copa-del-rey"
+        },
+        {
+          "title": "\"J'ai dit à Cucurella de se méfier\"",
+          "url": "https://real-france.fr/jai-dit-a-cucurella-de-se-mefier/"
+        },
+        {
+          "title": "« Pieds nus, avec une mère vendeuse de charbon » : l'histoire digne d'un conte d'Oscar Naasei, nouvelle arme de Mourinho",
+          "url": "https://fr.news.yahoo.com/sport/pieds-nus-m%C3%A8re-vendeuse-charbon-131125228.html"
+        }
+      ]
+    },
+    {
+      "title": "scarlett johansson",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "Scarlett Johansson Says She Joined ‘The Batman: Part II’ to Work With Robert Pattinson",
+          "url": "https://www.thewrap.com/creative-content/movies/scarlett-johansson-joined-the-batman-part-2-cast-robert-pattinson/"
+        },
+        {
+          "title": "Scarlett Johansson May Play a Far Darker Batman Villain Than Poison Ivy",
+          "url": "https://www.mensjournal.com/news/scarlett-johansson-may-play-a-far-darker-batman-villain-than-poison-ivy"
+        },
+        {
+          "title": "Scarlett Johansson \"Can't Say Much\" About Her The Batman 2 Character But Does Reveal How She Landed The Role",
+          "url": "https://www.imdb.com/news/ni66157179/?ref_=nmnw_art_perm"
+        }
+      ]
+    },
+    {
+      "title": "cricket ipl 2027 auction",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "news": [
+        {
+          "title": "Top Uncapped Buys in TATA IPL Auction 2027",
+          "url": "https://www.iplt20.com/videos/s-top-uncapped-buys-in-tata-ipl-auction-2027-lh3ugb"
+        },
+        {
+          "title": "Cricbuzz Live: How did the teams fare? | IPL 2027 Auction Special review",
+          "url": "https://www.cricbuzz.com/cricket-videos/224402/cricbuzz-live-how-did-the-teams-fare-ipl-2027-auction-special-review"
+        },
+        {
+          "title": "IPL 2027 | IPL Auction 2027 live updates sold unsold players list all teams mi csk rcb kkr dc pbks rr gt srh lsg",
+          "url": "https://www.telegraphindia.com/sports/cricket/ipl-auction-2027-live-updates-sold-unsold-players-list-all-teams-mi-csk-rcb-kkr-dc-pbks-rr-gt-srh-lsg/cid/2194646"
+        }
+      ]
+    },
+    {
+      "title": "atalanta vs mjällby",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "news": [
+        {
+          "title": "Atalanta vs Mjällby: UEFA Conference League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cmj4rkkxeprdt"
+        },
+        {
+          "title": "Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
+        },
+        {
+          "title": "Atalanta vs Mjallby: Conference League Preview and Tips",
+          "url": "https://www.football.com/gh/news/177620"
+        }
+      ]
+    },
+    {
+      "title": "gulmarg temperature",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Sub-zero temperatures grip Kashmir valley ahead of peak winter onset on December 21",
+          "url": "https://www.thehindu.com/videos/shorts/sub-zero-temperatures-grip-kashmir-valley-ahead-of-peak-winter-onset-on-december-21/article71821610.ece"
+        },
+        {
+          "title": "After snowfall, chill intensifies in Kashmir; Gulmarg record minus 10 degrees",
+          "url": "https://www.ap7am.com/en/141618/after-snowfall-chill-intensifies-in-kashmir-gulmarg-record-minus-10-degrees"
+        },
+        {
+          "title": "Police, rescue teams help stranded tourists in Ganderbal",
+          "url": "https://risingkashmir.com/top-stories/police-rescue-teams-help-stranded-tourists-in-ganderbal-12916606"
+        }
+      ]
+    },
+    {
+      "title": "ajax vs getafe",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Ajax vs Getafe: UEFA Conference League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c68j4nnl1v07t"
+        },
+        {
+          "title": "Míchel rings the changes and makes Ter Stegen decision",
+          "url": "https://www.goal.com/en-in/news/michel-rings-the-changes-and-makes-ter-stegen-decision/bltb4097f5b670949f2"
+        },
+        {
+          "title": "Preview: Ajax vs Getafe - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
+        }
+      ]
+    },
+    {
+      "title": "lucknow temperature",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Chill intensifies in UP, severe cold day conditions in Bareilly",
+          "url": "https://theprint.in/india/chill-intensifies-in-up-severe-cold-day-conditions-in-bareilly/3129822/"
+        },
+        {
+          "title": "School Holiday in UP 2026: DM Announces 2-Day Holiday for Classes 1 to 8 in These Districts",
+          "url": "https://www.jagranjosh.com/news/school-holiday-in-up-2026-dm-announces-2day-holiday-for-classes-1-to-8-in-these-districts-189541"
+        },
+        {
+          "title": "Bareilly Schools Closed for Classes Up to 8 on December 15, 16 Amid Cold Wave and Dense Fog",
+          "url": "https://www.telegraphindia.com/edugraph/news/bareilly-schools-closed-for-classes-up-to-8-on-december-15-16-amid-cold-wave-and-dense-fog/cid/2194514"
+        }
+      ]
+    },
+    {
+      "title": "panathinaikos vs brighton",
+      "traffic": "1000+",
       "published_at": "Thu, 17 Dec 2026 11:20:00 -0800",
       "news": [
         {
@@ -20,25 +172,6 @@
         {
           "title": "Hinshelwood targets another great Athens night for Albion fans",
           "url": "https://www.theargus.co.uk/sport/26825446.hinshelwood-wants-another-great-athens-night-fans/"
-        }
-      ]
-    },
-    {
-      "title": "pak vs wi women",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "WIW vs PAKW, 2nd T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/179432/wiw-vs-pakw-2nd-t20i-pakistan-women-tour-of-west-indies-2026"
-        },
-        {
-          "title": "PAK Women beat WI Women, PAK Women won by 5 wickets (with 29 balls remaining)",
-          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/live-cricket-score"
-        },
-        {
-          "title": "WIW vs PAKW, 1st T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/179424/wiw-vs-pakw-1st-t20i-pakistan-women-tour-of-west-indies-2026"
         }
       ]
     },
@@ -58,139 +191,6 @@
         {
           "title": "ED search political game, ”arranged” by CM, claims ex-Keralam sports min",
           "url": "https://theprint.in/india/ed-search-political-game-arranged-by-cm-claims-ex-keralam-sports-min/3129813/"
-        }
-      ]
-    },
-    {
-      "title": "dubai capitals vs mi emirates standings",
-      "traffic": "2000+",
-      "published_at": "Thu, 17 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://m.cricbuzz.com/player-match-performance/match/175463/player/10738/batting"
-        },
-        {
-          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Commentary",
-          "url": "https://m.cricbuzz.com/live-cricket-scores/175463/dcp-vs-mie-eliminator-ilt20-026"
-        },
-        {
-          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/175463/mie-vs-dcp-eliminator-international-league-t20-2026"
-        }
-      ]
-    },
-    {
-      "title": "fleetwood vs everton",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
-          "url": "https://www.bbc.com/sport/articles/cm93rvwpg4r4o"
-        },
-        {
-          "title": "James Garner warns Everton not to underestimate League Two giant-killers Fleetwood Town in Carabao Cup clash",
-          "url": "https://www.goal.com/en-in/news/james-garner-everton-league-two-fleetwood-town-carabao-cup/bltcdc91220c808ec36"
-        },
-        {
-          "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
-          "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton"
-        }
-      ]
-    },
-    {
-      "title": "international league t20",
-      "traffic": "2000+",
-      "published_at": "Thu, 17 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "GG 182/5 (20) vs ADKR 220/6 (Azmatullah Omarzai 84(48) Shubham Ranjane 22(13)) | Gulf Giants vs Abu Dhabi Knight Riders, Qualifier 1, International League T20 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/175460/gg-vs-adkr-qualifier-1-international-league-t20-2026"
-        },
-        {
-          "title": "Qualifier 1 (N), International League T20 at Abu Dhabi, Dec 16 2026",
-          "url": "https://www.espn.com/cricket/series/20921/game/1557473/abu-dhabi-knight-riders-vs-gulf-giants-qualifier-1-international-league-t20-2026-27"
-        },
-        {
-          "title": "Holder and Moeen fireworks send Knight Riders into maiden ILT20 final",
-          "url": "https://www.arabnews.com/cricket/holder-and-moeen-fireworks-send-knight-riders-into-maiden-ilt20-final-3016756"
-        }
-      ]
-    },
-    {
-      "title": "martha stewart",
-      "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Martha Stewart Ranks Her Favorite Holiday Foods",
-          "url": "https://www.eater.com/martha-stewart/1009684/martha-stewart-lets-do-lunch-video-las-vegas"
-        },
-        {
-          "title": "Martha Reveals Her Favorite Controversial Christmas Dessert—and Her Secret to Making It",
-          "url": "https://www.marthastewart.com/martha-reveals-her-favorite-controversial-christmas-dessert-12389092"
-        },
-        {
-          "title": "Martha Stewart’s 8 Favorite Christmas Desserts, Tips & Holiday Hacks",
-          "url": "https://www.yahoo.com/lifestyle/videos/martha-stewart-8-favorite-christmas-152402316.html"
-        }
-      ]
-    },
-    {
-      "title": "mercor",
-      "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
-          "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
-        },
-        {
-          "title": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
-          "url": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/"
-        },
-        {
-          "title": "Anthropic Data Supplier Mercor Hacked For Second Time This Year",
-          "url": "https://www.theinformation.com/briefings/anthropic-data-supplier-mercor-hacked-second-time-year"
-        }
-      ]
-    },
-    {
-      "title": "epstein files",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-          "url": "https://www.bbc.com/news/articles/c6n4kkwwvyl3o"
-        },
-        {
-          "title": "House votes to override Trump veto of Epstein files bill",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-        },
-        {
-          "title": "LIVE: US Congress overrides Trump’s veto; Epstein files bill becomes law",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills"
-        }
-      ]
-    },
-    {
-      "title": "elizabeth olsen",
-      "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Elizabeth Olsen’s Avengers: Doomsday Return Officially Addressed By Marvel Boss",
-          "url": "https://www.imdb.com/news/ni66148049/?ref_=int_nwr_2"
-        },
-        {
-          "title": "Every Live-Action Elizabeth Olsen Appearance in the MCU Ahead of Possible 'Avengers: Doomsday' Return",
-          "url": "https://insidethemagic.net/2026/12/every-elizabeth-olsen-appearance-in-the-mcu-ahead-of-avengers-doomsday-dr1/"
-        },
-        {
-          "title": "Marvel Studios president Kevin Feige on Wanda’s end tag return: 'There was an opportunity’ due to ‘Doomsday'",
-          "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/9/marvel-studios-kevin-feige-on-wanda-s-end-tag-return-there-was-on-opportunity-due-to-doomsday-2002"
         }
       ]
     }
