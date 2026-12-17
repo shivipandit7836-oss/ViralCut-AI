@@ -2,30 +2,87 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T20:35:41.332384+00:00",
+  "fetched_at": "2026-12-17T21:36:11.417995+00:00",
   "trends": [
     {
-      "title": "madrid match",
+      "title": "mark zuckerberg",
       "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 12:20:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 12:50:00 -0800",
       "news": [
         {
-          "title": "Mourinho surprise lights up Real Madrid line-up against Avila",
-          "url": "https://www.goal.com/en-in/news/mourinho-surprise-lights-up-real-madrid-line-up-against-avila/blt120ad7613a440248"
+          "title": "Aww! One week after #MarkZuckerberg announced he and his wife #PriscillaChan were expecting their fourth child, he has announced that baby boy Leo has arrived! Congrats 💙SWIPE ✍🏽 #TSRStaffAS",
+          "url": "https://www.instagram.com/p/DhEBhF-mM1u/"
         },
         {
-          "title": "Live Blog: Real Ávila vs Real Madrid | Copa del Rey",
-          "url": "https://www.beinsports.com/en-us/soccer/copa-del-rey/articles/live-blog-real-%C3%A1vila-vs-real-madrid-copa-del-rey-2026-12-17"
+          "title": "Mark Zuckerberg and wife Priscilla Chan welcome baby No. 4",
+          "url": "https://pagesix.com/2026/12/17/parents/mark-zuckerberg-and-wife-priscilla-chan-welcome-baby-no-4/"
         },
         {
-          "title": "Confirmed: Real Madrid squad list to face Real Avila | Copa del Rey",
-          "url": "https://sports.yahoo.com/soccer/articles/confirmed-real-madrid-squad-list-105900892.html"
+          "title": "The Zuckerbergs welcome their fourth baby with another Roman-inspired name",
+          "url": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12"
+        }
+      ]
+    },
+    {
+      "title": "thiago pitarch",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "Jose Mourinho hits back at critics by dragging Arsenal boss Mikel Arteta into Real Madrid debate",
+          "url": "https://www.goal.com/en-in/news/jose-mourinho-arsenal-mikel-arteta-real-madrid-thiago-pitarch/bltec3478e363a78323"
+        },
+        {
+          "title": "From facing Man City to playing just 11 minutes: The Real Madrid talent Jose Mourinho refuses to let leave",
+          "url": "https://www.sportsmole.co.uk/football/real-madrid/news/thiago-pitarchs-real-madrid-struggles-under-jose-mourinho_611402.html"
+        },
+        {
+          "title": "Mourinho rules out January exit for Thiago Pitarch after Real Madrid cameo",
+          "url": "https://m.dongqiudi.com/en/news/420866"
+        }
+      ]
+    },
+    {
+      "title": "crvena zvezda vs trabzonspor",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "FK Crvena Zvezda vs Trabzonspor - Prediction, where to watch, kick-off time and line-ups 17-12-2026",
+          "url": "https://onefootball.com/en/betting/predictions/fk-crvena-zvezda-vs-trabzonspor-17-12-2026"
+        },
+        {
+          "title": "Trabzonspor eye crucial Conference League win against Red Star | Daily Sabah",
+          "url": "https://www.dailysabah.com/sports/football/trabzonspor-eye-crucial-conference-league-win-against-red-star"
+        },
+        {
+          "title": "Red Star Belgrade vs Trabzonspor live today: How to watch on TV and online",
+          "url": "https://www.goal.com/en-gb/news/red-star-belgrade-vs-trabzonspor-live-today-how-to-watch-on-tv-and-online/blt061e044a687b241e"
+        }
+      ]
+    },
+    {
+      "title": "oscar naasei",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "news": [
+        {
+          "title": "\"Barefoot, with a mother who sold charcoal\": the fairytale story of Oscar Naasei, Mourinho's latest weapon",
+          "url": "https://www.goal.com/en/news/barefoot-with-a-mother-who-sold-charcoal-the-fairytale-story-of-oscar-naasei-mourinho-s-latest-weapon/blt47f2a00890b9de82"
+        },
+        {
+          "title": "Real Madrid trio to be handed rare starts in Copa del Rey",
+          "url": "https://getfootballnewsspain.com/real-madrid-trio-to-be-handed-rare-starts-in-copa-del-rey/"
+        },
+        {
+          "title": "Óscar Naasei, from unloading trucks to Mourinho's squad",
+          "url": "https://www.tufutbolero.com/en/news/oscar-naasei-from-unloading-trucks-to-mourinho-s-squad-ea2038"
         }
       ]
     },
     {
       "title": "real madrid match",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Thu, 17 Dec 2026 12:10:00 -0800",
       "news": [
         {
@@ -62,6 +119,25 @@
       ]
     },
     {
+      "title": "atalanta vs mjällby",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "news": [
+        {
+          "title": "Atalanta vs Mjällby: UEFA Conference League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cmj4rkkxeprdt"
+        },
+        {
+          "title": "Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
+        },
+        {
+          "title": "🔥 Scamacca nets early: scrappy goal, Atalanta lead in Conference League!",
+          "url": "https://onefootball.com/en/news/scamacca-nets-early-scrappy-goal-atalanta-lead-in-conference-league-43980529"
+        }
+      ]
+    },
+    {
       "title": "cricket ipl 2027 auction",
       "traffic": "200+",
       "published_at": "Thu, 17 Dec 2026 11:50:00 -0800",
@@ -81,46 +157,27 @@
       ]
     },
     {
-      "title": "atalanta vs mjällby",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "Atalanta vs Mjällby: UEFA Conference League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cmj4rkkxeprdt"
-        },
-        {
-          "title": "Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
-        },
-        {
-          "title": "Atalanta vs Mjallby: Conference League Preview and Tips",
-          "url": "https://www.football.com/gh/news/177620"
-        }
-      ]
-    },
-    {
-      "title": "gulmarg temperature",
-      "traffic": "200+",
+      "title": "real ávila vs real madrid lineups",
+      "traffic": "2000+",
       "published_at": "Thu, 17 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "Sub-zero temperatures grip Kashmir valley ahead of peak winter onset on December 21",
-          "url": "https://www.thehindu.com/videos/shorts/sub-zero-temperatures-grip-kashmir-valley-ahead-of-peak-winter-onset-on-december-21/article71821610.ece"
+          "title": "Dutch goals return to Real Madrid after 16 years",
+          "url": "https://www.goal.com/en-in/news/dutch-goals-return-to-real-madrid-after-16-years/blt3e31ae9a16206a72"
         },
         {
-          "title": "After snowfall, chill intensifies in Kashmir; Gulmarg record minus 10 degrees",
-          "url": "https://www.ap7am.com/en/141618/after-snowfall-chill-intensifies-in-kashmir-gulmarg-record-minus-10-degrees"
+          "title": "What about Vinicius? Mourinho names Real Madrid squad for Copa del Rey clash with Avila",
+          "url": "https://www.goal.com/en-in/news/what-about-vinicius-mourinho-names-real-madrid-squad-for-copa-del-rey-clash-with-avila/blt8ab1339eb7dbdae9"
         },
         {
-          "title": "Police, rescue teams help stranded tourists in Ganderbal",
-          "url": "https://risingkashmir.com/top-stories/police-rescue-teams-help-stranded-tourists-in-ganderbal-12916606"
+          "title": "Avila striker: I've received messages asking me not to score against Real Madrid",
+          "url": "https://www.goal.com/en-in/news/avila-striker-i-ve-received-messages-asking-me-not-to-score-against-real-madrid/blt6756f2c722ac481a"
         }
       ]
     },
     {
       "title": "ajax vs getafe",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published_at": "Thu, 17 Dec 2026 11:30:00 -0800",
       "news": [
         {
@@ -132,65 +189,8 @@
           "url": "https://www.goal.com/en-in/news/michel-rings-the-changes-and-makes-ter-stegen-decision/bltb4097f5b670949f2"
         },
         {
-          "title": "Preview: Ajax vs Getafe - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-        }
-      ]
-    },
-    {
-      "title": "lucknow temperature",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Chill intensifies in UP, severe cold day conditions in Bareilly",
-          "url": "https://theprint.in/india/chill-intensifies-in-up-severe-cold-day-conditions-in-bareilly/3129822/"
-        },
-        {
-          "title": "School Holiday in UP 2026: DM Announces 2-Day Holiday for Classes 1 to 8 in These Districts",
-          "url": "https://www.jagranjosh.com/news/school-holiday-in-up-2026-dm-announces-2day-holiday-for-classes-1-to-8-in-these-districts-189541"
-        },
-        {
-          "title": "Bareilly Schools Closed for Classes Up to 8 on December 15, 16 Amid Cold Wave and Dense Fog",
-          "url": "https://www.telegraphindia.com/edugraph/news/bareilly-schools-closed-for-classes-up-to-8-on-december-15-16-amid-cold-wave-and-dense-fog/cid/2194514"
-        }
-      ]
-    },
-    {
-      "title": "panathinaikos vs brighton",
-      "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Fabian Hurzeler news conference: Brighton boss on Dunk injury and Panathinaikos in Conference League",
-          "url": "https://www.bbc.com/sport/football/articles/cwp800d2n95jo?xtor=AL-72-%5Bpartner%5D-%5Bnewsbreak.com%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D"
-        },
-        {
-          "title": "Preview: Panathinaikos vs Brighton & Hove Albion - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-        },
-        {
-          "title": "Hinshelwood targets another great Athens night for Albion fans",
-          "url": "https://www.theargus.co.uk/sport/26825446.hinshelwood-wants-another-great-athens-night-fans/"
-        }
-      ]
-    },
-    {
-      "title": "messi",
-      "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Messi visit row: ED raids nine locations in Keralam in money-laundering case",
-          "url": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece"
-        },
-        {
-          "title": "Messi Event Case: Probe Agency ED Raids Kerala Media Company, Ex-Minister's Home",
-          "url": "https://www.ndtv.com/india-news/messi-event-case-probe-agency-ed-raids-kerala-media-company-ex-ministers-home-12477368"
-        },
-        {
-          "title": "ED search political game, ”arranged” by CM, claims ex-Keralam sports min",
-          "url": "https://theprint.in/india/ed-search-political-game-arranged-by-cm-claims-ex-keralam-sports-min/3129813/"
+          "title": "AFC Ajax Amsterdam vs Getafe Prediction and Betting Tips | December 17th 2026",
+          "url": "https://www.sportskeeda.com/football/afc-ajax-amsterdam-vs-getafe-prediction-betting-tips-december-17th-2026"
         }
       ]
     }
