@@ -2,187 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T10:41:38.749633+00:00",
+  "fetched_at": "2026-12-17T11:36:23.598780+00:00",
   "trends": [
     {
-      "title": "बांग्लादेश",
-      "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 02:20:00 -0800",
+      "title": "காவல்துறை",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 03:20:00 -0800",
       "news": [
         {
-          "title": "बांग्लादेश के दो नेताओं ने पोस्ट किया विवादित नक्शा, भारत के कुछ हिस्से अपने मैप में दिखाए",
-          "url": "https://www.bbc.com/hindi/articles/cjwy5536v391o"
+          "title": "முன்னோட்டம்: அண்மைச் செய்திகள் - Quick News & Shorts by Tamil Murasu",
+          "url": "https://www.tamilmurasu.com.sg/quick-news/10163279"
         },
         {
-          "title": "विजय दिवस पर बांग्लादेशी नेताओं का 'अखंड बांग्ला' मैप, भारत के इलाकों को दिखाया अपना",
-          "url": "https://www.aajtak.in/world/story/bangladesh-akhand-bangla-map-hasnat-abdullah-nasiruddin-patwary-ncp-indian-territory-ntcppl-dskc-2723475-2026-12-16"
+          "title": "டேவிட்டின் கைதுக்கும் அம்னோ உச்ச மன்றக் கூட்டத்திற்கும் தொடர்பில்லை: அஷ்ரஃப் வாஜ்டி",
+          "url": "https://vanakkammalaysia.com.my/%E0%AE%9F%E0%AF%87%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%A9%E0%AF%8D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D-%E0%AE%85%E0%AE%AE/"
         },
         {
-          "title": "Bangladesh Bengal Map: 'अखंड बांग्ला' का विवादित नक्शा शेयर कर फंसे बांग्लादेशी नेता, बवाल!",
-          "url": "https://navbharattimes.indiatimes.com/video/news/bangladeshi-leader-lands-in-trouble-for-sharing-a-controversial-map-of-akhand-bangla-undivided-bengal-party-distances-itself/videoshow/136811290.cms"
+          "title": "போதைப்பொருள் கடத்தல்: மலேசியக் காவல்துறை தேடும் மூவர்",
+          "url": "https://www.tamilmurasu.com.sg/world/drug-trafficking-gang-malaysian-police-launch-manhunt-three"
         }
       ]
     },
     {
-      "title": "hugh weibgen",
+      "title": "కుశాల్ మెండిస్",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 03:10:00 -0800",
+      "news": [
+        {
+          "title": "Kusal Mendis: మాకు గెలిచే సత్తా ఉంది.. కానీ వారే మిమ్మల్ని ముంచేశారు.. శ్రీలంక కెప్టెన్ ఆవేదన..",
+          "url": "https://ntvtelugu.com/news/kusal-mendis-praises-dunith-wellalage-top-order-ind-vs-sl-2nd-odi-1045879.html"
+        },
+        {
+          "title": "టాప్ ఆర్డర్ వైఫల్యమే కొంపముంచింది: లంక కెప్టెన్ కుశాల్ మెండిస్",
+          "url": "https://www.ap7am.com/tn/890522/kusal-mendis-says-top-order-failure-caused-the-defeat"
+        },
+        {
+          "title": "IND vs SL: చరిత్ర సృష్టించిన శ్రీలంక బ్యాటర్లు.. 21 ఏళ్ల రికార్డ్‌ బ్రేక్‌",
+          "url": "https://www.sakshi.com/telugu-news/sports/wanindu-hasaranga-dunith-wellalage-enter-history-book-2989426"
+        }
+      ]
+    },
+    {
+      "title": "air india",
+      "traffic": "1000+",
+      "published_at": "Thu, 17 Dec 2026 03:10:00 -0800",
+      "news": [
+        {
+          "title": "First look: Inside Air India’s new A350-1000 that will fly non-stop to the US",
+          "url": "https://www.cntraveller.in/story/first-look-inside-air-indias-new-a350-1000-that-will-fly-non-stop-to-the-us/"
+        },
+        {
+          "title": "Air India's First Airbus A350-1000 Flies Over Taj Mahal, Video Goes Viral",
+          "url": "https://www.ndtv.com/offbeat/air-indias-first-airbus-a350-1000-flies-over-taj-mahal-video-goes-viral-12471429"
+        },
+        {
+          "title": "Air India unveils India's first Airbus A350-1000, advances long-haul fleet expansion",
+          "url": "https://travel.economictimes.indiatimes.com/news/aviation/domestic/air-india-unveils-indias-first-airbus-a350-1000-advances-long-haul-fleet-expansion/136747432"
+        }
+      ]
+    },
+    {
+      "title": "కాగ్నిజెంట్",
       "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 02:10:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 03:00:00 -0800",
       "news": [
         {
-          "title": "Tons & guns: Heat's Weibgen looms as Lynn's heir apparent",
-          "url": "https://www.cricket.com.au/news/4623303/hugh-weibgen-brisbane-heat-bbl16-latest-news-chris-lynn-comparisons"
+          "title": "జీతాలపై ఉద్యోగులకు తీపి కబురు చెప్పిన కాగ్నిజెంట్ !",
+          "url": "https://www.v6velugu.com/cognizant-employees-to-receive-salary-hikes-from-april-2027"
+        },
+        {
+          "title": "కాగ్నిజెంట్ షాక్: AI భయాల మధ్య ఉద్యోగులకు బంపర్ ఆఫర్!",
+          "url": "https://telugu.goodreturns.in/news/cognizant-salary-hike-promotions-employees-ai-impact-tech-jobs-india-011-061293.html"
+        },
+        {
+          "title": "కాగ్నిజెంట్ ఉద్యోగులకు గుడ్ న్యూస్.. 2027 ఏప్రిల్ నుంచి జీతాల పెంపు, ప్రమోషన్లు!",
+          "url": "https://www.ap7am.com/tn/890582/cognizant-good-news-salary-hike-and-promotions-from-april-2027"
         }
       ]
     },
     {
-      "title": "கொளத்தூர்",
+      "title": "கட்டணம்",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 02:00:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 03:00:00 -0800",
       "news": [
         {
-          "title": "நீதிமன்ற ஆணையை அமல்படுத்த முடியாத நிலைக்கு தமிழகம் தள்ளப்பட்டுவிட்டதா? ஐகோர்ட் கேள்வி",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/has-tamil-nadu-been-pushed-to-the-point-of-not-being-able-to-implement-the-court-order/4405925"
+          "title": "பள்ளி கட்டண நிர்ணய குழு நியமனம்; கூடுதல் கட்டணம் வசூலித்தால் நடவடிக்கை",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/appointment-of-school-fee-fixation-committee-action-to-be-taken-in-case-of-overcharging/4405924"
         },
         {
-          "title": "Kolathur | TN Govt | கொளத்தூர் ஆக்கிரமிப்பு அகற்றுவது குறித்த வழக்கு - கடும் கோபமான ஹைகோர்ட்",
-          "url": "https://www.thanthitv.com/news/breaking/case-regarding-the-removal-of-encroachments-in-kolathur-high-court-expresses-strong-anger"
+          "title": "தனியார் பள்ளிகளில் கூடுதல் கட்டண வசூலைத் தடுக்க குழு அமைப்பு",
+          "url": "https://www.dailythanthi.com/news/tamilnadu/committee-formed-to-curb-the-collection-of-excess-fees-in-private-schools"
         },
         {
-          "title": "தனியாருக்கு சொந்தமான நிலம் என கூறி கொளத்தூரில் ஆக்கிரமிப்பு வீடுகள் இடிப்பு: இளைஞர் உயிரிழப்பு",
-          "url": "https://www.hindutamil.in/news/tamilnadu/encroaching-houses-demolished-in-kolathur-on-grounds-that-the-land-is-privately-owned"
+          "title": "தனியார் பள்ளி கட்டண நிர்ணய குழுவுக்கு புதிய தலைவர் நியமனம்",
+          "url": "https://www.toptamilnews.com/thamizhagam/new-chairperson-appointed-for-the-private-school-fee/cid19732125.htm"
         }
       ]
     },
     {
-      "title": "shama sinha",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 02:00:00 -0800",
-      "news": [
-        {
-          "title": "Supreme Court Collegium Recommends Appointment Of Two Women Advocates As Judges Of Patna High Court",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-appointment-of-two-women-advocates-as-judges-of-patna-high-court-562936"
-        },
-        {
-          "title": "Supreme Court Collegium recommends appointment of two advocates as Patna High Court judges",
-          "url": "https://www.barandbench.com/news/supreme-court-collegium-recommends-appointment-of-two-advocates-as-patna-high-court-judges"
-        },
-        {
-          "title": "Supreme Court Collegium Approves Advocate Shama Sinha & Dr. (Smt.) Iti Suman For Appointment As Patna High Court Judges",
-          "url": "https://www.thelawadvice.com/news/supreme-court-collegium-approves-advocate-shama-sinha-for-appointment-as-patna-high-court-judge"
-        }
-      ]
-    },
-    {
-      "title": "kn654",
-      "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 01:50:00 -0800",
-      "news": [
-        {
-          "title": "Kerala lottery Karunya Plus KN-654 result today 17/12/2026: ₹1 cr first prize for PN 997475 | Check complete list",
-          "url": "https://www.onmanorama.com/news/kerala/2026/12/17/karunya-plus-kn-654-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
-        },
-        {
-          "title": "Kerala Lottery results Karunya KR-779 weekly lottery Saturday (December 12, 2026) winner list and how to claim prizes",
-          "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/12/kerala-lottery-result-karunya-kr-weekly-list-of-winners-claim-prizes-every-saturday-draw-rs-1-crore-first-prize-25-lakh-second-prize-10-lakh-third-prize.html"
-        },
-        {
-          "title": "Kerala Lottery Karunya Plus KN-654 Result Today, December 17: Rs 1 Crore Jackpot; Check Draw Time and Details",
-          "url": "https://newsable.asianetnews.com/kerala-news/kerala-lottery-karunya-plus-kn-654-result-today-december-17-rs-1-crore-jackpot-check-draw-time-and-details-articleshow-rxsbqeh"
-        }
-      ]
-    },
-    {
-      "title": "actress poojitha",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 01:50:00 -0800",
-      "news": [
-        {
-          "title": "Who was Poojitha Jonnalagadda? Popular Telugu TV and film actress dies due to heart attack",
-          "url": "https://m.economictimes.com/entertainment/regional/who-was-poojitha-jonnalagadda-popular-telugu-tv-and-film-actress-dies-due-to-heart-attack/articleshow/136814552.cms"
-        },
-        {
-          "title": "TV, Film Actress and MAA Member Poojitha Jonnalagadda Passes Away",
-          "url": "https://www.deccanchronicle.com/entertainment/tollywood/tv-film-actress-maa-member-poojitha-jonnalagadda-dies-of-heart-attack-2014795"
-        },
-        {
-          "title": "Telugu Actress Poojitha Reportedly Passes Away; Film and television Industry Mourns",
-          "url": "https://www.thehansindia.com/cinema/telugu-actress-poojitha-reportedly-passes-away-film-and-television-industry-mourns-1152491"
-        }
-      ]
-    },
-    {
-      "title": "udin",
+      "title": "cricketer siddharth joon",
       "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 01:40:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 03:00:00 -0800",
       "news": [
         {
-          "title": "Who is ‘Mr G’? Malaysian police seek to unmask mystery figure after Indonesian drug raids",
-          "url": "https://malaysia.news.yahoo.com/mr-g-malaysian-police-seek-071400465.html"
+          "title": "How Siddharth Joon became a serial six-hitter, and worth 19.75 crore",
+          "url": "https://www.cricbuzz.com/cricket-news/141310/how-siddharth-joon-became-a-serial-six-hitter-and-worth-1975-crore-cricbuzzcom"
         },
         {
-          "title": "Indonesia, Malaysia step up efforts to combat cross-border drug trade",
-          "url": "https://en.antaranews.com/news/450368/indonesia-malaysia-step-up-efforts-to-combat-cross-border-drug-trade"
+          "title": "Rs 19.75 crore on Wednesday, out first ball on Thursday: Siddharth Joon’s two days in cricket",
+          "url": "https://www.telegraphindia.com/sports/cricket/siddharth-joon-golden-duck-a-day-after-record-rs-19-75-crore-ipl-deal/cid/2194854"
         },
         {
-          "title": "Devid Udin's claim he is not syndicate mastermind to be investigated through audio recording",
-          "url": "https://www.thevibes.com/articles/news/130865/devid-udins-claim-he-is-not-syndicate-mastermind-to-be-investigated-through-audio-recording"
+          "title": "Joon's six-hitting journey from dusty Delhi grounds to making millions in the auction",
+          "url": "https://www.cricinfo.com/story/ipl-auction-siddharth-joon-s-six-hitting-journey-from-dusty-delhi-grounds-to-making-millions-in-the-auction-1567297"
         }
       ]
     },
     {
-      "title": "സഞ്ജയ് നിഷാദ്",
+      "title": "நீதிமன்றம்",
+      "traffic": "2000+",
+      "published_at": "Thu, 17 Dec 2026 02:50:00 -0800",
+      "news": [
+        {
+          "title": "பாலியல் வன்கொடுமை விதிகளில் பாலின வேறுபாடுகளை நீக்க கோரி மனு: மத்திய அரசு ஆராய உச்சநீதிமன்றம் அறிவுறுத்தல்",
+          "url": "https://www.dinamani.com/india/2026/Dec/16/plea-seeking-removal-of-gender-based-distinctions-in-sexual-assault-laws-supreme-court-directs-centre-to-examine-the-matter"
+        },
+        {
+          "title": "பாலியல் வன்கொடுமைக்கு ஆளாகும் ஆண்கள்! தண்டிக்க சட்டம் இல்லாதது ஏன்? கேள்வி எழுப்பும் உச்சநீதிமன்றம்!",
+          "url": "https://www.puthiyathalaimurai.com/india/supreme-court-questions-lack-of-sexual-assault-laws-for-men-in-india"
+        },
+        {
+          "title": "Supreme Court| `ஆண்களை’ பலாத்காரம் செய்தால்.. இந்தியாவில் மாறுகிறதா சட்டம்?",
+          "url": "https://www.thanthitv.com/news/india/if-men-are-raped-is-the-law-in-india-changing"
+        }
+      ]
+    },
+    {
+      "title": "कुलदीप यादव",
       "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 01:40:00 -0800",
-      "news": [
-        {
-          "title": "UP Minister Protests With Quota Demand, Akhilesh Yadav's 'Doors Open' Offer",
-          "url": "https://www.ndtv.com/india-news/up-election-sanjay-nishad-day-after-meeting-yogi-adityanath-minister-hits-street-with-nishad-quota-demand-12476546"
-        },
-        {
-          "title": "Nishad Party chief Sanjay Nishad, supporters stage protest in Lucknow",
-          "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-chief-sanjay-nishad-supporters-stage-protest-in-lucknow/article71825805.ece"
-        },
-        {
-          "title": "High drama in UP as BJP ally protest against Yogi govt over quota demand",
-          "url": "https://www.rediff.com/news/report/high-drama-in-up-as-bjp-ally-protest-against-yogi-govt-over-quota-demand/20261217.htm"
-        }
-      ]
+      "published_at": "Thu, 17 Dec 2026 02:50:00 -0800",
+      "news": []
     },
     {
-      "title": "द्रौपदी मुर्मू",
+      "title": "yashasvi jaiswal ipl",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 01:40:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 02:50:00 -0800",
       "news": [
         {
-          "title": "प्रधानमंत्री ने पश्चिम बंगाल के आसनसोल में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
-          "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-the-mishap-in-asansol-west-bengal"
+          "title": "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals",
+          "url": "https://www.cricinfo.com/story/ipl-2027-yashasvi-jaiswal-fully-committed-to-rajasthan-royals-says-kumar-sangakkara-1567406"
         },
         {
-          "title": "'68 साल बाद भी मजदूर उसी खतरे में कर रहा काम', बंगाल खदान हादसे पर बोले राहुल गांधी",
-          "url": "https://www.aajtak.in/india/story/asansol-chinakuri-mine-explosion-rahul-gandhi-safety-demand-ntc-mnrd-smsr-2723805-2026-12-17"
+          "title": "Sangakkara reveals Yashasvi Jaiswal explored IPL trade options before committing to Royals",
+          "url": "https://www.rediff.com/cricket/report/rajasthan-royals-yashasvi-jaiswal-explored-trade-options-says-kumar-sangakkara/20261216.htm"
         },
         {
-          "title": "आसनसोल खदान हादसा: ऑस्ट्रेलियाई विशेषज्ञ अर्नोल्ड डिक्स बोले- ‘जल्दबाजी सब बिगाड़ सकती है, अंदर हालात बेहद",
-          "url": "https://www.indiatv.in/west-bengal/asansol-coal-mine-blast-australian-expert-arnold-dix-says-haste-could-ruin-everything-conditions-inside-are-extremely-dangerous-2026-12-17-1260199"
+          "title": "\"He wanted to explore some options\": Head coach Sangakkara on Jaiswal's future, says opener is now 'fully committed' to RR",
+          "url": "https://www.aninews.in/news/sports/cricket/he-wanted-to-explore-some-options-head-coach-sangakkara-on-jaiswals-future-says-opener-is-now-fully-committed-to-rr20261217111020/"
         }
       ]
     },
     {
-      "title": "arosa sc vs atlético madrid",
-      "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 01:30:00 -0800",
+      "title": "mumbai city vs mohun bagan",
+      "traffic": "20000+",
+      "published_at": "Thu, 17 Dec 2026 02:40:00 -0800",
       "news": [
         {
-          "title": "Atlético run riot with 5-0 win in Copa del Rey debut",
-          "url": "https://onefootball.com/en/video/atletico-run-riot-with-5-0-win-in-copa-del-rey-debut-3NaA3Ubf5SXiUji50vlbqJCOwHe"
+          "title": "Mumbai City vs Mohun Bagan, Bengaluru FC vs East Bengal in ISL: Indian Sports LIVE, December 17",
+          "url": "https://www.espn.in/espn/story/_/id/50798616/mumbai-city-vs-mohun-bagan-bengaluru-fc-vs-east-bengal-isl-pvl-continues-indian-sports-live-december-17"
         },
         {
-          "title": "Preview: Arosa vs Atletico Madrid - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/copa-del-rey/preview/arosa-vs-atletico-prediction-team-news-lineups_611198.html"
+          "title": "Crucial ISL ties for Mohun Bagan and East Bengal as both face testing opponents",
+          "url": "https://www.telegraphindia.com/sports/mohun-bagan-face-mumbai-city-east-bengal-take-on-bengaluru-fc-in-crucial-isl-ties-prnt/cid/2194760"
         },
         {
-          "title": "Arnau Ortiz becomes fourth player to score four goals in a game under Simeone at Atletico – Fan Comments & Reactions",
-          "url": "https://m.dongqiudi.com/en/article/100093556/comments"
+          "title": "Mumbai City vs Mohun Bagan: Indian Super League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cwdr1vvl3z32t"
         }
       ]
     }
