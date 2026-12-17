@@ -2,24 +2,62 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T22:33:40.829759+00:00",
+  "fetched_at": "2026-12-17T23:30:02.380051+00:00",
   "trends": [
+    {
+      "title": "s&p 500",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 14:30:00 -0800",
+      "news": [
+        {
+          "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "Tech Futures Fall On Micron After Nvidia Leads Another Big Rally",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/"
+        },
+        {
+          "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+          "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+        }
+      ]
+    },
     {
       "title": "in",
       "traffic": "500+",
       "published_at": "Thu, 17 Dec 2026 14:20:00 -0800",
       "news": [
         {
-          "title": "Epstein Files Live Updates: House Debates Before Vote on Overriding Trump’s Veto",
-          "url": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto"
+          "title": "Epstein files fight enters a new phase after Trump's veto defeat",
+          "url": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims"
         },
         {
-          "title": "Republicans dumbstruck by Trump decision to veto Epstein bill",
-          "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/"
+          "title": "A day of Republican defiance exposes the limits of Trump's power",
+          "url": "https://www.reuters.com/legal/government/day-republican-defiance-exposes-limits-trumps-power-2026-12-17/"
         },
         {
-          "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
-          "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+          "title": "Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+        }
+      ]
+    },
+    {
+      "title": "temp",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 14:20:00 -0800",
+      "news": [
+        {
+          "title": "Sub-zero temperatures grip Kashmir valley ahead of peak winter onset on December 21",
+          "url": "https://www.thehindu.com/videos/shorts/sub-zero-temperatures-grip-kashmir-valley-ahead-of-peak-winter-onset-on-december-21/article71821610.ece"
+        },
+        {
+          "title": "After snowfall, chill intensifies in Kashmir; Gulmarg record minus 10 degrees",
+          "url": "https://www.ap7am.com/en/141618/after-snowfall-chill-intensifies-in-kashmir-gulmarg-record-minus-10-degrees"
+        },
+        {
+          "title": "A white-throated kingfisher perches atop the National Flag mounted on a street lamp post amid a cold wave as the minimum temperature drops in the city, in Srinagar, Jammu and Kashmir on Wednesday. (PTI)",
+          "url": "https://theshillongtimes.com/2026/12/17/a-white-throated-kingfisher-perches-atop-the-national-flag-mounted-on-a-street-lamp-post-amid-a-cold-wave-as-the-minimum-temperature-drops-in-the-city-in-srinagar-jammu-and-kashmir-on-wednesday-pt/"
         }
       ]
     },
@@ -33,8 +71,8 @@
           "url": "https://www.aajtak.in/business/utility/story/gold-silver-price-big-change-amid-stock-market-crash-check-10-gram-24-karat-gold-rate-update-tutc-dskc-2723806-2026-12-17"
         },
         {
-          "title": "सोना चढ़ा, फ्यूचर्स 2% से अधिक उछले; कमजोर डॉलर और टेक रैली का असर",
-          "url": "https://hi.investing.com/news/commodities-news/article-793359"
+          "title": "गोल्ड में गिरावट, मजबूत डॉलर और लगातार महंगाई से फेड की दर वृद्धि की उम्मीद बढ़ी द्वारा केडिया एडवाइजरी",
+          "url": "https://hi.investing.com/news/commodities-news/article-793431"
         },
         {
           "title": "Gold Silver Price Today: सोने-चांदी के भाव ने दिया झटका, सिल्वर 3000 रुपये के करीब उछला, गोल्ड भी हुआ महंगा...",
@@ -43,8 +81,27 @@
       ]
     },
     {
+      "title": "benfica vs tondela",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 14:00:00 -0800",
+      "news": [
+        {
+          "title": "Prestianni entrou e fez estragos: o golo do empate do Benfica (vídeo)",
+          "url": "https://www.abola.pt/noticias/prestianni-entrou-e-fez-estragos-o-golo-do-empate-do-benfica-video-2026121722041457549"
+        },
+        {
+          "title": "Marco Silva e as rotações: “É sempre ingrato fazer uma análise só por um jogo quando mudámos oito ou nove jogadores”",
+          "url": "https://tribuna.expresso.pt/benfica/2026-12-17-marco-silva-e-as-rotacoes-e-sempre-ingrato-fazer-uma-analise-so-por-um-jogo-quando-mudamos-oito-ou-nove-jogadores-a40dd38a"
+        },
+        {
+          "title": "Marco Silva: \"Não pode ser um jogo que vai definir o nosso mercado de janeiro\"",
+          "url": "https://maisfutebol.iol.pt/taca-portugal/benfica/marco-silva-nao-pode-ser-um-jogo-que-vai-definir-o-nosso-mercado-de-janeiro"
+        }
+      ]
+    },
+    {
       "title": "bangladesh vs new zealand",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published_at": "Thu, 17 Dec 2026 13:40:00 -0800",
       "news": [
         {
@@ -52,18 +109,18 @@
           "url": "https://www.cricketworld.com/match-predictions-bangladesh-women-tour-of-new-zealand-2026-1st-odi-match-new-zealand-women-vs-bangladesh-women-december-17th/114851.htm"
         },
         {
-          "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
-          "url": "https://www.cricinfo.com/series/bangladesh-women-tour-of-new-zealand-2026-27-1539518/new-zealand-women-vs-bangladesh-women-3rd-t20i-1539523/match-report"
+          "title": "Izzy Sharp fires again as New Zealand complete series sweep",
+          "url": "https://www.cricbuzz.com/cricket-news/141287/izzy-sharp-fires-again-as-new-zealand-complete-series-sweep-cricbuzzcom"
         },
         {
-          "title": "Cricket: In Izzy Sharp, the White Ferns have found their next big hitter",
-          "url": "https://www.rnz.co.nz/news/sport/3225877/cricket-in-izzy-sharp-the-white-ferns-have-found-their-next-big-hitter"
+          "title": "Two heavy defeats in New Zealand, one familiar reminder of the Tigresses' struggles",
+          "url": "https://www.thedailystar.net/sports/cricket/news/two-heavy-defeats-new-zealand-one-familiar-reminder-the-tigresses-struggles-4358971"
         }
       ]
     },
     {
       "title": "micron share price",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Thu, 17 Dec 2026 13:20:00 -0800",
       "news": [
         {
@@ -75,8 +132,8 @@
           "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
         },
         {
-          "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
+          "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
+          "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e"
         }
       ]
     },
@@ -86,35 +143,16 @@
       "published_at": "Thu, 17 Dec 2026 12:50:00 -0800",
       "news": [
         {
-          "title": "The Zuckerbergs welcome their fourth baby with another Roman-inspired name",
-          "url": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-fourth-baby-leo-born-name-2026-12"
+          "title": "Mark Zuckerberg and Priscilla Chan are expecting their fourth child. Here's a timeline of their 23-year relationship.",
+          "url": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chans-relationship-timeline-photos-2026-12"
         },
         {
-          "title": "Mark Zuckerberg and wife Priscilla Chan welcome baby No. 4",
-          "url": "https://pagesix.com/2026/12/17/parents/mark-zuckerberg-and-wife-priscilla-chan-welcome-baby-no-4/"
+          "title": "Inside Mark Zuckerberg’s Lavish Family Homes as He and Wife Priscilla Chan Welcome Baby No. 4—From a $170 Million Mansion to an Irish Castle",
+          "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/inside-mark-zuckerberg-lavish-family-205327100.html"
         },
         {
           "title": "Aww! One week after #MarkZuckerberg announced he and his wife #PriscillaChan were expecting their fourth child, he has announced that baby boy Leo has arrived! Congrats 💙SWIPE ✍🏽 #TSRStaffAS",
           "url": "https://www.instagram.com/p/DhEBhF-mM1u/"
-        }
-      ]
-    },
-    {
-      "title": "wi w vs pak w live score",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 12:50:00 -0800",
-      "news": [
-        {
-          "title": "Playing XI - AUS vs NZ 2nd Test | New Zealand tour of Australia Squad",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-playing-xi"
-        },
-        {
-          "title": "Cricket Video - SA vs ENG, 1st Test 2026/27 Highlights",
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-videos"
-        },
-        {
-          "title": "Ball by Ball Commentary & Live Score - WI-W vs PAK-W, 2nd T20I",
-          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-2nd-t20i-1564609/ball-by-ball-commentary"
         }
       ]
     },
@@ -147,50 +185,12 @@
           "url": "https://onefootball.com/en/betting/predictions/fk-crvena-zvezda-vs-trabzonspor-17-12-2026"
         },
         {
-          "title": "Trabzonspor eye crucial Conference League win against Red Star | Daily Sabah",
-          "url": "https://www.dailysabah.com/sports/football/trabzonspor-eye-crucial-conference-league-win-against-red-star"
-        },
-        {
           "title": "Red Star Belgrade vs Trabzonspor live today: How to watch on TV and online",
           "url": "https://www.goal.com/en-gb/news/red-star-belgrade-vs-trabzonspor-live-today-how-to-watch-on-tv-and-online/blt061e044a687b241e"
-        }
-      ]
-    },
-    {
-      "title": "oscar naasei",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 12:30:00 -0800",
-      "news": [
-        {
-          "title": "\"Barefoot, with a mother who sold charcoal\": the fairytale story of Oscar Naasei, Mourinho's latest weapon",
-          "url": "https://www.goal.com/en-in/news/barefoot-with-a-mother-who-sold-charcoal-the-fairytale-story-of-oscar-naasei-mourinho-s-latest-weapon/blt47f2a00890b9de82"
         },
         {
-          "title": "Real Madrid trio to be handed rare starts in Copa del Rey",
-          "url": "https://getfootballnewsspain.com/real-madrid-trio-to-be-handed-rare-starts-in-copa-del-rey/"
-        },
-        {
-          "title": "Óscar Naasei, from unloading trucks to Mourinho's squad",
-          "url": "https://www.tufutbolero.com/en/news/oscar-naasei-from-unloading-trucks-to-mourinho-s-squad-ea2038"
-        }
-      ]
-    },
-    {
-      "title": "real madrid match",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "Real Madrid : Mbappé, Bellingham et Courtois absents en Copa del Rey",
-          "url": "https://www.footmercato.net/a2655601343422168526-real-madrid-mbappe-bellingham-et-courtois-absents-en-copa-del-rey"
-        },
-        {
-          "title": "\"J'ai dit à Cucurella de se méfier\"",
-          "url": "https://real-france.fr/jai-dit-a-cucurella-de-se-mefier/"
-        },
-        {
-          "title": "« Pieds nus, avec une mère vendeuse de charbon » : l'histoire digne d'un conte d'Oscar Naasei, nouvelle arme de Mourinho",
-          "url": "https://fr.news.yahoo.com/sport/pieds-nus-m%C3%A8re-vendeuse-charbon-131125228.html"
+          "title": "Preview: Red Star Belgrade vs Trabzonspor - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html"
         }
       ]
     }
