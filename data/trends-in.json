@@ -2,195 +2,178 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T05:41:55.877584+00:00",
+  "fetched_at": "2026-12-17T06:53:50.014196+00:00",
   "trends": [
     {
-      "title": "சீருடை",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 21:20:00 -0800",
-      "news": [
-        {
-          "title": "அரசு, அரசு உதவிபெறும் பள்ளி மாணவர்களின் சீருடை மாற்றம்: நிபுணர்கள் குழு அமைப்பு!",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/17/change-in-uniforms-for-tamilnadu-government-and-government-aided-schools"
-        },
-        {
-          "title": "அரசு பள்ளி மாணவர் சீருடையை மாற்றம் செய்ய குழு அமைப்பு; தமிழக அரசு அறிவிப்பு",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/tamil-nadu-government-forms-committee-to-change-uniform-of-government-school-students/4405914"
-        },
-        {
-          "title": "அரசு மற்றும் அரசு உதவிபெறும் பள்ளிகளில் சீருடை மாற்றம் செய்ய குழு அமைப்பு",
-          "url": "https://www.dailythanthi.com/news/tamilnadu/committee-formed-to-revise-uniforms-in-government-and-government-aided-schools"
-        }
-      ]
-    },
-    {
-      "title": "ജിത്തു മാധവന്",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "‘രോമാഞ്ച’ത്തിൽ ചെറിയ പ്രതിഫലം, ‘സീനി’ൽ 8 കോടി, പ്രഭാസ് ചിത്രത്തിന് 50 കോടി?; ജിത്തു മാധവന്റെ തലവര മാറിയതെങ്ങനെ?",
-          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/16/jithu-madhavan-success-story.html"
-        },
-        {
-          "title": "പ്രഭാസിനെ രക്ഷപ്പെടുത്താന്‍ ജിത്തു മാധവനെങ്കിലും സാധിക്കുമോ? പുതിയ സിനിമയില്‍ പ്രതീക്ഷയോടെ ആരാധകര്‍",
-          "url": "https://malayalam.samayam.com/malayalam-cinema/celebrity-news/the-expectations-of-the-audience-regarding-the-film-directed-by-jithu-madhavan-starring-prabhas/articleshow/136780675.cms"
-        },
-        {
-          "title": "പ്രഭാസും ജിത്തു മാധവനും ഒന്നിക്കുന്നു: വമ്പൻ പ്രഖ്യാപനവുമായി യുവി ക്രിയേഷൻസ്",
-          "url": "https://www.keralakaumudi.com/cinema/news/prabhas-jithu-madhavan-new-movie-announcement-1837562"
-        }
-      ]
-    },
-    {
-      "title": "పశుగ్రాసం",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "సంక్షిప్తవార్తలు (11)",
-          "url": "https://www.eenadu.net/telugu-news/telangana/general/1899/126229563"
-        },
-        {
-          "title": "పశుగ్రాసం సాగుకు 14 వేల సాయం: మంత్రి సీతక్క",
-          "url": "https://www.ntnews.com/telangana/elangana-offers-%E2%82%B914000-per-acre-to-farmers-switching-from-paddy-to-fodder-cultivation-godavari-pushkaralu-works-reviewed-2586116"
-        },
-        {
-          "title": "పశుగ్రాసం సాగు చేస్తే రూ.14వేల ఆర్థిక సాయం: మంత్రి సీతక్క",
-          "url": "https://telugu.getlokalapp.com/telangana-news/rs-14000-financial-assistance-for-cultivating-fodder-minister-seethakka-17546972"
-        }
-      ]
-    },
-    {
-      "title": "சிம்மம்",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "சிம்மம் - இன்றைய ராசி பலன் (15.12.2026)",
-          "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/14/daily-predictions-4318"
-        },
-        {
-          "title": "சிம்மம் டிசம்பர் 2026 மாத ராசிபலன்: தொழில், காதல் மற்றும் நிதி",
-          "url": "https://www.astroved.com/articles/leo-monthly-tamil-horoscope-december-2026-career-success-finance-love-and-health-predictions"
-        },
-        {
-          "title": "சிம்மம் - இன்றைய ராசி பலன் (16.12.2026)",
-          "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/15/daily-predictions-4329"
-        }
-      ]
-    },
-    {
-      "title": "sanjay nishad",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 21:00:00 -0800",
-      "news": [
-        {
-          "title": "Will BJP pop the pill? Sanjay Nishad turns to SC quota stir for political survival",
-          "url": "https://www.thehindu.com/news/national/uttar-pradesh/will-bjp-pop-the-pill-sanjay-nishad-turns-to-sc-quota-stir-for-political-survival/article71821353.ece"
-        },
-        {
-          "title": "Will continue in NDA, says NISHAD party chief after meeting CM Adityanath",
-          "url": "https://theprint.in/india/will-continue-in-nda-says-nishad-party-chief-after-meeting-cm-adityanath/3128488/"
-        },
-        {
-          "title": "Video | Sanjay Nishad Announces Assembly March Over Reservation Demand | Yogi Adityanath",
-          "url": "https://www.ndtv.com/video/sanjay-nishad-announces-assembly-march-over-reservation-demand-yogi-adityanath-1210455"
-        }
-      ]
-    },
-    {
-      "title": "வண்டலூர்",
+      "title": "गौतम गंभीर",
       "traffic": "1000+",
-      "published_at": "Wed, 16 Dec 2026 21:00:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 22:40:00 -0800",
       "news": [
         {
-          "title": "ஆள் பற்றாக்குறை, தாழ்ப்பாள் அருகே வெல்டிங்! வண்டலூர் புலி தப்பியதன் பின்னணி?",
-          "url": "https://www.dinamani.com/latest-news/sirappu-seithigal/2026/Dec/15/staff-shortage-welding-near-the-latch-what-lies-behind-the-escape-of-the-vandalur-tiger"
+          "title": "VIDEO: कोच गंभीर ने बढ़ाया हाथ, लेकिन बिना रुके आगे बढ़ गए सिराज! क्या टीम इंडिया के ड्रेसिंग रूम में सबकुछ सही नहीं?",
+          "url": "https://www.aajtak.in/sports/cricket/story/mohammed-siraj-ignores-gautam-gambhir-handshake-viral-video-sparks-rift-speculation-aksp-dskc-2722409-2026-12-15"
         },
         {
-          "title": "Ambasamudram | CM Vijay | பெரும் எதிர்பார்ப்புக்கு நடுவே.. அம்பாசமுத்திரம் செல்கிறார் CM விஜய்",
-          "url": "https://www.thanthitv.com/news/breaking/ambasamudram-cm-vijay-%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D-%E0%AE%8E%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81-%E0%AE%A8%E0%AE%9F%E0%AF%81%E0%AE%B5%E0%AF%87-%E0%AE%85%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9A%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D-%E0%AE%9A%E0%AF%86%E0%AE%B2%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B1%E0%AE%BE%E0%AE%B0%E0%AF%8D-cm-%E0%AE%B5%E0%AE%BF%E0%AE%9C%E0%AE%AF%E0%AF%8D"
+          "title": "Fact Check: रोहित शर्मा ने नहीं मिलाया गौतम गंभीर से हाथ, जानें क्या है वायरल वीडियो",
+          "url": "https://www.abplive.com/sports/cricket/fact-chek-did-rohit-sharma-really-ignored-gautam-gambhir-handshake-after-india-vs-sri-lanka-2nd-odi-3228138"
         },
         {
-          "title": "“புலியைப் பிடித்தது எப்படி?” – முதல்வர் விஜய்யிடம் அமைச்சர் நேரில் விளக்கம்!",
-          "url": "https://www.nakkheeran.in/24-by-7-news/how-was-the-tiger-captured-minister-explains-in-person-to-chief-minister-vijay-12906442"
+          "title": "श्रीलंका के हेड कोच से मुस्कुराते हुए बात करते दिखे कोहली | गंभीर ने हाल ही में कोहली समेत कुछ... | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%B6-%E0%A4%B0-%E0%A4%B2-%E0%A4%95--%E0%A4%95--%E0%A4%B9-%E0%A4%A1-%E0%A4%95-%E0%A4%9A-%E0%A4%B8--%E0%A4%AE-%E0%A4%B8-%E0%A4%95-%E0%A4%B0-%E0%A4%A4--%E0%A4%B9-%E0%A4%8F-%E0%A4%AC-%E0%A4%A4-%E0%A4%95%E0%A4%B0%E0%A4%A4--%E0%A4%A6-%E0%A4%96--%E0%A4%95-%E0%A4%B9%E0%A4%B2--1797244683053"
         }
       ]
     },
     {
-      "title": "বিজয় দিবস (বাংলাদেশ)",
+      "title": "anna archive",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 21:00:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 22:30:00 -0800",
       "news": [
         {
-          "title": "মুক্তিযোদ্ধারা কেউ এলেন না, ভারতে বিজয় দিবস উদ্‌যাপনে কি মুখ ফেরাল বাংলাদেশ",
-          "url": "https://www.anandabazar.com/video/vijay-diwas-2026-no-delegation-from-bangladesh-in-army-programme-by-eastern-command-in-kolkata-dgtl/cid/1733516"
+          "title": "Anna’s Archive shuts down following suspected enforcement action",
+          "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/"
         },
         {
-          "title": "বিজয় দিবসে ১৯৭১ সালের যুদ্ধের বীর সেনাদের প্রতি শ্রদ্ধা নিবেদন করলেন প্রধানমন্ত্রী",
-          "url": "https://www.narendramodi.in/be/prime-minister-narendra-modi-pays-homage-to-1971-war-heroes-on-vijay-diwas-shares-a-sanskrit-subhashitam-highlighting-the-valour-of-brave-soldiers"
+          "title": "Piracy database Anna’s Archive says it is locked out of servers and likely to “end”",
+          "url": "https://www.thehindu.com/sci-tech/technology/piracy-database-annas-archive-says-it-is-locked-out-of-servers-and-likely-to-end/article71825510.ece"
         },
         {
-          "title": "কলকাতায় বাংলাদেশের উপ হাইকমিশন অফিসে বিজয় দিবস উদযাপিত",
-          "url": "https://www.thewall.in/bangladesh/photo-exhibition-on-the-liberation-war-and-a-discussion-meeting-held-at-the-bangladesh-deputy-high-commission-in-kolkata-to-mark-victory-day/tid/212043"
+          "title": "Anna’s Archive Shut Down: What Happened, and No Refunds",
+          "url": "https://adigitalboom.com/news/annas-archive-shut-down/"
         }
       ]
     },
     {
-      "title": "travancore devaswom board",
+      "title": "qwen 4",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "刚刚，谷歌全新模型Gemini Titanium上线",
+          "url": "https://m.36kr.com/p/4115587242788616"
+        },
+        {
+          "title": "Fortinet公布Gemini Titanium测试的出色结果：FTNT能否突破$181.9？",
+          "url": "https://tradersunion.com/zh/news/companies/show/4739933-fortinet-stock-rises-1-5percent-today/"
+        },
+        {
+          "title": "Google发布网络安全专用模型Gemini Titanium：48小时内发现逾百个零日漏洞（外部测试）",
+          "url": "https://www.digitaltoday.co.kr/cn/view/140376/google-unveils-gemini-titanium-security-focused-ai-finds-100-vulnerabilities-in-48-hours"
+        }
+      ]
+    },
+    {
+      "title": "टाटा स्टील",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 21:00:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 22:20:00 -0800",
       "news": [
         {
-          "title": "Sabarimala Aravana-ice cream fusion reels on social media stir debate, draw TDB’s ire",
-          "url": "https://www.thehindu.com/news/national/kerala/sabarimala-aravana-ice-cream-fusion-reels-on-social-media-stir-debate-draw-tdbs-ire/article71822357.ece"
+          "title": "Stock Market Crash: क्रैश हुआ शेयर बाजार... दनादन ट्रेड डील, फिर भी मूड खराब, ये है बड़ी वजह",
+          "url": "https://www.aajtak.in/business/news/story/stock-market-crash-amid-positive-signals-three-trade-deal-us-canada-and-eu-fta-tutc-dskc-2723767-2026-12-17"
         },
         {
-          "title": "Sabarimala: Kerala High Court Directs Expedited Digitalisation Of Pilgrim Services; Notes Plans For...",
-          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-rollout-of-digital-systems-for-sabarimala-virtual-queue-module-562578"
+          "title": "क्या शेयर मार्केट में आज लौटेगी रौनक, क्या कह रहे ग्लोबल संकेत? | Tap to know more | Inshorts",
+          "url": "https://inshorts.com/hi/news/gift-%E0%A4%A8-%E0%A4%AB-%E0%A4%9F--109-%E0%A4%85-%E0%A4%95-%E0%A4%A8-%E0%A4%9A---%E0%A4%95%E0%A4%AE%E0%A4%9C-%E0%A4%B0-%E0%A4%B6-%E0%A4%B0-%E0%A4%86%E0%A4%A4-%E0%A4%95--%E0%A4%B8-%E0%A4%95-%E0%A4%A4-1797478272428"
         },
         {
-          "title": "TDB chief flays misuse of Aravana for social media reels",
-          "url": "https://theprint.in/india/tdb-chief-flays-misuse-of-aravana-for-social-media-reels/3128061/"
+          "title": "सेंसेक्स में 200 अंक की गिरावट: 83,300 पर कारोबार कर रहा, निफ्टी भी 150 अंक नीचे; रियलटी और IT शेयर्स में ज...",
+          "url": "https://www.bhaskar.com/g/business/news/sensex-nifty-market-crash-realty-it-shares-selloff-live-update-140011660.html"
         }
       ]
     },
     {
-      "title": "anjali labtech ipo",
-      "traffic": "100+",
-      "published_at": "Wed, 16 Dec 2026 20:50:00 -0800",
+      "title": "சம்பளம்",
+      "traffic": "2000+",
+      "published_at": "Wed, 16 Dec 2026 22:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "silver prices india december 17",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "IPO Values Indian Lab-Grown Producer at Nearly $1B – Reports",
-          "url": "https://rapaport.com/news/ipo-values-indian-lab-grown-producer-at-nearly-1b-reports/"
+          "title": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+          "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-16-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797271726830.html"
         },
         {
-          "title": "Anjali Labtech IPO Date, Review, Price, Allotment Details",
-          "url": "https://ipowatch.in/anjali-labtech-ipo-details/"
+          "title": "Gold Rate Today, December 17: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Chennai, Bengaluru And Hyderabad",
+          "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-17-check-24k-22k-and-18k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-hyderabad-12475601"
         },
         {
-          "title": "Anjali Labtech to launch ₹1,100 cr IPO on Dec 18, valuation at ₹9,000 cr",
-          "url": "https://www.business-standard.com/markets/ipo/anjali-labtech-to-launch-1-100-cr-ipo-on-dec-18-valuation-at-9-000-cr-126121500231_1.html"
+          "title": "Gold prices see steep weekly fall in India | Gold has dipped ₹235/10 grams so far this month | Inshorts",
+          "url": "https://inshorts.com/en/news/gold-prices-see-steep-weekly-fall-in-india-1797427939310"
         }
       ]
     },
     {
-      "title": "l&t share price",
+      "title": "appl containers ipo",
       "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 20:50:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "L&T staff, Keolis stay put as Telangana takes Hyderabad metro reins",
-          "url": "https://www.thehindu.com/news/cities/Hyderabad/lt-staff-keolis-stay-put-as-telangana-takes-hyderabad-metro-reins/article71823746.ece"
+          "title": "APPL Containers' Rs 307-crore IPO opens today. Check company financials, price band and other key details",
+          "url": "https://m.economictimes.com/markets/ipos/fpos/appl-containers-rs-307-crore-ipo-opens-today-check-company-financials-price-band-and-other-key-details/articleshow/136806856.cms"
         },
         {
-          "title": "Hyderabad Metro Rail gets new management after HMRL acquires Larsen & Toubro stakes",
-          "url": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/16/hyderabad-metro-rail-gets-new-management-after-hmrl-acquires-larsen-toubro-stakes"
+          "title": "APPL Containers raises Rs 92 crore from anchor investors ahead of IPO",
+          "url": "https://www.moneycontrol.com/news/business/ipo/appl-containers-raises-rs-92-crore-from-anchor-investors-ahead-of-ipo-14105691.html"
         },
         {
-          "title": "L&T completes sale of Hyderabad Metro to Telangana government",
-          "url": "https://infra.economictimes.indiatimes.com/news/railways/lt-completes-sale-of-hyderabad-metro-to-telangana-government/136782745"
+          "title": "APPL Containers' INR 307 crore IPO to open on 17 December; price band fixed at INR 774–819 per share",
+          "url": "https://propnewstime.com/latestnewsstories/NDI4ODk=/appl-containers-inr-307-crore-ipo-to-open-on-17-december-price-band-fixed-at-inr-774-819-per-share"
+        }
+      ]
+    },
+    {
+      "title": "दिशा वकानी",
+      "traffic": "1000+",
+      "published_at": "Wed, 16 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "Dayaben B-Grade Film: 'संस्कारी' दयाबेन ने मजबूरी में की बोल्ड फिल्म, आइटम सॉन्ग में पहनी बिकिनी, तारक मेहता से बनीं स्टार",
+          "url": "https://www.aajtak.in/entertainment/television/photo/taarak-mehta-ka-ooltah-chashmah-dayaben-aka-disha-vakani-b-grade-film-bikini-look-flaunts-boldness-tmovh-2723745-2026-12-17"
+        },
+        {
+          "title": "Disha Vakani Transformation: 2 बच्चों की मां बनकर इतना बदली 'दयाबेन', 9 साल में हुआ ट्रांसफॉर्मेशन, चेहरे पर दिखी उम्र, इतने बड़े हैं बच्चे",
+          "url": "https://www.aajtak.in/entertainment/television/photo/disha-vakani-aka-dayaben-transformation-mother-of-two-kids-housewife-simple-lifestyle-no-makeup-taara-mehta-show-tmovh-2723039-2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "ಸೀರೆ",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "ಭಾರೀ ಟ್ರೆಂಡಿಂಗ್‌ನಲ್ಲಿರುವ 7 ತರಹದ ಡ್ಯುಯಲ್-ಟೋನ್ ಸೀರೆ ಬಣ್ಣಗಳು",
+          "url": "https://vijaykarnataka.com/web-stories/lifestyle/dual-tone-sarees-7-colour-combinations-worth-trying/photoshow/136760978.cms"
+        },
+        {
+          "title": "ಟಾಪ್ ನಟಿಯರಿಗೆ ಸೀರೆ ಉಡಿಸಲು ಇವನೇ ಬೇಕು! ಎಲ್ಲಿಯ ಹುಡುಗ, ಒಂದು ಸೀರೆ ಉಡಿಸಿದರೆ ಎಷ್ಟು ಚಾರ್ಜ್ ಮಾಡ್ತಾರೆ?",
+          "url": "https://kannada.asianetnews.com/entertainment/indian-origin-renowned-malaysian-saree-draping-artist-thivyan-jayaruben-specializes-in-styling-sarees-for-top-actresses/articleshow-0fk73y0"
+        },
+        {
+          "title": "ಸೀರೆಯೊಂದಿಗೆ ಹೊಂದುವ 7 ತರಹದ ಸೊಗಸಾದ ಲೆದರ್ ಹ್ಯಾಂಡ್‌ಬ್ಯಾಗ್ ಕಾಂಬಿನೇಷನ್‌ಗಳು",
+          "url": "https://vijaykarnataka.com/web-stories/lifestyle/leather-handbags-with-sarees-7-elegant-combinations-to-try/photoshow/136811105.cms"
+        }
+      ]
+    },
+    {
+      "title": "വിരാട് കോഹ്ലി",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 21:40:00 -0800",
+      "news": [
+        {
+          "title": "ചിന്നസ്വാമിയിൽ കോഹ്‌ലിയും രോഹിത്തും അവസാനമായി ഇറങ്ങുന്നുവോ? ആരാധകരുടെ ആവേശം, സത്യം ഇതാണ്",
+          "url": "https://malayalam.mykhel.com/cricket/india-vs-sri-lanka-2nd-odi-kohli-rohit-last-match-chinnaswamy-011-117309.html"
+        },
+        {
+          "title": "വിന്‍റേജ് രോ-കോ ഷോ 2027ലും തുടരുമോ?",
+          "url": "https://www.deepika.com/sports/cricket/all/ro-ko-fireworks-in-vizag-will-it-blaze-in-2027-too-229667"
+        },
+        {
+          "title": "കോഹ്‌ലിയെ ഒന്നു കാണാൻ കാത്തുനിന്നത് നൂറുകണക്കിന് പേർ; നിരാശരായി മടങ്ങി ആരാധകർ",
+          "url": "https://malayalam.indianexpress.com/sports/fans-waited-catch-glimpse-of-virat-kohli-chinnaswamy-stadium-12912670"
         }
       ]
     }
