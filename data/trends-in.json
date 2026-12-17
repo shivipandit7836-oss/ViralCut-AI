@@ -2,178 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T06:53:50.014196+00:00",
+  "fetched_at": "2026-12-17T07:56:27.269176+00:00",
   "trends": [
     {
-      "title": "गौतम गंभीर",
-      "traffic": "1000+",
-      "published_at": "Wed, 16 Dec 2026 22:40:00 -0800",
-      "news": [
-        {
-          "title": "VIDEO: कोच गंभीर ने बढ़ाया हाथ, लेकिन बिना रुके आगे बढ़ गए सिराज! क्या टीम इंडिया के ड्रेसिंग रूम में सबकुछ सही नहीं?",
-          "url": "https://www.aajtak.in/sports/cricket/story/mohammed-siraj-ignores-gautam-gambhir-handshake-viral-video-sparks-rift-speculation-aksp-dskc-2722409-2026-12-15"
-        },
-        {
-          "title": "Fact Check: रोहित शर्मा ने नहीं मिलाया गौतम गंभीर से हाथ, जानें क्या है वायरल वीडियो",
-          "url": "https://www.abplive.com/sports/cricket/fact-chek-did-rohit-sharma-really-ignored-gautam-gambhir-handshake-after-india-vs-sri-lanka-2nd-odi-3228138"
-        },
-        {
-          "title": "श्रीलंका के हेड कोच से मुस्कुराते हुए बात करते दिखे कोहली | गंभीर ने हाल ही में कोहली समेत कुछ... | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%B6-%E0%A4%B0-%E0%A4%B2-%E0%A4%95--%E0%A4%95--%E0%A4%B9-%E0%A4%A1-%E0%A4%95-%E0%A4%9A-%E0%A4%B8--%E0%A4%AE-%E0%A4%B8-%E0%A4%95-%E0%A4%B0-%E0%A4%A4--%E0%A4%B9-%E0%A4%8F-%E0%A4%AC-%E0%A4%A4-%E0%A4%95%E0%A4%B0%E0%A4%A4--%E0%A4%A6-%E0%A4%96--%E0%A4%95-%E0%A4%B9%E0%A4%B2--1797244683053"
-        }
-      ]
-    },
-    {
-      "title": "anna archive",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "Anna’s Archive shuts down following suspected enforcement action",
-          "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/"
-        },
-        {
-          "title": "Piracy database Anna’s Archive says it is locked out of servers and likely to “end”",
-          "url": "https://www.thehindu.com/sci-tech/technology/piracy-database-annas-archive-says-it-is-locked-out-of-servers-and-likely-to-end/article71825510.ece"
-        },
-        {
-          "title": "Anna’s Archive Shut Down: What Happened, and No Refunds",
-          "url": "https://adigitalboom.com/news/annas-archive-shut-down/"
-        }
-      ]
-    },
-    {
-      "title": "qwen 4",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "刚刚，谷歌全新模型Gemini Titanium上线",
-          "url": "https://m.36kr.com/p/4115587242788616"
-        },
-        {
-          "title": "Fortinet公布Gemini Titanium测试的出色结果：FTNT能否突破$181.9？",
-          "url": "https://tradersunion.com/zh/news/companies/show/4739933-fortinet-stock-rises-1-5percent-today/"
-        },
-        {
-          "title": "Google发布网络安全专用模型Gemini Titanium：48小时内发现逾百个零日漏洞（外部测试）",
-          "url": "https://www.digitaltoday.co.kr/cn/view/140376/google-unveils-gemini-titanium-security-focused-ai-finds-100-vulnerabilities-in-48-hours"
-        }
-      ]
-    },
-    {
-      "title": "टाटा स्टील",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "Stock Market Crash: क्रैश हुआ शेयर बाजार... दनादन ट्रेड डील, फिर भी मूड खराब, ये है बड़ी वजह",
-          "url": "https://www.aajtak.in/business/news/story/stock-market-crash-amid-positive-signals-three-trade-deal-us-canada-and-eu-fta-tutc-dskc-2723767-2026-12-17"
-        },
-        {
-          "title": "क्या शेयर मार्केट में आज लौटेगी रौनक, क्या कह रहे ग्लोबल संकेत? | Tap to know more | Inshorts",
-          "url": "https://inshorts.com/hi/news/gift-%E0%A4%A8-%E0%A4%AB-%E0%A4%9F--109-%E0%A4%85-%E0%A4%95-%E0%A4%A8-%E0%A4%9A---%E0%A4%95%E0%A4%AE%E0%A4%9C-%E0%A4%B0-%E0%A4%B6-%E0%A4%B0-%E0%A4%86%E0%A4%A4-%E0%A4%95--%E0%A4%B8-%E0%A4%95-%E0%A4%A4-1797478272428"
-        },
-        {
-          "title": "सेंसेक्स में 200 अंक की गिरावट: 83,300 पर कारोबार कर रहा, निफ्टी भी 150 अंक नीचे; रियलटी और IT शेयर्स में ज...",
-          "url": "https://www.bhaskar.com/g/business/news/sensex-nifty-market-crash-realty-it-shares-selloff-live-update-140011660.html"
-        }
-      ]
-    },
-    {
-      "title": "சம்பளம்",
+      "title": "hobart hurricanes vs brisbane heat",
       "traffic": "2000+",
-      "published_at": "Wed, 16 Dec 2026 22:10:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 23:40:00 -0800",
+      "news": [
+        {
+          "title": "Ellis to miss Hurricanes opener as interim skipper revealed",
+          "url": "https://www.cricket.com.au/news/4624663/nathan-ellis-injury-update-ben-mcdermott-captain-shai-hope-nikhil-chaudhary-hobart-hurricanes-predicted-xi-latest-news"
+        },
+        {
+          "title": "Match Predictions: Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat - December 17th",
+          "url": "https://www.cricketworld.com/match-predictions-big-bash-league-2026-27-4th-match-hobart-hurricanes-vs-brisbane-heat-december-17th/114849.htm"
+        },
+        {
+          "title": "McDermott to lead Hurricanes in BBL|16 opener",
+          "url": "https://www.hobarthurricanes.com.au/news/4624595/mcdermott-to-lead-hurricanes-in-bbl16-opener"
+        }
+      ]
+    },
+    {
+      "title": "asa tribe",
+      "traffic": "2000+",
+      "published_at": "Wed, 16 Dec 2026 23:40:00 -0800",
+      "news": [
+        {
+          "title": "England reshuffle squad on eve of first South Africa Test | ICC World Test Championship",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/england-reshuffle-squad-on-eve-of-first-south-africa-test"
+        },
+        {
+          "title": "Tribe called up to Test squad as McKinney heads home with fractured finger",
+          "url": "https://www.espn.in/cricket/story/_/id/50799610/eng-vs-sa-tests-tribe-called-test-squad-mckinney-heads-home-fractured-finger"
+        },
+        {
+          "title": "South Africa vs England live: Score and latest first Test updates",
+          "url": "https://www.telegraph.co.uk/cricket/2026/12/17/south-africa-vs-england-live-score-latest-1st-test-updates/"
+        }
+      ]
+    },
+    {
+      "title": "emilio gay",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 23:40:00 -0800",
+      "news": [
+        {
+          "title": "PSL attempt to lure Harry Brook with huge offer",
+          "url": "https://www.thecricketer.com/Topics/england-premium/psl_attempt_lure_harry_brook_huge_offer.html?t=639328751654984763"
+        },
+        {
+          "title": "Surrey 'too big a pull' for Hollioake accepts Fulton",
+          "url": "https://www.bbc.com/sport/cricket/articles/c6074yl78yr0o"
+        },
+        {
+          "title": "News Digest - December 2026",
+          "url": "https://www.cricbuzz.com/cricket-news/141202/news-digest-december-2026-cricbuzzcom"
+        }
+      ]
+    },
+    {
+      "title": "ollie robinson",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 23:40:00 -0800",
+      "news": [
+        {
+          "title": "Back in favour but points still to prove, Ollie Robinson faces latest test of character",
+          "url": "https://www.cricinfo.com/story/sa-vs-eng-ollie-robinson-is-back-in-favour-but-with-points-still-to-prove-1567004"
+        },
+        {
+          "title": "Ollie Robinson on England, wobble seam and the day he almost quit: ‘I wasn’t enjoying it. Now I want to be the best’",
+          "url": "https://www.nytimes.com/athletic/7854875/2026/12/14/cricket-ollie-robinson-england-wobble-south-africa-interview/"
+        },
+        {
+          "title": "Ollie Robinson 'felt like retiring' after England axe but now welcomes South Africa challenge after dream return",
+          "url": "https://www.skysports.com/cricket/news/13621305/ollie-robinson-felt-like-retiring-after-england-axe-but-now-welcomes-south-africa-challenge-after-dream-return"
+        }
+      ]
+    },
+    {
+      "title": "jofra archer",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 23:40:00 -0800",
+      "news": [
+        {
+          "title": "Jofra Archer can take his England career to next level if used properly in South Africa | Mark Ramprakash",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/jofra-archer-england-south-africa-cricket"
+        },
+        {
+          "title": "Archer's big test Fast bowler can take his career to another level, but has to be used properly",
+          "url": "https://www.magzter.com/stories/newspaper/The-Guardian/ARCHERS-BIG-TEST-FAST-BOWLER-CAN-TAKE-HIS-CAREER-TO-ANOTHER-LEVEL-BUT-HAS-TO-BE-USED-PROPERLY"
+        },
+        {
+          "title": "Sir Geoffrey Boycott: Archer has failed to fulfil his talent - this is how Root must use him",
+          "url": "https://www.telegraph.co.uk/cricket/2026/12/13/geoffrey-boycott-archer-has-failed-to-fulfil-his-talent/"
+        }
+      ]
+    },
+    {
+      "title": "నక్షత్రం",
+      "traffic": "500+",
+      "published_at": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "Mars Gochar 2026: కుజుడి నక్షత్ర మార్పు వేళ ఏ రాశుల వారికి సవాళ్లు ఎదురయ్యే అవకాశం?",
+          "url": "https://telugu.samayam.com/astrology/planets-in-retrograde/mars-enters-in-purva-phalguni-nakshatra-on-19-december-2026-which-zodiac-signs-may-need-to-be-extra-cautious/articleshow/136787784.cms"
+        },
+        {
+          "title": "మరో 25 రోజులు ఈ రాశులకు తిరుగులేదు.. చేతినిండా డబ్బు, కొత్త ఉద్యోగ అవకాశాలు! | Hindustan Times Telugu",
+          "url": "https://www.hindustantimes.com/telugu/rasi-phalalu/mars-rashifal-mangal-gochar-25-day-gets-job-offers-wealth-jackpot-to-aries-gemini-libra-scorpio-pisces-261797478418495.html"
+        },
+        {
+          "title": "Zodiac Signs: కీలక గ్రహాల అనుగ్రహం.. వీరి సీక్రెట్ ప్లాన్స్ సక్సెస్ కావడం పక్కా..!",
+          "url": "https://tv9telugu.com/photo-gallery/spiritual-photos/5-mystery-zodiac-signs-these-signs-keep-their-plans-secret-and-achieve-their-goals-1980256.html"
+        }
+      ]
+    },
+    {
+      "title": "sa बनाम eng",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "South Africa Vs England, Match yet to begin",
+          "url": "https://navbharattimes.indiatimes.com/sports/cricket/live-score/sa-vs-eng/12-17-2026/scoreboard/matchid-saen12172026269793.cms"
+        },
+        {
+          "title": "SA vs ENG: कब, कहां और कैसे देखें साउथ अफ्रीका और इंग्लैंड का टेस्ट मैच? जानें लाइव टेलीकास्ट की डिटेल",
+          "url": "https://www.prabhatkhabar.com/sports/sa-vs-eng-1st-test-live-streaming-when-where-kab-kaha-dekhe-live-match"
+        },
+        {
+          "title": "पहला टेस्ट: इंग्लैंड के खिलाफ मुकाबले के लिए साउथ अफ्रीकी प्लेइंग इलेवन घोषित, प्रीटोरियस की वापसी",
+          "url": "https://deshbandhump.com/post/pahala-testa-inglainda-ke-khilapha-mukabale-ke-lie-sautha-aphriki-pleinga-ilevana-ghosita-pritoriyasa-ki-vapasi"
+        }
+      ]
+    },
+    {
+      "title": "is thor dead in doomsday",
+      "traffic": "200+",
+      "published_at": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "Who dies in Avengers: Doomsday? The full list of character deaths is here",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-who-dies/"
+        },
+        {
+          "title": "Avengers: Doomsday deaths explained: Which superheroes are killed by Doctor Doom? Who may return in Avenge",
+          "url": "https://m.economictimes.com/entertainment/hollywood/avengers-doomsday-deaths-explained-which-superheroes-are-killed-by-doctor-doom-who-may-return-in-avengers-secret-wars/articleshow/136793885.cms"
+        },
+        {
+          "title": "The Russo Brothers Lost Sleep Over Killing Marvel Characters in AVENGERS: DOOMSDAY: “It’s Like Friends Dying”",
+          "url": "https://geektyrant.com/news/the-russo-brothers-lost-sleep-over-killing-marvel-characters-in-avengers-doomsday-its-like-friends-dying"
+        }
+      ]
+    },
+    {
+      "title": "సుడిగాలి సుధీర్",
+      "traffic": "1000+",
+      "published_at": "Wed, 16 Dec 2026 23:00:00 -0800",
       "news": []
     },
     {
-      "title": "silver prices india december 17",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-          "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-16-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797271726830.html"
-        },
-        {
-          "title": "Gold Rate Today, December 17: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Chennai, Bengaluru And Hyderabad",
-          "url": "https://www.ndtvprofit.com/markets/gold-rate-today-december-17-check-24k-22k-and-18k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-hyderabad-12475601"
-        },
-        {
-          "title": "Gold prices see steep weekly fall in India | Gold has dipped ₹235/10 grams so far this month | Inshorts",
-          "url": "https://inshorts.com/en/news/gold-prices-see-steep-weekly-fall-in-india-1797427939310"
-        }
-      ]
-    },
-    {
-      "title": "appl containers ipo",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "APPL Containers' Rs 307-crore IPO opens today. Check company financials, price band and other key details",
-          "url": "https://m.economictimes.com/markets/ipos/fpos/appl-containers-rs-307-crore-ipo-opens-today-check-company-financials-price-band-and-other-key-details/articleshow/136806856.cms"
-        },
-        {
-          "title": "APPL Containers raises Rs 92 crore from anchor investors ahead of IPO",
-          "url": "https://www.moneycontrol.com/news/business/ipo/appl-containers-raises-rs-92-crore-from-anchor-investors-ahead-of-ipo-14105691.html"
-        },
-        {
-          "title": "APPL Containers' INR 307 crore IPO to open on 17 December; price band fixed at INR 774–819 per share",
-          "url": "https://propnewstime.com/latestnewsstories/NDI4ODk=/appl-containers-inr-307-crore-ipo-to-open-on-17-december-price-band-fixed-at-inr-774-819-per-share"
-        }
-      ]
-    },
-    {
-      "title": "दिशा वकानी",
+      "title": "ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್",
       "traffic": "1000+",
-      "published_at": "Wed, 16 Dec 2026 21:50:00 -0800",
+      "published_at": "Wed, 16 Dec 2026 23:00:00 -0800",
       "news": [
         {
-          "title": "Dayaben B-Grade Film: 'संस्कारी' दयाबेन ने मजबूरी में की बोल्ड फिल्म, आइटम सॉन्ग में पहनी बिकिनी, तारक मेहता से बनीं स्टार",
-          "url": "https://www.aajtak.in/entertainment/television/photo/taarak-mehta-ka-ooltah-chashmah-dayaben-aka-disha-vakani-b-grade-film-bikini-look-flaunts-boldness-tmovh-2723745-2026-12-17"
+          "title": "IND vs SL : ಗಿಲ್, ಸಿರಾಜ್ ನಡುವೆ ಇರುಸು-ಮುರುಸು; ಮೈದಾನದಲ್ಲಿ ಹೈವೋಲ್ಟೇಜ್ ಡ್ರಾಮಾ; ಮಧ್ಯಪ್ರವೇಶಿಸಿದ ಕನ್ನಡಿಗ",
+          "url": "https://kannada.asianetnews.com/cricket-sports/ind-vs-sl-shubman-gill-mohammed-siraj-heated-moment-kl-rahul/articleshow-hmovlco"
         },
         {
-          "title": "Disha Vakani Transformation: 2 बच्चों की मां बनकर इतना बदली 'दयाबेन', 9 साल में हुआ ट्रांसफॉर्मेशन, चेहरे पर दिखी उम्र, इतने बड़े हैं बच्चे",
-          "url": "https://www.aajtak.in/entertainment/television/photo/disha-vakani-aka-dayaben-transformation-mother-of-two-kids-housewife-simple-lifestyle-no-makeup-taara-mehta-show-tmovh-2723039-2026-12-16"
-        }
-      ]
-    },
-    {
-      "title": "ಸೀರೆ",
-      "traffic": "200+",
-      "published_at": "Wed, 16 Dec 2026 21:50:00 -0800",
-      "news": [
-        {
-          "title": "ಭಾರೀ ಟ್ರೆಂಡಿಂಗ್‌ನಲ್ಲಿರುವ 7 ತರಹದ ಡ್ಯುಯಲ್-ಟೋನ್ ಸೀರೆ ಬಣ್ಣಗಳು",
-          "url": "https://vijaykarnataka.com/web-stories/lifestyle/dual-tone-sarees-7-colour-combinations-worth-trying/photoshow/136760978.cms"
+          "title": "ಸಿರಾಜ್ ಬೆನ್ನಿಗೆ ನಿಂತ ಬ್ರೆಟ್ ಲೀ: 'ಸ್ಪೋರ್ಟ್ಸ್ ಕಾರ್‌ ಅನ್ನು ಗ್ಯಾರೇಜ್‌ನಲ್ಲಿ ನಿಲ್ಲಿಸುವುದರಲ್ಲಿ ಅರ್ಥವಿಲ್ಲ' ಎಂದಿದ್ದೇಕೆ?",
+          "url": "https://vijaykarnataka.com/sports/cricket/news/brett-lee-backs-mohammed-siraj-comparing-with-sports-car-in-garage/articleshow/136647739.cms"
         },
         {
-          "title": "ಟಾಪ್ ನಟಿಯರಿಗೆ ಸೀರೆ ಉಡಿಸಲು ಇವನೇ ಬೇಕು! ಎಲ್ಲಿಯ ಹುಡುಗ, ಒಂದು ಸೀರೆ ಉಡಿಸಿದರೆ ಎಷ್ಟು ಚಾರ್ಜ್ ಮಾಡ್ತಾರೆ?",
-          "url": "https://kannada.asianetnews.com/entertainment/indian-origin-renowned-malaysian-saree-draping-artist-thivyan-jayaruben-specializes-in-styling-sarees-for-top-actresses/articleshow-0fk73y0"
-        },
-        {
-          "title": "ಸೀರೆಯೊಂದಿಗೆ ಹೊಂದುವ 7 ತರಹದ ಸೊಗಸಾದ ಲೆದರ್ ಹ್ಯಾಂಡ್‌ಬ್ಯಾಗ್ ಕಾಂಬಿನೇಷನ್‌ಗಳು",
-          "url": "https://vijaykarnataka.com/web-stories/lifestyle/leather-handbags-with-sarees-7-elegant-combinations-to-try/photoshow/136811105.cms"
-        }
-      ]
-    },
-    {
-      "title": "വിരാട് കോഹ്ലി",
-      "traffic": "500+",
-      "published_at": "Wed, 16 Dec 2026 21:40:00 -0800",
-      "news": [
-        {
-          "title": "ചിന്നസ്വാമിയിൽ കോഹ്‌ലിയും രോഹിത്തും അവസാനമായി ഇറങ്ങുന്നുവോ? ആരാധകരുടെ ആവേശം, സത്യം ഇതാണ്",
-          "url": "https://malayalam.mykhel.com/cricket/india-vs-sri-lanka-2nd-odi-kohli-rohit-last-match-chinnaswamy-011-117309.html"
-        },
-        {
-          "title": "വിന്‍റേജ് രോ-കോ ഷോ 2027ലും തുടരുമോ?",
-          "url": "https://www.deepika.com/sports/cricket/all/ro-ko-fireworks-in-vizag-will-it-blaze-in-2027-too-229667"
-        },
-        {
-          "title": "കോഹ്‌ലിയെ ഒന്നു കാണാൻ കാത്തുനിന്നത് നൂറുകണക്കിന് പേർ; നിരാശരായി മടങ്ങി ആരാധകർ",
-          "url": "https://malayalam.indianexpress.com/sports/fans-waited-catch-glimpse-of-virat-kohli-chinnaswamy-stadium-12912670"
+          "title": "'ಅವರು ದುಃಖಿತರಾಗಿದ್ದಾರೆಂದು ಎಂದಿಗೂ ಅನ್ನಿಸಲಿಲ್ಲ': ಭಾವನೆಗಳನ್ನು ಹತೋಟಿಯಲ್ಲಿಟ್ಟುಕೊಂಡ ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ ಬಗ್ಗೆ ಇಶಾನ್ ಕಿಶನ್!",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/17/not-a-single-moment-where-we-felt-hes-sad-ishan-kishan-lauds-mohammed-sirajs-work-ethic"
         }
       ]
     }
