@@ -2,8 +2,141 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T16:39:11.829496+00:00",
+  "fetched_at": "2026-12-17T17:31:48.645283+00:00",
   "trends": [
+    {
+      "title": "rashid khan",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 09:10:00 -0800",
+      "news": [
+        {
+          "title": "ACB warns of reciprocal NOC action over ECB's APL stance",
+          "url": "https://www.cricbuzz.com/cricket-news/141281/afghanistan-cricket-board-warns-of-reciprocal-noc-action-over-ecbs-apl-stance-cricbuzzcom"
+        },
+        {
+          "title": "Afghanistan Premier League: Afghan players could be barred from English competitions",
+          "url": "https://www.bbc.com/sport/cricket/articles/cmkgd8944q59o"
+        },
+        {
+          "title": "ACB issues Hundred threat amid NOCs tussle with ECB",
+          "url": "https://www.cricinfo.com/story/acb-issues-hundred-threat-amid-nocs-tussle-with-ecb-1567027"
+        }
+      ]
+    },
+    {
+      "title": "xmen",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 09:10:00 -0800",
+      "news": [
+        {
+          "title": "Only Marvel Nerds Will Be Able To Score 12/12 On This X-Men Trivia Quiz",
+          "url": "https://www.buzzfeed.com/dannicaramirez/x-men-trivia-quiz-avengers-doomsday"
+        },
+        {
+          "title": "The X-Men In Avengers: Doomsday Has Me Super Confused About The Timelines, And Now I'm Annoyed",
+          "url": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/x-men-in-avengers-doomsday-super-confused-about-timelines-now-annoyed"
+        },
+        {
+          "title": "BuzzFeed Revisits the Fox X Men Movie Universe",
+          "url": "https://peradaban.id/en/buzzfeed-fox-x-men-movie-universe"
+        }
+      ]
+    },
+    {
+      "title": "modi news",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 09:10:00 -0800",
+      "news": [
+        {
+          "title": "PM Modi holds talks with Zelenskyy, focusses on ending Ukraine war",
+          "url": "https://www.thehindu.com/news/national/pm-modi-ukrainian-president-zelenskyy-meet-in-brussels-updates/article71826799.ece"
+        },
+        {
+          "title": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources",
+          "url": "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784"
+        },
+        {
+          "title": "PM Narendra Modi meets Ukrainian President Volodymyr Zelenskyy in Brussels",
+          "url": "https://www.telegraphindia.com/world/pm-narendra-modi-meets-ukrainian-president-volodymyr-zelenskyy-in-brussels/cid/2194858"
+        }
+      ]
+    },
+    {
+      "title": "vikalp tiwari cricketer",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 09:00:00 -0800",
+      "news": [
+        {
+          "title": "Who are Siddharth Joon, B Yeswanth and Uday Saharan?",
+          "url": "https://www.cricbuzz.com/cricket-news/141307/who-are-uday-saharan-and-vikalp-tiwari-cricbuzzcom"
+        },
+        {
+          "title": "RECORD ALERT! Siddharth Joon becomes most expensive uncapped player at INR 19.75 Crore",
+          "url": "https://www.iplt20.com/videos/s-record-alert-siddharth-joon-becomes-most-expensive-uncapped-player-at-inr-1975-crore-r87ima"
+        },
+        {
+          "title": "Rs 19.75 crore on Wednesday, out first ball on Thursday: Siddharth Joon’s two days in cricket",
+          "url": "https://www.telegraphindia.com/sports/cricket/siddharth-joon-golden-duck-a-day-after-record-rs-19-75-crore-ipl-deal/cid/2194854"
+        }
+      ]
+    },
+    {
+      "title": "മദ്രാസ് ഹൈക്കോടതി",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 09:00:00 -0800",
+      "news": [
+        {
+          "title": "‘തമിഴ്നാട്ടില്‍ രാഷ്ട്രപതി ഭരണം ഏര്‍പ്പെടുത്തും; സിആര്‍പിഎഫിനെ നിയോഗിക്കും’: മുന്നറിയിപ്പുമായി മദ്രാസ് ഹൈക്കോടതി",
+          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/17/madras-high-court-criticizes-tamil-nadu-government.html"
+        },
+        {
+          "title": "‘തമിഴ്നാട്ടില്‍ രാഷ്ട്രപതി ഭരണം ഏര്‍പ്പെടുത്തും; സിആര്‍പിഎഫിനെ നിയോഗിക്കും’; മുന്നറിയിപ്പുമായി മദ്രാസ് ഹൈക്കോടതി",
+          "url": "https://www.manoramanews.com/india/law-and-justice/2026/12/17/madras-high-court-warn-president-rule-and-crpf-in-tamilnadu.html"
+        },
+        {
+          "title": "'തമിഴ്നാട്ടിൽ രാഷ്ട്രപതി ഭരണം ഏർപ്പെടുത്തും, സിആർപിഎഫിനെ വിന്യസിക്കും'; വിജയ് സർക്കാരിന് ഹൈക്കോടതിയുടെ മുന്നറിയിപ്പ്",
+          "url": "https://www.keralakaumudi.com/news-360/national/tamil-nadu-president-rule-vijay-government-1838024"
+        }
+      ]
+    },
+    {
+      "title": "sunny deol",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 08:50:00 -0800",
+      "news": [
+        {
+          "title": "Saif Ali Khan, Aditi Rao Hydari, Siddharth part of Netflix’s 2026 Success Party video",
+          "url": "https://www.telegraphindia.com/entertainment/saif-ali-khan-aditi-rao-hydari-siddharth-part-of-netflixs-2026-success-party-video/cid/2194698"
+        },
+        {
+          "title": "Netflix India marks 10 years with star-studded campaign film",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/netflix-india-marks-10-years-with-star-studded-campaign-film/136788455"
+        },
+        {
+          "title": "Saif’s Ghalib, Sunny Deol’s humour and a disco. Netflix India throws a success party",
+          "url": "https://theprint.in/entertainment/saifs-ghalib-sunny-deols-humour-and-a-disco-netflix-india-throws-a-success-party/3128939/"
+        }
+      ]
+    },
+    {
+      "title": "nicholas pooran",
+      "traffic": "500+",
+      "published_at": "Thu, 17 Dec 2026 08:30:00 -0800",
+      "news": [
+        {
+          "title": "Nicholas Pooran Stats",
+          "url": "https://www.iplt20.com/players/26601efd-f23c-4df8-8083-fa50f40922ea/nicholas-pooran/stats"
+        },
+        {
+          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Scorecard",
+          "url": "https://www.cricbuzz.com/live-cricket-scorecard/175463/mie-vs-dcp-eliminator-international-league-t20-2026"
+        },
+        {
+          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Commentary",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/175463/dcp-vs-mie-eliminator-ilt20-026"
+        }
+      ]
+    },
     {
       "title": "fabrizio romano",
       "traffic": "1000+",
@@ -37,8 +170,8 @@
           "url": "https://www.marvel.com/articles/movies/avengers-doomsday-joe-anthony-russo-interview"
         },
         {
-          "title": "Avengers: Doomsday: Why Robert Downey Jr.'s Doctor Doom is more terrifying when he is not being evil?",
-          "url": "https://m.economictimes.com/entertainment/hollywood/avengers-doomsday-why-robert-downey-jr-s-doctor-doom-is-more-terrifying-when-he-is-not-being-evil/articleshow/136788701.cms"
+          "title": "What are the best Doctor Doom comics for beginners?",
+          "url": "https://www.themarysue.com/5-doctor-doom-comics-to-read-if-you-only-know-him-from-avengers-doomsday/"
         }
       ]
     },
@@ -48,136 +181,16 @@
       "published_at": "Thu, 17 Dec 2026 08:10:00 -0800",
       "news": [
         {
-          "title": "top news of the day December 17 2026",
-          "url": "https://www.thehindu.com/news/top-news-of-the-day-december-17-2026/article71826923.ece"
+          "title": "Prime Minister condoles the loss of lives in the mishap in Asansol, West Bengal",
+          "url": "https://www.narendramodi.in/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-the-mishap-in-asansol-west-bengal-611198"
+        },
+        {
+          "title": "Mine rescue will need a miracle: Arnold Dix",
+          "url": "https://www.rediff.com/news/commentary/2026/dec/17/mine-rescue-will-need-a-miracle-arnold-dix/e3e5baadec91062e0af8dfc9715c8b46"
         },
         {
           "title": "Centre to undertake safety audit of all mines across country: Union Minister Reddy",
           "url": "https://government.economictimes.indiatimes.com/news/governance/centre-to-undertake-safety-audit-of-all-mines-across-country-union-minister-reddy/136826134"
-        },
-        {
-          "title": "Prime Minister condoles the loss of lives in the mishap in Asansol, West Bengal",
-          "url": "https://www.narendramodi.in/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-the-mishap-in-asansol-west-bengal-611198"
-        }
-      ]
-    },
-    {
-      "title": "bigg boss 20 voting",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 08:00:00 -0800",
-      "news": [
-        {
-          "title": "Bigg Boss 20 Finale Voting: How to Vote Online for Your Favourite Contestant",
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-voting-online-how-to-vote-voting-lines-closing-time-11008785/"
-        },
-        {
-          "title": "Bigg Boss 20 winner prediction: Scout OP vs Qazi Touqeer, who has the stronger chance of winning the title",
-          "url": "https://m.economictimes.com/entertainment/ott/bigg-boss-20-winner-prediction-scout-op-vs-qazi-touqeer-who-has-the-stronger-chance-of-winning-the-title/articleshow/136816629.cms"
-        },
-        {
-          "title": "Qazi, Scout, Gullu: Predict Bigg Boss 20 Winner!",
-          "url": "https://www.rediff.com/movies/report/qazi-scout-gullu-predict-the-bigg-boss-20-winner/20261215.htm"
-        }
-      ]
-    },
-    {
-      "title": "एचटीईटी",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 07:50:00 -0800",
-      "news": [
-        {
-          "title": "हरियाणा स्पेशल TET फॉर्म 18 दिसंबर से भरें | Tap to know more | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%B9%E0%A4%B0-%E0%A4%AF-%E0%A4%A3--%E0%A4%B8-%E0%A4%AA-%E0%A4%B6%E0%A4%B2-tet-%E0%A4%AB-%E0%A4%B0-%E0%A4%AE-18-%E0%A4%A6-%E0%A4%B8-%E0%A4%AC%E0%A4%B0-%E0%A4%B8--%E0%A4%AD%E0%A4%B0---1797484701184"
-        },
-        {
-          "title": "Special HTET 2027: हरियाणा स्पेशल टीईटी फॉर्म 21 दिसंबर तक भरने का मौका, इस डेट को होगा एग्जाम",
-          "url": "https://www.jagran.com/news/education-special-htet-2027-opportunity-to-fill-out-the-haryana-special-tet-form-until-december-21-exam-to-be-held-on-this-date-40471704.html"
-        },
-        {
-          "title": "हरियाणा में सेवारत शिक्षकों के लिए 10 जनवरी को होगी विशेष एचटेट परीक्षा",
-          "url": "https://www.amarujala.com/video/haryana/bhiwani/video-a-special-htet-examination-will-be-held-on-january-10-for-teachers-serving-in-haryana-2026-12-17"
-        }
-      ]
-    },
-    {
-      "title": "लियाम लिविंगस्टोन",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 07:40:00 -0800",
-      "news": [
-        {
-          "title": "'कमेंट नहीं करुंगा...', IPL से PSL पहुंचे लियाम लिविंगस्टोन का छलका दर्द, संन्यास की वजह बताई",
-          "url": "https://www.aajtak.in/sports/cricket/story/liam-livingstone-ipl-retirement-reason-psl-2027-tspok-dskc-2724277-2026-12-17"
-        },
-        {
-          "title": "आईपीएल 2027: लियाम लिविंगस्टोन ने आईपीएल से संन्यास की पुष्टि की, फैसले का कारण भी बताया; लिखा लंबा पोस्ट",
-          "url": "https://www.amarujala.com/cricket/cricket-news/liam-livingstone-confirms-ipl-retirement-explains-call-in-lengthy-social-media-post-2026-12-17"
-        },
-        {
-          "title": "कराची किंग्स ने उड़ाया CSK का मजाक! लिविंग्सटन को PSL में जोड़कर लिए सोशल मीडिया पर मजे | The Lallantop",
-          "url": "https://www.thelallantop.com/sports/post/karachi-kings-mock-csk-after-signing-liam-livingstone-ipl-to-psl"
-        }
-      ]
-    },
-    {
-      "title": "al-hilal vs abha",
-      "traffic": "2000+",
-      "published_at": "Thu, 17 Dec 2026 07:30:00 -0800",
-      "news": [
-        {
-          "title": "Second meeting: Inzaghi takes on Ben Zekri ahead of Al-Hilal v Abha clash",
-          "url": "https://www.goal.com/en-in/news/second-meeting-inzaghi-takes-on-ben-zekri-ahead-of-al-hilal-v-abha-clash/blt521a664fdce9852a"
-        },
-        {
-          "title": "Al-Hilal Saudi FC vs Abha - Prediction, where to watch, kick-off time and line-ups 17-12-2026",
-          "url": "https://onefootball.com/en/betting/predictions/al-hilal-saudi-fc-vs-abha-17-12-2026"
-        },
-        {
-          "title": "Al Hilal vs Abha Preview & Prediction",
-          "url": "https://www.thestatszone.com/al-hilal-vs-abha-preview-prediction-251012"
-        }
-      ]
-    },
-    {
-      "title": "कोयला",
-      "traffic": "2000+",
-      "published_at": "Thu, 17 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "'कैसे भी हो, मेरे पापा को लाकर दे दीजिए', पश्चिम बंगाल की कोयला खदान में फंसे मज़दूरों के परिवारों का क्या है हाल",
-          "url": "https://www.bbc.com/hindi/articles/cwvg22d957k5o"
-        },
-        {
-          "title": "प्रधानमंत्री ने पश्चिम बंगाल के आसनसोल में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
-          "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-the-mishap-in-asansol-west-bengal"
-        },
-        {
-          "title": "खदान में फंसे लोगों का इंतजार, 5 दिन बाद भी ढीला पड़ा रेस्क्यू ऑपरेशन",
-          "url": "https://www.aajtak.in/short-videos/video/families-wait-as-mine-rescue-operation-slows-down-after-five-days-ytvd-2724349-2026-12-17"
-        }
-      ]
-    },
-    {
-      "title": "श्रुती मराठे",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 07:20:00 -0800",
-      "news": []
-    },
-    {
-      "title": "phil salt",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/175450/player/10479/batting?inningsId=1"
-        },
-        {
-          "title": "ಐಪಿಎಲ್ ಹರಾಜಿನಲ್ಲಿ ಹಟಕ್ಕೆ ಬಿದ್ದಂತೆ ಬೆನ್ ಸ್ಟೋಕ್ಸ್‌ಗೆ ಆರ್‌ಸಿಬಿ ಬಿಡ್ ಮಾಡಿದ್ದೇಕೆ? ಕೊನೆಗೂ ಗುಟ್ಟು ಬಿಚ್ಚಿಟ್ಟ ದಿನೇಶ್ ಕಾರ್ತಿಕ್",
-          "url": "https://kannada.asianetnews.com/cricket-sports/dinesh-karthik-reveals-rcb-ipl-2027-auction-strategy-five-players-kvn/articleshow-uszgms9"
-        },
-        {
-          "title": "'RCB ಅಭಿಮಾನಿಗಳು ನಿಜಕ್ಕೂ ಅದ್ಭುತ': IPL ಆರಂಭವಾದಾಗ 'ಬಾಲ್ ಬಾಯ್' ಆಗಿದ್ದೆ, ಈಗ ಆಟಗಾರನಾಗಿ ಉತ್ಸುಕನಾಗಿದ್ದೇನೆ- ಶಾರುಖ್ ಖಾನ್",
-          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/17/from-ipl-ball-boy-to-rcb-player-shahrukh-khan-calls-20-year-journey-surreal-excited-to-share-dressing-room-with-virat-kohli"
         }
       ]
     }
