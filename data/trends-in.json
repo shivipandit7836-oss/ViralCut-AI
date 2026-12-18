@@ -2,182 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-18T06:53:08.275494+00:00",
+  "fetched_at": "2026-12-18T07:58:35.396856+00:00",
   "trends": [
     {
-      "title": "भारतीय रिज़र्व बैंक",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 22:40:00 -0800",
-      "news": []
-    },
-    {
-      "title": "పే కమిషన్",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 22:40:00 -0800",
+      "title": "travis head",
+      "traffic": "10000+",
+      "published_at": "Thu, 17 Dec 2026 23:40:00 -0800",
       "news": [
         {
-          "title": "8th Pay Commission: ఉద్యోగులకు జాక్‌పాట్.. నెలకు రూ. 15,400 ఎక్స్‌ట్రా.. అకౌంట్లోకి ఒకేసారి రూ. 3.4 లక్షలు?",
-          "url": "https://telugu.asianetnews.com/gallery/business/8th-pay-commission-jpmorgan-morgan-stanley-reveal-big-salary-hike-od1xf2l"
+          "title": "AUS vs NZ, 2nd Test, New Zealand tour of Australia, 2026-27 - Commentary",
+          "url": "https://m.cricbuzz.com/live-cricket-scores/151228/nz-vs-aus-2nd-test-new-zealand-tour-of-australia-2026-27"
         },
         {
-          "title": "8th CPC: కేంద్ర ఉద్యోగుల 'మినిమమ్ బేసిక్ పే'ని ఎలా లెక్కిస్తారు? 6వ, 7వ వేతన సంఘాలు వాడిన ఫార్ములా ఇదే..",
-          "url": "https://telugu.economictimes.com/news/general/8th-pay-commission-how-minimum-basic-pay-is-determined-previous-panels-methodology-explained/articleshow/136817396.cms"
+          "title": "Australia v New Zealand: second men’s Test, day two – live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates"
         },
         {
-          "title": "8వ వేతన సంఘం ఎరియర్స్.. 18 నెలల బకాయిలు ఒకేసారి వస్తాయా? | Hindustan Times Telugu",
-          "url": "https://www.hindustantimes.com/telugu/news/eighth-pay-commission-18-months-arrears-morgan-stanley-261797422091154.html"
+          "title": "LIVE BLOG: Head comes out swinging after NZ's 384",
+          "url": "https://www.cricket.com.au/news/4625004/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-second-test-xi-adelaide-oval"
         }
       ]
     },
     {
-      "title": "km nataraj",
+      "title": "peter siddle",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 22:40:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 23:40:00 -0800",
       "news": [
         {
-          "title": "SC Collegium Recommends Appointment Of Additional Solicitor General KM Nataraj As Supreme Court Judge",
-          "url": "https://www.livelaw.in/top-stories/sc-collegium-recommends-appointment-of-additional-solicitor-general-km-nataraj-as-supreme-court-judge-563149"
+          "title": "Toyota recreates Peter Siddle’s Ashes birthday hat-trick in new ‘Legendary Moments’ campaign via Gemba",
+          "url": "https://campaignbrief.com/toyota-recreates-peter-siddles-ashes-birthday-hat-trick-in-new-legendary-moments-campaign/"
         },
         {
-          "title": "Collegium recommends appointment of ASG KM Nataraj as Supreme Court judge",
-          "url": "https://www.barandbench.com/news/law-policy/collegium-recommends-appointment-of-asg-km-nataraj-as-supreme-court-judge"
+          "title": "Peter Siddle's birthday hat-trick immortalised in ad",
+          "url": "https://7news.com.au/video/news/peter-siddles-birthday-hat-trick-immortalised-in-ad-bc-6409829248112"
         },
         {
-          "title": "Additional Solicitor General KM Nataraj cleared for Supreme Court judge by collegium",
-          "url": "https://indianexpress.com/article/legal-news/additional-solicitor-general-india-km-nataraj-supreme-court-judge-by-collegium-11011078/"
+          "title": "Toyota Recreates Peter Siddle’s Birthday Hat-Trick In Fun Spot",
+          "url": "https://www.bandt.com.au/peter-siddles-hat-trick-on-his-birthday-is-recreated-for-a-fun-toyota-spot/"
         }
       ]
     },
     {
-      "title": "red",
+      "title": "adelaide strikers vs melbourne stars",
+      "traffic": "2000+",
+      "published_at": "Thu, 17 Dec 2026 23:30:00 -0800",
+      "news": [
+        {
+          "title": "Stars vs Strikers: Depleted Stars set for huge test in historic 'G clash",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl16-melbourne-stars-vs-adelaide-strikers-scores-highlights-video-live-match-report/nrf91uukks6j1mqbvjo87vtcj"
+        },
+        {
+          "title": "STA vs STR Match 5 Prediction, Match Preview And Playing XIs",
+          "url": "https://www.cricketnmore.com/cricket-news/sta-vs-str-match-5-prediction-match-preview-and-playing-xis-210482"
+        },
+        {
+          "title": "Adelaide Strikers name squad for MCG blockbuster",
+          "url": "https://www.adelaidestrikers.com.au/news/4625157/adelaide-strikers-name-squad-for-mcg-blockbuster"
+        }
+      ]
+    },
+    {
+      "title": "रोहतक",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 22:30:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "Red Wings 4-1 Capitals (Dec 17, 2026) Final Score",
-          "url": "https://www.espn.com/nhl/game/_/gameId/401892950"
+          "title": "अजरबैजान से भारत लौटी जाह्नवी, दिल्ली एयरपोर्ट पर NIA ने कस्टडी में लिया, रोहतक शूटआउट और गैंगस्टर नेटवर्क की जांच",
+          "url": "https://www.aajtak.in/india/delhi/story/rohtak-shootout-case-jahnavi-nia-custody-azerbaijan-delhi-airport-gangster-network-lcla-rpti-2724667-2026-12-18"
         },
         {
-          "title": "Red Wings at Capitals projected lineups",
-          "url": "https://www.nhl.com/news/detroit-red-wings-washington-capitals-game-preview-december-17-2026"
+          "title": "इंस्टाग्राम पर दोस्ती, हनीट्रैप और फिर मिलन ढाबे पर 4 लाशें; जाह्नवी को थाईलैंड से दबोच लाई एजेंसियां",
+          "url": "https://navbharatlive.com/world/rohtak-shootout-keshav-shivala-jhanvi-held-thailand-himanshu-bhau-gang-ars24"
         },
         {
-          "title": "Michal Postava delivers in net again as Red Wings top Capitals, 4-1",
-          "url": "https://www.freep.com/story/sports/nhl/red-wings/2026/12/17/detroit-red-wings-score-game-today-vs-washington-capitals/93276059007/"
+          "title": "अजरबैजान से अरेस्ट कर भारत लाई गई जाह्नवी चौधरी: हरियाणा STF ने इंटरपोल की मदद से 2 दिन में डिपोर्ट कराया; ...",
+          "url": "https://www.bhaskar.com/local/haryana/news/jahnavi-chaudhary-arrest-azerbaijan-rohtak-gangwar-stf-news-140018444.html"
         }
       ]
     },
     {
-      "title": "குழந்தை",
+      "title": "uganda national cricket team vs united arab emirates national cricket team standings",
+      "traffic": "2000+",
+      "published_at": "Thu, 17 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "UGA vs UAE, 24th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/178367/uga-vs-uae-24th-match-icc-cricket-world-cup-qualifier-play-off-2026"
+        },
+        {
+          "title": "Uganda vs UAE Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
+          "url": "https://www.thestatszone.com/uganda-vs-uae-preview-prediction-icc-men-s-cricket-world-cup-qualifier-play-off-round-robin-251159"
+        },
+        {
+          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+          "url": "https://www.indiatoday.in/live-score/cricket/uganda-united-arab-emirates-live-cricket-scorecard-276110"
+        }
+      ]
+    },
+    {
+      "title": "madras high court",
+      "traffic": "1000+",
+      "published_at": "Thu, 17 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "Will Invoke Presidential Rule If Tamil Nadu Police Is Incompetent : Madras High Court Issues Warning",
+          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-article-356-crticism-police-failure-follow-court-order-563071"
+        },
+        {
+          "title": "High Court Warns Vijay Government Of President's Rule Over Non-Compliance Of Orders",
+          "url": "https://www.ndtv.com/india-news/madras-high-court-warns-tamil-nadu-of-presidents-rule-over-non-compliance-of-orders-12480035"
+        },
+        {
+          "title": "Madras HC warns of President’s Rule if TN government continues to defy court order",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/18/madras-hc-warns-of-presidents-rule-if-tn-government-continues-to-defy-court-order"
+        }
+      ]
+    },
+    {
+      "title": "philippines vs thailand",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 22:30:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 23:10:00 -0800",
       "news": [
         {
-          "title": "4-வது முறையாகத் தந்தையாகும் மெட்டா சிஇஓ!",
-          "url": "https://www.dailythanthi.com/news/world/meta-ceo-becomes-a-father-for-the-4th-time"
+          "title": "फिलीपींस vs थाईलैंड मैच 2टी-20 लाइव स्कोरकार्ड, क्रिकेट स्कोर | T20I Tri-Series in Thailand, 2026",
+          "url": "https://ndtv.in/sports/cricket/phi-vs-tha-scorecard-live-cricket-score-phitha12182026276953"
         },
         {
-          "title": "\"Welcome, baby Leo!\" - நான்காவது முறையாகத் தந்தையான மார்க் ஜுக்கர்பெர்க்",
-          "url": "https://www.maalaimalar.com/news/world/meta-ceo-mark-zuckerberg-priscilla-chan-welcome-fourth-child-baby-boy-leo"
+          "title": "Philippines Vs Thailand, Play In Progress",
+          "url": "https://navbharattimes.indiatimes.com/sports/cricket/live-score/phi-vs-tha/12-18-2026/scoreboard/matchid-phitha12182026276953.cms"
         },
         {
-          "title": "நான்காவது முறையாக தந்தையானார் மார்க் சக்கர்பெர்க் - முதல் ஆண் குழந்தைக்கு ‘லியோ’ எனப் பெயர் சூட்டல்",
-          "url": "https://hirunews.lk/sooriyanfmnews/508001/%E0%AE%A8%E0%AE%BE%E0%AE%A9%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%B5%E0%AE%A4%E0%AF%81-%E0%AE%AE%E0%AF%81%E0%AE%B1%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%95-%E0%AE%A4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%A9%E0%AE%BE%E0%AE%B0%E0%AF%8D-%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8D-%E0%AE%9A%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%8D%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8D-%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D-%E0%AE%86%E0%AE%A3%E0%AF%8D-%E0%AE%95%E0%AF%81%E0%AE%B4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81-%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AF%8B-%E0%AE%8E%E0%AE%A9%E0%AE%AA%E0%AF%8D-%E0%AE%AA%E0%AF%86%E0%AE%AF%E0%AE%B0%E0%AF%8D-%E0%AE%9A%E0%AF%82%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B2%E0%AF%8D"
+          "title": "फिलीपींस vs थाईलैंड, मैच 2 टी-20 - T20I Tri-Series in Thailand, 2026 लाइव स्कोरकार्ड",
+          "url": "https://www.aajtak.in/live-score/cricket/philippines-thailand-live-cricket-scorecard-276953"
         }
       ]
     },
     {
-      "title": "ఇల్లు ఇల్లాలు పిల్లలు",
+      "title": "scott mctominay napoli",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 22:20:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 23:10:00 -0800",
       "news": [
         {
-          "title": "Illu Illalu Pillalu Today డిసెంబర్ 18 ఎపిసోడ్: నిత్య బాగోతాన్ని బయటపెట్టిన ప్రేమ.. పనిచేసిన నర్మద ప్లాన్",
-          "url": "https://telugu.samayam.com/tv/news/prema-exposes-nithya-true-colours-in-front-of-the-employees-in-illu-illalu-pillalu-2026-december-18-episode-preview/articleshow/136839376.cms"
+          "title": "Napoli 1-1 Fiorentina (4-5 pen): Scott McTominay apologises after first-ever red card",
+          "url": "https://www.bbc.com/sport/football/live/cq808n51jpeet"
         },
         {
-          "title": "Illu Illalu Pillalu December 18 Episode:ఇల్లు ఇల్లాలు పిల్లలు-విశ్వ ఇల్లరికం-నిత్య మోసం బయటపెట్టిన ప్రేమ-చందు సెంటిమెంట్ | Hindustan Times Telugu",
-          "url": "https://www.hindustantimes.com/telugu/entertainment/illu-illalu-pillalu-serial-today-episode-december-18th-2026-prema-reveals-nithya-fraud-chandu-love-star-maa-jiohotstar-261797563193858.html"
+          "title": "McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa Italia",
+          "url": "https://www.espn.in/football/story/_/id/50802796/coppa-italia-napoli-fiorentina-scott-mctominay-red-card"
         },
         {
-          "title": "Illu Illalu Pillalu: ధీరజ్ ఐడియాను మెచ్చుకున్న బాస్..అమూల్యకి నర్మద భరోసా!",
-          "url": "https://www.teluguone.com/tmdb/tvnews/illu-illalu-pillalu-serial-tl-239626c51.html"
+          "title": "Napoli midfielder McTominay and Fiorentina’s Viery apologise for brawling during Italian Cup",
+          "url": "https://sportstar.thehindu.com/football/scott-mctominay-viery-apologise-italian-cup-brawl-red-cards-napoli-fiorentina/article71827138.ece"
         }
       ]
     },
     {
-      "title": "amritsar",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "Video | Suspected Blast Destroys Shops In Amritsar, Several Injured; Police Launch Probe",
-          "url": "https://www.ndtv.com/video/suspected-blast-destroys-shops-in-amritsar-several-injured-police-launch-probe-1211025"
-        },
-        {
-          "title": "Amritsar blast: Massive explosion rocks Tarn Taran Road, two injured; shops and nearby buildings damaged",
-          "url": "https://m.economictimes.com/news/india/amritsar-blast-massive-explosion-rocks-tarn-taran-road-two-injured-shops-and-nearby-buildings-damaged/articleshow/136839643.cms"
-        },
-        {
-          "title": "Amritsar building collapses after suspected blast on Tarn Taran Road; 2 injured | India News",
-          "url": "https://www.hindustantimes.com/india-news/amritsar-building-collapses-after-suspected-blast-on-tarn-taran-road-2-injured-101797566463062.html"
-        }
-      ]
-    },
-    {
-      "title": "रॉबिन मिंज",
+      "title": "golmaal 5 trailer release date",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 22:00:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 23:10:00 -0800",
       "news": [
         {
-          "title": "IPL 2027 नीलामी में नहीं बिके खिलाड़ियों की सूची: आर्यवीर सहवाग और डेवोन कॉनवे समेत कई बड़े नाम शामिल",
-          "url": "https://www.olympics.com/hi/news/ipl-2027-auction-unsold-players-list-indian-premier-league"
+          "title": "Golmaal 5 Trailer To Be Out On....",
+          "url": "https://www.rediff.com/news/commentary/2026/dec/17/golmaal-5-trailer-to-be-out-on..../b8859b533cddb22af613e152dceedeb6"
         },
         {
-          "title": "IPL 2027 ऑक्शन का सबसे बड़ा शॉक, आर्यवीर सहवाग रहे अनसोल्ड, 30 लाख की बेस प्राइस पर भी नहीं मिला खरीदार",
-          "url": "https://www.indiatv.in/sports/cricket/ipl-2027-auction-aryavir-sehwag-remains-unsold-failing-to-attract-a-single-buyer-even-at-base-price-of-30-lakhs-2026-12-16-1260091"
+          "title": "Golmaal 5 team visits KBC sets",
+          "url": "https://telanganatoday.com/golmaal-5-team-visits-kbc-sets"
         },
         {
-          "title": "आईपीएल नीलामी: रिकॉर्ड विकेट लेने के बाद भी नहीं मिला खरीदार, आंध्र के निराश गेंदबाज ने साझा किया भावुक पोस्ट",
-          "url": "https://www.amarujala.com/cricket/cricket-news/ipl-2027-auction-satyanarayana-raju-emotional-post-after-unsold-2026-12-17"
+          "title": "Photos: Ajay Devgn, Rohit Shetty and other cast members of Golmaal 5 snapped on the sets of Sony Entertainment's Kaun Banega Crorepati",
+          "url": "https://www.bollywoodhungama.com/news/parties-and-events/photos-ajay-devgn-rohit-shetty-and-other-cast-members-of-golmaal-5-snapped-on-the-sets-of-sony-entertainments-kaun-banega-crorepati/"
         }
       ]
     },
     {
-      "title": "நமச்சிவாயம்",
+      "title": "pawan khera",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 22:00:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 23:00:00 -0800",
       "news": [
         {
-          "title": "தனித்து ஆட்சி! புதுச்சேரியில் விரைவில் பா.ஜ.,: நமச்சிவாயம் அறிவிப்பால் பரபரப்பு",
-          "url": "https://www.dinamalar.com/news/puducherry/separate-government-soon-bj-1-in-puducherry-the-announcement-of-namachivayam-created-a-furore/4406429"
+          "title": "BREAKING | Supreme Court Refuses To Discharge Congress Leader Pawan Khera In Criminal Case Over Remarks...",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-discharge-congress-leader-pawan-khera-in-criminal-case-over-remarks-on-prime-minister-modi-563136"
         },
         {
-          "title": "புதுச்சேரி பேரவைத் தலைவா் பதவியை பாஜகவுக்குத் தான் ஒதுக்கவேண்டும்: அமைச்சா் ஆ. நமச்சிவாயம்",
-          "url": "https://www.dinamani.com/all-editions/edition-villupuram/puducherry/2026/Dec/17/the-post-of-puducherry-assembly-speaker-must-be-allocated-to-the-bjp-minister-a-namassivayam"
+          "title": "Supreme Court refuses to close trial against Congress leader Pawan Khera for bungling PM Modi's name",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-refuses-to-close-trial-against-congress-leader-pawan-khera-for-bungling-pm-modis-name"
         },
         {
-          "title": "“பாஜகவுக்கே புதுச்சேரி சட்டப் பேரவைத் தலைவர் பதவி” - அமைச்சர் நமச்சிவாயம் உறுதி",
-          "url": "https://www.hindutamil.in/news/tamilnadu/namassivayam-confirms-bjp-to-get-assembly-speaker-post"
-        }
-      ]
-    },
-    {
-      "title": "खेळाडू",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 22:00:00 -0800",
-      "news": [
-        {
-          "title": "Matheesha Pathirana IPL Auction : IPL च्या लिलावात 28 कोटी मोजले, इतिहास बदलून टाकला पण मुंबई इंडियन्स",
-          "url": "https://marathi.abplive.com/sports/cricket/matheesha-pathirana-fitness-questions-after-ipl-auction-2027-mumbai-indians-record-rs-28-crore-buy-kris-srikkanth-marathi-news-1448320"
-        },
-        {
-          "title": "IPL 2027: रोहित पुन्हा कॅप्टन, ताफ्यात अर्शदीप-पथिरानाची एन्ट्री! सहाव्या जेतेपदासाठी कशी असेल मुंबई इंडियन्सची मजबूत प्लेईंग ११?",
-          "url": "https://www.loksatta.com/krida/mumbai-indians-strongest-playing-11-for-ipl-2027-under-rohit-sharma-captaincy-arshdeep-singh-matheesha-pathirana-entry-amd-2000-6328027/"
-        },
-        {
-          "title": "Video | IPL Auction 2027 | आयपीएल 2027च्या लिलावात युवा खेळाडूंवर कोट्यवधींची उधळण",
-          "url": "https://marathi.ndtv.com/videos/ipl-auction-2027-youth-players-fetch-crores-in-ipl-2027-auction-highlights-1210532"
+          "title": "SC refuses to quash trial against Pawan Khera over alleged remarks on PM Modi",
+          "url": "https://theprint.in/india/sc-refuses-to-quash-trial-against-pawan-khera-over-alleged-remarks-on-pm-modi/3130103/"
         }
       ]
     }
