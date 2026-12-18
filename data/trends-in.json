@@ -2,195 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-18T07:58:35.396856+00:00",
+  "fetched_at": "2026-12-18T08:52:10.872900+00:00",
   "trends": [
     {
-      "title": "travis head",
-      "traffic": "10000+",
-      "published_at": "Thu, 17 Dec 2026 23:40:00 -0800",
-      "news": [
-        {
-          "title": "AUS vs NZ, 2nd Test, New Zealand tour of Australia, 2026-27 - Commentary",
-          "url": "https://m.cricbuzz.com/live-cricket-scores/151228/nz-vs-aus-2nd-test-new-zealand-tour-of-australia-2026-27"
-        },
-        {
-          "title": "Australia v New Zealand: second men’s Test, day two – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates"
-        },
-        {
-          "title": "LIVE BLOG: Head comes out swinging after NZ's 384",
-          "url": "https://www.cricket.com.au/news/4625004/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-second-test-xi-adelaide-oval"
-        }
-      ]
-    },
-    {
-      "title": "peter siddle",
+      "title": "কর্মকর্তা",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 23:40:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 00:20:00 -0800",
       "news": [
         {
-          "title": "Toyota recreates Peter Siddle’s Ashes birthday hat-trick in new ‘Legendary Moments’ campaign via Gemba",
-          "url": "https://campaignbrief.com/toyota-recreates-peter-siddles-ashes-birthday-hat-trick-in-new-legendary-moments-campaign/"
+          "title": "বিদেশে বাংলাদেশি মিশনে কর্মরতদের জরুরি দেশে ফেরার সুবিধায় নতুন নির্দেশনা",
+          "url": "https://somoynews.com.bd/news/bangladesh/320623b2fd3a"
         },
         {
-          "title": "Peter Siddle's birthday hat-trick immortalised in ad",
-          "url": "https://7news.com.au/video/news/peter-siddles-birthday-hat-trick-immortalised-in-ad-bc-6409829248112"
+          "title": "বিদেশের মিশনে কর্মরতদের ‘জরুরি দেশে ফেরার সুবিধা’ বাড়াল সরকার",
+          "url": "https://newsnow24.com/national/RwByqwkN91"
         },
         {
-          "title": "Toyota Recreates Peter Siddle’s Birthday Hat-Trick In Fun Spot",
-          "url": "https://www.bandt.com.au/peter-siddles-hat-trick-on-his-birthday-is-recreated-for-a-fun-toyota-spot/"
+          "title": "বিদেশের মিশনে কর্মরতদের সুবিধা বাড়াল সরকার",
+          "url": "https://dailyinqilab.com/national/news/975172"
         }
       ]
     },
     {
-      "title": "adelaide strikers vs melbourne stars",
-      "traffic": "2000+",
-      "published_at": "Thu, 17 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "Stars vs Strikers: Depleted Stars set for huge test in historic 'G clash",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl16-melbourne-stars-vs-adelaide-strikers-scores-highlights-video-live-match-report/nrf91uukks6j1mqbvjo87vtcj"
-        },
-        {
-          "title": "STA vs STR Match 5 Prediction, Match Preview And Playing XIs",
-          "url": "https://www.cricketnmore.com/cricket-news/sta-vs-str-match-5-prediction-match-preview-and-playing-xis-210482"
-        },
-        {
-          "title": "Adelaide Strikers name squad for MCG blockbuster",
-          "url": "https://www.adelaidestrikers.com.au/news/4625157/adelaide-strikers-name-squad-for-mcg-blockbuster"
-        }
-      ]
-    },
-    {
-      "title": "रोहतक",
+      "title": "श्रीलंका राष्ट्रीय क्रिकेट संघ",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 23:30:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 00:20:00 -0800",
+      "news": []
+    },
+    {
+      "title": "hang seng index",
+      "traffic": "2000+",
+      "published_at": "Fri, 18 Dec 2026 00:10:00 -0800",
       "news": [
         {
-          "title": "अजरबैजान से भारत लौटी जाह्नवी, दिल्ली एयरपोर्ट पर NIA ने कस्टडी में लिया, रोहतक शूटआउट और गैंगस्टर नेटवर्क की जांच",
-          "url": "https://www.aajtak.in/india/delhi/story/rohtak-shootout-case-jahnavi-nia-custody-azerbaijan-delhi-airport-gangster-network-lcla-rpti-2724667-2026-12-18"
+          "title": "Hong Kong stocks near 3-week low on angst over AI buildout, China data",
+          "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy"
         },
         {
-          "title": "इंस्टाग्राम पर दोस्ती, हनीट्रैप और फिर मिलन ढाबे पर 4 लाशें; जाह्नवी को थाईलैंड से दबोच लाई एजेंसियां",
-          "url": "https://navbharatlive.com/world/rohtak-shootout-keshav-shivala-jhanvi-held-thailand-himanshu-bhau-gang-ars24"
+          "title": "Hang Seng Falls 0.38% to 21,872.67, Its Lowest Close in Over a Year, Despite a Rally in AI Stocks",
+          "url": "https://www.bbntimes.com/companies/hang-seng-falls-0-38-to-21-872-67-its-lowest-close-in-over-a-year-despite-a-rally-in-ai-stocks"
         },
         {
-          "title": "अजरबैजान से अरेस्ट कर भारत लाई गई जाह्नवी चौधरी: हरियाणा STF ने इंटरपोल की मदद से 2 दिन में डिपोर्ट कराया; ...",
-          "url": "https://www.bhaskar.com/local/haryana/news/jahnavi-chaudhary-arrest-azerbaijan-rohtak-gangwar-stf-news-140018444.html"
+          "title": "Hong Kong Shares Poised To Halt Its Slide",
+          "url": "https://www.nasdaq.com/articles/hong-kong-shares-poised-halt-its-slide"
         }
       ]
     },
     {
-      "title": "uganda national cricket team vs united arab emirates national cricket team standings",
-      "traffic": "2000+",
-      "published_at": "Thu, 17 Dec 2026 23:20:00 -0800",
+      "title": "matt short",
+      "traffic": "500+",
+      "published_at": "Fri, 18 Dec 2026 00:10:00 -0800",
       "news": [
         {
-          "title": "UGA vs UAE, 24th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/178367/uga-vs-uae-24th-match-icc-cricket-world-cup-qualifier-play-off-2026"
+          "title": "Short, Rauf set up Adelaide Strikers' narrow win",
+          "url": "https://www.cricbuzz.com/cricket-news/141318/matthew-short-haris-rauf-set-up-adelaide-strikers-narrow-win-over-sydney-thunder-cricbuzzcom"
         },
         {
-          "title": "Uganda vs UAE Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
-          "url": "https://www.thestatszone.com/uganda-vs-uae-preview-prediction-icc-men-s-cricket-world-cup-qualifier-play-off-round-robin-251159"
+          "title": "Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory",
+          "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-adelaide-strikers-3rd-match-1545500/match-report"
+        },
+        {
+          "title": "Big Bash Tips Matches 3 and 4: Back Scott and Rauf to star in Thunder v Strikers",
+          "url": "https://betting.betfair.com/cricket/big-bash/tips-matches-3-and-4-back-scott-and-rauf-in-thunder-v-strikers-151226-194.html"
+        }
+      ]
+    },
+    {
+      "title": "lottery sangbad",
+      "traffic": "5000+",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "Nagaland Sambad Lottery Result Today, 17-12-2026 LIVE: Dear Night 6PM, 8PM Thursday Lucky Draw Winners List",
+          "url": "https://www.goodreturns.in/personal-finance/nagaland-sambad-lottery-result-today-17-12-2026-live-dear-night-6pm-8pm-thursday-lucky-draw-winne-1554823.html"
+        },
+        {
+          "title": "Nagaland Dear Lottery Result Today, December 17, 2026: Rs 1 Crore First Prize; Check Out 6 PM And 8 PM Winning Numbers",
+          "url": "https://newsable.asianetnews.com/india/nagaland-dear-lottery-result-today-december-17-2026-rs-1-crore-first-prize-check-out-6-pm-and-8-pm-winning-numbers-articleshow-wutghuw"
+        },
+        {
+          "title": "Nagaland State Lottery Sambad Dear Star Thursday result for December 17, 2026",
+          "url": "https://www.easternmirrornagaland.com/nagaland-state-lottery-sambad-dear-star-thursday-result-for-december-17-2026"
+        }
+      ]
+    },
+    {
+      "title": "brn vs mdv",
+      "traffic": "1000+",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "3rd Match, Bhutan Tri-Nation T20I Series at Gelephu, Dec 16 2026",
+          "url": "https://www.espn.com/cricket/series/1565655/scorecard/1565663/bahrain-vs-maldives-3rd-match-bhutan-tri-nation-t20i-series-2026-27"
+        },
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/185740/player/24136/batting?inningsId=1"
         },
         {
           "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "url": "https://www.indiatoday.in/live-score/cricket/uganda-united-arab-emirates-live-cricket-scorecard-276110"
+          "url": "https://www.indiatoday.in/live-score/cricket/maldives-bahrain-live-cricket-scorecard-276636"
         }
       ]
     },
     {
-      "title": "madras high court",
+      "title": "સમાચાર",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "Gujarat Live News Today: 18 December 2026 Latest Updates",
+          "url": "https://sandesh.com/gujarat/news/maru-saher-maru-gaam/ahmedabad/gujarat-latest-news-live-today-breaking-news-gujarat-18-december"
+        },
+        {
+          "title": "Ahmedabad AMC Issues Notices to 2,000 Shop Tenants Over ₹8.65 Crore Pending Rent",
+          "url": "https://sandesh.com/gujarat/news/ahmedabad/ahmedabad-amc-notice-2000-shop-tenants-pending-rent"
+        },
+        {
+          "title": "વડોદરાના વાસ તળાવના 45 મકાનોના દબાણો દૂર કરવા કલેક્ટરની નોટ…",
+          "url": "https://www.gujaratsamachar.com/news/baroda/collectors-notice-to-remove-pressure-from-45-houses-in-vadodaras-vas-talaw-concerns-among-residents-20372029131"
+        }
+      ]
+    },
+    {
+      "title": "fred vasseur ferrari",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "Inside the Ferrari media summit after Vasseur’s departure",
+          "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et"
+        },
+        {
+          "title": "Ferrari want 'confident humility' from new team boss, says CEO Benedetto Vigna",
+          "url": "https://www.bbc.com/sport/formula1/articles/cq1433epmm2zo"
+        },
+        {
+          "title": "Ferrari receive 'lots of approaches' to succeed Frederic Vasseur as team boss as Benedetto Vigna details what they are looking for",
+          "url": "https://www.skysports.com/f1/news/13624554/ferrari-receive-lots-of-approaches-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for"
+        }
+      ]
+    },
+    {
+      "title": "ಕೆ. ಎಲ್. ರಾಹುಲ್",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "'ನಮ್ಮ ಊರಿನ ಗತ್ತು, ಯಾರಿಗೋ ಬಿಟ್ಟುಕೊಟ್ಟು ಓಡಾಡುತ್ತಿದ್ದೇವೆ' KL ರಾಹುಲ್ ಬಗ್ಗೆ ಕಿಚ್ಚ ಸುದೀಪ್ ಮುತ್ತಿನಂಥ ಮಾತು",
+          "url": "https://kannada.asianetnews.com/entertainment/kiccha-sudeeps-old-words-go-viral-again-after-kl-rahul-becomes-delhi-capitals-captain/articleshow-hldlxwi"
+        },
+        {
+          "title": "ಕೆಎಲ್ ರಾಹುಲ್ ಗೆ ಡೆಲ್ಲಿ ಕ್ಯಾಪಿಟಲ್ಸ್ ಪಟ್ಟ; ನೆಟ್ಟಿಗರ ಮನಗೆದ್ದ ಸುನಿಲ್ ಶೆಟ್ಟಿ ಜೊತೆಗಿನ ವಿಡಿಯೋ ಪೋಸ್ಟ್",
+          "url": "https://vijaykarnataka.com/sports/cricket/iplt20/news/delhi-capitals-new-captain-kl-rahul-video-post-with-suniel-shetty-wins-netizens-heart/articleshow/136725340.cms"
+        },
+        {
+          "title": "IPL 2027 | ಡೆಲ್ಲಿ ಕ್ಯಾಪಿಟಲ್ಸ್ ತಂಡದ ನಾಯಕನಾಗಿ ಕೆ.ಎಲ್.ರಾಹುಲ್ ನೇಮಕ",
+          "url": "https://www.varthabharati.in/sports/ipl-2027-kl-rahul-appointed-as-captain-of-the-delhi-capitals-team-2298484"
+        }
+      ]
+    },
+    {
+      "title": "ഇറാന്",
       "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 23:10:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 23:50:00 -0800",
       "news": [
         {
-          "title": "Will Invoke Presidential Rule If Tamil Nadu Police Is Incompetent : Madras High Court Issues Warning",
-          "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-article-356-crticism-police-failure-follow-court-order-563071"
+          "title": "സ്വർണം വാങ്ങി യുഎസ് ഉപരോധം ‘പൊളിക്കാൻ’ ഇറാൻ; സഹായിച്ച് 3 രാജ്യങ്ങൾ, ഒന്നും ചെയ്യാനാവാതെ ട്രംപ് ഭരണകൂടം",
+          "url": "https://www.manoramaonline.com/business/economy/2026/12/18/iran-buys-65-tonnes-gold-bypass-us-sanctions-aks.html"
         },
         {
-          "title": "High Court Warns Vijay Government Of President's Rule Over Non-Compliance Of Orders",
-          "url": "https://www.ndtv.com/india-news/madras-high-court-warns-tamil-nadu-of-presidents-rule-over-non-compliance-of-orders-12480035"
+          "title": "ഗ്യാസ് ഉപഭോഗം നിയന്ത്രിക്കണം; ജനങ്ങളോട് അഭ്യര്‍ത്ഥിച്ച് ഇറാന്‍",
+          "url": "https://www.reporterlive.com/gulf/gulf-news/2026/12/16/iran-fuel-crisis-deepens-gas-consumption-restrictions"
         },
         {
-          "title": "Madras HC warns of President’s Rule if TN government continues to defy court order",
-          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/18/madras-hc-warns-of-presidents-rule-if-tn-government-continues-to-defy-court-order"
-        }
-      ]
-    },
-    {
-      "title": "philippines vs thailand",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "फिलीपींस vs थाईलैंड मैच 2टी-20 लाइव स्कोरकार्ड, क्रिकेट स्कोर | T20I Tri-Series in Thailand, 2026",
-          "url": "https://ndtv.in/sports/cricket/phi-vs-tha-scorecard-live-cricket-score-phitha12182026276953"
-        },
-        {
-          "title": "Philippines Vs Thailand, Play In Progress",
-          "url": "https://navbharattimes.indiatimes.com/sports/cricket/live-score/phi-vs-tha/12-18-2026/scoreboard/matchid-phitha12182026276953.cms"
-        },
-        {
-          "title": "फिलीपींस vs थाईलैंड, मैच 2 टी-20 - T20I Tri-Series in Thailand, 2026 लाइव स्कोरकार्ड",
-          "url": "https://www.aajtak.in/live-score/cricket/philippines-thailand-live-cricket-scorecard-276953"
-        }
-      ]
-    },
-    {
-      "title": "scott mctominay napoli",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "Napoli 1-1 Fiorentina (4-5 pen): Scott McTominay apologises after first-ever red card",
-          "url": "https://www.bbc.com/sport/football/live/cq808n51jpeet"
-        },
-        {
-          "title": "McTominay red-carded for bloody brawl as Fiorentina oust Napoli from Coppa Italia",
-          "url": "https://www.espn.in/football/story/_/id/50802796/coppa-italia-napoli-fiorentina-scott-mctominay-red-card"
-        },
-        {
-          "title": "Napoli midfielder McTominay and Fiorentina’s Viery apologise for brawling during Italian Cup",
-          "url": "https://sportstar.thehindu.com/football/scott-mctominay-viery-apologise-italian-cup-brawl-red-cards-napoli-fiorentina/article71827138.ece"
-        }
-      ]
-    },
-    {
-      "title": "golmaal 5 trailer release date",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "Golmaal 5 Trailer To Be Out On....",
-          "url": "https://www.rediff.com/news/commentary/2026/dec/17/golmaal-5-trailer-to-be-out-on..../b8859b533cddb22af613e152dceedeb6"
-        },
-        {
-          "title": "Golmaal 5 team visits KBC sets",
-          "url": "https://telanganatoday.com/golmaal-5-team-visits-kbc-sets"
-        },
-        {
-          "title": "Photos: Ajay Devgn, Rohit Shetty and other cast members of Golmaal 5 snapped on the sets of Sony Entertainment's Kaun Banega Crorepati",
-          "url": "https://www.bollywoodhungama.com/news/parties-and-events/photos-ajay-devgn-rohit-shetty-and-other-cast-members-of-golmaal-5-snapped-on-the-sets-of-sony-entertainments-kaun-banega-crorepati/"
-        }
-      ]
-    },
-    {
-      "title": "pawan khera",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 23:00:00 -0800",
-      "news": [
-        {
-          "title": "BREAKING | Supreme Court Refuses To Discharge Congress Leader Pawan Khera In Criminal Case Over Remarks...",
-          "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-discharge-congress-leader-pawan-khera-in-criminal-case-over-remarks-on-prime-minister-modi-563136"
-        },
-        {
-          "title": "Supreme Court refuses to close trial against Congress leader Pawan Khera for bungling PM Modi's name",
-          "url": "https://www.barandbench.com/news/litigation/supreme-court-refuses-to-close-trial-against-congress-leader-pawan-khera-for-bungling-pm-modis-name"
-        },
-        {
-          "title": "SC refuses to quash trial against Pawan Khera over alleged remarks on PM Modi",
-          "url": "https://theprint.in/india/sc-refuses-to-quash-trial-against-pawan-khera-over-alleged-remarks-on-pm-modi/3130103/"
+          "title": "ശൈത്യകാലം കടുത്തതോടെ ഊർജപ്രതിസന്ധി രൂക്ഷം; യുദ്ധത്തിന്റെ ആഘാതത്തിൽ വൈദ്യുതിയും ഗ്യാസും ലഭിക്കാതെ ഇറാൻ ജനത",
+          "url": "https://metrojournalonline.com/world/the-energy-crisis-worsens-as-winter-intensifies/cid30073934.htm"
         }
       ]
     }
