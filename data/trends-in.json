@@ -2,8 +2,27 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-17T23:30:02.380051+00:00",
+  "fetched_at": "2026-12-18T00:00:09.611546+00:00",
   "trends": [
+    {
+      "title": "ipad",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 15:40:00 -0800",
+      "news": [
+        {
+          "title": "Apple launches new repair options in India",
+          "url": "https://www.apple.com/in/newsroom/2026/12/apple-launches-new-repair-options-in-india/"
+        },
+        {
+          "title": "Apple launches self service repair, genuine parts distributor programmes in India",
+          "url": "https://www.telegraphindia.com/business/apple-expands-repair-services-in-india-with-genuine-parts-tools-for-customers/cid/2194878"
+        },
+        {
+          "title": "You can now fix your iPhone or MacBook at home using genuine Apple parts, here's how it works",
+          "url": "https://tech.hindustantimes.com/tech/news/you-can-now-fix-your-iphone-or-macbook-at-home-using-genuine-apple-parts-heres-how-it-works-71797494929195.html"
+        }
+      ]
+    },
     {
       "title": "s&p 500",
       "traffic": "100+",
@@ -14,31 +33,12 @@
           "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
         },
         {
-          "title": "Tech Futures Fall On Micron After Nvidia Leads Another Big Rally",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/"
-        },
-        {
           "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
           "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
-        }
-      ]
-    },
-    {
-      "title": "in",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 14:20:00 -0800",
-      "news": [
-        {
-          "title": "Epstein files fight enters a new phase after Trump's veto defeat",
-          "url": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims"
         },
         {
-          "title": "A day of Republican defiance exposes the limits of Trump's power",
-          "url": "https://www.reuters.com/legal/government/day-republican-defiance-exposes-limits-trumps-power-2026-12-17/"
-        },
-        {
-          "title": "Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress",
-          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+          "title": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
+          "url": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks"
         }
       ]
     },
@@ -86,22 +86,22 @@
       "published_at": "Thu, 17 Dec 2026 14:00:00 -0800",
       "news": [
         {
-          "title": "Prestianni entrou e fez estragos: o golo do empate do Benfica (vídeo)",
-          "url": "https://www.abola.pt/noticias/prestianni-entrou-e-fez-estragos-o-golo-do-empate-do-benfica-video-2026121722041457549"
-        },
-        {
-          "title": "Marco Silva e as rotações: “É sempre ingrato fazer uma análise só por um jogo quando mudámos oito ou nove jogadores”",
-          "url": "https://tribuna.expresso.pt/benfica/2026-12-17-marco-silva-e-as-rotacoes-e-sempre-ingrato-fazer-uma-analise-so-por-um-jogo-quando-mudamos-oito-ou-nove-jogadores-a40dd38a"
+          "title": "Muro verde e amarelo sem defesa para pesos pesados encarnados: as notas do Tondela",
+          "url": "https://sapo.pt/artigo/muro-verde-e-amarelo-sem-defesa-para-pesos-pesados-encarnados-as-notas-do-tondela-6b2471945c76fca25feba026"
         },
         {
           "title": "Marco Silva: \"Não pode ser um jogo que vai definir o nosso mercado de janeiro\"",
           "url": "https://maisfutebol.iol.pt/taca-portugal/benfica/marco-silva-nao-pode-ser-um-jogo-que-vai-definir-o-nosso-mercado-de-janeiro"
+        },
+        {
+          "title": "Conferência de imprensa",
+          "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/17/futebol-marco-silva-pos-jogo-benfica-tondela-oitavos-de-final-da-taca-de-portugal"
         }
       ]
     },
     {
       "title": "bangladesh vs new zealand",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published_at": "Thu, 17 Dec 2026 13:40:00 -0800",
       "news": [
         {
@@ -128,12 +128,12 @@
           "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
         },
         {
-          "title": "Micron stock falls despite handily topping estimates amid high expectations",
-          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
-        },
-        {
           "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
           "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e"
+        },
+        {
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
         }
       ]
     },
