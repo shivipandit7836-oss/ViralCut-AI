@@ -2,11 +2,150 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-18T20:32:49.689964+00:00",
+  "fetched_at": "2026-12-18T21:33:23.268144+00:00",
   "trends": [
     {
-      "title": "chris evans",
+      "title": "eternals",
+      "traffic": "1000+",
+      "published_at": "Fri, 18 Dec 2026 13:20:00 -0800",
+      "news": [
+        {
+          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+          "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+        },
+        {
+          "title": "I Saw ‘Avengers: Doomsday.’ A Spoiler-Free Guide to What You Actually Need To Know for the Film To Make Sense",
+          "url": "https://www.today.com/popculture/movies/avengers-doomsday-recap-what-to-watch-guide-rcna615335"
+        },
+        {
+          "title": "There's only 1 Marvel movie (and 1 TV show) you need to watch to understand 'Avengers: Doomsday'",
+          "url": "https://www.yahoo.com/entertainment/movies/article/theres-only-1-marvel-movie-and-1-tv-show-you-need-to-watch-to-understand-avengers-doomsday-083035505.html"
+        }
+      ]
+    },
+    {
+      "title": "temperature now",
       "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 13:10:00 -0800",
+      "news": [
+        {
+          "title": "CFPs: Innovation Fund Net Zero Technologies General Decarbonisation Small and Medium-Scale Projects",
+          "url": "https://www2.fundsforngos.org/fellowships/innovation-fund-2026-net-zero-technologies-for-small-and-medium-scale/"
+        },
+        {
+          "title": "Apply Now: Innovation Fund Low-Temperature Industrial Process Heat Decarbonisation Auction",
+          "url": "https://www2.fundsforngos.org/fellowships/innovative-low-temperature-heat-solutions-grant-by-the-european-commission/"
+        },
+        {
+          "title": "CFAs: Fixed Premium Auction for Industrial Process Heat Decarbonisation – Medium Temperature Heat – Above 3 MW",
+          "url": "https://www2.fundsforngos.org/fellowships/cfas-fixed-premium-auction-for-industrial-process-heat-decarbonisation-medium-temperature-heat-above-3-mw/"
+        }
+      ]
+    },
+    {
+      "title": "pin",
+      "traffic": "500+",
+      "published_at": "Fri, 18 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "GPT-6.3 Astra System Card",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+        },
+        {
+          "title": "Can ChatGPT guess your phone PIN without seeing your screen?",
+          "url": "https://www.business-standard.com/video-gallery/general/can-chatgpt-guess-your-phone-pin-without-seeing-your-screen-179603.htm"
+        },
+        {
+          "title": "Is any of our info safe with AI?",
+          "url": "https://www.rediff.com/news/commentary/2026/dec/18/is-any-of-our-info-safe-with-ai/014c8711387ac7cde69cf308df64ea15"
+        }
+      ]
+    },
+    {
+      "title": "nomad marvel",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 12:30:00 -0800",
+      "news": [
+        {
+          "title": "Nomad: Doomsday’s New Identity for Steve Rogers, Explained",
+          "url": "https://nerdist.com/article/avengers-doomsday-steve-rogers-nomad-marvel-explained/"
+        },
+        {
+          "title": "'Avengers: Doomsday' Directors Confirm the Pitch That Convinced Chris Evans to Return [Exclusive]",
+          "url": "https://movieweb.com/avengers-doomsday-chris-evans-pitch/"
+        },
+        {
+          "title": "Joe Russo addresses speculation about how Old Steve Rogers in Endgame fits into Avengers: Doomsday: \"Is that Steve on the bench?\"",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/joe-russo-addresses-speculation-about-how-old-steve-rogers-in-endgame-fits-into-avengers-doomsday-is-that-steve-on-the-bench/"
+        }
+      ]
+    },
+    {
+      "title": "ekyc",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 12:20:00 -0800",
+      "news": [
+        {
+          "title": "SC seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
+          "url": "https://government.economictimes.indiatimes.com/news/governance/sc-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/136787682"
+        },
+        {
+          "title": "Take Steps To Simplify eKYC Process For Visually Challenged Persons : Supreme Court Tells Centre",
+          "url": "https://www.livelaw.in/top-stories/take-steps-to-simplify-ekyc-process-for-visually-challenged-persons-supreme-court-tells-centre-562878"
+        },
+        {
+          "title": "SC seeks affidavit on accessible Aadhaar for visually impaired",
+          "url": "https://www.magzter.com/stories/newspaper/The-Pioneer-Bhubaneswar/SC-SEEKS-AFFIDAVIT-ON-ACCESSIBLE-AADHAAR-FOR-VISUALLY-IMPAIRED"
+        }
+      ]
+    },
+    {
+      "title": "doomsday box office",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 12:20:00 -0800",
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ registers highest Hollywood opening-day collection in India, beats ‘Endgame’, ‘No Way Home’",
+          "url": "https://www.telegraphindia.com/entertainment/avengers-doomsday-registers-highest-hollywood-opening-day-collection-in-india-beats-endgame-no-way-home/cid/2194973"
+        },
+        {
+          "title": "Avengers: Doomsday box office day 2: Marvel film continues strong run",
+          "url": "https://www.business-standard.com/entertainment/avengers-doomsday-box-office-day-2-marvel-film-continues-strong-run-nc-126121800801_1.html"
+        },
+        {
+          "title": "Avengers: Doomsday Day 1 Box Office — RDJ Film Makes History; Beats Dhurandhar 2 and Baahubali 2 Records",
+          "url": "https://www.idiva.com/entertainment/hollywood/avengers-doomsday-day-1-box-office-beats-dhurandhar-2-baahubali-2-records/18099306"
+        }
+      ]
+    },
+    {
+      "title": "प्रदेश",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 12:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "का",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "ट्रंप से बातचीत के बाद जेलेंस्की ने बताया सीजफायर का प्लान, तीन चरणों में रुकेगी जंग",
+          "url": "https://www.aajtak.in/world/story/ukraine-russia-ceasefire-dates-zelenskyy-trump-crimean-bridge-attack-ntc-dhrj-dskc-2725357-2026-12-19"
+        },
+        {
+          "title": "यूक्रेन और रूस के बीच 1000 और युद्धबंदियों की अदलाबदली, महीनों बाद अपनों से मिले सैनिक",
+          "url": "https://www.jagran.com/world/russia-exchange-of-another-1000-prisoners-of-war-between-ukraine-and-russia-40471454.html"
+        },
+        {
+          "title": "युद्ध के मैदान से घर लौटे अपने, ट्रम्प बोले- इससे बड़ा क्रिसमस गिफ्ट नहीं",
+          "url": "https://dainiknavajyoti.com/leads/trump-returned-home-from-the-battlefield-and-said/article-175460"
+        }
+      ]
+    },
+    {
+      "title": "chris evans",
+      "traffic": "200+",
       "published_at": "Fri, 18 Dec 2026 12:10:00 -0800",
       "news": [
         {
@@ -39,158 +178,6 @@
         {
           "title": "‘Avengers: Doomsday’ Left Us With So Many Spoilers to Break Down",
           "url": "https://gizmodo.com/avengers-doomsday-left-us-with-so-many-spoilers-to-break-down-2000853311"
-        }
-      ]
-    },
-    {
-      "title": "bundesliga",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "2. Bundesliga im Überblick: Nächster Klose-Patzer im Aufstiegsrennen",
-          "url": "https://www.bild.de/sport/fussball/2-bundesliga-im-ueberblick-naechster-klose-patzer-im-aufstiegsrennen-6b2581ae9b79b6c7ac3e968a"
-        },
-        {
-          "title": "Weihnachten ist ein bisschen gerettet: Der Club schafft spät noch den Ausgleich",
-          "url": "https://www.nn.de/sport/1-fc-nuernberg/weihnachten-ist-ein-bisschen-gerettet-der-club-schafft-spat-noch-den-ausgleich-1.15399714"
-        },
-        {
-          "title": "Dank Doppelpacker Opitz: VfL holt Punkt in Nürnberg",
-          "url": "https://www.vfl.de/news/spielbericht-fcnosn"
-        }
-      ]
-    },
-    {
-      "title": "বঙ্গোপসাগর",
-      "traffic": "1000+",
-      "published_at": "Fri, 18 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "১০ জেলায় মৃদু শৈত্যপ্রবাহ, কমতে পারে রাতের তাপমাত্রা",
-          "url": "https://www.bvnews24.com/weather/news/225621"
-        },
-        {
-          "title": "কত ডিগ্রিতে নামবে তাপমাত্রা, কতটা ভয়াবহ হবে শীত?",
-          "url": "https://www.tbsnews.net/bangla/video/news-details-579966"
-        },
-        {
-          "title": "এবার বাংলাদেশে কেমন শীত পড়বে, কতটা নামতে পারে তাপমাত্রা?",
-          "url": "https://www.amadershomoy.com/env-tourism/article/207677/%E0%A6%8F%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%AE%E0%A6%A8-%E0%A6%B6%E0%A7%80%E0%A6%A4-%E0%A6%AA"
-        }
-      ]
-    },
-    {
-      "title": "captain marvel",
-      "traffic": "100+",
-      "published_at": "Fri, 18 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "Is Captain Marvel In Avengers: Doomsday? Here's What You Need To Know — Spoilers",
-          "url": "https://www.imdb.com/news/ni66158128/?ref_=int_nwr_1"
-        },
-        {
-          "title": "Avengers Doomsday Features Captain Marvel in Doctor Dooms Collection",
-          "url": "https://demokratis.co.id/en/captain-marvel-avengers-doomsday-appearance"
-        },
-        {
-          "title": "Is Captain Marvel in ‘Avengers: Doomsday’? Where things stand with Brie Larson’s MCU character",
-          "url": "https://meaww.com/is-captain-marvel-in-avengers-doomsday-brie-larson-post-credit-scene-cast-chris-evans-vanessa-kirby-robert-downey-jr-secret-wars-spoilers-reddit"
-        }
-      ]
-    },
-    {
-      "title": "aishwarya rai",
-      "traffic": "100+",
-      "published_at": "Fri, 18 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "Aishwarya Rai, Abhishek Bachchan twin at Ambani school annual day; Kareena, Suriya attend",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/aishwarya-rai-abhishek-bachchan-kareena-shahid-ambani-school-annual-day-11010488/"
-        },
-        {
-          "title": "Shah Rukh Khan arrives with Gauri and Suhana at Ambani school's event - India Today",
-          "url": "https://www.indiatoday.in/movies/celebrities/video/shah-rukh-khan-arrives-with-gauri-and-suhana-at-ambani-schools-event-3064438-2026-12-18"
-        },
-        {
-          "title": "Bollywood extravaganza: Aishwarya Rai, Kareena Kapoor Khan, more B-Town stars arrive at Dhirubhai Ambani International School annual function",
-          "url": "https://www.aninews.in/news/entertainment/bollywood/bollywood-extravaganza-aishwarya-rai-kareena-kapoor-khan-more-b-town-stars-arrive-at-dhirubhai-ambani-international-school-annual-function20261217215558/"
-        }
-      ]
-    },
-    {
-      "title": "serie a",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 11:40:00 -0800",
-      "news": [
-        {
-          "title": "Lazio, lo spettacolo continua: sei gol a Frosinone, Gattuso a +8 su Inter e Milan",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml"
-        },
-        {
-          "title": "Classifica serie A: Lazio a +8 su Inter e Milan",
-          "url": "https://askanews.it/2026/12/18/classifica-serie-a-lazio-a-8-su-inter-e-milan/"
-        },
-        {
-          "title": "I tifosi della Lazio chiamano Gattuso sotto la curva: le emozionanti foto dopo il trionfo con il Frosinone",
-          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/lazio/2026/12/18-153389389/i_tifosi_della_lazio_chiamano_gattuso_sotto_la_curva_le_emozionanti_foto_dopo_il_trionfo_con_il_frosinone"
-        }
-      ]
-    },
-    {
-      "title": "is there a post credit scene in doomsday",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 11:40:00 -0800",
-      "news": [
-        {
-          "title": "Disney Confirms Avengers: Doomsday Post-Credits Scene Limited Only to Infinity Vision Screenings",
-          "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only"
-        },
-        {
-          "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
-          "url": "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark"
-        },
-        {
-          "title": "Marvel Officially Makes Controversial Change to Post-Credits Release",
-          "url": "https://collider.com/avengers-doomsday-post-credits-scene-only-for-infinity-vision/"
-        }
-      ]
-    },
-    {
-      "title": "voters",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 11:40:00 -0800",
-      "news": [
-        {
-          "title": "Varanasi: Kachori, jalebi served on SIR forms carrying voters' personal details; probe ordered",
-          "url": "https://www.telegraphindia.com/india/varanasi-kachori-jalebi-served-on-sir-forms-carrying-voters-personal-details-probe-ordered/cid/2194989"
-        },
-        {
-          "title": "Notices issued to BLO, ERO after video shows SIR forms turned into plates in U.P.",
-          "url": "https://www.thehindu.com/news/national/uttar-pradesh/notices-issued-to-blo-ero-after-video-shows-sir-forms-turned-into-plates-in-up/article71830471.ece"
-        },
-        {
-          "title": "Voters SIR Forms Turn Up as Snack Plates in Varanasi, Personal Information Leaked",
-          "url": "https://m.thewire.in/topic/politics/voters-sir-forms-turn-up-as-snack-plates-in-varanasi-personal-information-leaked"
-        }
-      ]
-    },
-    {
-      "title": "पर",
-      "traffic": "100+",
-      "published_at": "Fri, 18 Dec 2026 11:40:00 -0800",
-      "news": [
-        {
-          "title": "Kanya Tarot Rashifal 19 December 2026: उम्मीदों पर खरा उतरेंगे, तेजी दिखाएंगे",
-          "url": "https://www.aajtak.in/religion/rashiphal/story/virgo-tarot-daily-horoscope-today-19-december-2026-aaj-ka-kanya-card-reading-prediction-hindi-saturday-dskc-2724842-2026-12-19"
-        },
-        {
-          "title": "आज का कन्या राशिफल: प्रमोशन और नई जिम्मेदारी मिलने की संभावना है, पढ़ें 16 दिसंबर का राशिफल",
-          "url": "https://www.amarujala.com/astrology/predictions/aaj-ka-kanya-rashifal-16-december-2026-today-virgo-horoscope-in-hindi-2026-12-15"
-        },
-        {
-          "title": "Virgo Weekly Horoscope(14-20 December 2026) Hindi: करियर और आर्थिक स्थिति में होगी बढ़ोतरी, शादी और लव मैरिज की भी बन सकती है बात",
-          "url": "https://www.gnttv.com/astrology/rashifal/story/kanya-saptahik-rashifal-virgo-weekly-horoscope-hindi-promotion-job-offer-marriage-finance-ams-1486739-2026-12-12"
         }
       ]
     }
