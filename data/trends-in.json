@@ -2,24 +2,43 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-18T21:33:23.268144+00:00",
+  "fetched_at": "2026-12-18T22:31:09.239232+00:00",
   "trends": [
     {
+      "title": "bayern munich vs sv werder bremen standings",
+      "traffic": "500+",
+      "published_at": "Fri, 18 Dec 2026 14:00:00 -0800",
+      "news": [
+        {
+          "title": "Live ticker: FC Bayern vs. Bremen - Bundesliga 26/27",
+          "url": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/liveticker"
+        },
+        {
+          "title": "Licensable picture: GER, FC Bayern Muenchen Frauen vs. 1. FC Nuernberg, Fussball, Google Pixel Frauen-Bundesliga, 12. Spieltag, Saison 2026/2027, 11.12.2026",
+          "url": "https://www.reutersconnect.com/item/ger-fc-bayern-muenchen-frauen-vs-1-fc-nuernberg-fussball-google-pixel-frauen-bundesliga-12-spieltag-saison-20262027-11122026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxNE5aRks"
+        },
+        {
+          "title": "Bayern Munich Women vs SC Freiburg Women - DFB-Pokal Frauen",
+          "url": "https://onefootball.com/en/match/2742529"
+        }
+      ]
+    },
+    {
       "title": "eternals",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published_at": "Fri, 18 Dec 2026 13:20:00 -0800",
       "news": [
         {
+          "title": "‘Avengers: Doomsday’ Is a Big, Fat Slap in the Face to Every Single Person Who Sees It",
+          "url": "https://www.esquire.com/entertainment/movies/a74712158/avengers-doomsday-review-marvel/"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "url": "https://www.deepfocusreview.com/reviews/avengers-doomsday/"
+        },
+        {
           "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
           "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
-        },
-        {
-          "title": "I Saw ‘Avengers: Doomsday.’ A Spoiler-Free Guide to What You Actually Need To Know for the Film To Make Sense",
-          "url": "https://www.today.com/popculture/movies/avengers-doomsday-recap-what-to-watch-guide-rcna615335"
-        },
-        {
-          "title": "There's only 1 Marvel movie (and 1 TV show) you need to watch to understand 'Avengers: Doomsday'",
-          "url": "https://www.yahoo.com/entertainment/movies/article/theres-only-1-marvel-movie-and-1-tv-show-you-need-to-watch-to-understand-avengers-doomsday-083035505.html"
         }
       ]
     },
@@ -44,7 +63,7 @@
     },
     {
       "title": "pin",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published_at": "Fri, 18 Dec 2026 12:40:00 -0800",
       "news": [
         {
@@ -58,6 +77,25 @@
         {
           "title": "Is any of our info safe with AI?",
           "url": "https://www.rediff.com/news/commentary/2026/dec/18/is-any-of-our-info-safe-with-ai/014c8711387ac7cde69cf308df64ea15"
+        }
+      ]
+    },
+    {
+      "title": "electoral roll",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 12:30:00 -0800",
+      "news": [
+        {
+          "title": "UP Draft SSR Roll Has 122 People Over the Age of 115 Years, 127-Year-Old Who Was 32 During 2026 SIR: Sarthak Sidhant",
+          "url": "https://thewire.in/rights/sarthak-sidhant-draft-up-ssr-roll"
+        },
+        {
+          "title": "In UP's voter rolls, even 30-year-olds are suddenly 127",
+          "url": "https://www.nationalheraldindia.com/national/uttar-pradesh-voter-roll-errors-duplicate-photos-ssr-draft-vote-chori-sarthak-sidhant"
+        },
+        {
+          "title": "122 Voters Above 115 In UP List? Officer Responds With Proof Of A 116-Year-Old",
+          "url": "https://www.ndtv.com/india-news/up-election-up-sir-122-voters-above-115-in-up-list-poll-officer-responds-with-proof-of-a-116-year-old-sarthak-sidhant-12475966"
         }
       ]
     },
@@ -86,8 +124,8 @@
       "published_at": "Fri, 18 Dec 2026 12:20:00 -0800",
       "news": [
         {
-          "title": "SC seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
-          "url": "https://government.economictimes.indiatimes.com/news/governance/sc-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/136787682"
+          "title": "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
+          "url": "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
         },
         {
           "title": "Take Steps To Simplify eKYC Process For Visually Challenged Persons : Supreme Court Tells Centre",
@@ -109,8 +147,8 @@
           "url": "https://www.telegraphindia.com/entertainment/avengers-doomsday-registers-highest-hollywood-opening-day-collection-in-india-beats-endgame-no-way-home/cid/2194973"
         },
         {
-          "title": "Avengers: Doomsday box office day 2: Marvel film continues strong run",
-          "url": "https://www.business-standard.com/entertainment/avengers-doomsday-box-office-day-2-marvel-film-continues-strong-run-nc-126121800801_1.html"
+          "title": "Avengers Doomsday Collection Day 1 Live Updates: Lowest-rated Avengers film grosses over Rs 232 cr in India; crosses Rs 69 cr mark on Friday",
+          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-live-updates-india-worldwide-11010492/"
         },
         {
           "title": "Avengers: Doomsday Day 1 Box Office — RDJ Film Makes History; Beats Dhurandhar 2 and Baahubali 2 Records",
@@ -119,27 +157,21 @@
       ]
     },
     {
-      "title": "प्रदेश",
-      "traffic": "100+",
-      "published_at": "Fri, 18 Dec 2026 12:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "का",
+      "title": "epi",
       "traffic": "100+",
       "published_at": "Fri, 18 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "ट्रंप से बातचीत के बाद जेलेंस्की ने बताया सीजफायर का प्लान, तीन चरणों में रुकेगी जंग",
-          "url": "https://www.aajtak.in/world/story/ukraine-russia-ceasefire-dates-zelenskyy-trump-crimean-bridge-attack-ntc-dhrj-dskc-2725357-2026-12-19"
+          "title": "People on the Move: EPI Appoints Liana Cassar as Interim Executive Director",
+          "url": "https://www.golocalprov.com/news/people-on-the-move-epi-appoints-liana-cassar-as-interim-executive-director"
         },
         {
-          "title": "यूक्रेन और रूस के बीच 1000 और युद्धबंदियों की अदलाबदली, महीनों बाद अपनों से मिले सैनिक",
-          "url": "https://www.jagran.com/world/russia-exchange-of-another-1000-prisoners-of-war-between-ukraine-and-russia-40471454.html"
+          "title": "The Economic Progress Institute names former state lawmaker as interim leader",
+          "url": "https://pbn.com/the-economic-progress-institute-names-former-state-lawmaker-as-interim-leader/"
         },
         {
-          "title": "युद्ध के मैदान से घर लौटे अपने, ट्रम्प बोले- इससे बड़ा क्रिसमस गिफ्ट नहीं",
-          "url": "https://dainiknavajyoti.com/leads/trump-returned-home-from-the-battlefield-and-said/article-175460"
+          "title": "Electronic product information (ePI) goes live: submissions start with vaccines",
+          "url": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines"
         }
       ]
     },
@@ -149,35 +181,16 @@
       "published_at": "Fri, 18 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "Scarlett Johansson Says ‘It Brings Me Deep Joy’ to See Longtime Friend Chris Evans as a Dad (Exclusive)",
-          "url": "https://people.com/scarlett-johansson-brings-me-deep-joy-to-see-longtime-friend-chris-evans-dad-exclusive-12379493"
+          "title": "Chris Evans Reveals The Unforgettable Avengers Scene Where He Believed Captain America Was Ready to Die",
+          "url": "https://www.cbr.com/chris-evans-reveals-avengers-scene-where-he-believed-captain-america-death/"
         },
         {
-          "title": "He seems over the moon: Chris Hemsworth on Chris Evans embracing fatherhood",
-          "url": "https://www.indiatoday.in/movies/hollywood/story/chris-evans-fatherhood-chris-hemsworth-parenting-advice-alba-baptista-3064447-2026-12-18"
+          "title": "Avengers: Doomsday's Budget Makes It One Of Marvel's Most Expensive Movies Ever",
+          "url": "https://www.imdb.com/news/ni66157151/?ref_=nwc_art_perm"
         },
         {
-          "title": "Scarlett Johansson Gushes Over Longtime Friend & ‘Avengers’ Co-Star Chris Evans Becoming a Dad",
-          "url": "https://www.justjared.com/2026/12/16/scarlett-johansson-gushes-over-longtime-friend-avengers-co-star-chris-evans-becoming-a-dad/"
-        }
-      ]
-    },
-    {
-      "title": "does thor die in avengers doomsday",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
-          "url": "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-          "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Left Us With So Many Spoilers to Break Down",
-          "url": "https://gizmodo.com/avengers-doomsday-left-us-with-so-many-spoilers-to-break-down-2000853311"
+          "title": "Are We Wasting Robert Downey Jr.?",
+          "url": "https://www.vulture.com/article/robert-downey-jr-avengers-doomsday-performance-review.html"
         }
       ]
     }
