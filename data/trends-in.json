@@ -2,195 +2,191 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-18T01:53:43.129598+00:00",
+  "fetched_at": "2026-12-18T02:43:48.996434+00:00",
   "trends": [
     {
-      "title": "सार्वजनिक अवकाश",
-      "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "18 दिसंबर को सार्वजनिक अवकाश की घोषणा, छत्तीसगढ़ में बंद रहेंगे सरकारी दफ्तर, स्कूल व बैंक",
-          "url": "https://navbharatlive.com/chhattisgarh/raipur/public-holiday-on-december-18-in-chhattisgarh-cgn91"
-        },
-        {
-          "title": "कल रायपुर में नॉनवेज की दुकानें रहेंगी बंद: मांस-मटन बेचने पर होगी जब्ती और कार्रवाई, नगर निगम की टीम करेंग...",
-          "url": "https://www.bhaskar.com/local/chhattisgarh/raipur/news/raipur-meat-shops-closed-guru-ghasidas-jayanti-municipal-action-140017106.html"
-        },
-        {
-          "title": "School Holiday: 18 दिसंबर को कहां बंद रहेंगे स्कूल, कहां बदली टाइमिंग? जानें यूपी-दिल्ली से पंजाब तक का अपड...",
-          "url": "https://hindi.news18.com/news/career/education-delhi-ncr-school-holiday-school-timing-changed-update-guru-ghasidas-jayanti-winter-vacation-holiday-list-december-2026-11065063.html"
-        }
-      ]
-    },
-    {
-      "title": "పింఛను",
+      "title": "brihanmumbai municipal corporation",
       "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 17:40:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "ఖమ్మం, సంగారెడ్డి జిల్లాల్లో అధికారుల తప్పిదం.. నిలిచిన పింఛన్లు..బతికున్నా మరణించినట్లు నమోదు",
-          "url": "https://www.v6velugu.com/khammam-and-sangareddy-district-officer-mistake-pensions-stopeed-for-do-not-live-record"
+          "title": "No birthday celebrations, felicitations during office hours at workplace: BMC's fresh order for staff | Mumbai news",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/no-birthday-celebrations-felicitations-during-office-hours-at-workplace-bmcs-fresh-order-for-staff-101797497638612.html"
         },
         {
-          "title": "Pension | వృద్ధురాలిని బ‌తికుండ‌గానే చంపేసిన‌ అధికారులు.. 8 నెల‌లుగా పెన్ష‌న్ రావ‌డం లేద‌ని ఆవేద‌న‌.. వీడియో",
-          "url": "https://www.ntnews.com/khammam/old-woman-not-receiving-pension-due-to-mentioned-she-dead-in-records-in-khammam-limits-2584150"
+          "title": "Mumbai Civic Body Bans Office Celebrations During Working Hours",
+          "url": "https://thechenabtimes.com/2026/12/17/mumbai-civic-body-bans-office-celebrations-during-working-hours/"
         },
         {
-          "title": "'అయ్యా నేను బతికే ఉన్నా'- రికార్డుల్లో చనిపోయినట్లు రాశారంటూ 80 ఏళ్ల వృద్ధుడి ఆవేదన",
-          "url": "https://www.etvbharat.com/te/bharat/80-year-old-sitaram-shah-declared-dead-in-government-records-in-jamui-ten26121704172"
+          "title": "Mumbai’s civic body bars celebrations, birthday parties during office hours",
+          "url": "https://theprint.in/india/mumbais-civic-body-bars-celebrations-birthday-parties-during-office-hours/3129818/"
         }
       ]
     },
     {
-      "title": "एकादशी कब है",
+      "title": "nuggets vs hawks",
+      "traffic": "200+",
+      "published_at": "Thu, 17 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "NBA Best Bets: 2 Player Prop Picks for Nuggets vs Hawks Tonight",
+          "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-sixers-vs-mavericks-pacers-vs-blazers-more-thursday-december-17"
+        },
+        {
+          "title": "Denver and Atlanta meet in non-conference matchup",
+          "url": "https://apnews.com/article/jalen-johnson-denver-nuggets-atlanta-hawks-f8275124e0164b1abc05659bb3a6642d"
+        },
+        {
+          "title": "Three bold predictions for the Atlanta Hawks final game of their road trip vs the Nuggets",
+          "url": "https://www.si.com/nba/hawks/onsi/three-bold-predictions-for-the-atlanta-hawks-final-game-of-their-road-trip-vs-the-nuggets-01ma2hxv9xzv"
+        }
+      ]
+    },
+    {
+      "title": "റിയാന് പരാഗ്",
       "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 17:40:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "रविवार को गीता जयंती: श्रीकृष्ण ने अर्जुन को दिया गीता उपदेश; 5 नीतियां, जिन्हें अपनाने से हमारी परेशानियां...",
-          "url": "https://www.bhaskar.com/g/jeevan-mantra/dharm/news/gita-jayanti-2026-kurukshetra-shri-krishna-arjun-updesh-life-lessons-140015259.html"
+          "title": "സഞ്ജുവിന് പകരമെത്തിയവൻ രാജസ്ഥാനെ നയിക്കും; ക്യാപ്റ്റനെ പ്രഖ്യാപിച്ച് റോയൽസ്",
+          "url": "https://chandrikadaily.com/riyan-parag-will-be-the-captain-of-2027-ipl.html"
         },
         {
-          "title": "दिसंबर की दूसरी एकादशी कब है? जान लें सही तारीख और मुहूर्त",
-          "url": "https://www.indiatv.in/religion/news-december-2026-ekadashi-date-mokshada-ekadashi-kab-hai-2026-12-14-1259631"
-        },
-        {
-          "title": "मोक्षदा एकादशी 2026: अपनी राशि के अनुसार करें ये उपाय, दूर होगी पैसों की तंगी और जीवन की बाधाएं",
-          "url": "https://www.amarujala.com/photo-gallery/astrology/predictions/mokshada-ekadashi-2026-rashi-anusar-upay-12-rashi-vishnu-puja-2026-12-17"
+          "title": "'ഒരു സംശയവും വേണ്ട'... ക്യാപ്റ്റനെ വെളിപ്പെടുത്തി രാജസ്ഥാന്‍ റോയല്‍സ്",
+          "url": "https://www.samakalikamalayalam.com/sports-news/rajasthan-royals-confirm-skipper-for-ipl-2027"
         }
       ]
     },
     {
-      "title": "found",
+      "title": "অনুপম খের",
       "traffic": "100+",
-      "published_at": "Thu, 17 Dec 2026 17:40:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "Girl, 9, Dies After Being Found in St. Louis School’s HVAC System",
-          "url": "https://www.nytimes.com/2026/12/17/us/girl-dies-hvac-st-louis-elementary-school.html"
+          "title": "‘সবাই বলেছিল, বুড়ো হয়ে থাকতে হবে সারা জীবন’, সত্যজিৎ রায় স্মারক বক্তৃতায় আর কী বললেন অনুপম?",
+          "url": "https://www.anandabazar.com/entertainment/anupam-kher-talks-about-his-struggle-and-filmmaking-at-kiff-dgtl/cid/1733707"
         },
         {
-          "title": "Investigation continues following death of 9-year-old who crawled into school’s HVAC duct",
-          "url": "https://fox2now.com/news/missouri/investigation-continues-following-death-of-9-year-old-who-crawled-into-schools-hvac-duct/"
+          "title": "ফেশিয়াল প্যারালিসিস নিয়েও শুটিং! সত্যজিৎ স্মরণের মঞ্চে ধরা দিলেন অন্য অনুপম",
+          "url": "https://eisamay.com/entertainment/anupam-kher-facial-paralysis-shooting-satyajit-ray-memorial-lecture-kiff/200580834.cms"
         },
         {
-          "title": "Child dies after being found in St. Louis elementary school's HVAC system, officials say",
-          "url": "https://www.ksdk.com/article/news/crime/st-louis-police-investigating-death-child-elementary-school/63-dd5a125f-e22e-49ad-b3ed-5e10a5242068"
+          "title": "Zee 24 Ghanta. . Anupam Kher | সলমনকে বকুনি অনুপম খেরের! বাংলা নিয়ে কী বললেন জনি লিভার?\n\n#KolkataInternationalFilmFestival #AnupamKher #JohnyLever #Zee24Ghanta",
+          "url": "https://www.facebook.com/Zee24Ghanta/videos/anupam-kher-%E0%A6%B8%E0%A6%B2%E0%A6%AE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%95%E0%A7%81%E0%A6%A8%E0%A6%BF-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%AE-%E0%A6%96%E0%A7%87%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A7%80-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%9C%E0%A6%A8%E0%A6%BF-%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%B0-kolkataintern/1165285512883184/"
         }
       ]
     },
     {
-      "title": "najiha alvi",
-      "traffic": "10000+",
-      "published_at": "Thu, 17 Dec 2026 17:30:00 -0800",
+      "title": "पंजाब किंग्स",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "2nd ODI (D/N), Pakistan Women tour of West Indies at Roseau, Dec 17 2026",
-          "url": "https://www.espn.com/cricket/series/24904/scorecard/1564612/west-indies-women-vs-pakistan-women-2nd-odi-24904"
+          "title": "क्या पाकिस्तान सुपर लीग IPL की बादशाहत को चुनौती दे पाएगी?",
+          "url": "https://www.bbc.com/hindi/articles/cqx2x8d74pr2o"
         },
         {
-          "title": "Match Predictions: Pakistan Women Tour of West Indies 2026 - 2nd ODI - West Indies Women vs Pakistan Women - December 17th",
-          "url": "https://www.cricketworld.com/match-predictions-pakistan-women-tour-of-west-indies-2026-2nd-odi-west-indies-women-vs-pakistan-women-december-17th/114850.htm"
+          "title": "मार्को जानसेन पर कानूनी कार्रवाई करेगी पंजाब किंग्स, नेस वाडिया ने PSL को भी लपेटा",
+          "url": "https://www.indiatv.in/sports/cricket/punjab-kings-to-take-legal-action-against-marco-jansen-ness-wadia-also-drags-the-psl-into-the-matter-2026-12-17-1260269"
         },
         {
-          "title": "Fatima Sana leads from front with 3-47 and 77* as Pakistan begin ODI series on winning note",
-          "url": "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html"
+          "title": "IPL छोड़ने वाले मार्को जानसेन को तगड़ा झटका, PSL भी नहीं खेल पाएंगे? CSA ने NOC देने से किया इनकार",
+          "url": "https://www.aajtak.in/sports/cricket/story/marco-jansen-ipl-2027-exit-psl-move-cricket-south-africa-noc-tspok-dskc-2723958-2026-12-17"
         }
       ]
     },
     {
-      "title": "radhakishan damani",
-      "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 17:30:00 -0800",
+      "title": "lawsuit",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "Radhakishan Damani-Backed DMart Faces 10th Bearish Analyst Call As BNP Paribas Flags Quick Commerce Threat",
-          "url": "https://www.ndtvprofit.com/markets/avenue-supermarts-share-price-dmart-faces-10th-bearish-analyst-call-as-bnp-paribas-flags-quick-commerce-threat-12470403"
+          "title": "'Insurmountable' debt, then suicide: Family sues Elon Musk, SpaceX over Grok’s 'advice' to father of two",
+          "url": "https://timesofindia.indiatimes.com/world/us/insurmountable-debt-then-suicide-family-sues-elon-musk-spacex-over-groks-advice-to-father-of-two/articleshow/136837099.cms"
         },
         {
-          "title": "DMart vs Vishal Mega Mart: Which Retailer Stock Is Better Positioned to Capture India’s Consumption Growth?",
-          "url": "https://tradebrains.in/indian-markets/dmart-vs-vishal-mega-mart-which-retailer-stock-is-better-positioned-to-capture-indias-consumption-growth-12898463"
+          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+          "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
         },
         {
-          "title": "Radhakishan Damani has Rs 912 cr in this stock. Near its 52-week low, it yields 6.5%",
-          "url": "https://www.financialexpress.com/market/stock-insights/radhakishan-damani-has-rs-912-cr-in-this-stock-near-its-52-week-low-it-yields-65/4413174/"
+          "title": "Elon Musk, SpaceX Sued Over Grok's Role In Gambling Addiction, Suicide",
+          "url": "https://www.ndtv.com/world-news/elon-musk-spacex-sued-over-groks-role-in-gambling-addiction-suicide-12480541"
         }
       ]
     },
     {
-      "title": "मेष",
+      "title": "silverton industries ipo",
       "traffic": "1000+",
-      "published_at": "Thu, 17 Dec 2026 17:30:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "Aaj ka Rashifal 18 दिसंबर 2026: मेष राशि वालों को व्यापार में लाभ मिलने के योग हैं, जानें अपना राशिफल",
-          "url": "https://www.aajtak.in/religion/rashiphal/story/aaj-ka-rashifal-18-december-2026-mesh-to-meen-shukravaar-rashi-daily-horoscope-today-in-hindi-dskc-2724108-2026-12-18"
+          "title": "Silverton Industries IPO Day 1: Subscription Status, Timeline & Key Issue Details",
+          "url": "https://groww.in/blog/silverton-industries-ipo-day-1-subscription-status-timeline-and-key-issue-details"
         },
         {
-          "title": "शुक्रवार के दिन मेष-तुला सहित 4 राशियों को मिल सकता है किस्मत का साथ, परिवार के बीच बिता सकते हैं सुखद समय",
-          "url": "https://www.indiatv.in/rashifal/18-december-2026-lucky-rashi-shukrwar-will-be-special-day-for-these-4-zodiac-signs-kal-ki-bhagyashli-rashiyan-2026-12-17-1260253"
+          "title": "Sillverton Industries IPO Subscribed 2.21x on Day 2",
+          "url": "https://money.rediff.com/news/market/sillverton-industries-ipo-subscribed-2-21x-on-day-2/60261020261217"
         },
         {
-          "title": "18 दिसंबर का राशिफल: वृष और मीन राशि वालों के प्रमोशन के योग, धनु वालों की रुकी इनकम फिर शुरू हो सकती है",
-          "url": "https://www.bhaskar.com/jeevan-mantra/jyotish/news/rashifal-18-december-2026-horoscope-taurus-pisces-sagittarius-career-140016264.html"
+          "title": "Sillverton Industries IPO: Here's what analysts recommend on ₹425-cr offer",
+          "url": "https://www.business-standard.com/markets/news/sillverton-industries-ipo-here-s-what-analysts-recommend-on-425-cr-offer-126121600143_1.html"
         }
       ]
     },
     {
-      "title": "ajax amsterdam vs getafe standings",
+      "title": "कोहरा",
       "traffic": "500+",
-      "published_at": "Thu, 17 Dec 2026 17:30:00 -0800",
+      "published_at": "Thu, 17 Dec 2026 18:20:00 -0800",
       "news": [
         {
-          "title": "Ajax vs Getafe Prediction, Betting Tips, Lineups & Odds | 17 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/football/ajax-vs-getafe-prediction-lineups-odds-2026-12-17/"
+          "title": "दिल्ली-एनसीआर में घने कोहरे का कहर, पहाड़ों पर भारी बर्फबारी से बढ़ी ठिठुरन",
+          "url": "https://www.aajtak.in/programmes/vishesh/video/dense-fog-hits-delhi-ncr-while-heavy-snowfall-covers-jammu-and-kashmir-ytvd-2724309-2026-12-17"
         },
         {
-          "title": "Ter Stegen and Leonardo back in training ahead of Getafe clash",
-          "url": "https://www.tufutbolero.com/en/news/ter-stegen-and-leonardo-back-in-training-ahead-of-getafe-3755cf"
+          "title": "दिल्ली-NCR समेत कई राज्यों में छाया घना कोहरा, यूपी-बिहार में कोल्ड डे का अलर्ट, यहां आंधी के साथ बारिश के",
+          "url": "https://www.indiatv.in/india/national/imd-weather-forecast-dense-fog-cold-day-alert-in-delhi-up-bihar-haryana-mp-rajasthan-himachal-uttarakhand-rain-in-arunachal-pradesh-2026-12-17-1260140"
         },
         {
-          "title": "Aaron Bouwman Fires Ajax Ahead Against Getafe Despite Red Card",
-          "url": "https://cwibc.co.id/en/bouwman-ajax-getafe-solo-goal"
+          "title": "जमा देने वाली सर्दी का कहर: कश्मीर में पारा -5°C, घने कोहरे ने रोकी यूपी की रफ्तार; दिल्ली-NCR में शीतलहर",
+          "url": "https://www.jagran.com/news/national-weather-news-updates-severe-cold-in-delhi-ncr-dense-fog-in-several-districts-in-up-40472602.html"
         }
       ]
     },
     {
-      "title": "മഞ്ജു വാര്യര്",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 17:20:00 -0800",
+      "title": "avenger doomsday review",
+      "traffic": "20000+",
+      "published_at": "Thu, 17 Dec 2026 18:20:00 -0800",
       "news": [
         {
-          "title": "ക്രിസ്മസ് വൈബിൽ ‘ഹാപ്പിലൂപ്പി’ലെ ഗാനം; ‘സ്വർഗതാരമതിൽ’ വൈറൽ |",
-          "url": "https://www.manoramaonline.com/music/music-news/2026/12/14/manju-warrier-happy-loop-first-song-swargatharamathil.html"
+          "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+          "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
         },
         {
-          "title": "‘ഹാപ്പിലൂപ്പി’ലെ ക്രിസ്മസ് കരോൾ ഗാനം പുറത്തിറങ്ങി; ‘സ്വർഗത്താരാമത്തിൽ’ ശ്രദ്ധേയമാകുന്നു",
-          "url": "https://jaihindtv.in/news/happyloop-movie-christmas-carol-song-swargatharamathil-released"
+          "title": "Hollywood roared back in 2026 as media underwent transformation",
+          "url": "https://www.reuters.com/business/media-telecom/2026-box-office-roared-back-media-underwent-transformation-2026-12-17/"
         },
         {
-          "title": "എഴുതിയത് മൂങ്ങ ! സംഗീതം കിളി .. ഹാപ്പിലൂപ്പ് കാരോൾ ഗാനവുമായി മഞ്ജു വാര്യർ",
-          "url": "https://www.keralakaumudi.com/cinema/news/cienma-1837702"
+          "title": "“Avengers: Doomsday” Is an Apocalyptic Slog",
+          "url": "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog"
         }
       ]
     },
     {
-      "title": "விருச்சிகம்",
-      "traffic": "200+",
-      "published_at": "Thu, 17 Dec 2026 17:10:00 -0800",
+      "title": "चीनी",
+      "traffic": "100+",
+      "published_at": "Thu, 17 Dec 2026 18:20:00 -0800",
       "news": [
         {
-          "title": "விருச்சிகம் - இன்றைய ராசி பலன் (18.12.2026)",
-          "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/17/daily-predictions-4354"
+          "title": "दुनिया का दूसरा सबसे बड़ा चीनी उत्पादक होने के बावजूद भारत करेगा चीनी का आयात",
+          "url": "https://www.chinimandi.com/despite-being-the-worlds-second-largest-sugar-producer-india-will-import-sugar-in-hindi/"
         },
         {
-          "title": "Rasi Palan This Week: விருச்சிக ராசிக்கு தொழில், வேலையில் வரும் அதிர்ஷ்டம்.. கோபத்தை மட்டும் குறைங்க",
-          "url": "https://tamil.oneindia.com/astrology/rasi-palan-this-week-what-kind-of-benefits-will-viruchigam-rasi-get-from-december-14-to-20-853225.html"
+          "title": "भारत विपणन वर्ष 2026-27 में 20-30 लाख टन चीनी आयात करेगा",
+          "url": "https://hindi.theprint.in/india/economy/india-to-import-2-3-million-tonnes-of-sugar-in-marketing-year-2026-27-4/1091710/"
         },
         {
-          "title": "விருச்சிகம் - இன்றைய ராசி பலன் (14.12.2026)",
-          "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/13/daily-predictions-4310"
+          "title": "60 रुपये किलो पहुंची चीनी के दाम घटाने की तैयारी में सरकार, विदेश से मंगाई जा सकती है 30 लाख टन चीनी",
+          "url": "https://www.jagran.com/news/national-possibility-of-importing-20-30-lakh-tonnes-of-sugar-40472567.html"
         }
       ]
     }
