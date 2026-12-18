@@ -2,187 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-18T17:34:35.145171+00:00",
+  "fetched_at": "2026-12-18T18:43:01.753658+00:00",
   "trends": [
     {
-      "title": "sukesh chandrasekhar",
+      "title": "kolkata temperature",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 10:30:00 -0800",
+      "news": [
+        {
+          "title": "কলকাতায় তাপমাত্রা বাড়ল, তবে শীতের কামড় জেলায় জেলায়! ৯ ডিগ্রিতে নেমে দক্ষিণবঙ্গের শীতলতম কোন শহর?",
+          "url": "https://www.anandabazar.com/west-bengal/kolkata/temperature-rises-in-kolkata-and-surroundings-as-winter-grips-west-bengal-dgtl/cid/1733798"
+        },
+        {
+          "title": "Weather Update: রাজ্যজুড়ে জাঁকিয়ে শীত, রাত পেরোলেই আরও ঠান্ডা ? কী বলছে IMD",
+          "url": "https://bengali.abplive.com/district/west-bengal-weather-update-winter-temparature-may-fall-again-for-north-bengal-south-bengal-kolkata-on-18-december-1202440"
+        },
+        {
+          "title": "Kolkata Weather: কুয়াশা আর কনকনে ঠান্ডা, তরতরিয়ে নামছে পারদ! কাল কেমন থাকবে আবহাওয়া?",
+          "url": "https://bangla.asianetnews.com/west-bengal/kolkata/kolkata-weather-update-chilly-winds-and-dense-fog-forecast-by-imd-bpsb/photoshow-sb6pr33"
+        }
+      ]
+    },
+    {
+      "title": "deadpool",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 10:30:00 -0800",
+      "news": [
+        {
+          "title": "Avengers: Doomsday Finally Reveals If Ryan Reynolds’ Deadpool Is in the Movie",
+          "url": "https://www.superherohype.com/movies/718157-avengers-doomsday-ryan-reynolds-deadpool-appearance"
+        },
+        {
+          "title": "Deadpool & Wolverine Stand Alongside The Captain Americas & Thor In New Avengers: Doomsday Promo",
+          "url": "https://thedirect.com/article/deadpool-wolverine-captain-america-thor-avengers-doomsday-promo"
+        },
+        {
+          "title": "Is Deadpool in \"Avengers: Doomsday\"? What Marvel Has Confirmed Before Dec. 18",
+          "url": "https://www.jubileecast.com/articles/41798/20261212/is-deadpool-in-avengers-doomsday-ryan-reynolds-hugh-jackman-writing-credit.htm"
+        }
+      ]
+    },
+    {
+      "title": "anya taylor-joy",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "Anya Taylor-Joy is the ultimate Hollywood heartstopper in mesmerising dress of dreams",
+          "url": "https://www.hellomagazine.com/fashion/celebrity-style/941551/anya-taylor-joy-hollywood-heartstopper-plunging-dynamite/"
+        },
+        {
+          "title": "Anya Taylor-Joy Goes Boldly Braless Under Plunging Schiaparelli Top",
+          "url": "https://www.thefashionspot.com/fashion-news/995914-anya-taylor-joy-braless-plunging-top-schiaparelli-dune-press"
+        },
+        {
+          "title": "Anya Taylor-Joy Channels Her 'Dune' Character on 'The Tonight Show'",
+          "url": "https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-miss-sohee-dress-dune-tonight-show-1239505447/"
+        }
+      ]
+    },
+    {
+      "title": "marvel movies",
+      "traffic": "1000+",
+      "published_at": "Fri, 18 Dec 2026 10:00:00 -0800",
+      "news": [
+        {
+          "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
+          "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel"
+        },
+        {
+          "title": "Avengers: Doomsday's Rotten Tomatoes Audience Score Is A Win For Marvel Amid Brutal Reviews",
+          "url": "https://www.imdb.com/news/ni66159589/?ref_=nwc_art_perm"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+          "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+        }
+      ]
+    },
+    {
+      "title": "dc",
       "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "D.C. sues to stop special meeting intended to rush Trump projects",
+          "url": "https://www.washingtonpost.com/politics/2026/12/17/dc-sues-stop-special-meeting-intended-rush-trump-projects/"
+        },
+        {
+          "title": "DC Attorney General sues to block vote on Trump Washington projects",
+          "url": "https://thehill.com/video/dc-attorney-general-sues-to-block-vote-on-trump-washington-projects/12477366/"
+        },
+        {
+          "title": "Trump Uses Misleading Arguments to Push His D.C. Construction Projects",
+          "url": "https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html"
+        }
+      ]
+    },
+    {
+      "title": "rohit sharma captain",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "The enjoyment factor: No longer a captain, Rohit Sharma relishes life & cricket",
+          "url": "https://www.telegraphindia.com/sports/cricket/the-enjoyment-factor-no-longer-a-captain-rohit-sharma-relishes-life-cricket-prnt/cid/2194936"
+        },
+        {
+          "title": "'Hard To Understand': Sunil Gavaskar's Blunt Take On Rohit Sharma After Back-To-Back Tons Against Sri Lanka",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/hard-to-understand-sunil-gavaskars-blunt-take-on-rohit-sharma-after-back-to-back-tons-against-sri-lanka-12477157"
+        },
+        {
+          "title": "Rohit Sharma: Questions about Rohit's place in team hard to understand: Gavaskar",
+          "url": "https://www.ap7am.com/en/141621/questions-about-rohits-place-in-team-hard-to-understand-gavaskar"
+        }
+      ]
+    },
+    {
+      "title": "ibps rrb po prelims score card 2026",
+      "traffic": "5000+",
+      "published_at": "Fri, 18 Dec 2026 09:40:00 -0800",
+      "news": [
+        {
+          "title": "IBPS RRB PO prelims scorecard 2026 out at ibps.in: Direct link to download here",
+          "url": "https://bestcolleges.indiatoday.in/latest-news/ibps-rrb-po-prelims-scorecard-2026-out-at-ibpsin-direct-link-to-download-here-13141"
+        },
+        {
+          "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
+          "url": "https://www.business-standard.com/education/news/ibps-clerk-result-2026-released-mains-admit-card-expected-by-december-23-nc-126121800233_1.html"
+        },
+        {
+          "title": "IBPS RRB PO Prelims Score Card 2026 OUT at ibps.in: Download Marks PDF Link Active",
+          "url": "https://www.jagranjosh.com/articles/ibps-rrb-po-prelims-score-card-2026-at-ibps-in-download-marks-pdf-link-1800020832-1"
+        }
+      ]
+    },
+    {
+      "title": "unaccustomed earth netflix",
+      "traffic": "100+",
+      "published_at": "Fri, 18 Dec 2026 09:40:00 -0800",
+      "news": [
+        {
+          "title": "‘Turned into a daily soap’: Freida Pinto-starrer ‘Unaccustomed Earth’ faces flak over adaptation",
+          "url": "https://www.telegraphindia.com/entertainment/freida-pintos-unaccustomed-earth-faces-flak-over-adaptation-of-jhumpa-lahiris-book/cid/2195020"
+        },
+        {
+          "title": "How 'Unaccustomed Earth' Brought Jhumpa Lahiri's Stories to Netflix",
+          "url": "https://variety.com/2026/tv/news/unaccustomed-earth-jhumpa-lahiri-stories-netflix-1236975039/"
+        },
+        {
+          "title": "In Unaccustomed Earth, Indraneil Sengupta plays the husband who gets it all right, except love",
+          "url": "https://www.vogue.in/content/unaccustomed-earth-indraneil-sengupta-plays-husband-who-does-not-get-love"
+        }
+      ]
+    },
+    {
+      "title": "वॉशिंग्टन सुंदर",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 09:30:00 -0800",
+      "news": [
+        {
+          "title": "We were very confident that our investment will grow at an exponential pace: GT co-owner Jinal Mehta",
+          "url": "https://www.cricbuzz.com/cricket-news/141328/we-were-very-confident-that-our-investment-will-grow-at-an-exponential-pace-gt-co-owner-jinal-mehta"
+        },
+        {
+          "title": "We are in the IPL for long term, says Gujarat Titans owner | Cricket",
+          "url": "https://www.hindustantimes.com/cricket/we-are-in-the-ipl-for-long-term-says-gujarat-titans-owner-101797523062053.html"
+        },
+        {
+          "title": "BCCI should reconsider Impact Player rule: GT ahead of IPL 2027 auction",
+          "url": "https://sports.yahoo.com/general/articles/bcci-reconsider-impact-player-rule-093300237.html"
+        }
+      ]
+    },
+    {
+      "title": "rrb group d new vacancy 2026",
+      "traffic": "1000+",
       "published_at": "Fri, 18 Dec 2026 09:20:00 -0800",
       "news": [
         {
-          "title": "SC again refuses to urgently list plea for stay on release of documentary on Sukesh Chandrashekhar",
-          "url": "https://theprint.in/india/sc-again-refuses-to-urgently-list-plea-for-stay-on-release-of-documentary-on-sukesh-chandrashekhar/3129016/"
+          "title": "Railway RRB Group D 2027 Vacancy: 35,600 Posts Approved by Railway Board",
+          "url": "https://www.pw.live/railway/exams/railway-rrb-group-d-2027-vacancy-35600-posts-approved"
         },
         {
-          "title": "Jacqueline Fernandez got gifts worth Rs 7 cr in 6 months from Sukesh Chandrashekhar",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/jacqueline-fernandez-sukesh-chandrashekhar-netflix-love-scam-aur-dhokha-rs-7-crore-gifts-in-6-months-11011458/"
+          "title": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
+          "url": "https://www.jagranjosh.com/articles/railway-rrb-group-d-vacancy-2026-27-out-35600-posts-approved-check-post-wise-vacancy-distribution-here-1800020865-1"
         },
         {
-          "title": "Friday OTT releases (December 18, 2026): ‘Ray Gunn’, ‘Love, Scam Aur Dhokha: The Sukesh Chandrashekhar St",
-          "url": "https://timesofindia.indiatimes.com/web-series/news/hindi/friday-ott-releases-december-18-2026-ray-gunn-love-scam-aur-dhokha-the-sukesh-chandrashekhar-story-maestro-in-blue-season-4-and-more/articleshow/136821417.cms"
-        }
-      ]
-    },
-    {
-      "title": "hassan khan",
-      "traffic": "2000+",
-      "published_at": "Fri, 18 Dec 2026 09:10:00 -0800",
-      "news": [
-        {
-          "title": "A new high in Hassan Khan's circuitous cricketing journey",
-          "url": "https://www.cricinfo.com/story/ilt20-a-new-high-in-hassan-khan-circuitous-cricketing-journey-1567519"
-        }
-      ]
-    },
-    {
-      "title": "નેશનલ સ્ટોક એક્સચેન્જ",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 09:10:00 -0800",
-      "news": [
-        {
-          "title": "NSEના શેરમાં એક મહિનામાં 25%નો ઉછાળો! ₹2,595ની નવી ઊંચાઈએ પહોંચ્યો, મોર્ગન સ્ટેનલીએ વધુ તેજીની કરી આગાહી",
-          "url": "https://www.gstv.in/news/business/nses-stock-surges-by-25-in-a-month-it-reached-a-new-high-of-rs2595-and-morgan-stanley-predicted-further-rise"
-        },
-        {
-          "title": "તૂટતા બજાર વચ્ચે પણ આ શેરમાં તેજી, મહિનામાં આપ્યું 27 ટકા રિટર્ન; બ્રોકરેજે કહ્યું- હજુ પણ વધશે ભાવ",
-          "url": "https://gujarati.news18.com/photogallery/business/stock-market-nse-stock-is-unchanged-whether-the-market-rises-or-falls-up-27-percent-in-1-month-sv-2682492.html"
-        },
-        {
-          "title": "NSEનું માર્કેટ કેપ ₹6 લાખ કરોડને પાર, દેશની 9મી સૌથી મૂલ્યવાન કંપની બની",
-          "url": "https://www.gstv.in/news/business/nses-market-cap-crosses-rs6-lakh-crore-becoming-the-9th-most-valuable-company-in-the-country"
-        }
-      ]
-    },
-    {
-      "title": "మహిళల ఆసియా కప్",
-      "traffic": "1000+",
-      "published_at": "Fri, 18 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "India Women: ఫైనల్లోకి భారత మహిళల యువ జట్టు.. బంగ్లాపై ఘన విజయం",
-          "url": "https://www.eenadu.net/telugu-news/sports/india-women-u19-defeated-bangladesh-by-55-runs-in-the-semi-final/0401/126230598"
-        },
-        {
-          "title": "బంగ్లాతో సెమీ ఫైనల్‌.. రాణించిన భారత ఓపెనర్‌, కెప్టెన్‌",
-          "url": "https://www.sakshi.com/telugu-news/sports/womens-u19-asia-cup-2026-semis-ind-vs-ban-ira-bhavika-shines-ind-score-2991225"
-        },
-        {
-          "title": "ACC Women’s U19 : ఫైనల్‌కు భారత మహిళల జట్టు..",
-          "url": "https://prajasakti.com/te-IN/sports/cricket/indian-team-reaches-the-final-of-the-acc-women-under-19-asia-cup"
-        }
-      ]
-    },
-    {
-      "title": "phil salt",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "IPL के शुरुआती दिनों में शाहरुख थे Ball Boy अब बने बैंगलूरू का हिस्सा",
-          "url": "https://hindi.webdunia.com/latest-cricket-news/shahrukh-khan-to-play-after-a-huge-paycut-for-bengaluru-126121800024_1.html"
-        },
-        {
-          "title": "आईपीएल 2027 की नीलामी के बाद RCB का फाइनल स्क्वॉड आया सामने | RCB की टीम में कुल 8 विदेशी खिलाड़ी हैं | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%86%E0%A4%88%E0%A4%AA-%E0%A4%8F%E0%A4%B2-2027-%E0%A4%95--%E0%A4%A8-%E0%A4%B2-%E0%A4%AE--%E0%A4%95--%E0%A4%AC-%E0%A4%A6-rcb-%E0%A4%95--%E0%A4%AB-%E0%A4%87%E0%A4%A8%E0%A4%B2-%E0%A4%B8-%E0%A4%95-%E0%A4%B5-%E0%A4%A1-%E0%A4%86%E0%A4%AF--%E0%A4%B8-%E0%A4%AE%E0%A4%A8--1797432713000"
-        },
-        {
-          "title": "RCB Team 2027 Full Squad: आरसीबी ने शाहरुख खान पर लगाई बोली, 1.60 करोड़ में खरीदा; देखें पूरा स्क्वाड",
-          "url": "https://www.jagran.com/cricket/headlines-rcb-ipl-2027-auction-live-updates-rajat-patidar-team-sold-and-unsold-players-virat-kohli-40470020.html"
-        }
-      ]
-    },
-    {
-      "title": "venu srinivasan",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "Venu Srinivasan undertakes not to disturb one-third of disputed assets; Madras HC posts family partition suit hearing to January 7",
-          "url": "https://www.thehindubusinessline.com/companies/madras-hc-posts-venu-srinivasan-family-partition-suit-hearing-to-january-7/article71829940.ece"
-        },
-        {
-          "title": "Madras HC says transfer of disputed TVS assets will be subject to Lakshmi Venu's injunction plea",
-          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/18/madras-hc-says-transfer-of-disputed-tvs-assets-will-be-subject-to-lakshmi-venus-injunction-plea"
-        },
-        {
-          "title": "At the heart of the TVS dispute: Are daughters treated as equal heirs?",
-          "url": "https://www.thenewsminute.com/news/at-the-heart-of-the-tvs-dispute-are-daughters-treated-as-equal-heirs"
-        }
-      ]
-    },
-    {
-      "title": "travis head psl",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "Travis Head becomes PSL's No.1 target, Australia star receives gigantic multi-million-dollar offer",
-          "url": "https://m.dailyhunt.in/news/india/english/cricket+addictor+english-epaper-cricaden/travis+head+becomes+psls+no1+target+australia+star+receives+gigantic+multimilliondollar+offer-newsid-n737122015?listname=topicsList&topic=for%20you&index=0&topicIndex=0&mode=pwa&action=click"
-        },
-        {
-          "title": "Travis Head emerges as top PSL target, Australian media reports",
-          "url": "https://www.samaa.tv/2087362448-travis-head-emerges-as-top-psl-target-australian-media-reports"
-        },
-        {
-          "title": "IPL vs PSL: काव्या मारनने पाण्यासारखा पैसा ओतला; आता तोही देणार 'धोका'? PSL कडून कोट्यवधींच्या ऑफरची चर्चा!",
-          "url": "https://www.lokmat.com/cricket/news/psl-franchises-target-kaviya-marans-srh-star-travis-head-for-multi-year-deal-after-he-skips-ipl-2027-report-a1004/"
-        }
-      ]
-    },
-    {
-      "title": "rehan ahmed",
-      "traffic": "5000+",
-      "published_at": "Fri, 18 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/175463/mie-vs-dcp-eliminator-international-league-t20-2026"
-        },
-        {
-          "title": "Full Scorecard of Dubai Capitals vs MI Emirates, International League T20 2026, Eliminator - Score Report | ESPN.com",
-          "url": "https://www.espn.com/cricket/series/20921/scorecard/1557474/dubai-capitals-vs-mi-emirates-eliminator-international-league-t20-2026-27"
-        },
-        {
-          "title": "Match Predictions: International League T20 2026 - 32nd Match (Eliminator) - MI Emirates vs Dubai Capitals - December 17th",
-          "url": "https://www.cricketworld.com/match-predictions-international-league-t20-2026-32nd-match-eliminator-mi-emirates-vs-dubai-capitals-december-17th/114819.htm"
-        }
-      ]
-    },
-    {
-      "title": "चेन्नई सुपर किंग्स",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "CSK ने आईपीएल 2027 से पहले खेला गजब का दांव, 14.20 करोड़ का खिलाड़ी केवल 30 लाख में ले लिया",
-          "url": "https://www.indiatv.in/sports/cricket/chennai-super-kings-brilliant-move-ahead-of-ipl-2027-prashant-veer-securing-just-30-lakh-2026-12-17-1260182"
-        },
-        {
-          "title": "संजू सैमसन-आयुष म्हात्रे कप्तान, ऋतुराज नंबर 3; इरफान पठान ने IPL 2027 के लिए चुनी चेन्नई सुपर किंग्स की प्लेइंग इलेवन",
-          "url": "https://www.jansatta.com/khel/sanju-samson-ayush-mhatre-opener-ruturaj-gaikwad-number-3-irfan-pathan-picks-csk-playing-11-for-ipl-2027-chennai-super-kings/4824642/"
-        },
-        {
-          "title": "CSK Squad IPL Auction 2027: CSK ने किन खिलाड़ियों पर लगाया पैसा, यहां देखें पूरी स्क्वाड",
-          "url": "https://www.jagranjosh.com/general-knowledge/csk-squad-ipl-2027-full-players-list-auction-buys-retained-players-in-hindi-1820014920-2"
-        }
-      ]
-    },
-    {
-      "title": "nice vs toulouse",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Tout sur Nice - Toulouse (32e - 2026/27)",
-          "url": "https://www.ogcnice.com/fr/article/131280/tout-sur-nice-toulouse-32e-2026-27.html"
-        },
-        {
-          "title": "« Le club veut l'amener en haut » : nouvelle chance pour Mathys Niflore, probable gardien titulaire avec Toulouse à Nice en Coupe de France",
-          "url": "https://www.lequipe.fr/Football/Actualites/-le-club-veut-l-amener-en-haut-nouvelle-chance-pour-mathys-niflore-probable-gardien-titulaire-avec-toulouse-a-nice-en-coupe-de-france/1751710"
-        },
-        {
-          "title": "Encore frustré par Auxerre, Askou attend « une très grosse performance » du TFC à Nice",
-          "url": "https://www.lesviolets.com/actu/encore-frustre-par-auxerre-askou-attend-une-tres-grosse-performance-du-tfc-a-nice,85636.html"
+          "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date & Vacancies",
+          "url": "https://www.pw.live/web-stories/railway-rrb-calendar-2027-kab-aayega-expected-date-vacancies"
         }
       ]
     }
