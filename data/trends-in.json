@@ -2,8 +2,122 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T17:27:55.573466+00:00",
+  "fetched_at": "2026-12-19T17:58:39.336925+00:00",
   "trends": [
+    {
+      "title": "sunny deol",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "news": [
+        {
+          "title": "When Netflix wrapped the Platform and not the Viewer",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/media/when-netflix-wrapped-the-platform-and-not-the-viewer/136830145"
+        },
+        {
+          "title": "Netflix India releases year-end video featuring Saif, Sunny Deol, Jaideep Ahlawat",
+          "url": "https://theshillongtimes.com/2026/12/18/netflix-india-releases-year-end-video-featuring-saif-sunny-deol-jaideep-ahlawat/"
+        },
+        {
+          "title": "Saif’s Ghalib, Sunny Deol’s humour and a disco. Netflix India throws a success party",
+          "url": "https://theprint.in/entertainment/saifs-ghalib-sunny-deols-humour-and-a-disco-netflix-india-throws-a-success-party/3128939/"
+        }
+      ]
+    },
+    {
+      "title": "yami gautam",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 09:30:00 -0800",
+      "news": [
+        {
+          "title": "‘Chor Nikal Ke Bhaga 2’ movie review: Too many twists trip up Yami Gautam’s con caper",
+          "url": "https://www.thehindu.com/entertainment/movies/chor-nikal-ke-bhaga-2-movie-review-yami-gautam-netflix-sunny-kaushal/article71830066.ece"
+        },
+        {
+          "title": "Shreya Chaudhry Stars in Chor Nikal Ke Bhaga Season 2",
+          "url": "https://www.femina.in/beauty-pageants/miss-india/shreya-chaudhry-stars-in-chor-nikal-ke-bhaga-season-2/articleshow/156695414.cms"
+        },
+        {
+          "title": "Sunny Kaushal thanks fans for loving Chor Nikal Ke Bhaga 2, shares unseen BTS pictures",
+          "url": "https://www.moneycontrol.com/entertainment/sunny-kaushal-thanks-fans-for-loving-chor-nikal-ke-bhaga-2-shares-unseen-bts-pictures-article-14107274.html"
+        }
+      ]
+    },
+    {
+      "title": "dar e nijaat episode 40 ary digital",
+      "traffic": "1000+",
+      "published_at": "Sat, 19 Dec 2026 09:20:00 -0800",
+      "news": [
+        {
+          "title": "Dar-e-Nijaat episode 40: Abu Bakar already knew",
+          "url": "https://www.urdupoint.com/showbiz/en/drama/dar-e-nijaat/episode-40.html"
+        },
+        {
+          "title": "Pakistani drama ‘Dar-e-Nijaat’ to end with television and theatrical releases on January 1",
+          "url": "https://www.dhakatribune.com/showtime/427719/pakistani-drama-%E2%80%98dar-e-nijaat%E2%80%99-to-end-with"
+        },
+        {
+          "title": "Where to Watch Dar-e-Nijaat in Cinemas Across Pakistan",
+          "url": "https://www.brandsynario.com/entertainment/where-to-watch-dar-e-nijaat-in-cinemas-across-pakistan/"
+        }
+      ]
+    },
+    {
+      "title": "barcelona vs real sociedad",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 09:20:00 -0800",
+      "news": [
+        {
+          "title": "Barcelona-Real Sociedad cierra un sábado con Liverpool-Tottenham y Roma-Juventus: los partidos imperdibles",
+          "url": "https://onefootball.com/es/noticias/barcelona-real-sociedad-cierra-un-sabado-con-liverpool-tottenham-y-roma-juventus-los-partidos-imperdibles-43989925"
+        },
+        {
+          "title": "La locura que puede vivirse en el Camp Nou en el Barça - Real Sociedad",
+          "url": "https://as.com/futbol/videos/la-locura-que-puede-vivirse-en-el-camp-nou-en-el-barca-real-sociedad-f202612-v/"
+        },
+        {
+          "title": "En busca de un triunfo histórico para Flick",
+          "url": "https://es.besoccer.com/noticia/barcelona-racha-triunfos-consecutivos-era-flick-1448551"
+        }
+      ]
+    },
+    {
+      "title": "vedika pinto",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 09:20:00 -0800",
+      "news": [
+        {
+          "title": "Vedika Pinto Wins Best Debut for Her Performance in Musafir Cafe",
+          "url": "https://www.imdb.com/news/ni66159481/?ref_=int_nwr_1"
+        },
+        {
+          "title": "Vedika Pinto On Winning Her First Filmfare Award | Filmfare.com",
+          "url": "https://www.filmfare.com/news/bollywood/vedika-pinto-on-winning-her-first-filmfare-award-87803.html"
+        },
+        {
+          "title": "‘I cried silently’",
+          "url": "https://www.metroindia.net/news/articlenews/i-cried-silently-48002"
+        }
+      ]
+    },
+    {
+      "title": "tamanna bhatia",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 09:20:00 -0800",
+      "news": [
+        {
+          "title": "IIT Bombay Robot Copies Tamannaah Bhatia's 'Aaj Ki Raat' Dance Moves, Internet Reacts",
+          "url": "https://www.ndtv.com/offbeat/iit-bombay-robot-copies-tamannaah-bhatias-aaj-ki-raat-dance-moves-internet-reacts-12475896"
+        },
+        {
+          "title": "Mumbai: Defence Symposium 3.0, International RoboWars and Technoholix headline Day 2",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-techfest-iit-bombay-day-2-showcases-defence-technology-drone-racing-and-robowars-23664513"
+        },
+        {
+          "title": "IIT Bombay Techfest 2026: Ramayana-themed performance featuring Lord Ram, Hanuman and Ravana goes viral",
+          "url": "https://www.moneycontrol.com/education/iit-bombay-techfest-2026-ramayana-themed-performance-featuring-lord-ram-hanuman-and-ravana-goes-viral-article-14106250.html"
+        }
+      ]
+    },
     {
       "title": "mers virus",
       "traffic": "200+",
@@ -18,14 +132,33 @@
           "url": "https://www.healthandme.com/health-news/china-reports-3-cases-of-mers-virus-after-11-years-1-dead-should-you-worry-article-156695726"
         },
         {
-          "title": "Middle East Respiratory Syndrone: MERS symptoms, causes and prevention - 5 FAQs answered",
-          "url": "https://timesofindia.indiatimes.com/world/china/middle-east-respiratory-syndrone-mers-symptoms-causes-and-prevention-5-faqs-answered/articleshow/136856952.cms"
+          "title": "Three MERS cases confirmed in Urumqi, one patient dead, no new cases reported: local CDC",
+          "url": "https://www.globaltimes.cn/page/202612/1376508.shtml"
+        }
+      ]
+    },
+    {
+      "title": "ibps clerk mains admit card 2026",
+      "traffic": "1000+",
+      "published_at": "Sat, 19 Dec 2026 09:00:00 -0800",
+      "news": [
+        {
+          "title": "IBPS Clerk Mains Admit Card 2026 Out @ibps.in, Download Call Letter Link",
+          "url": "https://www.adda247.com/exams/bank/ibps-clerk-mains-admit-card-2026/"
+        },
+        {
+          "title": "IBPS RRB PO prelims scorecard 2026 out at ibps.in: Direct link to download here",
+          "url": "https://bestcolleges.indiatoday.in/latest-news/ibps-rrb-po-prelims-scorecard-2026-out-at-ibpsin-direct-link-to-download-here-13141"
+        },
+        {
+          "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
+          "url": "https://www.business-standard.com/education/news/ibps-clerk-result-2026-released-mains-admit-card-expected-by-december-23-nc-126121800233_1.html"
         }
       ]
     },
     {
       "title": "unaccustomed earth netflix",
-      "traffic": "500+",
+      "traffic": "200+",
       "published_at": "Sat, 19 Dec 2026 09:00:00 -0800",
       "news": [
         {
@@ -44,7 +177,7 @@
     },
     {
       "title": "rb leipzig vs dortmund",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published_at": "Sat, 19 Dec 2026 08:50:00 -0800",
       "news": [
         {
@@ -56,141 +189,8 @@
           "url": "https://www.fussballdaten.de/news/bvb-aufstellung-gegen-leipzig-wie-ersetzt-kovac-nmecha/"
         },
         {
-          "title": "Zwei Großveranstaltungen – Leipzig sperrt Straßen ab",
-          "url": "https://leipzig.t-online.de/region/leipzig/id_101584032/zwei-grossveranstaltungen-in-leipzig-strassen-sperrungen-am-samstag.html"
-        }
-      ]
-    },
-    {
-      "title": "osasuna vs villarreal",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Watch Osasuna vs Villarreal live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-osasuna-v-villarreal/bltcb26e0efe9adc876"
-        },
-        {
-          "title": "Preview: Osasuna vs Villarreal - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html"
-        },
-        {
-          "title": "Tani Oluwaseyi's Villarreal 'want to make amends' vs. Osasuna after major Copa del Rey upsets",
-          "url": "https://canadiansoccerdaily.com/2026/12/18/tani-oluwaseyis-villarreal-want-to-make-amends-vs-osasuna-after-major-copa-del-rey-upsets/"
-        }
-      ]
-    },
-    {
-      "title": "sanjay kapoor",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Sanjay Kapoor says ‘still celebrating’ as ‘Raat Akeli Hai: The Bansal Murders’ clocks 1 year",
-          "url": "https://tennews.in/sanjay-kapoor-says-still-celebrating-as-raat-akeli-hai-the-bansal-murders-clocks-1-year/"
-        },
-        {
-          "title": "Nawazuddin Siddiqui says reprising inspector Jatil Yadav in Raat Akeli Hai: The Bansal Murders was more challenging than expected as the film turns 1",
-          "url": "https://www.bollywoodhungama.com/news/features/nawazuddin-siddiqui-says-reprising-inspector-jatil-yadav-in-raat-akeli-hai-the-bansal-murders-was-more-challenging-than-expected-as-the-film-turns-1/"
-        },
-        {
-          "title": "Sanjay Kapoor says 'still celebrating' as 'Raat Akeli Hai: The Bansal Murders' clocks 1 year",
-          "url": "https://www.thehawk.in/news/showbiz/bollywood/sanjay-kapoor-says-still-celebrating-as-raat-akeli-hai-the-bansal-murders-clocks-1-year"
-        }
-      ]
-    },
-    {
-      "title": "liverpool vs spurs",
-      "traffic": "10000+",
-      "published_at": "Sat, 19 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "Liverpool vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6174j4jk17xt"
-        },
-        {
-          "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur"
-        },
-        {
-          "title": "Liverpool vs Tottenham LIVE! Premier League match updates, news, score and how to stream and watch",
-          "url": "https://www.skysports.com/football/live-blog/13610649/liverpool-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-stream-and-watch"
-        }
-      ]
-    },
-    {
-      "title": "bigg boss tamil season 10",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "பிக் பாஸில் இருந்து வினோத் பாபு, லட்சுமி ப்ரியா வெளியேற்றம்: டைட்டில் வாசனுக்கு?",
-          "url": "https://tamil.samayam.com/tv/bigg-boss-tamil/vinoth-babu-lakshmi-priya-reportedly-out-of-show-ahead-of-bigg-boss-tamil-10-grand-finale/articleshow/136873504.cms"
-        },
-        {
-          "title": "பிக் பாஸ் சீசன் 10 : டைட்டிலை வெல்வாரா டிடிஎப் வாசன்?",
-          "url": "https://www.dailythanthi.com/cinema/cinemanews/bigg-boss-season-10-will-ttf-vasan-win-the-title"
-        },
-        {
-          "title": "டிடிஎஃப் வாசனுக்காக வாக்கு கேட்ட அரசியல் பிரமுகர்.. வன்மம், கோபம், பொறாமை, எதுவும் இல்லை.. பைனலுக்கு முன் வாழ்த்து!",
-          "url": "https://tamil.oneindia.com/television/bose-venkat-post-about-votes-for-ttf-vasan-no-malice-anger-or-jealousy-just-well-wishes-before-the-854599.html"
-        }
-      ]
-    },
-    {
-      "title": "bigg boss tamil season 10 title winner",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 08:30:00 -0800",
-      "news": [
-        {
-          "title": "Bigg Boss Tamil 10: From Jason Kaushi to Dhanyaa Pallath, meet the top five finalists",
-          "url": "https://timesofindia.indiatimes.com/tv/news/tamil/bigg-boss-tamil-10-from-jason-kaushi-to-dhanyaa-pallath-meet-the-top-five-finalists/photostory/136873221.cms"
-        },
-        {
-          "title": "Bigg Boss Tamil 10 Finale: Date and Time Revealed, Finalists, How To Vote And All About Vijay Sethupathi's Show",
-          "url": "https://www.herzindagi.com/tv-ott/bigg-boss-tamil-10-finale-date-and-time-revealed-finalists-how-to-vote-and-all-about-vijay-sethupathi-show-article-1073968"
-        },
-        {
-          "title": "Bigg Boss Tamil 10 Crosses 100 Days; Evicted Contestants Reunite in the House",
-          "url": "https://www.livechennai.com/detailnews.asp?catid=&newsid=85681"
-        }
-      ]
-    },
-    {
-      "title": "milan vs como",
-      "traffic": "5000+",
-      "published_at": "Sat, 19 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "La joya del Milan Alpahdjo Cisse, titular ante el Como",
-          "url": "https://onefootball.com/es/noticias/la-joya-del-milan-alpahdjo-cisse-titular-ante-el-como-43991390"
-        },
-        {
-          "title": "🚨XIs confirmados: Duelo lombardo clave por la cima en San Siro",
-          "url": "https://es-us.noticias.yahoo.com/deportes/xis-confirmados-duelo-lombardo-clave-161500458.html"
-        },
-        {
-          "title": "Fàbregas revela su plan para frenar a Luka Modrić",
-          "url": "https://karlobag.eu/es/deportes/fabregas-prepara-un-plan-especial-para-frenar-a-modric-y-buscar-una-victoria-his-7xfh2/"
-        }
-      ]
-    },
-    {
-      "title": "bank of maharashtra cyber attack",
-      "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "Bank of Maharashtra hit by cyber attack, full impact assessment underway",
-          "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19"
-        },
-        {
-          "title": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
-          "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/"
-        },
-        {
-          "title": "Bank of Maharashtra reports cybersecurity incident, says no material operational impact is expected",
-          "url": "https://m.economictimes.com/industry/banking/finance/banking/bank-of-maharashtra-reports-cybersecurity-incident-says-no-material-operational-impact-is-expected/articleshow/136872741.cms"
+          "title": "Feiert Dortmund in Leipzig die Weihnachtsmeisterschaft?",
+          "url": "https://www.bluewin.ch/de/sport/fussball/bundesliga/feiert-dortmund-in-leipzig-die-weihnachtsmeisterschaft-li.3720137"
         }
       ]
     }
