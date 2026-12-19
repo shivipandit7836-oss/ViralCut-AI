@@ -2,164 +2,145 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T19:32:30.984108+00:00",
+  "fetched_at": "2026-12-19T20:30:10.620153+00:00",
   "trends": [
     {
-      "title": "henry cavill",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 11:20:00 -0800",
+      "title": "raphinha",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "Henry Cavill's Upcoming 80s Movie Reboot Is Already Better Than Peak Game of Thrones In Every Way",
-          "url": "https://www.cbr.com/henry-cavill-highlander-movie-reboot-better-than-game-of-thrones/"
+          "title": "FC Barcelona announce squad for La Liga match against Real Sociedad",
+          "url": "https://www.barcablaugranes.com/barcelona-la-liga/141291/barcelona-real-sociedad-la-liga-team-news-squad-list"
         },
         {
-          "title": "Squadron 42 receives updated PC system requirements on Steam",
-          "url": "https://overclock3d.net/news/software/squadron-42-receives-updated-pc-system-requirements-on-steam/"
+          "title": "Fond memories of final games of the year",
+          "url": "https://www.fcbarcelona.com/en/news/4625410/fond-memories-of-final-games-of-the-year"
         },
         {
-          "title": "After 14 years, Star Citizen devs are finally releasing a game: a spin-off to their unfinished space MMO that's also been over a decade in the making",
-          "url": "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/"
+          "title": "History won't wait twice: Flick chases a feat Guardiola and Luis Enrique never reached",
+          "url": "https://www.goal.com/en-in/news/history-won-t-wait-twice-flick-chases-a-feat-guardiola-and-luis-enrique-never-reached/blt7f3ceb898bfd5caa"
         }
       ]
     },
     {
-      "title": "prison break",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Belgian inmates stage prison break worthy of cinema",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema"
-        },
-        {
-          "title": "Two Inmates Pull Off Daring Escape From Mons Prison In Belgium Using Bedsheets As Ropes",
-          "url": "https://timesofindia.indiatimes.com/short-videos/briefs/two-inmates-pull-off-daring-escape-from-mons-prison-in-belgium-using-bedsheets-as-ropes/videoshow/136857573.cms"
-        },
-        {
-          "title": "2 inmates escape from Belgium prison using bedsheets as makeshift rope",
-          "url": "https://www.indiatoday.in/world/story/belgium-mons-jailbreak-two-prisoners-french-albanian-drug-convicts-escape-bed-sheets-rope-windows-saw-3064608-2026-12-19"
-        }
-      ]
-    },
-    {
-      "title": "saint-pierre milizac vs psg",
+      "title": "fantastic four",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt"
+          "title": "Fantastic Four Fans Urge Marvel to Bring Back Miles Teller",
+          "url": "https://cwibc.co.id/en/fantastic-four-miles-teller-maker"
         },
         {
-          "title": "Hakimi leads PSG absentees for Coupe de France tie",
-          "url": "https://www.goal.com/en/news/hakimi-leads-psg-absentees-for-coupe-de-france-tie/bltd99158393f16a601"
+          "title": "Fantastic Four Fans Want Avengers: Secret Wars to Redeem One of Marvel’s Worst Movies",
+          "url": "https://www.superherohype.com/movies/719019-fantastic-four-fans-secret-wars-miles-teller-maker"
         },
         {
-          "title": "Enrique rests Hakimi against Saint-Pierroise in the Coupe de France",
-          "url": "https://www.elbotola.com/en/article/2026-12-19-12-24-903.html"
+          "title": "'Avengers: Doomsday' is full of secret cameos and Easter eggs. These are the biggest surprises.",
+          "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-is-full-of-surprise-cameos-and-marvel-easter-eggs-did-you-spot-them-all-080000377.html"
         }
       ]
     },
     {
-      "title": "santy sharma meme",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Santy Sharma Wins National Attention With Google Meme - Newz Daddy",
-          "url": "https://www.newzdaddy.com/santy-sharma-wins-national-attention-with-google-meme/"
-        },
-        {
-          "title": "From independent rap to internet fame, Santy Sharma's hilarious take on Apple's expensive iPhone Duo earns the fifth spot in Google India's Year in Search 2026",
-          "url": "https://www.bollywoodkibaten.in/press-release/from-independent-rap-to-internet-fame-santy-sharmas-hilarious-take-on-apples-expensive-iphone-duo-earns-the-fifth-spot-in-google-indias-year-in-search-2026/63652"
-        },
-        {
-          "title": "From Ratlam to Google’s Top 5: Santy Sharma’s iPhone Meme Becomes a National Internet Sensation",
-          "url": "https://www.morningkashmir.com/from-ratlam-to-googles-top-5-santy-sharmas-iphone-meme-becomes-a-national-internet-sensation/"
-        }
-      ]
-    },
-    {
-      "title": "elizabeth olsen",
+      "title": "avengers doomsday budget",
       "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "Why Elizabeth Olsen Prefers Knowing Less About Marvel Secrets",
-          "url": "https://www.yahoo.com/entertainment/slideshows/why-elizabeth-olsen-prefers-knowing-053400708.html"
+          "title": "‘Avengers: Doomsday’ on a roll in India, grosses over Rs 200 crore in two days",
+          "url": "https://www.telegraphindia.com/entertainment/latest-marvel-cinematic-universe-movie-grosses-over-rs-200-crore-in-india-in-two-days/cid/2195132"
         },
         {
-          "title": "Is Elizabeth Olsen’s Scarlet Witch in ‘Avengers: Doomsday’? Wanda Maximoff Details Explained",
-          "url": "https://parade.com/news/is-elizabeth-olsens-scarlet-witch-in-avengers-doomsday-wanda-maximoff-details-explained"
+          "title": "Avengers Doomsday Box Office Collection Day 2: Lowest-Rated Avengers Movie All Set To Cross Rs 250 Crore Mark In India",
+          "url": "https://www.ndtv.com/entertainment/avengers-doomsday-box-office-collection-day-2-lowest-rated-avengers-movie-all-set-to-cross-rs-250-crore-mark-in-india-12485686"
         },
         {
-          "title": "Is Scarlet Witch in Avengers: Doomsday? Elizabeth Olsen’s MCU Future Gets an Answer",
-          "url": "https://comicbook.com/movies/feature/is-scarlet-witch-in-avengers-doomsday-elizabeth-olsens-mcu-future-gets-an-answer/"
+          "title": "Avengers: Doomsday Witnesses Drop in the Biz Still Wreaks Havoc at the Box Office; Makes Rs 230 Crore in 2 Da",
+          "url": "https://www.mensxp.com/entertainment/hollywood/187344-avengers-doomsday-box-office-collection-day-2-drop-in-biz.html"
         }
       ]
     },
     {
-      "title": "eetha collection",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Eetha Box Office Collection Day 15",
-          "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_15"
-        },
-        {
-          "title": "'Eetha' Day 16 Box Office Collection: Shraddha Kapoor's film eyes ₹150 crore worldwide; how much does it need?",
-          "url": "https://www.theweek.in/news/entertainment/2026/12/19/eetha-box-office-collection-150-120-crore.html"
-        },
-        {
-          "title": "Eetha box office collection crosses ₹109 crore in India as Shraddha Kapoor's film stays ahead of Gunmaaster G9",
-          "url": "https://www.livemint.com/entertainment/eetha-box-office-collection-crosses-109-crore-in-india-as-shraddha-kapoors-film-stays-ahead-of-gunmaaster-g9-11797700822467.html"
-        }
-      ]
-    },
-    {
-      "title": "roma vs juventus",
-      "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "Randal Kolo Muani raring for Juventus return against AS Roma after suspension and Monza setback",
-          "url": "https://www.goal.com/en-in/news/randal-kolo-muani-juventus-roma-suspension-monza/blte77417fa3dadcb9a"
-        },
-        {
-          "title": "What happened when Juventus last beat Roma at the Stadio Olimpico?",
-          "url": "https://www.juventus.com/en/news/articles/what-happened-when-juventus-last-beat-roma-at-the-stadio-olimpico"
-        },
-        {
-          "title": "Preview: Roma vs Juventus - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-juventus-prediction-team-news-lineups_611389.html"
-        }
-      ]
-    },
-    {
-      "title": "mbappe",
+      "title": "french cup",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 10:50:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 12:00:00 -0800",
       "news": [
         {
-          "title": "Mbappe embarrasses France with striking admission about Spain's fans",
-          "url": "https://www.goal.com/en-in/news/mbappe-embarrasses-france-with-striking-admission-about-spain-s-fans/blt6c7a3b290cab8825"
+          "title": "Coupe de France : compos probables pour Valenciennes – Lille, dimanche à 14h45, avec Giroud ou Ueda en pointe et Mukau suspendu",
+          "url": "https://www.sport.fr/football/coupe-de-france-compos-probables-pour-valenciennes-lille-dimanche-a-14h45-avec-giroud-ou-ueda-en-pointe-et-mukau-suspendu-1512920.shtm"
         },
         {
-          "title": "Mbappe embarrasses France with striking admission about Spain's fans",
-          "url": "https://www.yardbarker.com/soccer/articles/mbappe_embarrasses_france_with_striking_admission_about_spains_fans/s1_17790_44734767"
+          "title": "VAFC-LOSC : informations pratiques pour nos supporters en déplacement",
+          "url": "https://www.losc.fr/actualites/2026-12-18/vafc-losc-informations-pratiques-pour-nos-supporters-en-deplacement"
         },
         {
-          "title": "Kylian Mbappe and Real Madrid are still not being shown on TV in China. What happens next?",
-          "url": "https://www.nytimes.com/athletic/7870092/2026/12/19/kylian-mbappe-real-madrid-china-tv-what-next/"
+          "title": "Football : David Le Frapper, l’entraîneur de Valenciennes raconte ses ennuis de santé, « j’étais sujet à faire un arrêt cardiaque",
+          "url": "https://www.lavoixdunord.fr/videos/sport/football-david-le-frapper-lentraineur-de-valenciennes-raconte-ses-ennuis-de-sante-jetais-sujet-a-faire-un-arret-cardiaque?param01=3fu0pl3&param02=01499695&param03=34"
         }
       ]
     },
     {
-      "title": "timothee chalamet",
+      "title": "pedro pascal",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "Who Is Pedro Pascal? His Doomsday Role, Age and Globe Nomination",
+          "url": "https://adigitalboom.com/culture/pedro-pascal/"
+        },
+        {
+          "title": "Pedro Pascal Jokes He Made It to Marvel’s “Adults’ Table”",
+          "url": "https://www.eonline.com/videos/2524079683660/pedro-pascal-jokes-he-made-it-to-marvels-adults-table"
+        },
+        {
+          "title": "Reed Richards actor Pedro Pascal says Marvel would be \"crazy\" not to play off the Mister Fantastic and Doctor Doom comics dynamic in Avengers: Doomsday",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/reed-richards-actor-pedro-pascal-says-marvel-would-be-crazy-not-to-play-off-the-mr-fantastic-and-doctor-doom-comics-dynamic-in-avengers-doomsday/"
+        }
+      ]
+    },
+    {
+      "title": "scarlett johansson",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "Scarlett Johansson’s ‘Blade Runner’ Replacement Is Being Removed From Streaming",
+          "url": "https://collider.com/scarlett-johansson-sci-fi-ghost-in-the-shell-leaving-tubi-january-2027/"
+        },
+        {
+          "title": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
+          "url": "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/"
+        },
+        {
+          "title": "Scarlett Johansson: Recording 'Ray Gunn' songs was 'exposing'",
+          "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/18/scarlett-johansson-ray-gunn-netflix-interview/6341796336567/"
+        }
+      ]
+    },
+    {
+      "title": "mikel oyarzabal",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 11:50:00 -0800",
+      "news": [
+        {
+          "title": "Reus se rindió al campeón del Mundo",
+          "url": "https://www.marca.com/futbol/copa-rey/2026/12/17/reus-rindio-campeon-mundo.html"
+        },
+        {
+          "title": "El alcalde de Antequera quiere hacer un homenaje a Mikel Oyarzabal",
+          "url": "https://www.noticiasdegipuzkoa.eus/reala/2026/12/19/alcalde-antequera-quiere-homenaje-mikel-11874140.html"
+        },
+        {
+          "title": "El campeón del mundo de fútbol con España que acabó ovacionado en el Estadi Municipal de Reus",
+          "url": "https://www.diaridetarragona.com/deportes/reus-fc-reddis/278486/campeon-mundo-futbol-espana-acabo-ovacionado-estadi-municipal-reus.html"
+        }
+      ]
+    },
+    {
+      "title": "dune 3 cast",
       "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 10:40:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 11:50:00 -0800",
       "news": [
         {
           "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
@@ -176,21 +157,40 @@
       ]
     },
     {
-      "title": "qazi",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 10:40:00 -0800",
+      "title": "rb leipzig vs borussia dortmund standings",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "Amaal Mallik backs ‘Bigg Boss 20’ finalist Qazi Touqeer, praises his journey on show",
-          "url": "https://www.telegraphindia.com/entertainment/amaal-mallik-backs-bigg-boss-20-finalist-qazi-touqeer-praises-his-journey-on-show/cid/2195117"
+          "title": "RB Leipzig 2-0 Borussia Dortmund: Leverkusen top Bundesliga going into 2027",
+          "url": "https://www.bbc.com/sport/football/live/c3j4rjrj7qqxt"
         },
         {
-          "title": "Inside Bigg Boss 20 Finalist Qazi Touqeer's 68-Year-Old Kashmir Home: Wooden Furniture, Kashmiri Rugs",
-          "url": "https://www.ndtv.com/lifestyle/inside-bigg-boss-20-finalist-qazi-touqeers-68-year-old-kashmir-home-wooden-furniture-kashmiri-rugs-12482449"
+          "title": "Match Preview: Borussia Dortmund travel to RB Leipzig",
+          "url": "https://www.fearthewall.com/bvb-league/25643/match-preview-borussia-dortmund-travel-to-rb-leipzig"
         },
         {
-          "title": "Bigg Boss 20: Who is Qazi Touqeer's wife Dr Syed Hifsa? Works as dentist and stays away from the spotlight",
-          "url": "https://m.economictimes.com/entertainment/ott/bigg-boss-20-who-is-qazi-touqeers-wife-dr-syed-hifsa-she-is-a-dentist-who-stays-away-from-the-spotlight-how-did-the-couple-meet/articleshow/136857800.cms"
+          "title": "Borussia Dortmund player ratings vs RB Leipzig: Waldemar Anton and Julian Ryerson see red in disappointing defeat",
+          "url": "https://sports.yahoo.com/soccer/articles/borussia-dortmund-player-ratings-vs-194553125.html"
+        }
+      ]
+    },
+    {
+      "title": "serie a",
+      "traffic": "1000+",
+      "published_at": "Sat, 19 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Milan-Como, pari spettacolo: Paz risponde a Pulisic. Amorim e Fabregas perdono terreno dalle prime",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Milan/19-12-2026/milan-como-live-risultato-e-gol-in-diretta-serie-a.shtml"
+        },
+        {
+          "title": "Calcio: Fabregas 'bella partita, mando un abbraccio a Gila'",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-fabregas-bella-partita-mando-un-abbraccio-a-gila_27ab1e6c-f4ae-40e7-acb6-7d817b219453.html"
+        },
+        {
+          "title": "Le pagelle di Milan-Como: Musah brilla, Ramos delude. Couto cambia il match, Diao irritante",
+          "url": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/19/news/pagelle_milan_como_ramos_nico_paz-425811692/"
         }
       ]
     }
