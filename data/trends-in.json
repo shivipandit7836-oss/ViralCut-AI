@@ -2,7 +2,7 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T23:25:55.723248+00:00",
+  "fetched_at": "2026-12-19T23:54:48.503025+00:00",
   "trends": [
     {
       "title": "ரோகித் சர்மா",
@@ -43,21 +43,40 @@
       ]
     },
     {
-      "title": "doomsday worldwide collection",
-      "traffic": "200+",
+      "title": "आवेदन",
+      "traffic": "5000+",
       "published_at": "Sat, 19 Dec 2026 14:40:00 -0800",
       "news": [
         {
-          "title": "‘Avengers: Doomsday’ on a roll in India, grosses over Rs 200 crore in two days",
-          "url": "https://www.telegraphindia.com/entertainment/latest-marvel-cinematic-universe-movie-grosses-over-rs-200-crore-in-india-in-two-days/cid/2195132"
+          "title": "सीएम कमल योजना का फॉर्म अबतक नहीं भरा, दिक्कत आ रही है? जानें अप्लाई करने का क्या है सही तरीका",
+          "url": "https://www.indiatv.in/explainers/up-cm-kamla-yojana-cm-yogi-alert-women-correct-way-to-apply-first-installment-last-date-of-registration-explained-2026-12-19-1260486"
         },
         {
-          "title": "Avengers Doomsday Box Office Collection Day 2: Lowest-Rated Avengers Movie All Set To Cross Rs 250 Crore Mark In India",
-          "url": "https://www.ndtv.com/entertainment/avengers-doomsday-box-office-collection-day-2-lowest-rated-avengers-movie-all-set-to-cross-rs-250-crore-mark-in-india-12485686"
+          "title": "UP CM Kamla Yojana Registration 2026 Live: Check Direct Link to Apply Online, Eligibility, and Latest A to Z Details Here",
+          "url": "https://www.jagranjosh.com/general-knowledge/cm-kamal-yojana-registration-2026-live-direct-link-to-apply-online-eligibility-and-latest-updates-1820014824-1"
         },
         {
-          "title": "Avengers Doomsday box office collection day 3: Marvel film beats The Odyssey, Avatar 3's lifetime collections in India, earns ₹274 crore | Hollywood",
-          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-marvel-film-beats-the-odyssey-avatar-3-lifetime-collections-in-india-earns-274-crore-101797693095176.html"
+          "title": "इलाहाबाद हाईकोर्ट पहुंची सीएम कमल योजना, विपक्ष और सत्ता पक्ष में बहस",
+          "url": "https://www.aajtak.in/india/news/video/cm-kamal-yojana-challenged-in-allahabad-high-court-amidst-political-debate-ytvd-2725921-2026-12-19"
+        }
+      ]
+    },
+    {
+      "title": "nfl",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 14:40:00 -0800",
+      "news": [
+        {
+          "title": "Philadelphia Eagles - Seattle Seahawks LIVE. NFL latest updates",
+          "url": "https://www.marca.com/en/nfl/philadelphia-eagles-seattle-seahawks/2026/12/19/08_0801_20261219_9962_9959-live.html"
+        },
+        {
+          "title": "Photo: Seattle Seahawks at Philadelphia Eagles NFL Football - PHI20261219001",
+          "url": "https://www.upi.com/News_Photos/view/upi/d228f06a8b0a1a45de65a7afc3e672a8/Seattle-Seahawks-at-Philadelphia-Eagles-NFL-Football/"
+        },
+        {
+          "title": "Highlight: Joe Milton III scrambles for 18 yards after evading a sack",
+          "url": "https://www.philadelphiaeagles.com/video/highlight-joe-milton-iii-scrambles-for-18-yards-after-evading-a-sack"
         }
       ]
     },
@@ -67,16 +86,16 @@
       "published_at": "Sat, 19 Dec 2026 14:20:00 -0800",
       "news": [
         {
+          "title": "Ecommerce SEO Checklist Prioritizes Crawlability as AI Overviews Require Indexed Pages",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ecommerce-seo-checklist-prioritizes-crawlability-173000679.html"
+        },
+        {
           "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
           "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
         },
         {
           "title": "Providing schools and parents controls for AI products",
           "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
-        },
-        {
-          "title": "Google pushed Gemini to children despite internal safety warnings, FTC complaint alleges",
-          "url": "https://www.livemint.com/ai/google-pushed-gemini-to-children-despite-internal-safety-warnings-ftc-complaint-alleges-11797573432884.html"
         }
       ]
     },
@@ -120,7 +139,7 @@
     },
     {
       "title": "dominik livaković",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Sat, 19 Dec 2026 13:30:00 -0800",
       "news": [
         {
@@ -143,35 +162,16 @@
       "published_at": "Sat, 19 Dec 2026 13:10:00 -0800",
       "news": [
         {
-          "title": "Barcelona 3-0 Real Sociedad: Raphinha shines as 10-man Barça finish 2026 with hard-fought home win",
-          "url": "https://www.barcablaugranes.com/barcelona-la-liga/141331/barcelona-real-sociedad-la-liga-final-score-match-report-recap-reactions"
+          "title": "‘I’m in love with my team’ - Hansi Flick hails Barcelona after Real Sociedad win",
+          "url": "https://www.barcablaugranes.com/barcelona-la-liga/141393/hansi-flick-hails-barcelona-after-real-sociedad"
         },
         {
-          "title": "Barcelona 3-0 Real Sociedad - La Liga result as 10-man Barcelona put three past Sociedad and go 11 points clear",
-          "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-real-sociedad_mtc21891313/live-commentary.shtml"
+          "title": "FC Barcelona 3-0 Real Sociedad: Winning end to 2026",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026"
         },
         {
-          "title": "Flick unleashes a fiery line-up against Real Sociedad",
-          "url": "https://www.goal.com/en-in/news/flick-unleashes-a-fiery-line-up-against-real-sociedad/blt5104a8207703f53b"
-        }
-      ]
-    },
-    {
-      "title": "secret wars comic",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 13:10:00 -0800",
-      "news": [
-        {
-          "title": "'Avengers: Doomsday': What is Battleworld?",
-          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld"
-        },
-        {
-          "title": "What’s Doom’s Deal in Avengers: Doomsday?",
-          "url": "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html"
-        },
-        {
-          "title": "Doctor Doom's Backstory In Avengers: Doomsday, Explained",
-          "url": "https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/"
+          "title": "Raphinha got on Márquez’s motorbike",
+          "url": "https://www.marca.com/en/football/spanish-football/2026/12/19/raphinha-got-on-marquez-s-motorbike.html"
         }
       ]
     },
@@ -189,8 +189,8 @@
           "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsdays-most-heartbreaking-moment-122305762.html"
         },
         {
-          "title": "Thor's Death Scene In Avengers Doomsday Reminds Of Amarendra Baahubali; Indian Fans React 'Rajamouli Is GOAT'",
-          "url": "https://www.timesnownews.com/entertainment-news/hollywood/thor-death-scene-avengers-doomsday-amarendra-baahubali-comparison-marvel-indan-fans-react-article-156690041"
+          "title": "The Truth to Speculation [Spoiler] Is Leaving the MCU After Their Character Was Killed Off in Avengers: Doomsday",
+          "url": "https://stylecaster.com/entertainment/tv-movies/1234977000/chris-hemsworth-leaving-marvel/"
         }
       ]
     }
