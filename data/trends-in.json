@@ -2,8 +2,103 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T17:58:39.336925+00:00",
+  "fetched_at": "2026-12-19T18:40:04.370176+00:00",
   "trends": [
+    {
+      "title": "cody gakpo",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 10:20:00 -0800",
+      "news": [
+        {
+          "title": "Tottenham Hotspur Starting XI vs Liverpool: Confirmed Team News and Predicted Lineup",
+          "url": "https://onefootball.com/en/news/tottenham-hotspur-starting-xi-vs-liverpool-confirmed-team-news-and-predicted-lineup-43990812"
+        },
+        {
+          "title": "Cautious De Zerbi rests teenager Williams-Barnett for Tottenham's Liverpool clash",
+          "url": "https://www.egypttoday.com/Article/8/151212/Cautious-De-Zerbi-rests-teenager-Williams-Barnett-for-Tottenham-s"
+        },
+        {
+          "title": "Liverpool-Tottenham, Saturday: Liverpool host with seven absentees",
+          "url": "https://www.tufutbolero.com/en/news/liverpool-tottenham-saturday-liverpool-host-with-seven-111f60"
+        }
+      ]
+    },
+    {
+      "title": "christian pulisic",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 10:20:00 -0800",
+      "news": [
+        {
+          "title": "Christian Pulisic set to make history with next goal after 151 appearances for Milan and stunning resurgenc...",
+          "url": "https://worldsoccertalk.com/news/christian-pulisic-set-to-make-history-with-next-goal-after-151-appearances-for-milan-and-stunning-resurgence-under-ruben-amorim/"
+        },
+        {
+          "title": "Pulisic Gives AC Milan 1-0 Lead Against Como at San Siro",
+          "url": "https://cwibc.co.id/en/pulisic-milan-como-san-siro"
+        },
+        {
+          "title": "🇺🇸 Pulisic rises to occasion again against top competition",
+          "url": "https://sports.yahoo.com/soccer/articles/pulisic-rises-occasion-again-against-180200437.html"
+        }
+      ]
+    },
+    {
+      "title": "sukesh chandrasekhar",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "Rs 200 crore extortion case: Sukesh Chandrasekhar opposes plea of Nora Fatehi for recording of statment vi",
+          "url": "https://m.economictimes.com/news/india/rs-200-crore-extortion-case-sukesh-chandrasekhar-opposes-plea-of-nora-fatehi-for-recording-of-statment-virtually/articleshow/136880148.cms"
+        },
+        {
+          "title": "Nora Fatehi seeks to appear virtually in Sukesh case",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/nora-fatehi-seeks-to-appear-virtually-in-sukesh-case/articleshow/136829413.cms"
+        },
+        {
+          "title": "Chandrasekhar opposes Fatehi's virtual testimony in ₹200cr extortion case",
+          "url": "https://www.newsbytesapp.com/news/entertainment/chandrasekhar-opposes-fatehis-virtual-testimony-in-rs200cr-extortion-case/tldr"
+        }
+      ]
+    },
+    {
+      "title": "kolkata temperature",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 10:00:00 -0800",
+      "news": [
+        {
+          "title": "কালিম্পংকে প্রায় ছুঁয়ে ফেলল শ্রীনিকেতন! টেক্কা কোচবিহার, জলপাইগুড়িকেও, দক্ষিণবঙ্গে শীতের লড়াইয়ে এগিয়ে কে",
+          "url": "https://www.anandabazar.com/west-bengal/minimum-temperature-drops-significantly-in-south-bengal-district-dgtl/cid/1734081"
+        },
+        {
+          "title": "Winter Update: রাজ্যের উত্তর থেকে দক্ষিণে হাড়কাঁপানো ঠান্ডা, শনিবার কতটা নামবে পারদ? আবহাওয়ার আপডেট",
+          "url": "https://bangla.aajtak.in/west-bengal/story/winter-update-temparature-drop-alert-imd-weather-forecast-sud-1489518-2026-12-19"
+        },
+        {
+          "title": "Kolkata Weather: কুয়াশা আর কনকনে ঠান্ডা, তরতরিয়ে নামছে পারদ! কাল কেমন থাকবে আবহাওয়া?",
+          "url": "https://bangla.asianetnews.com/west-bengal/kolkata/kolkata-weather-update-chilly-winds-and-dense-fog-forecast-by-imd-bpsb/photoshow-sb6pr33"
+        }
+      ]
+    },
+    {
+      "title": "sara arjun",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "Spotted in the city: Kareena Kapoor, Saif Ali Khan, Twinkle Khanna and more",
+          "url": "https://www.mid-day.com/entertainment/bollywood-news/photo/spotted-in-the-city-kareena-kapoor-saif-ali-khantwinkle-khanna-and-more-114396"
+        },
+        {
+          "title": "Celeb Spotted | Sussanne Khan, Twinkle Khanna, And Sara Arjun Make Stylish Public Appearances",
+          "url": "https://news.abplive.com/photo-gallery/entertainment/celebrities-celeb-spotted-sussanne-khan-twinkle-khanna-and-sara-arjun-make-stylish-public-appearances-1880879"
+        },
+        {
+          "title": "Sara Arjun Becomes the Face of Kinder Bueno in India, Celebrates a Sweet Full-Circle Moment",
+          "url": "https://www.socialnews.xyz/2026/12/19/sara-arjun-becomes-the-face-of-kinder-bueno-in-india-celebrates-a-sweet-full-circle-moment/"
+        }
+      ]
+    },
     {
       "title": "sunny deol",
       "traffic": "200+",
@@ -44,7 +139,7 @@
     },
     {
       "title": "dar e nijaat episode 40 ary digital",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published_at": "Sat, 19 Dec 2026 09:20:00 -0800",
       "news": [
         {
@@ -52,37 +147,37 @@
           "url": "https://www.urdupoint.com/showbiz/en/drama/dar-e-nijaat/episode-40.html"
         },
         {
-          "title": "Pakistani drama ‘Dar-e-Nijaat’ to end with television and theatrical releases on January 1",
-          "url": "https://www.dhakatribune.com/showtime/427719/pakistani-drama-%E2%80%98dar-e-nijaat%E2%80%99-to-end-with"
+          "title": "Abu Bakar is back! ‘Dar-e-Nijaat’ fans react to timeline twist",
+          "url": "https://www.samaa.tv/2087362482-abu-bakar-is-back-dar-e-nijaat-fans-react-to-timeline-twist"
         },
         {
-          "title": "Where to Watch Dar-e-Nijaat in Cinemas Across Pakistan",
-          "url": "https://www.brandsynario.com/entertainment/where-to-watch-dar-e-nijaat-in-cinemas-across-pakistan/"
+          "title": "Dar-e-Nijaat Episode 40 Review – A Powerful Return to the Present",
+          "url": "https://reviewit.pk/dar-e-nijaat-episode-40-review-a-powerful-return-to-the-present/"
         }
       ]
     },
     {
-      "title": "barcelona vs real sociedad",
-      "traffic": "200+",
+      "title": "leeds united f.c. vs fulham f.c. standings",
+      "traffic": "5000+",
       "published_at": "Sat, 19 Dec 2026 09:20:00 -0800",
       "news": [
         {
-          "title": "Barcelona-Real Sociedad cierra un sábado con Liverpool-Tottenham y Roma-Juventus: los partidos imperdibles",
-          "url": "https://onefootball.com/es/noticias/barcelona-real-sociedad-cierra-un-sabado-con-liverpool-tottenham-y-roma-juventus-los-partidos-imperdibles-43989925"
+          "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
+          "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
         },
         {
-          "title": "La locura que puede vivirse en el Camp Nou en el Barça - Real Sociedad",
-          "url": "https://as.com/futbol/videos/la-locura-que-puede-vivirse-en-el-camp-nou-en-el-barca-real-sociedad-f202612-v/"
+          "title": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fourth in the Premier League",
+          "url": "https://www.skysports.com/football/news/13623815/leeds-vs-fulham"
         },
         {
-          "title": "En busca de un triunfo histórico para Flick",
-          "url": "https://es.besoccer.com/noticia/barcelona-racha-triunfos-consecutivos-era-flick-1448551"
+          "title": "'Arbeloa's side offered little after red card'",
+          "url": "https://www.bbc.com/sport/football/articles/c64gngrrxl42o"
         }
       ]
     },
     {
       "title": "vedika pinto",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Sat, 19 Dec 2026 09:20:00 -0800",
       "news": [
         {
@@ -96,101 +191,6 @@
         {
           "title": "‘I cried silently’",
           "url": "https://www.metroindia.net/news/articlenews/i-cried-silently-48002"
-        }
-      ]
-    },
-    {
-      "title": "tamanna bhatia",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 09:20:00 -0800",
-      "news": [
-        {
-          "title": "IIT Bombay Robot Copies Tamannaah Bhatia's 'Aaj Ki Raat' Dance Moves, Internet Reacts",
-          "url": "https://www.ndtv.com/offbeat/iit-bombay-robot-copies-tamannaah-bhatias-aaj-ki-raat-dance-moves-internet-reacts-12475896"
-        },
-        {
-          "title": "Mumbai: Defence Symposium 3.0, International RoboWars and Technoholix headline Day 2",
-          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-techfest-iit-bombay-day-2-showcases-defence-technology-drone-racing-and-robowars-23664513"
-        },
-        {
-          "title": "IIT Bombay Techfest 2026: Ramayana-themed performance featuring Lord Ram, Hanuman and Ravana goes viral",
-          "url": "https://www.moneycontrol.com/education/iit-bombay-techfest-2026-ramayana-themed-performance-featuring-lord-ram-hanuman-and-ravana-goes-viral-article-14106250.html"
-        }
-      ]
-    },
-    {
-      "title": "mers virus",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 09:10:00 -0800",
-      "news": [
-        {
-          "title": "China confirms first MERS cases since 2015, with one death",
-          "url": "https://www.nbcnews.com/health/health-news/china-confirms-first-mers-cases-2015-one-death-rcna615413"
-        },
-        {
-          "title": "China Reports 3 Cases Of MERS Virus After 11 Years; 1 Dead: Should You Worry?",
-          "url": "https://www.healthandme.com/health-news/china-reports-3-cases-of-mers-virus-after-11-years-1-dead-should-you-worry-article-156695726"
-        },
-        {
-          "title": "Three MERS cases confirmed in Urumqi, one patient dead, no new cases reported: local CDC",
-          "url": "https://www.globaltimes.cn/page/202612/1376508.shtml"
-        }
-      ]
-    },
-    {
-      "title": "ibps clerk mains admit card 2026",
-      "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "IBPS Clerk Mains Admit Card 2026 Out @ibps.in, Download Call Letter Link",
-          "url": "https://www.adda247.com/exams/bank/ibps-clerk-mains-admit-card-2026/"
-        },
-        {
-          "title": "IBPS RRB PO prelims scorecard 2026 out at ibps.in: Direct link to download here",
-          "url": "https://bestcolleges.indiatoday.in/latest-news/ibps-rrb-po-prelims-scorecard-2026-out-at-ibpsin-direct-link-to-download-here-13141"
-        },
-        {
-          "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
-          "url": "https://www.business-standard.com/education/news/ibps-clerk-result-2026-released-mains-admit-card-expected-by-december-23-nc-126121800233_1.html"
-        }
-      ]
-    },
-    {
-      "title": "unaccustomed earth netflix",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "‘Unaccustomed Earth’ review: Siddharth, Freida Pinto-starrer Netflix series misses the depth of Jhumpa Lahiri’s novel",
-          "url": "https://www.telegraphindia.com/entertainment/netflix-series-starring-siddharth-freida-pinto-misses-the-depth-of-jhumpa-lahiris-novel/cid/2195159"
-        },
-        {
-          "title": "In Unaccustomed Earth, Indraneil Sengupta plays the husband who gets it all right, except love",
-          "url": "https://www.vogue.in/content/unaccustomed-earth-indraneil-sengupta-plays-husband-who-does-not-get-love"
-        },
-        {
-          "title": "How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed",
-          "url": "https://variety.com/2026/tv/news/unaccustomed-earth-jhumpa-lahiri-stories-netflix-1236975039/"
-        }
-      ]
-    },
-    {
-      "title": "rb leipzig vs dortmund",
-      "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Bundesliga-Liveticker: RB Leipzig trifft auf Borussia Dortmund - Alle Highlights!",
-          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/rb-leipzig-borussia-dortmund-liveticker-bundesliga-highlights-saison-2026-27-102.html"
-        },
-        {
-          "title": "BVB-Aufstellung gegen Leipzig: Wie ersetzt Kovac Nmecha?",
-          "url": "https://www.fussballdaten.de/news/bvb-aufstellung-gegen-leipzig-wie-ersetzt-kovac-nmecha/"
-        },
-        {
-          "title": "Feiert Dortmund in Leipzig die Weihnachtsmeisterschaft?",
-          "url": "https://www.bluewin.ch/de/sport/fussball/bundesliga/feiert-dortmund-in-leipzig-die-weihnachtsmeisterschaft-li.3720137"
         }
       ]
     }
