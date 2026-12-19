@@ -2,69 +2,145 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T16:33:26.521431+00:00",
+  "fetched_at": "2026-12-19T17:27:55.573466+00:00",
   "trends": [
     {
-      "title": "milan vs como",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "La joya del Milan Alpahdjo Cisse, titular ante el Como",
-          "url": "https://onefootball.com/es/noticias/la-joya-del-milan-alpahdjo-cisse-titular-ante-el-como-43991390"
-        },
-        {
-          "title": "Pronóstico Ac Milán - Como 1907 - Serie A",
-          "url": "https://www.sportytrader.es/pronosticos/ac-milan-como-calcio-394372/"
-        },
-        {
-          "title": "🚨XIs confirmados: Duelo lombardo clave por la cima en San Siro",
-          "url": "https://es-us.noticias.yahoo.com/deportes/xis-confirmados-duelo-lombardo-clave-161500458.html"
-        }
-      ]
-    },
-    {
-      "title": "bank of maharashtra cyber attack",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "Bank of Maharashtra hit by cyber attack, full impact assessment underway",
-          "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19"
-        },
-        {
-          "title": "Bank of Maharashtra reports cybersecurity incident, says no material operational impact is expected",
-          "url": "https://m.economictimes.com/industry/banking/finance/banking/bank-of-maharashtra-reports-cybersecurity-incident-says-no-material-operational-impact-is-expected/articleshow/136872741.cms"
-        },
-        {
-          "title": "Bank of Maharashtra reports cyber security incident",
-          "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-maharashtrareports-cyber-security-incident/article71835427.ece"
-        }
-      ]
-    },
-    {
-      "title": "arishfa khan",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "From opening up about childhood struggles to breaking down after Mahhi Vij destroyed her family cassette and entering the Top 5: Arishfa Khan’s Bigg Boss 20 journey",
-          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/from-opening-up-about-childhood-struggles-to-breaking-down-after-mahhi-vij-destroyed-her-family-cassette-and-entering-the-top-6-arishfa-khans-bigg-boss-20-journey/photostory/136814600.cms"
-        },
-        {
-          "title": "Arishfa Khan Eliminated From Bigg Boss 20?",
-          "url": "https://www.deccanchronicle.com/entertainment/television/arishfa-khan-eliminated-from-bigg-boss-20-2015130"
-        },
-        {
-          "title": "Arishfa Khan Evicted From 'BB 20'? Fans Question Her Absence From Back-To-Back Promos, 'Where Is..'",
-          "url": "https://www.bollywoodshaadis.com/articles/arishfa-khan-missing-from-new-bb-20-promo-87733"
-        }
-      ]
-    },
-    {
-      "title": "bigg boss tamil season 10 winner",
+      "title": "mers virus",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 08:20:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 09:10:00 -0800",
+      "news": [
+        {
+          "title": "China confirms first MERS cases since 2015, with one death",
+          "url": "https://www.nbcnews.com/health/health-news/china-confirms-first-mers-cases-2015-one-death-rcna615413"
+        },
+        {
+          "title": "China Reports 3 Cases Of MERS Virus After 11 Years; 1 Dead: Should You Worry?",
+          "url": "https://www.healthandme.com/health-news/china-reports-3-cases-of-mers-virus-after-11-years-1-dead-should-you-worry-article-156695726"
+        },
+        {
+          "title": "Middle East Respiratory Syndrone: MERS symptoms, causes and prevention - 5 FAQs answered",
+          "url": "https://timesofindia.indiatimes.com/world/china/middle-east-respiratory-syndrone-mers-symptoms-causes-and-prevention-5-faqs-answered/articleshow/136856952.cms"
+        }
+      ]
+    },
+    {
+      "title": "unaccustomed earth netflix",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 09:00:00 -0800",
+      "news": [
+        {
+          "title": "‘Unaccustomed Earth’ review: Siddharth, Freida Pinto-starrer Netflix series misses the depth of Jhumpa Lahiri’s novel",
+          "url": "https://www.telegraphindia.com/entertainment/netflix-series-starring-siddharth-freida-pinto-misses-the-depth-of-jhumpa-lahiris-novel/cid/2195159"
+        },
+        {
+          "title": "In Unaccustomed Earth, Indraneil Sengupta plays the husband who gets it all right, except love",
+          "url": "https://www.vogue.in/content/unaccustomed-earth-indraneil-sengupta-plays-husband-who-does-not-get-love"
+        },
+        {
+          "title": "How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed",
+          "url": "https://variety.com/2026/tv/news/unaccustomed-earth-jhumpa-lahiri-stories-netflix-1236975039/"
+        }
+      ]
+    },
+    {
+      "title": "rb leipzig vs dortmund",
+      "traffic": "1000+",
+      "published_at": "Sat, 19 Dec 2026 08:50:00 -0800",
+      "news": [
+        {
+          "title": "Bundesliga-Liveticker: RB Leipzig trifft auf Borussia Dortmund - Alle Highlights!",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/rb-leipzig-borussia-dortmund-liveticker-bundesliga-highlights-saison-2026-27-102.html"
+        },
+        {
+          "title": "BVB-Aufstellung gegen Leipzig: Wie ersetzt Kovac Nmecha?",
+          "url": "https://www.fussballdaten.de/news/bvb-aufstellung-gegen-leipzig-wie-ersetzt-kovac-nmecha/"
+        },
+        {
+          "title": "Zwei Großveranstaltungen – Leipzig sperrt Straßen ab",
+          "url": "https://leipzig.t-online.de/region/leipzig/id_101584032/zwei-grossveranstaltungen-in-leipzig-strassen-sperrungen-am-samstag.html"
+        }
+      ]
+    },
+    {
+      "title": "osasuna vs villarreal",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 08:50:00 -0800",
+      "news": [
+        {
+          "title": "Watch Osasuna vs Villarreal live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-osasuna-v-villarreal/bltcb26e0efe9adc876"
+        },
+        {
+          "title": "Preview: Osasuna vs Villarreal - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html"
+        },
+        {
+          "title": "Tani Oluwaseyi's Villarreal 'want to make amends' vs. Osasuna after major Copa del Rey upsets",
+          "url": "https://canadiansoccerdaily.com/2026/12/18/tani-oluwaseyis-villarreal-want-to-make-amends-vs-osasuna-after-major-copa-del-rey-upsets/"
+        }
+      ]
+    },
+    {
+      "title": "sanjay kapoor",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 08:50:00 -0800",
+      "news": [
+        {
+          "title": "Sanjay Kapoor says ‘still celebrating’ as ‘Raat Akeli Hai: The Bansal Murders’ clocks 1 year",
+          "url": "https://tennews.in/sanjay-kapoor-says-still-celebrating-as-raat-akeli-hai-the-bansal-murders-clocks-1-year/"
+        },
+        {
+          "title": "Nawazuddin Siddiqui says reprising inspector Jatil Yadav in Raat Akeli Hai: The Bansal Murders was more challenging than expected as the film turns 1",
+          "url": "https://www.bollywoodhungama.com/news/features/nawazuddin-siddiqui-says-reprising-inspector-jatil-yadav-in-raat-akeli-hai-the-bansal-murders-was-more-challenging-than-expected-as-the-film-turns-1/"
+        },
+        {
+          "title": "Sanjay Kapoor says 'still celebrating' as 'Raat Akeli Hai: The Bansal Murders' clocks 1 year",
+          "url": "https://www.thehawk.in/news/showbiz/bollywood/sanjay-kapoor-says-still-celebrating-as-raat-akeli-hai-the-bansal-murders-clocks-1-year"
+        }
+      ]
+    },
+    {
+      "title": "liverpool vs spurs",
+      "traffic": "10000+",
+      "published_at": "Sat, 19 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "Liverpool vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c6174j4jk17xt"
+        },
+        {
+          "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur"
+        },
+        {
+          "title": "Liverpool vs Tottenham LIVE! Premier League match updates, news, score and how to stream and watch",
+          "url": "https://www.skysports.com/football/live-blog/13610649/liverpool-vs-tottenham-live-premier-league-match-updates-news-score-and-how-to-stream-and-watch"
+        }
+      ]
+    },
+    {
+      "title": "bigg boss tamil season 10",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "பிக் பாஸில் இருந்து வினோத் பாபு, லட்சுமி ப்ரியா வெளியேற்றம்: டைட்டில் வாசனுக்கு?",
+          "url": "https://tamil.samayam.com/tv/bigg-boss-tamil/vinoth-babu-lakshmi-priya-reportedly-out-of-show-ahead-of-bigg-boss-tamil-10-grand-finale/articleshow/136873504.cms"
+        },
+        {
+          "title": "பிக் பாஸ் சீசன் 10 : டைட்டிலை வெல்வாரா டிடிஎப் வாசன்?",
+          "url": "https://www.dailythanthi.com/cinema/cinemanews/bigg-boss-season-10-will-ttf-vasan-win-the-title"
+        },
+        {
+          "title": "டிடிஎஃப் வாசனுக்காக வாக்கு கேட்ட அரசியல் பிரமுகர்.. வன்மம், கோபம், பொறாமை, எதுவும் இல்லை.. பைனலுக்கு முன் வாழ்த்து!",
+          "url": "https://tamil.oneindia.com/television/bose-venkat-post-about-votes-for-ttf-vasan-no-malice-anger-or-jealousy-just-well-wishes-before-the-854599.html"
+        }
+      ]
+    },
+    {
+      "title": "bigg boss tamil season 10 title winner",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 08:30:00 -0800",
       "news": [
         {
           "title": "Bigg Boss Tamil 10: From Jason Kaushi to Dhanyaa Pallath, meet the top five finalists",
@@ -81,112 +157,40 @@
       ]
     },
     {
-      "title": "gokulam kerala fc vs shillong lajong standings",
+      "title": "milan vs como",
+      "traffic": "5000+",
+      "published_at": "Sat, 19 Dec 2026 08:20:00 -0800",
+      "news": [
+        {
+          "title": "La joya del Milan Alpahdjo Cisse, titular ante el Como",
+          "url": "https://onefootball.com/es/noticias/la-joya-del-milan-alpahdjo-cisse-titular-ante-el-como-43991390"
+        },
+        {
+          "title": "🚨XIs confirmados: Duelo lombardo clave por la cima en San Siro",
+          "url": "https://es-us.noticias.yahoo.com/deportes/xis-confirmados-duelo-lombardo-clave-161500458.html"
+        },
+        {
+          "title": "Fàbregas revela su plan para frenar a Luka Modrić",
+          "url": "https://karlobag.eu/es/deportes/fabregas-prepara-un-plan-especial-para-frenar-a-modric-y-buscar-una-victoria-his-7xfh2/"
+        }
+      ]
+    },
+    {
+      "title": "bank of maharashtra cyber attack",
       "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 08:10:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 08:20:00 -0800",
       "news": [
         {
-          "title": "Gokulam Kerala look to build on win as Shillong Lajong seek return to form",
-          "url": "https://indianfootballleague.in/gokulam-kerala-look-to-build-on-win-as-shillong-lajong-seek-return-to-form/"
+          "title": "Bank of Maharashtra hit by cyber attack, full impact assessment underway",
+          "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19"
         },
         {
-          "title": "Thrilling 2-2 Draw As Shillong Lajong Stage Comeback",
-          "url": "https://www.rediff.com/sports/report/shillong-lajong-fight-back-for-2-2-draw-against-gokulam-kerala/20261219.htm"
+          "title": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
+          "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/"
         },
         {
-          "title": "IFL 2026-27: Shillong Lajong comes from behind twice to hold Gokulam Kerala to 2-2 draw",
-          "url": "https://sportstar.thehindu.com/football/indian-football/ifl-2026-today-gokulam-kerala-vs-shillong-lajong-match-report-results-goal-indian-football-league/article71835856.ece"
-        }
-      ]
-    },
-    {
-      "title": "antónio silva",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "O conto de fadas continua! António Silva estreia-se a marcar pelo Bournemouth",
-          "url": "https://www.abola.pt/video/o-conto-de-fadas-continua-antonio-silva-estreia-se-a-marcar-pelo-bournemouth-2026121915564502811"
-        },
-        {
-          "title": "Eis o 1.º golo de António Silva na Premier League",
-          "url": "https://bolanarede.pt/internacional/liga-inglesa/eis-o-1-o-golo-de-antonio-silva-na-premier-league/"
-        }
-      ]
-    },
-    {
-      "title": "shahbaz ahmed",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 08:00:00 -0800",
-      "news": [
-        {
-          "title": "Vijay Hazare Trophy: Shami set to captain Bengal a game early as Shahbaz Ahmed leaves for Sri Lanka T20Is",
-          "url": "https://sportstar.thehindu.com/cricket/vijay-hazare-trophy-mohammed-shami-bengal-captain-shahbaz-ahmed-sri-lanka-t20i/article71831608.ece"
-        },
-        {
-          "title": "Vijay Hazare Trophy: Mohammed Shami to take over Bengal captaincy after Shahbaz Ahmed's national call-up",
-          "url": "https://www.mid-day.com/sports/cricket/article/vijay-hazare-trophy-mohammed-shami-to-take-over-bengal-captaincy-after-shahbaz-ahmed-national-call-up-23663592"
-        },
-        {
-          "title": "Mohammad Shami named Bengal's interim captain in Vijay Hazare Trophy | VHT will commence on December 14 | Inshorts",
-          "url": "https://inshorts.com/en/news/mohammad-shami-named-bengal-s-interim-captain-in-vijay-hazare-trophy-1796901845556"
-        }
-      ]
-    },
-    {
-      "title": "வெள்ளைப் புலி",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 08:00:00 -0800",
-      "news": [
-        {
-          "title": "வண்டலூர் உயிரியல் பூங்காவில் பிறந்துள்ள 2 வெள்ளை புலி குட்டிகள்.!",
-          "url": "https://www.polimernews.com/districtnews/two-white-tiger-cubs-born-at-vandalur-zoo-12928375"
-        },
-        {
-          "title": "வெள்ளைப்புலி வெண்ணிலா ஈன்ற குட்டிகள் நலம்: வண்டலூரில் இருந்து வந்தது நற்செய்தி",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/white-leopard-vanilla-chicks-are-fine-good-news-from-vandalur/4407850"
-        },
-        {
-          "title": "வண்டலூரில் இரண்டு வெள்ளைப் புலிக்குட்டிகள்-அமைச்சர் அறிவிப்பு",
-          "url": "https://www.nakkheeran.in/24-by-7-news/two-white-tiger-cubs-at-vandalur-ministers-announcement-12928724"
-        }
-      ]
-    },
-    {
-      "title": "2027 world cup",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 08:00:00 -0800",
-      "news": [
-        {
-          "title": "Taskin hints at ODI retirement after 2027 World Cup",
-          "url": "https://www.cricbuzz.com/cricket-news/141355/taskin-hints-at-odi-retirement-after-2027-world-cup"
-        },
-        {
-          "title": "Taskin Ahmed hints at ODI retirement after 2027 World Cup",
-          "url": "https://www.crictracker.com/cricket-news/taskin-ahmed-hints-at-odi-retirement-after-2027-world-cup-5721/"
-        },
-        {
-          "title": "Taskin says next 2027 World Cup could be his last",
-          "url": "https://tob.news/taskin-says-next-2027-world-cup-could-be-his-last/"
-        }
-      ]
-    },
-    {
-      "title": "icc ranking",
-      "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 07:50:00 -0800",
-      "news": [
-        {
-          "title": "Kohli closes in No.1 ranking following Vizag ODI century",
-          "url": "https://www.icc-cricket.com/news/kohli-closes-in-no-1-ranking-following-vizag-odi-century"
-        },
-        {
-          "title": "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
-          "url": "https://www.cricinfo.com/story/virat-kohli-pavan-rathnayake-and-kusal-mendis-progress-in-odi-rankings-for-batters-1567268"
-        },
-        {
-          "title": "Virat Kohli Nearing Shubman Gill's No. 1 Spot in ODI Rankings; Can 'King' Trump 'Prince'?",
-          "url": "https://www.mensxp.com/sports/cricket/187329-virat-kohli-nearing-shubman-gills-no-1-spot-in-odi-rankings-can-king-trump-prince.html"
+          "title": "Bank of Maharashtra reports cybersecurity incident, says no material operational impact is expected",
+          "url": "https://m.economictimes.com/industry/banking/finance/banking/bank-of-maharashtra-reports-cybersecurity-incident-says-no-material-operational-impact-is-expected/articleshow/136872741.cms"
         }
       ]
     }
