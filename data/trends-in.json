@@ -2,8 +2,122 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T21:03:20.678897+00:00",
+  "fetched_at": "2026-12-19T21:58:31.791971+00:00",
   "trends": [
+    {
+      "title": "joan garcía",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 13:40:00 -0800",
+      "news": [
+        {
+          "title": "Susto en el Camp Nou: Joan Garcia, sustituido tras un fuerte golpe en la cara",
+          "url": "https://www.sport.es/es/noticias/barca/susto-camp-nou-joan-garcia-137677946"
+        },
+        {
+          "title": "¡Suciiiiiiiiiiiic! ¡Livakovic evita el 3-1 de la Real!",
+          "url": "https://es.besoccer.com/noticia/directo-barcelona-real-sociedad-laliga-jornada17-1448655"
+        },
+        {
+          "title": "Joan Garcia se va lesionado tras un golpe en la cara y entra Livakovic",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265105/joan-garcia-lesionado-golpe-cara-entra-livakovic.html"
+        }
+      ]
+    },
+    {
+      "title": "dominik livaković",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 13:30:00 -0800",
+      "news": [
+        {
+          "title": "Dominik Livakovic’s agent responds to talk of January exit from Barcelona",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141334/dominik-livakovics-agent-responds-to-talk-of-january-exit"
+        },
+        {
+          "title": "Has Livakovic asked to leave Barcelona? Surprise response settles the debate!",
+          "url": "https://www.goal.com/en-in/news/has-livakovic-asked-to-leave-barcelona-surprise-response-settles-the-debate/blt724ab4b5f271cdc3"
+        },
+        {
+          "title": "Barcelona summer signing considering January exit amid lack of opportunities – report",
+          "url": "https://barcauniversal.com/barcelona-summer-signing-considering-january-exit-amid-lack-of-opportunities-report/"
+        }
+      ]
+    },
+    {
+      "title": "fc barcelona vs real sociedad stats",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "news": [
+        {
+          "title": "Straight red card upends Barcelona's plans: Flick in trouble against Sociedad",
+          "url": "https://www.goal.com/en-in/news/straight-red-card-upends-barcelona-s-plans-flick-in-trouble-against-sociedad/blt2adf5347bae52060"
+        },
+        {
+          "title": "📸 First Dortmund, now Barça! Star sent off for kick to the face",
+          "url": "https://onefootball.com/en/news/first-dortmund-now-barca-star-sent-off-for-kick-to-the-face-43993678"
+        },
+        {
+          "title": "Why Was Gerard Martin Sent Off? VAR Upgrades Yellow to Red in Barcelona vs Real Sociedad",
+          "url": "https://www.sportsdunia.com/football-news/why-was-gerard-martin-sent-off-red-card-vs-real-sociedad"
+        }
+      ]
+    },
+    {
+      "title": "rodri",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "news": [
+        {
+          "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+          "url": "https://www.bbc.com/sport/football/articles/cm20vddz7qp8o"
+        },
+        {
+          "title": "Barcelona's win over Manchester City without three superstars just sent a terrifying message to Europe",
+          "url": "https://everythingbarca.com/barcelona-s-win-over-manchester-city-without-three-superstars-just-sent-a-terrifying-message-to-europe"
+        },
+        {
+          "title": "Erling Haaland 'unbelievable' but Raphinha the world's best No.9 - Barcelona boss",
+          "url": "https://www.espn.com/soccer/story/_/id/50713685/raphinha-erling-haaland-hansi-flick-barcelona-manchester-city"
+        }
+      ]
+    },
+    {
+      "title": "will thor return in avengers secret wars",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "news": [
+        {
+          "title": "What Happens To Thor In Avengers: Doomsday?",
+          "url": "https://www.slashfilm.com/2348484/avengers-doomsday-thor-death-explained/"
+        },
+        {
+          "title": "Avengers: Doomsday's most heartbreaking moment might be an Age of Ultron Easter egg",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsdays-most-heartbreaking-moment-122305762.html"
+        },
+        {
+          "title": "Thor's Death Scene In Avengers Doomsday Reminds Of Amarendra Baahubali; Indian Fans React 'Rajamouli Is GOAT'",
+          "url": "https://www.timesnownews.com/entertainment-news/hollywood/thor-death-scene-avengers-doomsday-amarendra-baahubali-comparison-marvel-indan-fans-react-article-156690041"
+        }
+      ]
+    },
+    {
+      "title": "gerard martín",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "📸 ¡Antes Dortmund, ahora Barça! Roja a un crack por patada en la cara",
+          "url": "https://onefootball.com/es/noticias/antes-dortmund-ahora-barca-roja-a-un-crack-por-patada-en-la-cara-43993681"
+        },
+        {
+          "title": "Expulsión de Gerard Martín, que se pierde el derbi",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265090/expulsion-gerard-martin-pierde-derbi.html"
+        },
+        {
+          "title": "Pedro Martín explica la polémica jugada entre Sarr y Raphinha en la que se reclamó expulsión para el jugador de la Real Sociedad: \"Si pita la falta, tiene que sacar roja; pero sería una sanción muy exagerada para la jugada\"",
+          "url": "https://www.cope.es/programas/tiempo-de-juego/audios/pedro-martin-explica-polemica-jugada-sarr-raphinha-reclamo-expulsion-jugador-real-sociedad-pita-falta-sacar-roja-seria-sancion-exagerada-jugada-20261219_3497316.html"
+        }
+      ]
+    },
     {
       "title": "fcb",
       "traffic": "1000+",
@@ -24,40 +138,21 @@
       ]
     },
     {
-      "title": "gerard martín",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 12:40:00 -0800",
-      "news": [
-        {
-          "title": "Barcelona - Real Sociedad: ¡Victoria azulgrana al descanso por dos a cero, con un hombre menos!",
-          "url": "https://www.lavanguardia.com/deportes/futbol/20261219/11712844/barcelona-real-sociedad-posibles-alineaciones-horario-partido-previa-laliga-ea-sports-directo.html"
-        },
-        {
-          "title": "González Fuertes, sobre la roja a Gerard Martín: \"Son acciones que ponen en riesgo la integridad física y son tarjeta roja\"",
-          "url": "https://www.marca.com/radio/2026/12/19/gonzalez-fuertes-sobre-roja-gerard-martin-son-acciones-ponen-riesgo-integridad-fisica-son-tarjeta-roja.html"
-        },
-        {
-          "title": "¡Roja directa para Gerard Martín! Se perderá el derbi contra el Espanyol",
-          "url": "https://www.sport.es/es/noticias/barca/roja-directa-gerard-martin-perdera-137677263"
-        }
-      ]
-    },
-    {
       "title": "robert downey jr",
       "traffic": "200+",
       "published_at": "Sat, 19 Dec 2026 12:30:00 -0800",
       "news": [
         {
-          "title": "‘Avengers: Doomsday’ on a roll in India, grosses over Rs 200 crore in two days",
-          "url": "https://www.telegraphindia.com/entertainment/latest-marvel-cinematic-universe-movie-grosses-over-rs-200-crore-in-india-in-two-days/cid/2195132"
+          "title": "Avengers: Doomsday's Budget Makes It One Of Marvel's Most Expensive Movies Ever",
+          "url": "https://www.imdb.com/news/ni66157151/?ref_=nwc_art_perm"
         },
         {
-          "title": "Avengers Doomsday Box Office Collection Day 2: Lowest-Rated Avengers Movie All Set To Cross Rs 250 Crore Mark In India",
-          "url": "https://www.ndtv.com/entertainment/avengers-doomsday-box-office-collection-day-2-lowest-rated-avengers-movie-all-set-to-cross-rs-250-crore-mark-in-india-12485686"
+          "title": "Robert Downey Jr., Chris Evans and More Marvel Stars’ Paychecks Revealed",
+          "url": "https://www.eonline.com/news/1438948/marvel-actors-paychecks-how-much-money-robert-downey-jr-chris-evans-made"
         },
         {
-          "title": "Avengers: Doomsday Witnesses Drop in the Biz Still Wreaks Havoc at the Box Office; Makes Rs 230 Crore in 2 Da",
-          "url": "https://www.mensxp.com/entertainment/hollywood/187344-avengers-doomsday-box-office-collection-day-2-drop-in-biz.html"
+          "title": "I’m in Shock at the Russo Brothers’ Massive Payday for ‘Avengers: Doomsday’",
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74741642/russo-brothers-avengers-doomsday-salary/"
         }
       ]
     },
@@ -94,103 +189,8 @@
           "url": "https://indianexpress.com/article/cities/kolkata/diljit-dosanjh-kolkata-concert-security-capf-ips-traffic-advisory-11012861/"
         },
         {
-          "title": "Kolkata: Metro Rail to operate additional trains on Saturday for Dosanjh concert",
-          "url": "https://www.rediff.com/news/commentary/2026/dec/18/kolkata-metro-rail-to-operate-additional-trains-on-saturday-for-dosanjh-concert/ca7a6a6cd1d19908b19c23d87ff9c353"
-        }
-      ]
-    },
-    {
-      "title": "sec",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 12:20:00 -0800",
-      "news": [
-        {
-          "title": "Florida's Todd Golden, Alex Condon talk win over Grand Canyon",
-          "url": "https://gatorswire.usatoday.com/story/sports/college/gators/mens-basketball/2026/12/19/florida-basketball-todd-golden-alex-condon-postgame-grand-canyon-quotes/93308951007/"
-        },
-        {
-          "title": "Grand Canyon Antelopes vs. Florida Gators: Game Highlights",
-          "url": "https://www.espn.ph/video/clip/_/id/50822498/game-highlights"
-        },
-        {
-          "title": "Condon’s 22 Lift Florida Past Grand Canyon, Rollins Rallies in Las Vegas",
-          "url": "https://www.fullaccessmagazine.com/2026/12/19/condons-22-lift-florida-past-grand-canyon-rollins-rallies-in-las-vegas/"
-        }
-      ]
-    },
-    {
-      "title": "raphinha",
-      "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "Video: Raphinha makes history in one night with three records in a Barcelona shirt",
-          "url": "https://www.goal.com/en-in/news/video-raphinha-makes-history-in-one-night-with-three-records-in-a-barcelona-shirt/blt5d134ee31f2191e3"
-        },
-        {
-          "title": "😮‍💨 Obscene Raphinha nets Barça's fastest LaLiga goal in 21st century",
-          "url": "https://onefootball.com/en/news/obscene-raphinha-nets-barcas-fastest-laliga-goal-in-21st-century-43993444"
-        },
-        {
-          "title": "Raphinha’s five-minute brace is a rude hello for Real Sociedad",
-          "url": "https://digg.com/sports/y4cgslk0"
-        }
-      ]
-    },
-    {
-      "title": "fantastic four",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "Marvel Officially Reveals Doctor Doom's Terrifying New Design",
-          "url": "https://www.cbr.com/marvel-doctor-doom-midnight-fantastic-four-character-design/"
-        },
-        {
-          "title": "Chip Zdarsky On New Doctor Doom Design: Daily LITG, 12th December 2026",
-          "url": "https://bleedingcool.com/comics/chip-zdarsky-on-new-doctor-doom-design-daily-litg-12th-december-2026/"
-        },
-        {
-          "title": "Chip Zdarsky teases new Doctor Doom design and 2027 ‘Avengers’ plans",
-          "url": "https://aiptcomics.com/2026/12/10/chip-zdarsky-tease-doctor-doom-2027-plans/"
-        }
-      ]
-    },
-    {
-      "title": "fc barcelona vs real sociedad lineups",
-      "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "Flick names his strongest Barcelona line-up to end the year with another win",
-          "url": "https://www.goal.com/en-in/news/flick-names-his-strongest-barcelona-line-up-to-end-the-year-with-another-win/blt5104a8207703f53b"
-        },
-        {
-          "title": "Flick: Cancelo red card 'unjust' and I didn't understand the hidden cats",
-          "url": "https://www.goal.com/en-in/news/flick-cancelo-red-card-unjust-and-i-didn-t-understand-the-hidden-cats/blt8a89dde09b1d6183"
-        },
-        {
-          "title": "Barcelona seek redemption against Sociedad as Raphinha targets continuing his pursuit of Messi and Ronaldo",
-          "url": "https://www.goal.com/en-in/news/barcelona-seek-redemption-against-sociedad-as-raphinha-targets-continuing-his-pursuit-of-messi-and-ronaldo/bltc7159becf3bb832c"
-        }
-      ]
-    },
-    {
-      "title": "french cup",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "Coupe de France : Thaon poursuit l'aventure, Epinal éliminé",
-          "url": "https://www.ici.fr/grand-est/vosges-88/coupe-de-france-thaon-poursuit-l-aventure-epinal-elimine-4148803"
-        },
-        {
-          "title": "Vidéo - Coupe de France : Un geste d'humeur coûte cher à QRM, réduit à 10 contre Thaon",
-          "url": "https://www.beinsports.com/fr-fr/football/coupe-de-france/articles-video/coupe-de-france-un-geste-d-humeur-co%C3%BBte-cher-%C3%A0-qrm-r%C3%A9duit-%C3%A0-10-contre-thaon-2026-12-19"
-        },
-        {
-          "title": "« Thaon est animé par la Coupe de France, c’est son ADN », confie Abdoulaye Niang avant la venue de Quevilly",
-          "url": "https://www.vosgesmatin.fr/sport/2026/12/18/thaon-est-anime-par-la-coupe-de-france-c-est-son-adn-confie-abdoulaye-niang-avant-la-venue-de-quevilly"
+          "title": "Kolkata Metro Announces Late-Night Services For Diljit Dosanjh's Concert. Check Routes",
+          "url": "https://www.ndtv.com/travel/kolkata-metro-announces-late-night-services-for-diljit-dosanjhs-concert-check-routes-12485995"
         }
       ]
     }
