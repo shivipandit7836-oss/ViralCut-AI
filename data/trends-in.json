@@ -2,178 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T06:45:45.997098+00:00",
+  "fetched_at": "2026-12-19T07:45:17.548430+00:00",
   "trends": [
     {
-      "title": "rinku singh",
-      "traffic": "1000+",
-      "published_at": "Fri, 18 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "Pondicherry vs Uttar Pradesh at Ranchi, Vijay Hazare Trophy Elite, 19 Dec 2026",
-          "url": "https://www.bcci.tv/matches/a8ca373f-b7b5-49c6-90ca-0ee4e6389385/pondicherry-vs-uttar-pradesh/commentary"
-        },
-        {
-          "title": "Vijay Hazare Trophy 2026-27, Pondicherry vs Uttar Pradesh: Toss",
-          "url": "https://www.bcci.tv/videos/s-vijay-hazare-trophy-2026-27-pondicherry-vs-uttar-pradesh-toss-ecukyp"
-        },
-        {
-          "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
-          "url": "https://www.cricbuzz.com/cricket-videos/224468/rcbs-ipl-auction-review-why-did-the-champions-want-ben-stokes"
-        }
-      ]
-    },
-    {
-      "title": "தொல். திருமாவளவன்",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "காங்., நடத்திய தொகுதி மறுவரையறை முதல் கூட்டத்தை புறக்கணித்த தவெக: கூட்டணி கட்சிகள் அப்செட்",
-          "url": "https://www.dinamalar.com/news/premium-news/tv-1-coalition-parties-upset-as-congress-boycotts-first-meeting-of-delimitation/4407774"
-        },
-        {
-          "title": "தொகுதி மறுசீரமைப்பு சட்டத்தால் பட்டியிலின மக்களின் பிரதிநிதித்துவம் பாதிக்கப்படும்: தொல்.திருமாவளவன்",
-          "url": "https://www.dinamani.com/all-editions/edition-villupuram/villupuram/2026/Dec/18/the-delimitation-act-will-adversely-affect-the-representation-of-scheduled-caste-communities-thol-thirumavalavan"
-        },
-        {
-          "title": "“திமுக ஒரு வரலாற்றுப் பிழையை செய்திருக்கிறது” - கொந்தளித்துப் பேசிய மு.வீரபாண்டியன்!",
-          "url": "https://www.nakkheeran.in/24-by-7-news/mu-veerapandian-says-speaking-with-great-indignation-the-dmk-has-committed-historic-blunder-12909807"
-        }
-      ]
-    },
-    {
-      "title": "ഇന്ത്യ",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "ട്രംപിന് മുന്നിൽ അടിയറവോ അതോ കയറ്റുമതി കുതിപ്പോ? നേട്ടം ഇന്ത്യയ്ക്കോ യുഎസിനോ? ഇടക്കാല വ്യാപാര കരാറിന്റെ ഉള്ളറകൾ അറിയാം",
-          "url": "https://www.manoramaonline.com/business/economy/2026/12/17/india-us-interim-trade-agreement-explained.html"
-        },
-        {
-          "title": "'മോദിയുടെ നിയന്ത്രണം ട്രംപിൻ്റെ കൈയിൽ, പരിഹാസമേറ്റ് നിന്നു'; പ്രധാനമന്ത്രിക്കെതിരെ രൂക്ഷ വിമർശനവുമായി രാഹുലും പ്രിയങ്കയും",
-          "url": "https://www.asianetnews.com/india-news/rahul-gandhi-and-priyanka-sharp-criticism-against-the-prime-minister-modi-articleshow-3d3az4l"
-        },
-        {
-          "title": "ഇന്ത്യ-യു.എസ് വ്യാപാരക്കരാർ; കല്യാൺ ജ്വല്ലേഴ്സ് ഓഹരികൾ റഡാറിൽ, സാധ്യതകൾ അറിയാം",
-          "url": "https://malayalam.economictimes.com/markets/stocks/india-us-trade-deal-kalyan-jewellers-shares-gems-jewellery-stocks/articleshow/136847577.cms"
-        }
-      ]
-    },
-    {
-      "title": "वसीम अकरम",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 22:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "કેરેટ",
-      "traffic": "5000+",
-      "published_at": "Fri, 18 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "સોનું ₹67 વધીને ₹1.26 લાખ પર પહોંચ્યું: ચાંદી 1207 રૂપિયા સસ્તી થઈ, ₹1.48 લાખ પર આવી; જાણો તમારા શહેરના ભાવ",
-          "url": "https://www.divyabhaskar.co.in/business/news/gold-silver-price-today-india-bullion-market-rate-hike-140022088.html"
-        },
-        {
-          "title": "Gold Silver Rate In Gujarat : ગુજરાતમાં સોનાના ભાવમાં ઘટાડો, ખરીદદારો માટે ખુશખબર!",
-          "url": "https://tv9gujarati.com/photo-gallery/gold-rate-today-gujarat-18-december-2026-1567292.html"
-        },
-        {
-          "title": "વાયદા બજારમાં ઉથલપાથલ, સોનું પ્રતિ તોલા ₹1,320 અને ચાંદી એકઝાટકે પ્રતિ કિલો ₹2,545 સસ્તી, ગઈકાલની તેજી ધોવાઈ",
-          "url": "https://www.gujaratsamachar.com/news/business/turmoil-in-the-futures-market-yesterdays-rally-erased-gold-suddenly-cheaper-by-indian-rupee1320-per-tola-and-silver-by-indian-rupee2545-per-kg-39044114280"
-        }
-      ]
-    },
-    {
-      "title": "rrb ntpc admit card",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 22:00:00 -0800",
-      "news": [
-        {
-          "title": "RRB NTPC City Intimation Slip 2026 Out, Check Graduate Exam City and Dates",
-          "url": "https://www.adda247.com/exams/railway/rrb-ntpc-graduate-city-intimation-slip-2026-2/"
-        },
-        {
-          "title": "RRB NTPC Graduate Admit Card 2026 LIVE: Download CBT 1 Hall Ticket PDF at rrb.digialm.com - Link Active Shortly",
-          "url": "https://www.jagranjosh.com/articles/rrb-ntpc-graduate-level-admit-card-2026-out-live-update-download-cen-06-2026-cbt-1-hall-ticket-pdf-at-indianrailways-gov-in-lb-206917"
-        },
-        {
-          "title": "RRB Station Master Application Status 2026, CEN 08/2026 Form Acceptance Status",
-          "url": "https://www.careerpower.in/rrb-station-master-application-status.html"
-        }
-      ]
-    },
-    {
-      "title": "விளையாட்டு",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 21:50:00 -0800",
-      "news": [
-        {
-          "title": "2030 காமன்வெல்த் போட்டி: அமித் ஷா தலைமையில் அமைச்சா்கள் குழு",
-          "url": "https://www.dinamani.com/india/2026/Dec/17/2030-commonwealth-games-ministerial-committee-formed-under-amit-shahs-leadership"
-        },
-        {
-          "title": "காமன்வெல்த் விளையாட்டு குழுவின் தலைவராக அமித் ஷா நியமனம்",
-          "url": "https://www.dinamalar.com/news/india-tamil-news/amit-shah-appointed-as-chairman-of-commonwealth-games-committee/4406749"
-        },
-        {
-          "title": "சிம்புதேவனின் ‘நவோரியா’ ட்ரெய்லர் எப்படி? – விசித்திர விளையாட்டு",
-          "url": "https://www.hindutamil.in/news/cinema/tamil-cinema/navoria-trailer-released"
-        }
-      ]
-    },
-    {
-      "title": "బ్యాంక్ సెలవు",
+      "title": "sydney thunder vs sydney sixers",
       "traffic": "2000+",
-      "published_at": "Fri, 18 Dec 2026 21:40:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "Bank holidays : బ్యాంకు కస్టమర్లకు అలర్ట్! వచ్చే వారంలో బ్యాంకులకు 4 రోజుల పాటు సెలవులు.. | Hindustan Times Telugu",
-          "url": "https://www.hindustantimes.com/telugu/news/bank-holidays-next-week-sbi-hdfc-will-be-closed-these-four-days-from-21-27-dec-261797653910068.html"
+          "title": "Cricket match squads | SYT vs SYS, 6th Match, Big Bash League 2026-27",
+          "url": "https://www.cricbuzz.com/cricket-match-squads/167467/syt-vs-sys-6th-match-big-bash-league-2026-27"
         },
         {
-          "title": "బ్యాంకింగ్ ఖాతాదారులందరికీ అలర్ట్.. వచ్చే వారంలో ఈ రోజుల్లో బ్యాంకులు బంద్",
-          "url": "https://tv9telugu.com/business/bank-holidays-december-13-to-20-2026-state-wise-bank-closure-list-1978736.html"
+          "title": "Sydney Thunder v Sydney Sixers: match preview",
+          "url": "https://www.cricket.com.au/news/4625523/copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
+        },
+        {
+          "title": "Match Predictions: Big Bash League 2026-27 - 6th Match - Sydney Thunder vs Sydney Sixers - December 19th",
+          "url": "https://www.cricketworld.com/match-predictions-big-bash-league-2026-27-6th-match-sydney-thunder-vs-sydney-sixers-december-19th/114879.htm"
         }
       ]
     },
     {
-      "title": "jacky",
-      "traffic": "1000+",
-      "published_at": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "title": "india national cricket team vs sri lanka national cricket team players",
+      "traffic": "5000+",
+      "published_at": "Fri, 18 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "url": "https://www.bbc.com/news/articles/c6greryl1xlvo"
+          "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview"
         },
         {
-          "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-          "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang"
+          "title": "Series on the line, bowling attack on trial as India gear up for Ahmedabad clash",
+          "url": "https://www.telegraphindia.com/sports/cricket/series-on-the-line-bowling-attack-on-trial-as-india-gear-up-for-ahmedabad-clash-prnt/cid/2195105"
         },
         {
-          "title": "Hundreds attend funeral of Jacky Jie Cai Liang as family calls for love, not hate",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city"
+          "title": "3rd ODI: Bowling in focus after batting jubilation as India look to avoid historic series defeat against Sri Lanka",
+          "url": "https://www.ap7am.com/en/141717/3rd-odi-bowling-in-focus-after-batting-jubilation-as-india-look-to-avoid-historic-series-defeat-against-sri-lanka"
         }
       ]
     },
     {
-      "title": "అమరావతి",
+      "title": "अभिषेक शर्मा",
       "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "Chandrababu: అమరావతి లంక భూముల సమస్య పరిష్కారానికి చంద్రబాబు కీలక నిర్ణయం",
-          "url": "https://www.eenadu.net/telugu-news/districts/amaravati-krishna-crda-authority-meeting-in-amaravati/6/126230616"
+          "title": "SRH ने किया अभिषेक शर्मा के ओपनिंग पार्टनर का खुलासा, जानें कौन करेगा ट्रेविस हेड",
+          "url": "https://www.abplive.com/sports/ipl/srh-bowling-coach-varun-aaron-reveals-shai-hope-abhishek-sharma-opening-partner-absence-travis-head-3229083"
         },
         {
-          "title": "రాజధానిలో ప్రశాంత వాతావరణం చాలా అవసరం: మంత్రి నారాయణ",
-          "url": "https://www.ap7am.com/tn/890754/ponguru-narayana-says-peaceful-atmosphere-is-essential-in-the-capital-city"
+          "title": "IPL 2027 में अभिषेक शर्मा के साथ कौन करेगा ओपनिंग? SRH के कोच ने आखिरकार कर दिया खुलासा",
+          "url": "https://www.jagran.com/cricket/apni-baat-srh-bowling-coach-varun-aaron-reveals-shai-hope-will-be-abhishek-sharma-opening-partner-in-absence-of-travis-head-ipl-2027-40473419.html"
         },
         {
-          "title": "అమరావతి రైతులకు బిగ్ రిలీఫ్ - కీలక డిమాండ్లకు ప్రభుత్వం ఆమోదం..!!",
-          "url": "https://telugu.oneindia.com/news/andhra-pradesh/amaravati-government-takes-key-decision-to-resolve-long-pending-lanka-lands-issue-details-here-519855.html"
+          "title": "PSL के लिए IPL छोड़ सकते हैं शिमरॉन हेटमायर: आकाश चोपड़ा | हेटमायर ने IPL 2026 के 8 मैचों में 78 रन बनाए | Inshorts",
+          "url": "https://inshorts.com/hi/news/psl-%E0%A4%95--%E0%A4%B2-%E0%A4%8F-ipl-%E0%A4%9B-%E0%A4%A1--%E0%A4%B8%E0%A4%95%E0%A4%A4--%E0%A4%B9---%E0%A4%B6-%E0%A4%AE%E0%A4%B0-%E0%A4%A8-%E0%A4%B9-%E0%A4%9F%E0%A4%AE-%E0%A4%AF%E0%A4%B0--%E0%A4%86%E0%A4%95-%E0%A4%B6-%E0%A4%9A-%E0%A4%AA%E0%A4%A1---1797511500189"
+        }
+      ]
+    },
+    {
+      "title": "ஊழியர்",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "அரசு ஊழியர் சம்மேளன அமைப்பு தினம் விழா",
+          "url": "https://www.dinamalar.com/amp/news/puducherry/government-employees-federation-day-celebrated/4407674"
+        },
+        {
+          "title": "சென்னையில் வடமாநில தொழிலாளி கழுத்தை நெரித்து கொலை: சக ஊழியர் கைது",
+          "url": "https://www.dailythanthi.com/news/tamilnadu/migrant-worker-strangled-to-death-in-chennai-co-worker-arrested"
+        },
+        {
+          "title": "வேலை தேடி வந்த 2வது நாளில் அசாம் நபர் கொலை: நண்பர் கைது",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/assam-man-murdered-on-the-2nd-day-of-his-job-search-friend-arrested/4407482"
+        }
+      ]
+    },
+    {
+      "title": "उमर खालिद",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "साइनस से परेशान उमर खालिद को कड़कड़डूमा कोर्ट से राहत, जेल में मिलेगी इलेक्ट्रिक केतली और कुर्सी",
+          "url": "https://www.jagran.com/delhi/new-delhi-city-umar-khalid-gets-electric-kettle-chair-from-delhi-court-40473892.html"
+        },
+        {
+          "title": "Delhi News: दिल्ली दंगों से जुड़े मामले में 7 जनवरी को होगी सुनवाई",
+          "url": "https://www.amarujala.com/delhi/the-hearing-in-the-case-related-to-the-delhi-riots-will-take-place-on-january-7-ashram-news-c-503-1-del1005-4679-2026-12-17"
+        },
+        {
+          "title": "उमर और शरजील की सुनवाई अब नहीं टलेगी - Naya India-Hindi News, Latest Hindi News, Breaking News, Hindi Samachar",
+          "url": "https://www.nayaindia.com/news/the-hearing-for-umar-and-sharjeel-will-no-longer-be-adjourned/526004.html"
+        }
+      ]
+    },
+    {
+      "title": "bbc news हिन्दी",
+      "traffic": "500+",
+      "published_at": "Fri, 18 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "यूक्रेनी सैनिकों को ज़हर देने के लिए नाबालिग लड़कियों को कैसे जाल में फंसा रहा है रूस?",
+          "url": "https://www.bbc.com/hindi/articles/cj20qq9v759wo"
+        },
+        {
+          "title": "पहले ऑनलाइन दोस्ती, फिर जानलेवा साजिश! किशोरियों की भर्ती को लेकर रूस पर गंभीर आरोप",
+          "url": "https://www.abplive.com/news/world/russia-ukraine-war-fsb-online-recruitment-teenagers-to-murder-ukrainian-soldier-3228864"
+        },
+        {
+          "title": "यूक्रेनी सैनिकों को मार रही विषकन्या? रूस पर लड़कियों से जहर दिलवाने का आरोप; इस साल 60 की मौत",
+          "url": "https://www.jagran.com/world/other-russia-accused-of-using-minors-to-poison-ukrainian-soldiers-news-in-hindi-40471946.html"
+        }
+      ]
+    },
+    {
+      "title": "vishal sikka",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
+          "url": "https://inc42.com/buzz/keep-sensitive-data-away-from-frontier-llms-ex-infosys-ceo-vishal-sikka/"
+        },
+        {
+          "title": "Software development deserves to be replaced by AI; fewer coders needed: Vishal Sikka",
+          "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/software-development-deserves-to-be-replaced-by-ai-fewer-coders-needed-vishal-sikka/136866931"
+        },
+        {
+          "title": "Just 5,000 people globally can develop frontier AI models: Vishal Sikka",
+          "url": "https://www.business-standard.com/technology/tech-news/just-5-000-people-globally-can-develop-frontier-ai-models-vishal-sikka-126121801285_1.html"
+        }
+      ]
+    },
+    {
+      "title": "रणबीर कपूर",
+      "traffic": "2000+",
+      "published_at": "Fri, 18 Dec 2026 22:50:00 -0800",
+      "news": [
+        {
+          "title": "44वें दिन ग्लोबल बॉक्स ऑफिस पर छाई Ramayana, रणबीर कपूर की एपिक फिल्म ने छापे करोड़ों",
+          "url": "https://www.jagran.com/entertainment/box-office-ramayana-box-office-ranbir-kapoors-film-nears-2000-cr-globally-40473997.html"
+        },
+        {
+          "title": "बॉक्स ऑफिस पर टिकी हुई है 'रामायण', 44वें दिन लाखों में सिमटा कलेक्शन, 1100 करोड़ क्लब से इंचभर दूर है फिल्...",
+          "url": "https://hindi.news18.com/photogallery/entertainment/bollywood-ramayana-box-office-collection-day-44-ranbir-kapoor-sai-pallavi-yash-film-set-to-enter-1100-crore-club-in-india-ws-l-11068695.html"
+        },
+        {
+          "title": "Ramayana Part 1 Day 42 Collection: 42 दिन में 1950 करोड़ पार, अब 2000 करोड़ क्लब से सिर्फ 49 करोड़ दूर है रणबीर की फिल्म",
+          "url": "https://hindi.moneycontrol.com/entertainment/ramayana-part-1-day-42-collection-1950-crore-2000-crore-club-article-2488346.html"
+        }
+      ]
+    },
+    {
+      "title": "ಭವಿಷ್ಯ",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 22:50:00 -0800",
+      "news": [
+        {
+          "title": "Daily Horoscope: ದಿನ ಭವಿಷ್ಯ: ವೈವಾಹಿಕ ಜೀವನಕ್ಕೆ ಸಮಯ ಕೂಡಿಬರಲಿದೆ",
+          "url": "https://www.prajavani.net/astro-vastu/horoscope/daily-horoscope-marriage-prediction-4472888"
+        },
+        {
+          "title": "ದಿನ ಭವಿಷ್ಯ: ವೈವಾಹಿಕ ಜೀವನಕ್ಕೆ ಸಮಯ ಕೂಡಿಬರಲಿದೆ",
+          "url": "https://www.facebook.com/prajavani.net/videos/%E0%B2%A6%E0%B2%BF%E0%B2%A8-%E0%B2%AD%E0%B2%B5%E0%B2%BF%E0%B2%B7%E0%B3%8D%E0%B2%AF-%E0%B2%B5%E0%B3%88%E0%B2%B5%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%95-%E0%B2%9C%E0%B3%80%E0%B2%B5%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%86-%E0%B2%B8%E0%B2%AE%E0%B2%AF-%E0%B2%95%E0%B3%82%E0%B2%A1%E0%B2%BF%E0%B2%AC%E0%B2%B0%E0%B2%B2%E0%B2%BF%E0%B2%A6%E0%B3%86/1452200460229656/"
+        },
+        {
+          "title": "Daily Horoscope: ದಿನ ಭವಿಷ್ಯ: ವೈವಾಹಿಕ ಮಾತುಕತೆಗಳಲ್ಲಿ ಹಿತಕರವಾದ ಬೆಳವಣಿಗೆ",
+          "url": "https://www.prajavani.net/astro-vastu/horoscope/daily-horoscope-marriage-astrology-prediction-4451805"
+        }
+      ]
+    },
+    {
+      "title": "amc",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 22:50:00 -0800",
+      "news": [
+        {
+          "title": "ETMarkets Smart Talk| Starting your investment journey in 2027? UTI AMC's Karthikraj Lakshmanan shares his",
+          "url": "https://m.economictimes.com/markets/expert-view/etmarkets-smart-talk-starting-your-investment-journey-in-2027-uti-amcs-karthikraj-lakshmanan/articleshow/136831187.cms"
+        },
+        {
+          "title": "How to Start Investing in the Indian Stock Market in 2027: A Beginner's Guide for the New Retail Investor",
+          "url": "https://techbullion.com/how-to-start-investing-in-the-indian-stock-market-in-2027-a-beginners-guide-for-the-new-retail-investor/"
+        },
+        {
+          "title": "Akash Infra Projects: AMC liability estimated at Rs 134 crore",
+          "url": "https://www.multibagg.ai/market-pulse/articles/akash-infra-projects-court-order-announcement"
         }
       ]
     }
