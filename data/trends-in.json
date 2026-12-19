@@ -2,195 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T12:03:28.344326+00:00",
+  "fetched_at": "2026-12-19T13:17:09.184596+00:00",
   "trends": [
     {
-      "title": "rrb ntpc graduate hall ticket",
+      "title": "cb",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "news": [
+        {
+          "title": "Wisconsin CB accepts invitation to Shriners Children’s East-West Bowl",
+          "url": "https://sports.yahoo.com/college-football/articles/wisconsin-cb-accepts-invitation-shriners-110203545.html"
+        },
+        {
+          "title": "Mississippi State CB Kelley Jones to enter NFL draft",
+          "url": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft"
+        },
+        {
+          "title": "Mississippi State CB Kelley Jones declares for the 2027 NFL Draft",
+          "url": "https://sports.yahoo.com/college-football/article/mississippi-state-cb-kelley-jones-declares-for-the-2027-nfl-draft-152228424.html"
+        }
+      ]
+    },
+    {
+      "title": "వందే భారత్ ఎక్స్ప్రెస్",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "news": [
+        {
+          "title": "వందే భారత్‌లో దారుణం.. భోజనంలో ప్లాస్టిక్ రబ్బర్ బ్యాండ్",
+          "url": "https://idreampost.com/viral/plastic-rubber-band-found-in-vande-bharat-train-food-irctc-takes-action-425344.html"
+        },
+        {
+          "title": "Vande Bharat: వందే భారత్ ఎక్స్‌ప్రెస్ భోజనంలో రబ్బర్ బ్యాండ్.. మాపణలు చెప్పిన ఐఆర్‌సీటీసీ!",
+          "url": "https://vaartha.com/national/vande-bharat-express-food-rubber-band-irctc-apology-bengaluru-ernakulam/822687/"
+        },
+        {
+          "title": "ఎప్పుడైనా వందే భారత్ ఎక్కారా.? ఈ రైలు గురించి మీకు తెలియని విష‌యాలివే",
+          "url": "https://telugu.asianetnews.com/gallery/business/vande-bharat-express-10-amazing-features-you-should-know-about-indias-semi-high-speed-train-f7zrsb0"
+        }
+      ]
+    },
+    {
+      "title": "vijay mallya",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "news": [
+        {
+          "title": "Supreme Court stays Karnataka HC order granting Diageo priority over SBI on Vijay Mallya’s UBL shares",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-stays-karnataka-hc-order-granting-diageo-priority-over-sbi-on-vijay-mallyas-ubl-shares"
+        },
+        {
+          "title": "Vijay Mallya debt case: SC stays Karnataka HC order favouring Diageo over SBI-led lenders",
+          "url": "https://www.newindianexpress.com/business/2026/Dec/18/vijay-mallya-case-sc-stays-karnataka-hc-order-favouring-diageo-over-sbi-led-lenders"
+        },
+        {
+          "title": "Supreme Court stays Karnataka HC ruling on Mallya’s pledged UBL shares, restrains SBI from selling them",
+          "url": "https://www.deccanherald.com/india/supreme-court-stays-karnataka-hc-ruling-on-mallyas-pledged-ubl-shares-restrains-sbi-from-selling-them-4258407"
+        }
+      ]
+    },
+    {
+      "title": "ind vs zim",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "news": [
+        {
+          "title": "Ishan Kishan Captain: టీమిండియా కెప్టెన్‌గా ఇషాన్ కిషన్.. జట్టులో శ్రేయస్ అయ్యర్‌కు చోటు!",
+          "url": "https://ntvtelugu.com/sports/ishan-kishan-to-captain-india-against-zimbabwe-shreyas-iyer-included-1046373.html"
+        },
+        {
+          "title": "టీమిండియా కెప్టెన్‌గా ఇషాన్‌ కిషన్‌!",
+          "url": "https://www.sakshi.com/telugu-news/sports/shubman-gill-among-3-big-names-miss-indias-first-odi-assignment-2027-2984660"
+        },
+        {
+          "title": "టీమిండియాకు భారీ షాక్.. ఆ సిరీస్‌ నుంచి గిల్, రాహుల్, బుమ్రా ఔట్.. కారణమేంటంటే?",
+          "url": "https://tv9telugu.com/sports/cricket-news/ind-vs-zim-odi-series-2027-shubman-gill-kl-rahul-and-jasprit-bumrah-likely-to-be-rested-ahead-of-border-gavaskar-trophy-1978290.html"
+        }
+      ]
+    },
+    {
+      "title": "debt",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "news": [
+        {
+          "title": "To each their loan: Editorial on Gen Z’s appetite for debt and changing priorities of young borrowers",
+          "url": "https://www.telegraphindia.com/opinion/to-each-their-loan-editorial-on-gen-zs-appetite-for-debt-and-changing-priorities-of-young-borrowers-prnt/cid/2195082"
+        },
+        {
+          "title": "Gen Z records lower loan defaults than Millennials, maintains a better credit profile: Report",
+          "url": "https://www.aninews.in/news/business/gen-z-records-lower-loan-defaults-than-millennials-maintains-a-better-credit-profile-report16020261217150118/"
+        },
+        {
+          "title": "'PM has nothing to offer to GenZ': Congress flags rise in young borrowers' loan defaults",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/18/pm-has-nothing-to-offer-to-genz-congress-flags-rise-in-young-borrowers-loan-defaults"
+        }
+      ]
+    },
+    {
+      "title": "ವಾಸಿಂ ಅಕ್ರಮ್",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "news": [
+        {
+          "title": "ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಎಸೆತದಲ್ಲಿ ಕ್ಲೀನ್ ಬೌಲ್ಡ್ ಆದ ಪಾಕ್ ಮಾಜಿ ಕ್ರಿಕೆಟಿಗ ವಾಸಿಂ ಅಕ್ರಮ್; ಭಾರತೀಯ ಕೋಚ್‌ಗಳಿಗೆ 'ಮನವಿ'",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/19/once-in-a-century-player-wasim-akram-clean-bowled-by-vaibhav-sooryavanshi-but-has-one-request-for-india-coaches"
+        },
+        {
+          "title": "Vaibhav Suryavanshi: ಸೂರ್ಯವಂಶಿ ಶತಮಾನಕ್ಕೊಮ್ಮೆ ಬರುವ ಪ್ರತಿಭೆ: ಪಾಕ್ ಮಾಜಿ ವೇಗಿ ವಾಸಿಂ ಅಕ್ರಮ್",
+          "url": "https://www.prajavani.net/sports/cricket/wasim-akram-praises-vaibhav-suryavanshi-talent-4474477"
+        },
+        {
+          "title": "2027ರ ಏಕದಿನ ವಿಶ್ವಕಪ್‌ನಲ್ಲಿ ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಆಡಬೇಕು: ಟೀಮ್ ಇಂಡಿಯಾ ಮಾಜಿ ಕ್ರಿಕೆಟರ್ ಸಲಹೆ ಏನು?",
+          "url": "https://kannada.oneindia.com/news/sports/mohammad-azharuddin-backs-vaibhav-for-2027-odi-world-cup-urges-india-to-give-him-more-chances-478171.html"
+        }
+      ]
+    },
+    {
+      "title": "അമിത് ഷാ",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "news": [
+        {
+          "title": "എൻസിപി എങ്ങോട്ട് ചായും ?; ശരദ് പവാറിന്റെ വസതിയിൽ അമിത് ഷാ, നിർണായക കൂടിക്കാഴ്ച",
+          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/18/amit-shah-meets-sharad-pawar-in-mumbai-amid-political-rumors.html"
+        },
+        {
+          "title": "അന്ന് അഴിമതിയുടെ തലവൻ എന്ന് വിളിച്ച് അമിത് ഷാ; ഇന്ന് പവാറിനെ കാണാൻ നേരിട്ട് വീട്ടിൽ",
+          "url": "https://malayalam.indianexpress.com/news/back-then-amit-shah-called-him-sargana-today-he-visits-pawar-home-in-person-12927874"
+        },
+        {
+          "title": "എൻസിപി (എസ്.പി) എൻ.ഡി.എയിലേക്കോ? ഇൻഡ്യ സഖ്യത്തിലെ ഭിന്നതകൾക്കിടെ ശരദ് പവാറുമായി കൂടിക്കാഴ്ച നടത്തി അമിത് ഷാ",
+          "url": "https://www.suprabhaatham.com/details/479504/amit-shah-meets-sharad-pawar-as-ncp-sp-nda-entry-buzz-grows-amid-india-bloc-rift"
+        }
+      ]
+    },
+    {
+      "title": "gokulam kerala vs shillong lajong",
       "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 03:50:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 04:40:00 -0800",
       "news": [
         {
-          "title": "RRB NTPC Graduate City Slip 2026 link active; check December exam schedule and admit card",
-          "url": "https://timesofindia.indiatimes.com/education/news/rrb-ntpc-graduate-city-slip-2026-link-active-check-december-exam-schedule-and-admit-card/articleshow/136871967.cms"
+          "title": "Gokulam Kerala look to build on win as Shillong Lajong seek return to form",
+          "url": "https://indianfootballleague.in/gokulam-kerala-look-to-build-on-win-as-shillong-lajong-seek-return-to-form/"
         },
         {
-          "title": "RRB NTPC Graduate Admit Card 2026 Shortly for December 23 Exam; Check Download Steps Here",
-          "url": "https://www.telegraphindia.com/edugraph/news/rrb-ntpc-graduate-admit-card-2026-shortly-for-december-23-exam-check-download-steps-here/cid/2195150"
+          "title": "IFL 2026/27: Gokulam Kerala Look To Build On Win As Shillong Lajong Seek Return To Form",
+          "url": "https://www.cricketnmore.com/sports-news/ifl-202627-gokulam-kerala-look-to-build-on-win-as-shillong-lajong-seek-return-to-form-44442"
         },
         {
-          "title": "RRB Public Prosecutor Exam Date 2026 OUT, Check Exam Schedule & Updates",
-          "url": "https://www.pw.live/judiciary/exams/rrb-public-prosecutor-exam-date-2026-out"
+          "title": "IFL 2026/27: Gokulam Kerala look to build on win as Shillong Lajong seek return to form",
+          "url": "https://www.thehawk.in/news/sports/football/ifl-202627-gokulam-kerala-look-to-build-on-win-as-shillong-lajong-seek-return-to-form"
         }
       ]
     },
     {
-      "title": "కె. ఎస్. రామారావు",
+      "title": "বাংলা ক্রিকেট দল",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 04:40:00 -0800",
+      "news": [
+        {
+          "title": "Bengal Cricket: মারণ রোগে আক্রান্ত বাংলার ক্রিকেটার, মৃত্যুর সঙ্গে পাঞ্জা, হার না মানার",
+          "url": "https://bengali.abplive.com/sports/cricket/avinash-singh-bengal-cricketer-cab-observer-blood-cancer-going-through-chemotherapy-bone-marrow-transplant-needed-1202566"
+        },
+        {
+          "title": "টিকে থাকতে ওড়িশাকে হারাতেই হবে বাংলাকে",
+          "url": "https://www.anandabazar.com/sports/cricket/bengal-must-defeat-odisha-to-stay-in-the-hunt-in-vijay-hazare-trophy-prnt/cid/1733995"
+        },
+        {
+          "title": "ওড়িশাকে হারাতে মরিয়া বাংলা",
+          "url": "https://bartamanpatrika.com/news/bengal-desperate-to-defeat-odisha"
+        }
+      ]
+    },
+    {
+      "title": "পূর্বাভাস",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 03:50:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 04:40:00 -0800",
       "news": [
         {
-          "title": "KS Ramarao: టాలీవుడ్‌ నిర్మాత ఇంటిపై దాడి..",
-          "url": "https://www.eenadu.net/telugu-news/telangana/attack-on-tollywood-producer-ks-ramarao-house/1801/126231288"
+          "title": "ঢাকার তাপমাত্রা কেমন থাকবে, যা জানাল আবহাওয়া অধিদপ্তর",
+          "url": "https://www.bhorerkagoj.net/weather/805418"
         },
         {
-          "title": "K.S Rama Rao: సినిమా నిర్మాత కె.ఎస్.రామారావు ఇంటిపై 50 మంది బౌన్సర్ల దాడి!",
-          "url": "https://www.v6velugu.com/veteran-producer-ks-rama-rao-house-attacked-by-50-bouncers-over-property-dispute-"
+          "title": "ঢাকায় বায়ুমান সূচক থাকবে ২১৭, সতর্কতা জরুরি",
+          "url": "https://www.dinajpurtv.com/weather/46738"
         },
         {
-          "title": "నిర్మాత కె.ఎస్‌.రామారావు నివాసంపై దాడి",
-          "url": "https://prajasakti.com/te-IN/entertainment-95/tollywood-00/attack-on-producer-ks-rama-raos-residence"
-        }
-      ]
-    },
-    {
-      "title": "birmingham vs west ham",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 03:50:00 -0800",
-      "news": [
-        {
-          "title": "West Ham United vs Birmingham City: Women's Super League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c893rzn4wxkzt"
-        },
-        {
-          "title": "Birmingham City v West Ham United confirmed lineups and team news",
-          "url": "https://news.bet365.com/en-gb/article/birmingham-city-v-west-ham-united-confirmed-lineups-and-team-news/2026121910220535451"
-        },
-        {
-          "title": "Birmingham vs West Ham Bet Builder Tips Today (12.30pm KO): two shooters at 8/1",
-          "url": "https://www.squawka.com/en/news/birmingham-vs-west-ham-bet-builder-tips-today-19-12-2026/"
-        }
-      ]
-    },
-    {
-      "title": "தலைமைச் செயலாளர்",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 03:50:00 -0800",
-      "news": [
-        {
-          "title": "தமிழகத்தின் புதிய தலைமைச் செயலாளர் நியமனம்; தமிழக அரசு அதிரடி அறிவிப்பு!",
-          "url": "https://www.nakkheeran.in/24-by-7-news/appointment-of-tamil-nadus-new-chief-secretary-from-the-state-government-12927862"
-        },
-        {
-          "title": "தமிழகத்தின் அடுத்த தலைமைச் செயலாளராக சித்திக் ஐஏஎஸ் நியமனம்!",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/19/ma-siddique-ias-appointed-as-the-next-chief-secretary-of-tamil-nadu"
-        },
-        {
-          "title": "ப. சிதம்பரத்தின் தனிச் செயலாளர் முதல் விஜய் அரசின் தலைமைச் செயலாளர் வரை... யார் இந்த சித்திக் ஐ.ஏ.எஸ்? Who is Siddique the IAS officer",
-          "url": "https://minnambalam.com/who-is-siddique-the-ias-officer-serving-as-chief-secretary-to-the-vijay-led-government/"
-        }
-      ]
-    },
-    {
-      "title": "marco jansen cricket south africa",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 03:50:00 -0800",
-      "news": [
-        {
-          "title": "Marco Jansen Didn't Request For NOC To Play In Pakistan Super League: Cricket South Africa",
-          "url": "https://www.rediff.com/cricket/report/marco-jansen-didnt-request-for-noc-to-play-in-pakistan-super-league-cricket-south-africa/20261218.htm"
-        },
-        {
-          "title": "IPL exit row affecting Marco Jansen? Kevin Pietersen spots worrying signs during South Africa-England Tes",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/ipl-exit-row-affecting-marco-jansen-kevin-pietersen-spots-worrying-signs-during-south-africa-england-test/articleshow/136859295.cms"
-        },
-        {
-          "title": "Marco Jansen's PSL Move Blocked by Cricket South Africa? Report Makes Massive Claim",
-          "url": "https://www.mensxp.com/sports/cricket/187326-marco-jansens-psl-move-blocked-by-cricket-south-africa-report-makes-massive-claim.html"
-        }
-      ]
-    },
-    {
-      "title": "india women's national cricket team vs south africa women's national cricket team match scorecard",
-      "traffic": "50000+",
-      "published_at": "Sat, 19 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "India ask South Africa to field, hand Prema Rawat her ODI debut",
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-1st-odi-india-bring-back-jemimah-rodrigues-and-hand-prema-rawat-her-odi-debut-1567204"
-        },
-        {
-          "title": "Harmanpreet Kaur's 110 a lesson for youngsters, says Smriti Mandhana after India's win",
-          "url": "https://sports.yahoo.com/cricket/articles/harmanpreet-kaurs-110-lesson-youngsters-060000321.html"
-        },
-        {
-          "title": "We know we're much better than the performance we showed with the bat, says Kapp",
-          "url": "https://www.thehansindia.com/sports/we-know-were-much-better-than-the-performance-we-showed-with-the-bat-says-kapp-1153009"
-        }
-      ]
-    },
-    {
-      "title": "brentford vs newcastle",
-      "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "Brentford vs Newcastle United: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt"
-        },
-        {
-          "title": "Latest. Matthias Jaissle's team news update: Elanga and Willock latest ahead of Brentford trip",
-          "url": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-elanga-and-willock-latest-ahead-of-brentford-trip"
-        },
-        {
-          "title": "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html"
-        }
-      ]
-    },
-    {
-      "title": "indian oil psu dividend yield",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "IOC Dividend: Board To Consider Interim Payout On December 23",
-          "url": "https://www.ndtvprofit.com/markets/ioc-dividend-board-to-consider-interim-payout-on-december-23-12476915"
-        },
-        {
-          "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
-          "url": "https://www.indiaipo.in/news/detail/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return"
-        },
-        {
-          "title": "Indian Oil board to mull interim dividend on December 23; shares decline 14% year-to-date",
-          "url": "https://upstox.com/news/market-news/stocks/indian-oil-board-to-mull-interim-dividend-on-december-23-shares-decline-14-year-to-date/article-205212/"
-        }
-      ]
-    },
-    {
-      "title": "house",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
-          "url": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout"
-        },
-        {
-          "title": "Congress Is Ending the Year With a Bang. And Just Wait Until 2027!",
-          "url": "https://slate.com/news-and-politics/2026/12/congress-veto-override-trump-epstein-nvidia.html"
-        },
-        {
-          "title": "Oklahoma AG investigating possible crimes tied to Jeffrey Epstein, sues for more records",
-          "url": "https://www.oklahoman.com/story/news/crime/2026/12/18/oklahoma-ag-getner-drummond-sues-under-new-epstein-files-law-for-release-of-more-records/93299184007/"
-        }
-      ]
-    },
-    {
-      "title": "tamil nadu vs madhya pradesh",
-      "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "Tamil Nadu vs Madhya Pradesh at Rajkot, Vijay Hazare Trophy Elite, 19 Dec 2026",
-          "url": "https://www.bcci.tv/matches/bcab9682-454c-43c9-b3bb-598088ba9cc4/tamil-nadu-vs-madhya-pradesh/commentary"
-        },
-        {
-          "title": "Vijay Hazare Trophy: Tamil Nadu look to consolidate against MP",
-          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/18/vijay-hazare-trophy-tamil-nadu-look-to-consolidate-against-mp"
-        },
-        {
-          "title": "Where to Watch Tamil Nadu vs Madhya Pradesh Live: Sai Sudharsan Up Against Avesh Khan",
-          "url": "https://www.sportsdunia.com/cricket-news/tamil-nadu-vs-madhya-pradesh-vht-2026-27-live-streaming"
+          "title": "আজ আবহাওয়া: ১৯ ডিসেম্বর ২০২৬, শনিবার",
+          "url": "https://www.aaroananda.com/gallery/news/in-focus/today-weather-forecast-december-19-2026-saturday-update/11033436"
         }
       ]
     }
