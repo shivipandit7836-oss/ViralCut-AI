@@ -2,24 +2,43 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T21:58:31.791971+00:00",
+  "fetched_at": "2026-12-19T22:32:29.558004+00:00",
   "trends": [
     {
+      "title": "pakistani drama dar e nijaat episode 40",
+      "traffic": "2000+",
+      "published_at": "Sat, 19 Dec 2026 14:00:00 -0800",
+      "news": [
+        {
+          "title": "Dar-e-Nijaat watch party in Tolichowki, Hyderabad this weekend",
+          "url": "https://www.siasat.com/dar-e-nijaat-watch-party-in-tolichowki-hyderabad-this-weekend-3597726/"
+        },
+        {
+          "title": "Dar-e-Nijaat episode 40: Abu Bakar already knew",
+          "url": "https://www.urdupoint.com/showbiz/en/drama/dar-e-nijaat/episode-40.html"
+        },
+        {
+          "title": "Dar-e-Nijaat Episode 40 Review – A Powerful Return to the Present",
+          "url": "https://reviewit.pk/dar-e-nijaat-episode-40-review-a-powerful-return-to-the-present/"
+        }
+      ]
+    },
+    {
       "title": "joan garcía",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Sat, 19 Dec 2026 13:40:00 -0800",
       "news": [
         {
-          "title": "Susto en el Camp Nou: Joan Garcia, sustituido tras un fuerte golpe en la cara",
-          "url": "https://www.sport.es/es/noticias/barca/susto-camp-nou-joan-garcia-137677946"
+          "title": "🔴 Barça-R. Sociedad: Joan García se retira con un golpe",
+          "url": "https://onefootball.com/es/noticias/barca-r-sociedad-joan-garcia-se-retira-con-un-golpe-43992919"
         },
         {
-          "title": "¡Suciiiiiiiiiiiic! ¡Livakovic evita el 3-1 de la Real!",
-          "url": "https://es.besoccer.com/noticia/directo-barcelona-real-sociedad-laliga-jornada17-1448655"
-        },
-        {
-          "title": "Joan Garcia se va lesionado tras un golpe en la cara y entra Livakovic",
+          "title": "Joan Garcia apunta a fractura nasal: cambio y entra Livakovic",
           "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265105/joan-garcia-lesionado-golpe-cara-entra-livakovic.html"
+        },
+        {
+          "title": "Joan García recibió un rodillazo de Pau Cubarsí y Barcelona debió cambiar de arquero",
+          "url": "https://es-us.noticias.yahoo.com/deportes/joan-garc%C3%ADa-recibi%C3%B3-rodillazo-pau-214300492.html"
         }
       ]
     },
@@ -33,8 +52,8 @@
           "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141334/dominik-livakovics-agent-responds-to-talk-of-january-exit"
         },
         {
-          "title": "Has Livakovic asked to leave Barcelona? Surprise response settles the debate!",
-          "url": "https://www.goal.com/en-in/news/has-livakovic-asked-to-leave-barcelona-surprise-response-settles-the-debate/blt724ab4b5f271cdc3"
+          "title": "Not Balde: Barcelona star considering exit after Flick decision",
+          "url": "https://www.goal.com/en-in/news/not-balde-barcelona-star-considering-exit-after-flick-decision/blt82f51a5b7ceb295b"
         },
         {
           "title": "Barcelona summer signing considering January exit amid lack of opportunities – report",
@@ -43,40 +62,21 @@
       ]
     },
     {
-      "title": "fc barcelona vs real sociedad stats",
-      "traffic": "100+",
+      "title": "fc barcelona vs real sociedad standings",
+      "traffic": "2000+",
       "published_at": "Sat, 19 Dec 2026 13:10:00 -0800",
       "news": [
         {
-          "title": "Straight red card upends Barcelona's plans: Flick in trouble against Sociedad",
-          "url": "https://www.goal.com/en-in/news/straight-red-card-upends-barcelona-s-plans-flick-in-trouble-against-sociedad/blt2adf5347bae52060"
+          "title": "FC Barcelona announce squad for La Liga match against Real Sociedad",
+          "url": "https://www.barcablaugranes.com/barcelona-la-liga/141291/barcelona-real-sociedad-la-liga-team-news-squad-list"
         },
         {
-          "title": "📸 First Dortmund, now Barça! Star sent off for kick to the face",
-          "url": "https://onefootball.com/en/news/first-dortmund-now-barca-star-sent-off-for-kick-to-the-face-43993678"
+          "title": "Hansi Flick: 'Pedri and Xavi Espart are available'",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4625765/hansi-flick-pedri-and-xavi-espart-are-available"
         },
         {
-          "title": "Why Was Gerard Martin Sent Off? VAR Upgrades Yellow to Red in Barcelona vs Real Sociedad",
-          "url": "https://www.sportsdunia.com/football-news/why-was-gerard-martin-sent-off-red-card-vs-real-sociedad"
-        }
-      ]
-    },
-    {
-      "title": "rodri",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 13:10:00 -0800",
-      "news": [
-        {
-          "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
-          "url": "https://www.bbc.com/sport/football/articles/cm20vddz7qp8o"
-        },
-        {
-          "title": "Barcelona's win over Manchester City without three superstars just sent a terrifying message to Europe",
-          "url": "https://everythingbarca.com/barcelona-s-win-over-manchester-city-without-three-superstars-just-sent-a-terrifying-message-to-europe"
-        },
-        {
-          "title": "Erling Haaland 'unbelievable' but Raphinha the world's best No.9 - Barcelona boss",
-          "url": "https://www.espn.com/soccer/story/_/id/50713685/raphinha-erling-haaland-hansi-flick-barcelona-manchester-city"
+          "title": "History won't wait twice: Flick chases a feat Guardiola and Luis Enrique never reached",
+          "url": "https://www.goal.com/en-in/news/history-won-t-wait-twice-flick-chases-a-feat-guardiola-and-luis-enrique-never-reached/blt7f3ceb898bfd5caa"
         }
       ]
     },
@@ -100,27 +100,27 @@
       ]
     },
     {
-      "title": "gerard martín",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 12:40:00 -0800",
+      "title": "barcelona vs",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 12:50:00 -0800",
       "news": [
         {
-          "title": "📸 ¡Antes Dortmund, ahora Barça! Roja a un crack por patada en la cara",
-          "url": "https://onefootball.com/es/noticias/antes-dortmund-ahora-barca-roja-a-un-crack-por-patada-en-la-cara-43993681"
+          "title": "Pedri, Espart set to return for Barcelona: Flick",
+          "url": "https://sportstar.thehindu.com/incoming/pedri-xavi-espart-return-barcelona-hansi-flick-la-liga/article71832099.ece"
         },
         {
-          "title": "Expulsión de Gerard Martín, que se pierde el derbi",
-          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265090/expulsion-gerard-martin-pierde-derbi.html"
+          "title": "Morale boost: key changes to Barcelona squad before Real Sociedad clash",
+          "url": "https://www.goal.com/en-in/news/morale-boost-key-changes-to-barcelona-squad-before-real-sociedad-clash/blt9849b6332571ef37"
         },
         {
-          "title": "Pedro Martín explica la polémica jugada entre Sarr y Raphinha en la que se reclamó expulsión para el jugador de la Real Sociedad: \"Si pita la falta, tiene que sacar roja; pero sería una sanción muy exagerada para la jugada\"",
-          "url": "https://www.cope.es/programas/tiempo-de-juego/audios/pedro-martin-explica-polemica-jugada-sarr-raphinha-reclamo-expulsion-jugador-real-sociedad-pita-falta-sacar-roja-seria-sancion-exagerada-jugada-20261219_3497316.html"
+          "title": "Flick and Raphinha's chat catches the eye after Barcelona's double boost",
+          "url": "https://www.goal.com/en-in/news/flick-and-raphinha-s-chat-catches-the-eye-after-barcelona-s-double-boost/blt58c5a02ee73734ee"
         }
       ]
     },
     {
-      "title": "fcb",
-      "traffic": "1000+",
+      "title": "barca match",
+      "traffic": "2000+",
       "published_at": "Sat, 19 Dec 2026 12:40:00 -0800",
       "news": [
         {
@@ -138,59 +138,59 @@
       ]
     },
     {
+      "title": "gerard martín",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "📸 ¡Antes Dortmund, ahora Barça! Roja a un crack por patada en la cara",
+          "url": "https://onefootball.com/es/noticias/antes-dortmund-ahora-barca-roja-a-un-crack-por-patada-en-la-cara-43993681"
+        },
+        {
+          "title": "El VAR salva a Hernández Maeso y expulsa a Gerard Martín por una patada en la cara a Gorrotxategi",
+          "url": "https://okdiario.com/deportes/var-salva-hernandez-maeso-expulsa-gerard-martin-patada-cara-gorrotxategi-21436441"
+        },
+        {
+          "title": "¿Se libró el jugador de la Real Sociedad de la expulsión ante el Barcelona?",
+          "url": "https://es-us.noticias.yahoo.com/deportes/libr%C3%B3-jugador-real-sociedad-expulsi%C3%B3n-214958532.html"
+        }
+      ]
+    },
+    {
       "title": "robert downey jr",
       "traffic": "200+",
       "published_at": "Sat, 19 Dec 2026 12:30:00 -0800",
       "news": [
         {
-          "title": "Avengers: Doomsday's Budget Makes It One Of Marvel's Most Expensive Movies Ever",
-          "url": "https://www.imdb.com/news/ni66157151/?ref_=nwc_art_perm"
+          "title": "‘Avengers: Doomsday’ on a roll in India, grosses over Rs 200 crore in two days",
+          "url": "https://www.telegraphindia.com/entertainment/latest-marvel-cinematic-universe-movie-grosses-over-rs-200-crore-in-india-in-two-days/cid/2195132"
         },
         {
-          "title": "Robert Downey Jr., Chris Evans and More Marvel Stars’ Paychecks Revealed",
-          "url": "https://www.eonline.com/news/1438948/marvel-actors-paychecks-how-much-money-robert-downey-jr-chris-evans-made"
+          "title": "Avengers Doomsday Box Office Collection Day 2: Lowest-Rated Avengers Movie All Set To Cross Rs 250 Crore Mark In India",
+          "url": "https://www.ndtv.com/entertainment/avengers-doomsday-box-office-collection-day-2-lowest-rated-avengers-movie-all-set-to-cross-rs-250-crore-mark-in-india-12485686"
         },
         {
-          "title": "I’m in Shock at the Russo Brothers’ Massive Payday for ‘Avengers: Doomsday’",
-          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74741642/russo-brothers-avengers-doomsday-salary/"
+          "title": "Avengers Doomsday box office collection day 3: Marvel film beats The Odyssey, Avatar 3's lifetime collections in India, earns ₹274 crore | Hollywood",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-marvel-film-beats-the-odyssey-avatar-3-lifetime-collections-in-india-earns-274-crore-101797693095176.html"
         }
       ]
     },
     {
-      "title": "qazi touqeer",
-      "traffic": "200+",
+      "title": "barcelona match",
+      "traffic": "500+",
       "published_at": "Sat, 19 Dec 2026 12:20:00 -0800",
       "news": [
         {
-          "title": "Amaal Mallik backs ‘Bigg Boss 20’ finalist Qazi Touqeer, praises his journey on show",
-          "url": "https://www.telegraphindia.com/entertainment/amaal-mallik-backs-bigg-boss-20-finalist-qazi-touqeer-praises-his-journey-on-show/cid/2195117"
+          "title": "LaLiga Matchday 18 Live Streaming: Check Schedule, Points Table Ahead Of Barcelona, Real Madrid Matches",
+          "url": "https://www.ndtvprofit.com/sports/laliga-matchday-17-live-streaming-check-schedule-points-table-ahead-of-barcelona-real-madrid-matches-12485162"
         },
         {
-          "title": "\"A Total Entertainer Should Win\": Bipasha Basu, Shaan, Emiway Bantai, Aly Goni Root For Qazi Touqeer Ahead Of Bigg Boss 20 Finale",
-          "url": "https://www.ndtv.com/entertainment/bigg-boss-20-shaan-bipasha-basu-emiway-bantai-rally-behind-qazi-touqeer-ahead-of-finale-12486546"
+          "title": "La Liga: Four things we learned in Spain's Matchday 17",
+          "url": "https://ianslive.in/la-liga-four-things-we-learned-in-spains-matchday-17--20261214225310"
         },
         {
-          "title": "Bigg Boss 20: Who is Qazi Touqeer's wife Dr Syed Hifsa? Works as dentist and stays away from the spotlight",
-          "url": "https://m.economictimes.com/entertainment/ott/bigg-boss-20-who-is-qazi-touqeers-wife-dr-syed-hifsa-she-is-a-dentist-who-stays-away-from-the-spotlight-how-did-the-couple-meet/articleshow/136857800.cms"
-        }
-      ]
-    },
-    {
-      "title": "diljit dosanjh",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 12:20:00 -0800",
-      "news": [
-        {
-          "title": "Security tightened in Kolkata ahead of Diljit Dosanjh concert after bomb threats",
-          "url": "https://www.telegraphindia.com/entertainment/security-tightened-in-kolkata-ahead-of-diljit-dosanjh-concert-after-bomb-threats/cid/2195127"
-        },
-        {
-          "title": "1,000 CAPF, 30 IPS officers on guard for Diljit Dosanjh’s Kolkata show amid bomb threat",
-          "url": "https://indianexpress.com/article/cities/kolkata/diljit-dosanjh-kolkata-concert-security-capf-ips-traffic-advisory-11012861/"
-        },
-        {
-          "title": "Kolkata Metro Announces Late-Night Services For Diljit Dosanjh's Concert. Check Routes",
-          "url": "https://www.ndtv.com/travel/kolkata-metro-announces-late-night-services-for-diljit-dosanjhs-concert-check-routes-12485995"
+          "title": "Flick names his strongest Barcelona line-up to end the year with another win",
+          "url": "https://www.goal.com/en-in/news/flick-names-his-strongest-barcelona-line-up-to-end-the-year-with-another-win/blt5104a8207703f53b"
         }
       ]
     }
