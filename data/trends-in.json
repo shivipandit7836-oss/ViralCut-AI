@@ -2,195 +2,187 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T04:37:40.933979+00:00",
+  "fetched_at": "2026-12-19T05:33:33.214832+00:00",
   "trends": [
     {
-      "title": "ईरान",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 20:20:00 -0800",
-      "news": [
-        {
-          "title": "व‍िनेश फोगाट को ट्रायल में लगा झटका, अदालत के दख़ल के बाद मिला था मौक़ा, क्‍या है पूरा विवाद",
-          "url": "https://www.bbc.com/hindi/articles/cmp86glp9w1jo"
-        },
-        {
-          "title": "कौन हैं 20 साल की पहलवान काजल? ज‍िन्होंने ट्रायल्स में व‍िनेश फोगाट को दी पटखनी",
-          "url": "https://www.aajtak.in/sports/news/story/vinesh-phogat-defeat-by-kajal-dhaka-haryana-wrestling-trials-tspok-dskc-2723390-2026-12-16"
-        },
-        {
-          "title": "हरियाणा कुश्ती संघ के अध्यक्ष रमेश बोहर बोले- मैट पर जो अच्छा होगा, वही जीतेगा",
-          "url": "https://www.amarujala.com/video/haryana/rohtak/video-haryana-wrestling-association-president-ramesh-bohar-said-whoever-performs-best-on-the-mat-will-win-2026-12-16"
-        }
-      ]
-    },
-    {
-      "title": "మమితా బైజు",
+      "title": "ಕರ್ನಾಟಕ",
       "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:20:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 21:20:00 -0800",
       "news": [
         {
-          "title": "Mamitha Baiju: మెగా హీరోతో సినిమా.. ఆ మాట నిజమే ​కానీ.: మమిత బైజు",
-          "url": "https://www.sakshi.com/telugu-news/movies/mamitha-baiju-about-ram-charan-sukumar-rc17-2991266"
+          "title": "hampi heritage run | ಹಂಪಿ: ಡಿಸೆಂಬರ್ 20ರಂದು ಪರಂಪರಾ ಓಟ, ಹಾಫ್‌ ಮ್ಯಾರಥಾನ್‌ ಆಯೋಜನೆ",
+          "url": "https://www.prajavani.net/district/vijayanagara/hampi-heritage-run-and-half-marathon-on-december-twenty-4468663"
         },
         {
-          "title": "Video : Mamitha Baiju on RC17 | RC17పై ఓపెన్ అయిపోయిన మమితా బైజు..! \"చర్చలు నిజమే కానీ..! #rc17 #ramcharan",
-          "url": "https://www.telugu360.com/video-mamitha-baiju-on-rc17-rc17%E0%B0%AA%E0%B1%88-%E0%B0%93%E0%B0%AA%E0%B1%86%E0%B0%A8%E0%B1%8D-%E0%B0%85%E0%B0%AF%E0%B0%BF%E0%B0%AA%E0%B1%8B%E0%B0%AF%E0%B0%BF%E0%B0%A8-%E0%B0%AE%E0%B0%AE/"
+          "title": "Vijayanagara | ಡಿ.20ರಂದು ಹಂಪಿಯಲ್ಲಿ ‘ಹಂಪಿ ಹೆರಿಟೇಜ್ ರನ್’: ಡಿಸಿ ಕವಿತಾ ಎಸ್.ಮನ್ನಿಕೇರಿ",
+          "url": "https://www.varthabharati.in/vijayanagara/vijayanagara-hampi-heritage-run-in-hampi-on-dec-20-dc-kavitha-s-mannikeri-2299347"
         },
         {
-          "title": "Mamitha Baiju : రామ్‌చ‌ర‌ణ్, సుకుమార్‌ సినిమాలో హీరోయిన్‌గా ఛాన్స్‌? - మ‌మితా బైజు ఆన్స‌ర్ ఇదే | Hindustan Times Telugu",
-          "url": "https://www.hindustantimes.com/telugu/entertainment/rc-17-update-mamitha-baiju-breaks-silence-on-playing-heroine-opposite-ram-charan-in-sukumar-next-movie-261797599919203.html"
+          "title": "20ರಂದು ಹಂಪಿ ಹೆರಿಟೇಜ್ ರನ್‌",
+          "url": "https://www.kannadaprabha.in/karnataka-news/hampi-heritage-run-on-the-20th/articleshow-gc7k8wq"
         }
       ]
     },
     {
-      "title": "विराट कोहली",
+      "title": "भविष्य",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 21:20:00 -0800",
+      "news": [
+        {
+          "title": "बाल्यकाल के संस्कार ही जीवन के भविष्य की दिशा तय करते हैं",
+          "url": "https://www.bhaskar.com/local/rajasthan/ajmer/news/the-values-inculcated-in-childhood-determine-the-future-direction-of-life-dbp-140030868.html"
+        },
+        {
+          "title": "सरवाड़: ‘संस्कार, अनुशासन और एकाग्रता से संवरता है विद्यार्थियों का भविष्य’",
+          "url": "https://www.patrika.com/ajmer-news/ajmer-values-discipline-focus-shape-students-future-prt-21248539"
+        },
+        {
+          "title": "जीवन को सरल-सुगम बनाने के लिए संस्कारों को जीवन में उतारना जरूरी",
+          "url": "https://www.bhaskar.com/local/rajasthan/ajmer/news/to-make-life-simple-and-easy-it-is-necessary-to-incorporate-sanskars-in-life-dbp-139978664.html"
+        }
+      ]
+    },
+    {
+      "title": "top stocks high upside targets",
+      "traffic": "500+",
+      "published_at": "Fri, 18 Dec 2026 21:10:00 -0800",
+      "news": [
+        {
+          "title": "JPMorgan is warning of a rough year for markets. Here are the 10 tech stocks it says to buy",
+          "url": "https://www.businessinsider.com/jpmorgan-top-tech-stocks-to-buy-2027-ai-2026-12"
+        },
+        {
+          "title": "JPMorgan's list of 33 top value stocks to buy for 2027 (VTV)",
+          "url": "https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027"
+        },
+        {
+          "title": "Beyond Nvidia: JPMorgan's 10 Technology Stock Picks for 2027 - Microsoft (NASDAQ:MSFT), Palantir Technolo",
+          "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64252287/jpmorgan-technology-stock-picks-2027"
+        }
+      ]
+    },
+    {
+      "title": "bagdadi restaurant",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 21:10:00 -0800",
+      "news": [
+        {
+          "title": "Mumbai's Century-Old 'Bagdadi' Among 43 Eateries Shut Over Food Safety Violations",
+          "url": "https://www.ndtv.com/india-news/mumbais-century-old-bagdadi-among-43-restaurants-shut-by-fda-12484396"
+        },
+        {
+          "title": "Mumbai's famous Bagdadi, MH 99 Burger among 43 eateries shut by Tukaram Mundhe-led FDA",
+          "url": "https://www.moneycontrol.com/city/mumbai-s-famous-bagdadi-mh-99-burger-among-43-eateries-shut-by-tukaram-mundhe-led-fda-article-14107392.html"
+        },
+        {
+          "title": "Tukaram Mundhe Strikes: Maharashtra FDA Suspends 86 Food Licences; Chinese Wok, Wow! Momo Outlets Hit",
+          "url": "https://www.ndtvprofit.com/india/tukaram-mundhe-strikes-maharashtra-fda-suspends-86-food-licences-chinese-wok-wow-momo-outlets-hit-12484044"
+        }
+      ]
+    },
+    {
+      "title": "విషం",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "news": [
+        {
+          "title": "కల్తీపై కొరడా ఏదీ? కల్వకుర్తిలో ప్రజారోగ్యంతో చెలగాటం",
+          "url": "https://www.dishadaily.com/telangana/mahabubnagar/where-is-the-crackdown-on-adulteration-public-health-at-risk-in-kalwakurthy-609661"
+        },
+        {
+          "title": "పొట్టలోకి విషం.. అలవాటైతే విషమం",
+          "url": "https://www.eenadu.net/telugu-news/districts/odisha-news/703/126230802"
+        },
+        {
+          "title": "నాణ్యత నాసి.. ఆరోగ్యాన్ని చిదిమేసి",
+          "url": "https://www.eenadu.net/telugu-news/districts/amaravati-krishna-news/6/126228961"
+        }
+      ]
+    },
+    {
+      "title": "urvil patel",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "news": [
+        {
+          "title": "Urvil Patel Stats",
+          "url": "https://www.iplt20.com/players/256d0f77-ec9c-44b8-972b-195c50db9bbc/urvil-patel/stats"
+        }
+      ]
+    },
+    {
+      "title": "विजय",
       "traffic": "1000+",
-      "published_at": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 20:40:00 -0800",
       "news": [
         {
-          "title": "विराट कोहली को पीएसएल खेलने के लिए 450 करोड़ रुपये से ज़्यादा देने का ऑफ़र?",
-          "url": "https://www.bbc.com/hindi/live/cke898401r7vt"
+          "title": "तमिलनाडु: हाई कोर्ट ने दी राष्ट्रपति शासन लगाने की चेतावनी, क्या उसके पास है यह अधिकार है?",
+          "url": "https://www.bbc.com/hindi/articles/c98r77868g4xo"
         },
         {
-          "title": "विराट कोहली को PSL का ब‍िग ऑफर, हैदराबाद किंग्समेन के माल‍िक फवाद सरवर ₹461 करोड़ देने को तैयार",
-          "url": "https://www.aajtak.in/sports/cricket/story/virat-kohli-psl-50-million-offer-hyderabad-kingsmen-owner-fawad-sarwar-tspok-dskc-2725409-2026-12-19"
+          "title": "22 साल काफी नहीं हैं? मद्रास हाई कोर्ट ने CM विजय को लगाई फटकार, कहा- तमिलनाडु में राष्ट्रपति शासन लगा देंगे",
+          "url": "https://navbharatlive.com/india/madras-high-court-warns-vijay-government-president-rule-tamil-nadu-pjs00"
         },
         {
-          "title": "PSL फ्रेंचाइजी के मालिक ने विराट कोहली को दिया 460 करोड़ रुपये का ऑफर तो ललित मोदी ने उड़ाया मजाक",
-          "url": "https://www.jagran.com/cricket/apni-baat-hyderabad-kingsmen-owner-fawad-sarwar-offer-50-million-dollar-to-virat-kohli-40473842.html"
+          "title": "मद्रास हाईकोर्ट सख्त: तमिलनाडु सरकार को दी राष्ट्रपति शासन की चेतावनी",
+          "url": "https://www.aajtak.in/india/news/video/madras-high-court-warns-tamil-nadu-government-over-non-compliance-of-orders-ytvd-2725206-2026-12-18"
         }
       ]
     },
     {
-      "title": "sakib hussain",
-      "traffic": "1000+",
-      "published_at": "Fri, 18 Dec 2026 20:10:00 -0800",
-      "news": [
-        {
-          "title": "Sakib Hussain Stats",
-          "url": "https://www.iplt20.com/players/fdad16f9-f2ae-438b-afbe-0157a206c2c9/sakib-hussain/stats"
-        },
-        {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://m.cricbuzz.com/player-match-performance/match/165603/player/36165/bowling"
-        },
-        {
-          "title": "Baroda vs Bihar, Match 19, 16 Dec 2026 – Stats | Vijay Hazare Trophy Elite 2026/27 | Match Centre",
-          "url": "https://www.bcci.tv/matches/144cd7bd-08cc-4cc5-a446-1d74287d9719/baroda-vs-bihar/stats"
-        }
-      ]
-    },
-    {
-      "title": "ట్రావిస్ హెడ్",
+      "title": "abishek porel",
       "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 20:40:00 -0800",
       "news": [
         {
-          "title": "వరుసగా ఐదో సెంచరీ బాదిన హెడ్‌",
-          "url": "https://www.sakshi.com/telugu-news/sports/aus-vs-nz-2nd-test-travis-head-has-smashed-hundreds-5-consecutive-tests-adelaide"
+          "title": "Abishek Porel sold to Sunrisers Hyderabad for Rs. 3 crore in IPL 2027 auction",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/abishek-porel-sold-to-sunrisers-hyderabad-3-crore-ipl-2027-auction/article71821983.ece"
         },
         {
-          "title": "AUS vs NZ 2nd Test : ట్రావిస్ హెడ్ హాఫ్ సెంచరీ.. 108/2తో ఆసీస్ పోరాటం",
-          "url": "https://www.v6velugu.com/australia-reach-1082-against-new-zealand-as-travis-head-scores-unbeaten-65-in-second-test"
+          "title": "3 teams that must target Abishek Porel at IPL 2027 auction ft. Kolkata Knight Riders",
+          "url": "https://www.sportskeeda.com/cricket/3-teams-must-target-abishek-porel-ipl-2027-auction-ft-kolkata-knight-riders"
         },
         {
-          "title": "Travis Head: భారత్‌తో టెస్టు పోరు అంటే చాలా ఇష్టం: ట్రావిస్‌ హెడ్",
-          "url": "https://www.eenadu.net/telugu-news/sports/travis-head-reveals-india-as-his-preferred-test-opponent/0401/126230587"
+          "title": "IPL 2027: SRH buy Abishek Porel for ₹3 crore",
+          "url": "https://www.newsbytesapp.com/news/sports/abishek-porel-sold-to-srh-at-ipl-auction-2027/story"
         }
       ]
     },
     {
-      "title": "avesh khan",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 20:10:00 -0800",
-      "news": [
-        {
-          "title": "How the squads stack up after the IPL 2027 auction",
-          "url": "https://www.cricinfo.com/story/how-the-squads-stack-up-after-the-ipl-2027-auction-1567296"
-        },
-        {
-          "title": "CSK’s IPL Auction Review: Do Avesh & Tushar bolster their bowling?",
-          "url": "https://www.cricbuzz.com/cricket-videos/224443/csks-ipl-auction-review-do-avesh-tushar-bolster-their-bowling"
-        },
-        {
-          "title": "Super King Avesh eager to resume learning from Zaheer",
-          "url": "https://www.thehindu.com/sport/cricket/avesh-khan-chennai-super-kings-interview-ipl-2027-auction/article71831371.ece"
-        }
-      ]
-    },
-    {
-      "title": "varun",
+      "title": "ঐশ্বর্য রাই",
       "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 20:40:00 -0800",
       "news": [
         {
-          "title": "Varun Dhawan enters the alco-bev market with low-sugar RTD brand VICE",
-          "url": "https://www.afaqs.com/news/mktg/varun-dhawan-launches-a-new-low-sugar-ready-to-drink-alcoholic-beverage-brand-12920766"
+          "title": "এড়ান গেল বড় বিপদ, ঐশ্বর্যকে আগলে রাখলেন অভিযের, কী ঘটল আরাধ্যার স্কুলে?",
+          "url": "https://www.thewall.in/entertainment/abhishek-bachchan-and-aishwarya-rai-make-a-joint-appearance-at-daughter-aaradhyas-school-event/tid/212177"
         },
         {
-          "title": "Varun Dhawan-backed VICE targets Rs 150 crore revenue by FY28, enters RTD alcobev market",
-          "url": "https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/varun-dhawan-backed-vice-targets-rs-150-crore-revenue-by-fy28-enters-rtd-alcobev-market/136843621"
+          "title": "এক ছাদের তলায় বলিউডের তারকারা! ধীরুভাই আম্বানি স্কুলের বার্ষিক আয়োজনে নজর কাড়লেন কারা?",
+          "url": "https://bengali.indianexpress.com/entertainment/dhirubhai-ambani-school-annual-day-bollywood-celebrity-12919593"
         },
         {
-          "title": "Everyone has a vice; there’s no need to be a hypocrite about it: Varun Dhawan",
-          "url": "https://www.forbesindia.com/business/everyone-has-a-vice-theres-no-need-to-be-a-hypocrite-about-it-varun-dhawan-article/3001694"
+          "title": "মেয়ে আরাধ্য়ার স্কুলের বার্ষিক অনুষ্ঠান, পা হড়কে গেল ঐশ্বর্যর! বউকে সামলে নেন অভিষেক, দেখুন ভিডিয়ো | Hindustan Times Bangla",
+          "url": "https://www.hindustantimes.com/bangla/entertainment/abhishek-bachchan-and-aishwarya-rai-spotted-together-in-black-at-daughter-aaradhyas-school-annual-day-271797535337186.html"
         }
       ]
     },
     {
-      "title": "ಅಂತರ್ಜಲ",
+      "title": "மாணவர்",
       "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 20:40:00 -0800",
       "news": [
         {
-          "title": "ಅಂತರ್ಜಲಕ್ಕೆ ಹೈ ಕಾವಲು: ಬೆಂಗಳೂರಿನ ನೀರಿನ ಭವಿಷ್ಯಕ್ಕೆ ಹೈಕೋರ್ಟ್ ಪರಿಹಾರ ಮಾರ್ಗ",
-          "url": "https://vijaykarnataka.com/news/karnataka/karnataka-high-court-on-groundwater-over-exploitation-in-bengaluru/articleshow/136866397.cms"
+          "title": "நாடு முழுமைக்கும் எடுத்துக்காட்டாக திகழுகிறது; அரசு பள்ளி மாணவர் சேர்க்கை குறித்து தெலுங்கானா முதல்-மந்திரி பெருமிதம்",
+          "url": "https://www.dailythanthi.com/news/india/serves-as-an-example-for-the-entire-nation-telangana-chief-minister-expresses-pride-regarding-student-enrollment-in-government-schools"
         },
         {
-          "title": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಅಂತರ್ಜಲ ಅತಿಬಳಕೆಗೆ ಕಡಿವಾಣಕ್ಕೆ: CS ನೇತೃತ್ವದಲ್ಲಿ 11 ಸದಸ್ಯರ ಸಮಿತಿಗೆ ನಾಗರಿಕ ಸಮಾಜದ ಪ್ರತಿನಿಧಿಗಳ ಸೇರ್ಪಡೆಗೆ ಸಲಹೆ",
-          "url": "https://www.etvbharat.com/kn/state/curbing-the-over-extraction-of-groundwater-in-bengaluru-kas26121806447"
+          "title": "தமிழக அரசு பள்ளிகளில் ஜனவரி 13-ந் தேதி முன்னாள் மாணவர்கள் சந்திப்பு தினம் கடைபிடிப்பு... * பள்ளிக்கல்வித் துறை அறிவிப்பு!",
+          "url": "https://rockforttimes.in/alumni-meet-day-to-be-observed-in-tamil-nadu-government-schools-on-january-13th-announcement-by-the-school-education-department/"
         },
         {
-          "title": "Groundwater extraction: ಅತಿಯಾದ ಅಂತರ್ಜಲ ಬಳಕೆ ಆರೋಪ: ಸಮಿತಿ ರಚನೆಗೆ ಸರ್ಕಾರ ತೀರ್ಮಾನ",
-          "url": "https://www.prajavani.net/news/karnataka-news/karnataka-government-committee-to-regulate-groundwater-usage-in-bengaluru-4472604"
-        }
-      ]
-    },
-    {
-      "title": "गोविंदा",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:10:00 -0800",
-      "news": [
-        {
-          "title": "Govinda with sister Kamini Khanna: बेटे के डेब्यू से पहले बहन का बर्थडे मनाने पहुंचे गोविंदा, काटा केक, निभाया छोटे भाई का फर्ज, Video",
-          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/govinda-celebrates-sister-kamini-khanna-birthday-amid-son-yashvardhan-sunita-ahuja-bollywood-debut-tmovj-dskc-2725338-2026-12-19"
-        },
-        {
-          "title": "Govinda Event Uproar: गोविंदा के इवेंट में जमकर हंगामा, मची तोड़फोड़-टूटीं कुर्सियां, भीड़ पर किया लाठीचार्ज, हुआ लाखों का नुकसान",
-          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/govinda-dadri-mela-massive-hungama-after-dance-performance-causing-huge-loss-video-chairs-broken-damaged-tmovh-rpti-2723600-2026-12-17"
-        },
-        {
-          "title": "UP में Govinda के शो में मचा बवाल, स्टेज से उतरते ही बेकाबू हुई भीड़; पुलिस को करना पड़ा लाठीचार्ज",
-          "url": "https://www.jagran.com/entertainment/bollywood-govinda-performance-at-ballia-dadri-mela-cause-disruption-laathi-charge-by-police-vendor-suffers-loss-40470837.html"
-        }
-      ]
-    },
-    {
-      "title": "vht",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:10:00 -0800",
-      "news": [
-        {
-          "title": "Vijay Hazare Trophy 2026-27 Round 3 LIVE updates: Mumbai faces Jharkhand, Maharashtra up against Punjab",
-          "url": "https://sportstar.thehindu.com/cricket/domestic/vijay-hazare-trophy-2026-27-round-3-live-updates-scores-highlights/article71833975.ece"
-        },
-        {
-          "title": "Punjab vs Maharashtra VHT Live Streaming: Prithvi Shaw Up Against Abhishek Sharma",
-          "url": "https://www.sportsdunia.com/cricket-news/punjab-vs-maharashtra-vht-live-streaming-elite-group-c-2026-27"
-        },
-        {
-          "title": "Mumbai vs Jharkhand Vijay Hazare Trophy Live: Where to Watch Jaiswal Face Virat?",
-          "url": "https://www.sportsdunia.com/cricket-news/mumbai-vs-jharkhand-vht-live-streaming-elite-group-b-2026-27"
+          "title": "அரசுப் பள்ளிகளில் ஜனவரி 13-இல் முன்னாள் மாணவர் தினம் - பள்ளிக் கல்வித்துறை அறிவிப்பு",
+          "url": "https://www.etvbharat.com/ta/state/alumni-day-to-be-celebrated-in-govt-schools-on-jan-13-announces-school-education-dept-tns26121806571"
         }
       ]
     }
