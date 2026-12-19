@@ -2,187 +2,178 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T05:33:33.214832+00:00",
+  "fetched_at": "2026-12-19T06:45:45.997098+00:00",
   "trends": [
     {
-      "title": "ಕರ್ನಾಟಕ",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 21:20:00 -0800",
-      "news": [
-        {
-          "title": "hampi heritage run | ಹಂಪಿ: ಡಿಸೆಂಬರ್ 20ರಂದು ಪರಂಪರಾ ಓಟ, ಹಾಫ್‌ ಮ್ಯಾರಥಾನ್‌ ಆಯೋಜನೆ",
-          "url": "https://www.prajavani.net/district/vijayanagara/hampi-heritage-run-and-half-marathon-on-december-twenty-4468663"
-        },
-        {
-          "title": "Vijayanagara | ಡಿ.20ರಂದು ಹಂಪಿಯಲ್ಲಿ ‘ಹಂಪಿ ಹೆರಿಟೇಜ್ ರನ್’: ಡಿಸಿ ಕವಿತಾ ಎಸ್.ಮನ್ನಿಕೇರಿ",
-          "url": "https://www.varthabharati.in/vijayanagara/vijayanagara-hampi-heritage-run-in-hampi-on-dec-20-dc-kavitha-s-mannikeri-2299347"
-        },
-        {
-          "title": "20ರಂದು ಹಂಪಿ ಹೆರಿಟೇಜ್ ರನ್‌",
-          "url": "https://www.kannadaprabha.in/karnataka-news/hampi-heritage-run-on-the-20th/articleshow-gc7k8wq"
-        }
-      ]
-    },
-    {
-      "title": "भविष्य",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 21:20:00 -0800",
-      "news": [
-        {
-          "title": "बाल्यकाल के संस्कार ही जीवन के भविष्य की दिशा तय करते हैं",
-          "url": "https://www.bhaskar.com/local/rajasthan/ajmer/news/the-values-inculcated-in-childhood-determine-the-future-direction-of-life-dbp-140030868.html"
-        },
-        {
-          "title": "सरवाड़: ‘संस्कार, अनुशासन और एकाग्रता से संवरता है विद्यार्थियों का भविष्य’",
-          "url": "https://www.patrika.com/ajmer-news/ajmer-values-discipline-focus-shape-students-future-prt-21248539"
-        },
-        {
-          "title": "जीवन को सरल-सुगम बनाने के लिए संस्कारों को जीवन में उतारना जरूरी",
-          "url": "https://www.bhaskar.com/local/rajasthan/ajmer/news/to-make-life-simple-and-easy-it-is-necessary-to-incorporate-sanskars-in-life-dbp-139978664.html"
-        }
-      ]
-    },
-    {
-      "title": "top stocks high upside targets",
-      "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "JPMorgan is warning of a rough year for markets. Here are the 10 tech stocks it says to buy",
-          "url": "https://www.businessinsider.com/jpmorgan-top-tech-stocks-to-buy-2027-ai-2026-12"
-        },
-        {
-          "title": "JPMorgan's list of 33 top value stocks to buy for 2027 (VTV)",
-          "url": "https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027"
-        },
-        {
-          "title": "Beyond Nvidia: JPMorgan's 10 Technology Stock Picks for 2027 - Microsoft (NASDAQ:MSFT), Palantir Technolo",
-          "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64252287/jpmorgan-technology-stock-picks-2027"
-        }
-      ]
-    },
-    {
-      "title": "bagdadi restaurant",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "Mumbai's Century-Old 'Bagdadi' Among 43 Eateries Shut Over Food Safety Violations",
-          "url": "https://www.ndtv.com/india-news/mumbais-century-old-bagdadi-among-43-restaurants-shut-by-fda-12484396"
-        },
-        {
-          "title": "Mumbai's famous Bagdadi, MH 99 Burger among 43 eateries shut by Tukaram Mundhe-led FDA",
-          "url": "https://www.moneycontrol.com/city/mumbai-s-famous-bagdadi-mh-99-burger-among-43-eateries-shut-by-tukaram-mundhe-led-fda-article-14107392.html"
-        },
-        {
-          "title": "Tukaram Mundhe Strikes: Maharashtra FDA Suspends 86 Food Licences; Chinese Wok, Wow! Momo Outlets Hit",
-          "url": "https://www.ndtvprofit.com/india/tukaram-mundhe-strikes-maharashtra-fda-suspends-86-food-licences-chinese-wok-wow-momo-outlets-hit-12484044"
-        }
-      ]
-    },
-    {
-      "title": "విషం",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:50:00 -0800",
-      "news": [
-        {
-          "title": "కల్తీపై కొరడా ఏదీ? కల్వకుర్తిలో ప్రజారోగ్యంతో చెలగాటం",
-          "url": "https://www.dishadaily.com/telangana/mahabubnagar/where-is-the-crackdown-on-adulteration-public-health-at-risk-in-kalwakurthy-609661"
-        },
-        {
-          "title": "పొట్టలోకి విషం.. అలవాటైతే విషమం",
-          "url": "https://www.eenadu.net/telugu-news/districts/odisha-news/703/126230802"
-        },
-        {
-          "title": "నాణ్యత నాసి.. ఆరోగ్యాన్ని చిదిమేసి",
-          "url": "https://www.eenadu.net/telugu-news/districts/amaravati-krishna-news/6/126228961"
-        }
-      ]
-    },
-    {
-      "title": "urvil patel",
-      "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:50:00 -0800",
-      "news": [
-        {
-          "title": "Urvil Patel Stats",
-          "url": "https://www.iplt20.com/players/256d0f77-ec9c-44b8-972b-195c50db9bbc/urvil-patel/stats"
-        }
-      ]
-    },
-    {
-      "title": "विजय",
+      "title": "rinku singh",
       "traffic": "1000+",
-      "published_at": "Fri, 18 Dec 2026 20:40:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 22:20:00 -0800",
       "news": [
         {
-          "title": "तमिलनाडु: हाई कोर्ट ने दी राष्ट्रपति शासन लगाने की चेतावनी, क्या उसके पास है यह अधिकार है?",
-          "url": "https://www.bbc.com/hindi/articles/c98r77868g4xo"
+          "title": "Pondicherry vs Uttar Pradesh at Ranchi, Vijay Hazare Trophy Elite, 19 Dec 2026",
+          "url": "https://www.bcci.tv/matches/a8ca373f-b7b5-49c6-90ca-0ee4e6389385/pondicherry-vs-uttar-pradesh/commentary"
         },
         {
-          "title": "22 साल काफी नहीं हैं? मद्रास हाई कोर्ट ने CM विजय को लगाई फटकार, कहा- तमिलनाडु में राष्ट्रपति शासन लगा देंगे",
-          "url": "https://navbharatlive.com/india/madras-high-court-warns-vijay-government-president-rule-tamil-nadu-pjs00"
+          "title": "Vijay Hazare Trophy 2026-27, Pondicherry vs Uttar Pradesh: Toss",
+          "url": "https://www.bcci.tv/videos/s-vijay-hazare-trophy-2026-27-pondicherry-vs-uttar-pradesh-toss-ecukyp"
         },
         {
-          "title": "मद्रास हाईकोर्ट सख्त: तमिलनाडु सरकार को दी राष्ट्रपति शासन की चेतावनी",
-          "url": "https://www.aajtak.in/india/news/video/madras-high-court-warns-tamil-nadu-government-over-non-compliance-of-orders-ytvd-2725206-2026-12-18"
+          "title": "RCB’s IPL Auction Review: Why did the champions want Ben Stokes?",
+          "url": "https://www.cricbuzz.com/cricket-videos/224468/rcbs-ipl-auction-review-why-did-the-champions-want-ben-stokes"
         }
       ]
     },
     {
-      "title": "abishek porel",
+      "title": "தொல். திருமாவளவன்",
+      "traffic": "200+",
+      "published_at": "Fri, 18 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "காங்., நடத்திய தொகுதி மறுவரையறை முதல் கூட்டத்தை புறக்கணித்த தவெக: கூட்டணி கட்சிகள் அப்செட்",
+          "url": "https://www.dinamalar.com/news/premium-news/tv-1-coalition-parties-upset-as-congress-boycotts-first-meeting-of-delimitation/4407774"
+        },
+        {
+          "title": "தொகுதி மறுசீரமைப்பு சட்டத்தால் பட்டியிலின மக்களின் பிரதிநிதித்துவம் பாதிக்கப்படும்: தொல்.திருமாவளவன்",
+          "url": "https://www.dinamani.com/all-editions/edition-villupuram/villupuram/2026/Dec/18/the-delimitation-act-will-adversely-affect-the-representation-of-scheduled-caste-communities-thol-thirumavalavan"
+        },
+        {
+          "title": "“திமுக ஒரு வரலாற்றுப் பிழையை செய்திருக்கிறது” - கொந்தளித்துப் பேசிய மு.வீரபாண்டியன்!",
+          "url": "https://www.nakkheeran.in/24-by-7-news/mu-veerapandian-says-speaking-with-great-indignation-the-dmk-has-committed-historic-blunder-12909807"
+        }
+      ]
+    },
+    {
+      "title": "ഇന്ത്യ",
       "traffic": "500+",
-      "published_at": "Fri, 18 Dec 2026 20:40:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "Abishek Porel sold to Sunrisers Hyderabad for Rs. 3 crore in IPL 2027 auction",
-          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/abishek-porel-sold-to-sunrisers-hyderabad-3-crore-ipl-2027-auction/article71821983.ece"
+          "title": "ട്രംപിന് മുന്നിൽ അടിയറവോ അതോ കയറ്റുമതി കുതിപ്പോ? നേട്ടം ഇന്ത്യയ്ക്കോ യുഎസിനോ? ഇടക്കാല വ്യാപാര കരാറിന്റെ ഉള്ളറകൾ അറിയാം",
+          "url": "https://www.manoramaonline.com/business/economy/2026/12/17/india-us-interim-trade-agreement-explained.html"
         },
         {
-          "title": "3 teams that must target Abishek Porel at IPL 2027 auction ft. Kolkata Knight Riders",
-          "url": "https://www.sportskeeda.com/cricket/3-teams-must-target-abishek-porel-ipl-2027-auction-ft-kolkata-knight-riders"
+          "title": "'മോദിയുടെ നിയന്ത്രണം ട്രംപിൻ്റെ കൈയിൽ, പരിഹാസമേറ്റ് നിന്നു'; പ്രധാനമന്ത്രിക്കെതിരെ രൂക്ഷ വിമർശനവുമായി രാഹുലും പ്രിയങ്കയും",
+          "url": "https://www.asianetnews.com/india-news/rahul-gandhi-and-priyanka-sharp-criticism-against-the-prime-minister-modi-articleshow-3d3az4l"
         },
         {
-          "title": "IPL 2027: SRH buy Abishek Porel for ₹3 crore",
-          "url": "https://www.newsbytesapp.com/news/sports/abishek-porel-sold-to-srh-at-ipl-auction-2027/story"
+          "title": "ഇന്ത്യ-യു.എസ് വ്യാപാരക്കരാർ; കല്യാൺ ജ്വല്ലേഴ്സ് ഓഹരികൾ റഡാറിൽ, സാധ്യതകൾ അറിയാം",
+          "url": "https://malayalam.economictimes.com/markets/stocks/india-us-trade-deal-kalyan-jewellers-shares-gems-jewellery-stocks/articleshow/136847577.cms"
         }
       ]
     },
     {
-      "title": "ঐশ্বর্য রাই",
+      "title": "वसीम अकरम",
       "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:40:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 22:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "કેરેટ",
+      "traffic": "5000+",
+      "published_at": "Fri, 18 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "এড়ান গেল বড় বিপদ, ঐশ্বর্যকে আগলে রাখলেন অভিযের, কী ঘটল আরাধ্যার স্কুলে?",
-          "url": "https://www.thewall.in/entertainment/abhishek-bachchan-and-aishwarya-rai-make-a-joint-appearance-at-daughter-aaradhyas-school-event/tid/212177"
+          "title": "સોનું ₹67 વધીને ₹1.26 લાખ પર પહોંચ્યું: ચાંદી 1207 રૂપિયા સસ્તી થઈ, ₹1.48 લાખ પર આવી; જાણો તમારા શહેરના ભાવ",
+          "url": "https://www.divyabhaskar.co.in/business/news/gold-silver-price-today-india-bullion-market-rate-hike-140022088.html"
         },
         {
-          "title": "এক ছাদের তলায় বলিউডের তারকারা! ধীরুভাই আম্বানি স্কুলের বার্ষিক আয়োজনে নজর কাড়লেন কারা?",
-          "url": "https://bengali.indianexpress.com/entertainment/dhirubhai-ambani-school-annual-day-bollywood-celebrity-12919593"
+          "title": "Gold Silver Rate In Gujarat : ગુજરાતમાં સોનાના ભાવમાં ઘટાડો, ખરીદદારો માટે ખુશખબર!",
+          "url": "https://tv9gujarati.com/photo-gallery/gold-rate-today-gujarat-18-december-2026-1567292.html"
         },
         {
-          "title": "মেয়ে আরাধ্য়ার স্কুলের বার্ষিক অনুষ্ঠান, পা হড়কে গেল ঐশ্বর্যর! বউকে সামলে নেন অভিষেক, দেখুন ভিডিয়ো | Hindustan Times Bangla",
-          "url": "https://www.hindustantimes.com/bangla/entertainment/abhishek-bachchan-and-aishwarya-rai-spotted-together-in-black-at-daughter-aaradhyas-school-annual-day-271797535337186.html"
+          "title": "વાયદા બજારમાં ઉથલપાથલ, સોનું પ્રતિ તોલા ₹1,320 અને ચાંદી એકઝાટકે પ્રતિ કિલો ₹2,545 સસ્તી, ગઈકાલની તેજી ધોવાઈ",
+          "url": "https://www.gujaratsamachar.com/news/business/turmoil-in-the-futures-market-yesterdays-rally-erased-gold-suddenly-cheaper-by-indian-rupee1320-per-tola-and-silver-by-indian-rupee2545-per-kg-39044114280"
         }
       ]
     },
     {
-      "title": "மாணவர்",
+      "title": "rrb ntpc admit card",
       "traffic": "200+",
-      "published_at": "Fri, 18 Dec 2026 20:40:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "நாடு முழுமைக்கும் எடுத்துக்காட்டாக திகழுகிறது; அரசு பள்ளி மாணவர் சேர்க்கை குறித்து தெலுங்கானா முதல்-மந்திரி பெருமிதம்",
-          "url": "https://www.dailythanthi.com/news/india/serves-as-an-example-for-the-entire-nation-telangana-chief-minister-expresses-pride-regarding-student-enrollment-in-government-schools"
+          "title": "RRB NTPC City Intimation Slip 2026 Out, Check Graduate Exam City and Dates",
+          "url": "https://www.adda247.com/exams/railway/rrb-ntpc-graduate-city-intimation-slip-2026-2/"
         },
         {
-          "title": "தமிழக அரசு பள்ளிகளில் ஜனவரி 13-ந் தேதி முன்னாள் மாணவர்கள் சந்திப்பு தினம் கடைபிடிப்பு... * பள்ளிக்கல்வித் துறை அறிவிப்பு!",
-          "url": "https://rockforttimes.in/alumni-meet-day-to-be-observed-in-tamil-nadu-government-schools-on-january-13th-announcement-by-the-school-education-department/"
+          "title": "RRB NTPC Graduate Admit Card 2026 LIVE: Download CBT 1 Hall Ticket PDF at rrb.digialm.com - Link Active Shortly",
+          "url": "https://www.jagranjosh.com/articles/rrb-ntpc-graduate-level-admit-card-2026-out-live-update-download-cen-06-2026-cbt-1-hall-ticket-pdf-at-indianrailways-gov-in-lb-206917"
         },
         {
-          "title": "அரசுப் பள்ளிகளில் ஜனவரி 13-இல் முன்னாள் மாணவர் தினம் - பள்ளிக் கல்வித்துறை அறிவிப்பு",
-          "url": "https://www.etvbharat.com/ta/state/alumni-day-to-be-celebrated-in-govt-schools-on-jan-13-announces-school-education-dept-tns26121806571"
+          "title": "RRB Station Master Application Status 2026, CEN 08/2026 Form Acceptance Status",
+          "url": "https://www.careerpower.in/rrb-station-master-application-status.html"
+        }
+      ]
+    },
+    {
+      "title": "விளையாட்டு",
+      "traffic": "500+",
+      "published_at": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "2030 காமன்வெல்த் போட்டி: அமித் ஷா தலைமையில் அமைச்சா்கள் குழு",
+          "url": "https://www.dinamani.com/india/2026/Dec/17/2030-commonwealth-games-ministerial-committee-formed-under-amit-shahs-leadership"
+        },
+        {
+          "title": "காமன்வெல்த் விளையாட்டு குழுவின் தலைவராக அமித் ஷா நியமனம்",
+          "url": "https://www.dinamalar.com/news/india-tamil-news/amit-shah-appointed-as-chairman-of-commonwealth-games-committee/4406749"
+        },
+        {
+          "title": "சிம்புதேவனின் ‘நவோரியா’ ட்ரெய்லர் எப்படி? – விசித்திர விளையாட்டு",
+          "url": "https://www.hindutamil.in/news/cinema/tamil-cinema/navoria-trailer-released"
+        }
+      ]
+    },
+    {
+      "title": "బ్యాంక్ సెలవు",
+      "traffic": "2000+",
+      "published_at": "Fri, 18 Dec 2026 21:40:00 -0800",
+      "news": [
+        {
+          "title": "Bank holidays : బ్యాంకు కస్టమర్లకు అలర్ట్! వచ్చే వారంలో బ్యాంకులకు 4 రోజుల పాటు సెలవులు.. | Hindustan Times Telugu",
+          "url": "https://www.hindustantimes.com/telugu/news/bank-holidays-next-week-sbi-hdfc-will-be-closed-these-four-days-from-21-27-dec-261797653910068.html"
+        },
+        {
+          "title": "బ్యాంకింగ్ ఖాతాదారులందరికీ అలర్ట్.. వచ్చే వారంలో ఈ రోజుల్లో బ్యాంకులు బంద్",
+          "url": "https://tv9telugu.com/business/bank-holidays-december-13-to-20-2026-state-wise-bank-closure-list-1978736.html"
+        }
+      ]
+    },
+    {
+      "title": "jacky",
+      "traffic": "1000+",
+      "published_at": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "news": [
+        {
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://www.bbc.com/news/articles/c6greryl1xlvo"
+        },
+        {
+          "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+          "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang"
+        },
+        {
+          "title": "Hundreds attend funeral of Jacky Jie Cai Liang as family calls for love, not hate",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city"
+        }
+      ]
+    },
+    {
+      "title": "అమరావతి",
+      "traffic": "500+",
+      "published_at": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "news": [
+        {
+          "title": "Chandrababu: అమరావతి లంక భూముల సమస్య పరిష్కారానికి చంద్రబాబు కీలక నిర్ణయం",
+          "url": "https://www.eenadu.net/telugu-news/districts/amaravati-krishna-crda-authority-meeting-in-amaravati/6/126230616"
+        },
+        {
+          "title": "రాజధానిలో ప్రశాంత వాతావరణం చాలా అవసరం: మంత్రి నారాయణ",
+          "url": "https://www.ap7am.com/tn/890754/ponguru-narayana-says-peaceful-atmosphere-is-essential-in-the-capital-city"
+        },
+        {
+          "title": "అమరావతి రైతులకు బిగ్ రిలీఫ్ - కీలక డిమాండ్లకు ప్రభుత్వం ఆమోదం..!!",
+          "url": "https://telugu.oneindia.com/news/andhra-pradesh/amaravati-government-takes-key-decision-to-resolve-long-pending-lanka-lands-issue-details-here-519855.html"
         }
       ]
     }
