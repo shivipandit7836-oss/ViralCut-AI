@@ -2,8 +2,84 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-19T22:32:29.558004+00:00",
+  "fetched_at": "2026-12-19T23:25:55.723248+00:00",
   "trends": [
+    {
+      "title": "ரோகித் சர்மா",
+      "traffic": "2000+",
+      "published_at": "Sat, 19 Dec 2026 15:00:00 -0800",
+      "news": [
+        {
+          "title": "இந்தியா அபார வெற்றி! இலங்கைக்கு எதிரான ஒருநாள் தொடரை வென்றது!",
+          "url": "https://www.dinamani.com/sports/cricket/2026/Dec/19/a-brilliant-victory-for-india-they-have-won-the-odi-series-against-sri-lanka"
+        },
+        {
+          "title": "கோப்பை யாருக்கு? இந்தியா-இலங்கை இடையிலான 3வது ஒருநாள் கிரிக்கெட் போட்டி",
+          "url": "https://www.dinamalar.com/news/india-tamil-news/who-will-win-the-trophy-3rd-odi-between-india-and-sri-lanka/4407798"
+        },
+        {
+          "title": "கடைசி ஒருநாள் போட்டி - டாஸ் வென்ற இந்தியா பந்துவீச்சு தேர்வு",
+          "url": "https://www.dailythanthi.com/sports/cricket/final-odi-india-opts-to-bowl-after-winning-the-toss-against-sri-lanka"
+        }
+      ]
+    },
+    {
+      "title": "laliga stats",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 14:50:00 -0800",
+      "news": [
+        {
+          "title": "Celta Vigo v Atletico Madrid Match Stats, Hit Rates & Bet Builder Data",
+          "url": "https://andysbetclub.co.uk/football-fixtures/celta-vigo-v-atletico-madrid-20261220/stats/team/"
+        },
+        {
+          "title": "Atletico open training attracts 5,315 fans at Metropolitano ahead of Valencia clash",
+          "url": "https://m.dongqiudi.com/en/article/100087507"
+        },
+        {
+          "title": "Licensable video: Atlético de Madrid trains in front of more than 5,000 fans",
+          "url": "https://www.reutersconnect.com/item/atletico-de-madrid-trains-in-front-of-more-than-5000-fans/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMjU1MTc1MDAx"
+        }
+      ]
+    },
+    {
+      "title": "doomsday worldwide collection",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 14:40:00 -0800",
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ on a roll in India, grosses over Rs 200 crore in two days",
+          "url": "https://www.telegraphindia.com/entertainment/latest-marvel-cinematic-universe-movie-grosses-over-rs-200-crore-in-india-in-two-days/cid/2195132"
+        },
+        {
+          "title": "Avengers Doomsday Box Office Collection Day 2: Lowest-Rated Avengers Movie All Set To Cross Rs 250 Crore Mark In India",
+          "url": "https://www.ndtv.com/entertainment/avengers-doomsday-box-office-collection-day-2-lowest-rated-avengers-movie-all-set-to-cross-rs-250-crore-mark-in-india-12485686"
+        },
+        {
+          "title": "Avengers Doomsday box office collection day 3: Marvel film beats The Odyssey, Avatar 3's lifetime collections in India, earns ₹274 crore | Hollywood",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-marvel-film-beats-the-odyssey-avatar-3-lifetime-collections-in-india-earns-274-crore-101797693095176.html"
+        }
+      ]
+    },
+    {
+      "title": "ai mode",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 14:20:00 -0800",
+      "news": [
+        {
+          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+        },
+        {
+          "title": "Providing schools and parents controls for AI products",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+        },
+        {
+          "title": "Google pushed Gemini to children despite internal safety warnings, FTC complaint alleges",
+          "url": "https://www.livemint.com/ai/google-pushed-gemini-to-children-despite-internal-safety-warnings-ftc-complaint-alleges-11797573432884.html"
+        }
+      ]
+    },
     {
       "title": "pakistani drama dar e nijaat episode 40",
       "traffic": "2000+",
@@ -29,16 +105,16 @@
       "published_at": "Sat, 19 Dec 2026 13:40:00 -0800",
       "news": [
         {
-          "title": "🔴 Barça-R. Sociedad: Joan García se retira con un golpe",
-          "url": "https://onefootball.com/es/noticias/barca-r-sociedad-joan-garcia-se-retira-con-un-golpe-43992919"
-        },
-        {
           "title": "Joan Garcia apunta a fractura nasal: cambio y entra Livakovic",
           "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265105/joan-garcia-lesionado-golpe-cara-entra-livakovic.html"
         },
         {
-          "title": "Joan García recibió un rodillazo de Pau Cubarsí y Barcelona debió cambiar de arquero",
-          "url": "https://es-us.noticias.yahoo.com/deportes/joan-garc%C3%ADa-recibi%C3%B3-rodillazo-pau-214300492.html"
+          "title": "García, portero del Barcelona, seiona en el rostro y existe la posibilidad de que sufra una fractura en la nariz",
+          "url": "https://www.elbotola.com/es/article/2026-12-19-22-45-5.html"
+        },
+        {
+          "title": "Joan Garcia se marcha lesionado: se podría haber roto la nariz",
+          "url": "https://www.lavanguardia.com/deportes/futbol/20261219/11712963/joan-garcia-marcha-lesionado-haber-roto-nariz-partido-real-sociedad-liga-ultimo-partido-2026.html"
         }
       ]
     },
@@ -63,20 +139,39 @@
     },
     {
       "title": "fc barcelona vs real sociedad standings",
-      "traffic": "2000+",
+      "traffic": "10000+",
       "published_at": "Sat, 19 Dec 2026 13:10:00 -0800",
       "news": [
         {
-          "title": "FC Barcelona announce squad for La Liga match against Real Sociedad",
-          "url": "https://www.barcablaugranes.com/barcelona-la-liga/141291/barcelona-real-sociedad-la-liga-team-news-squad-list"
+          "title": "Barcelona 3-0 Real Sociedad: Raphinha shines as 10-man Barça finish 2026 with hard-fought home win",
+          "url": "https://www.barcablaugranes.com/barcelona-la-liga/141331/barcelona-real-sociedad-la-liga-final-score-match-report-recap-reactions"
         },
         {
-          "title": "Hansi Flick: 'Pedri and Xavi Espart are available'",
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4625765/hansi-flick-pedri-and-xavi-espart-are-available"
+          "title": "Barcelona 3-0 Real Sociedad - La Liga result as 10-man Barcelona put three past Sociedad and go 11 points clear",
+          "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-real-sociedad_mtc21891313/live-commentary.shtml"
         },
         {
-          "title": "History won't wait twice: Flick chases a feat Guardiola and Luis Enrique never reached",
-          "url": "https://www.goal.com/en-in/news/history-won-t-wait-twice-flick-chases-a-feat-guardiola-and-luis-enrique-never-reached/blt7f3ceb898bfd5caa"
+          "title": "Flick unleashes a fiery line-up against Real Sociedad",
+          "url": "https://www.goal.com/en-in/news/flick-unleashes-a-fiery-line-up-against-real-sociedad/blt5104a8207703f53b"
+        }
+      ]
+    },
+    {
+      "title": "secret wars comic",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "news": [
+        {
+          "title": "'Avengers: Doomsday': What is Battleworld?",
+          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld"
+        },
+        {
+          "title": "What’s Doom’s Deal in Avengers: Doomsday?",
+          "url": "https://www.vulture.com/article/avengers-doomsday-ending-post-credits-scene-explained-secret-wars-easter-eggs.html"
+        },
+        {
+          "title": "Doctor Doom's Backstory In Avengers: Doomsday, Explained",
+          "url": "https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/"
         }
       ]
     },
@@ -96,101 +191,6 @@
         {
           "title": "Thor's Death Scene In Avengers Doomsday Reminds Of Amarendra Baahubali; Indian Fans React 'Rajamouli Is GOAT'",
           "url": "https://www.timesnownews.com/entertainment-news/hollywood/thor-death-scene-avengers-doomsday-amarendra-baahubali-comparison-marvel-indan-fans-react-article-156690041"
-        }
-      ]
-    },
-    {
-      "title": "barcelona vs",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 12:50:00 -0800",
-      "news": [
-        {
-          "title": "Pedri, Espart set to return for Barcelona: Flick",
-          "url": "https://sportstar.thehindu.com/incoming/pedri-xavi-espart-return-barcelona-hansi-flick-la-liga/article71832099.ece"
-        },
-        {
-          "title": "Morale boost: key changes to Barcelona squad before Real Sociedad clash",
-          "url": "https://www.goal.com/en-in/news/morale-boost-key-changes-to-barcelona-squad-before-real-sociedad-clash/blt9849b6332571ef37"
-        },
-        {
-          "title": "Flick and Raphinha's chat catches the eye after Barcelona's double boost",
-          "url": "https://www.goal.com/en-in/news/flick-and-raphinha-s-chat-catches-the-eye-after-barcelona-s-double-boost/blt58c5a02ee73734ee"
-        }
-      ]
-    },
-    {
-      "title": "barca match",
-      "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 12:40:00 -0800",
-      "news": [
-        {
-          "title": "Bayern 4-2 Barça: Tough night in Munich",
-          "url": "https://www.fcbarcelona.com/en/football/womens-football/news/4624944/bayern-4-2-barca-tough-night-in-munich"
-        },
-        {
-          "title": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
-          "url": "https://www.espn.in/football/story/_/id/50802814/bayern-munich-barcelona-league-phase-lyonnes-top-spot"
-        },
-        {
-          "title": "What is at stake for Barcelona Femení in Women’s Champions League league phase finale against Bayern Munich?",
-          "url": "https://www.barcablaugranes.com/barcelona-women/141100/what-is-at-stake-barcelona-femeni-womens-champions-league-league-phase-finale-bayern-munich"
-        }
-      ]
-    },
-    {
-      "title": "gerard martín",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 12:40:00 -0800",
-      "news": [
-        {
-          "title": "📸 ¡Antes Dortmund, ahora Barça! Roja a un crack por patada en la cara",
-          "url": "https://onefootball.com/es/noticias/antes-dortmund-ahora-barca-roja-a-un-crack-por-patada-en-la-cara-43993681"
-        },
-        {
-          "title": "El VAR salva a Hernández Maeso y expulsa a Gerard Martín por una patada en la cara a Gorrotxategi",
-          "url": "https://okdiario.com/deportes/var-salva-hernandez-maeso-expulsa-gerard-martin-patada-cara-gorrotxategi-21436441"
-        },
-        {
-          "title": "¿Se libró el jugador de la Real Sociedad de la expulsión ante el Barcelona?",
-          "url": "https://es-us.noticias.yahoo.com/deportes/libr%C3%B3-jugador-real-sociedad-expulsi%C3%B3n-214958532.html"
-        }
-      ]
-    },
-    {
-      "title": "robert downey jr",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 12:30:00 -0800",
-      "news": [
-        {
-          "title": "‘Avengers: Doomsday’ on a roll in India, grosses over Rs 200 crore in two days",
-          "url": "https://www.telegraphindia.com/entertainment/latest-marvel-cinematic-universe-movie-grosses-over-rs-200-crore-in-india-in-two-days/cid/2195132"
-        },
-        {
-          "title": "Avengers Doomsday Box Office Collection Day 2: Lowest-Rated Avengers Movie All Set To Cross Rs 250 Crore Mark In India",
-          "url": "https://www.ndtv.com/entertainment/avengers-doomsday-box-office-collection-day-2-lowest-rated-avengers-movie-all-set-to-cross-rs-250-crore-mark-in-india-12485686"
-        },
-        {
-          "title": "Avengers Doomsday box office collection day 3: Marvel film beats The Odyssey, Avatar 3's lifetime collections in India, earns ₹274 crore | Hollywood",
-          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-marvel-film-beats-the-odyssey-avatar-3-lifetime-collections-in-india-earns-274-crore-101797693095176.html"
-        }
-      ]
-    },
-    {
-      "title": "barcelona match",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 12:20:00 -0800",
-      "news": [
-        {
-          "title": "LaLiga Matchday 18 Live Streaming: Check Schedule, Points Table Ahead Of Barcelona, Real Madrid Matches",
-          "url": "https://www.ndtvprofit.com/sports/laliga-matchday-17-live-streaming-check-schedule-points-table-ahead-of-barcelona-real-madrid-matches-12485162"
-        },
-        {
-          "title": "La Liga: Four things we learned in Spain's Matchday 17",
-          "url": "https://ianslive.in/la-liga-four-things-we-learned-in-spains-matchday-17--20261214225310"
-        },
-        {
-          "title": "Flick names his strongest Barcelona line-up to end the year with another win",
-          "url": "https://www.goal.com/en-in/news/flick-names-his-strongest-barcelona-line-up-to-end-the-year-with-another-win/blt5104a8207703f53b"
         }
       ]
     }
