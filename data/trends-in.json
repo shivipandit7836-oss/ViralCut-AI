@@ -2,195 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T04:37:51.549220+00:00",
+  "fetched_at": "2026-12-20T05:33:18.787543+00:00",
   "trends": [
     {
-      "title": "au-w vs sl-w",
+      "title": "quentin grimes",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 21:20:00 -0800",
+      "news": [
+        {
+          "title": "Lakers' Quentin Grimes Sends Clear Message About Team's Blown Leads",
+          "url": "https://sports.yahoo.com/nba/articles/lakers-quentin-grimes-sends-clear-191135385.html"
+        },
+        {
+          "title": "Lakers Struggle to Protect Leads After Narrow Timberwolves Win",
+          "url": "https://demokratis.co.id/en/lakers-blown-leads-timberwolves-win"
+        },
+        {
+          "title": "The Lakers' biggest opponent has been themselves",
+          "url": "https://www.thesportingtribune.com/2026/12/12/the-lakers-biggest-opponent-has-been-themselves"
+        }
+      ]
+    },
+    {
+      "title": "सीमेंट",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 21:20:00 -0800",
+      "news": [
+        {
+          "title": "गोंडा में नकली सीमेंट फैक्ट्री का भंडाफोड़... 4 ब्रांड के नाम पर पैकिंग, 1030 बोरियां बरामद, गोदाम सील",
+          "url": "https://www.aajtak.in/uttar-pradesh/story/gonda-fake-cement-factory-busted-warehouse-1030-bags-sealed-lcla-strc-2726291-2026-12-20"
+        },
+        {
+          "title": "Gonda News: फैक्टरी संचालक व गोदाम मालिक पर एफआईआर",
+          "url": "https://www.amarujala.com/uttar-pradesh/gonda/fir-against-factory-operator-and-warehouse-owner-gonda-news-c-100-1-slko1026-172053-2026-12-19"
+        },
+        {
+          "title": "कानपुर में नकली सीमेंट फैक्ट्री पर कार्रवाई में पुलिस की ढिलाई, मुख्य आरोपी अब गिरफ्त से बाहर",
+          "url": "https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-fake-cement-factory-police-probe-stalls-political-links-40474572.html"
+        }
+      ]
+    },
+    {
+      "title": "செய்தி",
       "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 20:20:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 21:10:00 -0800",
       "news": [
         {
-          "title": "VIDEO: Roger Cook faced a series of challenges in 2026 but remains optimistic.",
-          "url": "https://www.abc.net.au/news/2026-12-20/roger-cook-end-of-year-interview/107518932"
+          "title": "Today Headlines | மாலை 6 மணி தலைப்புச் செய்திகள் (19.12.2026) | 6 PM Headlines | Thanthi TV",
+          "url": "https://www.thanthitv.com/headlines/6-pm-headlines-19122026"
         },
         {
-          "title": "After her stepbrother's death, Wini Heatley wants to talk about mental illness",
-          "url": "https://www.abc.net.au/news/2026-12-17/matildas-defender-winonah-heatley-wants-to-discuss-mental-health/107501762"
+          "title": "Today Headlines - DECEMBER 19 2026 | மாலை தலைப்புச் செய்திகள் | Evening Headlines | Maalaimalar",
+          "url": "https://www.maalaimalar.com/video/today-headlines-december-19-2026-evening-headlines-evening-headlines-maalaimalar"
         },
         {
-          "title": "VIDEO: Prince William announces Sydney as 2027 Earthshot Prize host",
-          "url": "https://www.abc.net.au/news/2026-12-20/prince-william-announces-sydney-as-2027-earthshot-prize-host/107519842"
+          "title": "Today Headlines | இரவு 7 மணி தலைப்புச் செய்திகள் (19.12.2026) | 7 PM Headlines | Thanthi TV",
+          "url": "https://www.thanthitv.com/headlines/7-pm-headlines-19122026"
         }
       ]
     },
     {
-      "title": "భారత ప్రధాన న్యాయమూర్తి",
+      "title": "सोहेल ख़ान",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 20:20:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 21:00:00 -0800",
+      "news": []
+    },
+    {
+      "title": "சோனியா காந்தி",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 21:00:00 -0800",
       "news": [
         {
-          "title": "Justice BV Nagarathna | భారత్‌ తొలి మహిళా సీజేఐగా జస్టిస్‌ బీవీ నాగరత్న.. 77 ఏండ్ల సుప్రీంకోర్టు చరిత్రలో రికార్డు",
-          "url": "https://www.ntnews.com/national/justice-b-v-nagarathna-set-to-become-indias-first-woman-cji-in-september-2027-for-a-36-day-term-2588458"
+          "title": "குடியுரிமை பெறும் முன்பே வாக்காளர் பட்டியலில் சோனியா பெயர் - எஃப்ஐஆர் பதிய டெல்லி நீதிமன்றம் உத்தரவு",
+          "url": "https://www.hindutamil.in/news/india/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship"
         },
         {
-          "title": "వచ్చే ఏడాది తొలి మహిళా సీజేఐగా జస్టిస్ బీవీ నాగరత్న- కానీ పదవిలో ఎన్ని రోజులంటే..!",
-          "url": "https://telugu.oneindia.com/news/india/bv-nagarathna-to-become-india-s-first-woman-chief-justice-in-2027-the-significance-of-her-36-day-te-519935.html"
+          "title": "அரசியல் உள்நோக்கம் கொண்டது: சோனியா காந்தி குடியுரிமை விவகாரத்தில் பிரியங்கா காந்தி கருத்து!",
+          "url": "https://www.dinamani.com/india/2026/Dec/19/politically-motivated-priyanka-gandhis-comment-on-the-sonia-gandhi-citizenship-issue"
         },
         {
-          "title": "స్వతంత్ర భారతదేశ చరిత్రలో తొలి మహిళా ప్రధాన న్యాయమూర్తిగా ఆవిర్భావం, పరిమిత పదవీకాలం",
-          "url": "https://prime9news.com/latest-news/first-woman-cji-india-short-tenure"
+          "title": "வாக்காளர் பட்டியல் விவகாரம்; சோனியா காந்திக்கு எதிராக எஃப்.ஐ.ஆர் பதிவு செய்ய உத்தரவிட்ட டெல்லி நீதிமன்றம் கூறியது என்ன?",
+          "url": "https://tamil.indianexpress.com/india/delhi-court-said-while-ordering-fir-against-sonia-gandhi-in-electoral-rolls-case-12928668"
         }
       ]
     },
     {
-      "title": "australia women's national cricket team vs sri lanka women's national cricket team match scorecard",
-      "traffic": "10000+",
-      "published_at": "Sat, 19 Dec 2026 20:10:00 -0800",
+      "title": "पश्चिमी विक्षोभ",
+      "traffic": "200000+",
+      "published_at": "Sat, 19 Dec 2026 20:50:00 -0800",
       "news": [
         {
-          "title": "SL-W vs AUS-W, 2nd ODI: Rain voids Australia's stronghold in Dambulla damp squib",
-          "url": "https://www.cricbuzz.com/cricket-news/141348/sl-w-vs-aus-w-2nd-odi-rain-voids-australias-stronghold-in-dambulla-damp-squib-cricbuzzcom"
+          "title": "शीतलहर से कांपा उत्तर प्रदेश, पश्चिमी हवाओं ने बढ़ाई ठंड, मेरठ में सबसे सर्द रात",
+          "url": "https://navbharatlive.com/uttar-pradesh/uttar-pradesh-weather-update-20-december-2026-cold-wave-fog-alert-winter-npp09"
         },
         {
-          "title": "Australia vs Sri Lanka: UP Warriorz's Phoebe Litchfield gears up for WPL 2027 with five consecutive ODI half-centuries",
-          "url": "https://www.livemint.com/sports/cricket-news/australia-vs-sri-lanka-up-warriorzs-phoebe-litchfield-gears-up-for-wpl-2027-with-five-consecutive-odi-halfcenturies-11797575540076.html"
+          "title": "कहीं घना कोहरा तो कहीं शीतलहर का असर, कड़ाके की ठंड के बीच दिल्ली-UP समेत 10 राज्यों में घनी धुंध का अलर्ट",
+          "url": "https://www.aajtak.in/india/news/story/dense-fog-cold-wave-alert-delhi-up-10-states-weather-update-ntc-aktw-dskc-2725399-2026-12-19"
         },
         {
-          "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
-          "url": "https://www.cricinfo.com/series/australia-women-in-sri-lanka-2026-27-1563429/sri-lanka-women-vs-australia-women-2nd-odi-1563432/match-report"
+          "title": "यूपी का मौसम: तीन दिन तक रहेगा कोहरे का असर, इन 11 जिलों में रेड अलर्ट; यहां के लिए शीत लहर की चेतावनी",
+          "url": "https://www.amarujala.com/lucknow/up-fog-to-persist-across-the-state-for-three-days-red-alert-issued-for-11-districts-2026-12-19"
         }
       ]
     },
     {
-      "title": "डिसेंबर २६",
+      "title": "മമ്മൂട്ടി",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 20:50:00 -0800",
+      "news": [
+        {
+          "title": "മമ്മൂക്ക.. ചെറുപ്പക്കാര്‍ക്ക് കൂടെ ഗ്യാപ്പ് കൊടുത്തൂടെ...; പുതിയ ലുക്കില്‍ സോഷ്യല്‍ മീഡിയ തൂക്കി താരം",
+          "url": "https://www.doolnews.com/new-look-of-mammootty-in-mattanchhery-mafia-goes-viral-64-159.html"
+        },
+        {
+          "title": "Mammootty: മോഹൻലാലിന് പിന്നാലെ താടിയെടുത്ത് മമ്മൂട്ടിയും! കൊമ്പൻ മീശ കിടുക്കിയെന്ന് പ്രതികരണങ്ങൾ | Mammootty Stuns Fans With New Look: Megastar Shaves Beard, Photo Trending Online",
+          "url": "https://www.malayalamtv9.com/entertainment/mammootty-stuns-fans-with-new-look-megastar-shaves-beard-photo-trending-online-2258240.html"
+        },
+        {
+          "title": "മെ​ഗാസ്റ്റാറിനൊപ്പം മോളീവുഡ് പ്രിൻസ്; മമ്മൂട്ടിയും നസ്ലെനും ആസിഫും ഒന്നിക്കുന്ന 'മട്ടാഞ്ചേരി മാഫിയ' ചിത്രീകരണം ആരംഭിക്കുന്നു",
+          "url": "https://www.samakalikamalayalam.com/movie-news/filming-for-mattancherry-mafia-begins"
+        }
+      ]
+    },
+    {
+      "title": "শ্রেয়া ঘোষাল",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 20:10:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 20:50:00 -0800",
       "news": [
         {
-          "title": "Aer Lingus: Staff call off strike action over Christmas",
-          "url": "https://www.bbc.com/news/articles/cvx2xxzd3w3ko"
+          "title": "কৃত্রিম বুদ্ধিমত্তার সাহায্যে শ্রেয়ার কণ্ঠ নকল করা যাবে না! একাধিক সংস্থার বিরুদ্ধে কড়া নির্দেশ হাই কোর্টের",
+          "url": "https://www.anandabazar.com/entertainment/high-court-protects-singer-shreya-ghoshals-personality-rights-restrains-unauthorized-ai-voice-cloning-and-deepfake-content-dgtl/cid/1733926"
         },
         {
-          "title": "Fórsa and Aer Lingus to attend exploratory talks at WRC",
-          "url": "https://www.rte.ie/news/2026/1217/1603189-aer-lingus-strike/"
+          "title": "আর এআই দিয়ে নকল করা যাবে না শ্রেয়া ঘোষালের কণ্ঠ, কড়া নির্দেশ বম্বে হাই কোর্টের",
+          "url": "https://www.sangbadpratidin.in/app/entertainment/bombay-hc-bans-ai-platforms-from-cloning-shreya-ghoshal-voice/pid/1480337/"
         },
         {
-          "title": "American Airlines Issues Travel Alert As Two Christmas Strikes Put European Flights At Risk",
-          "url": "https://www.thetravel.com/american-airlines-travel-alert-two-christmas-strikes-put-european-flights-at-risk/"
+          "title": "সিনেমা দেখতে গিয়ে ব্যাগে ডিম? কলকাতা চলচ্চিত্র উৎসবে নিষিদ্ধ সামগ্রীর তালিকায় চমক!",
+          "url": "https://bengali.indianexpress.com/entertainment/32-kiff-restricted-items-egg-entry-rules-12928123"
         }
       ]
     },
     {
-      "title": "പ്രവചനം",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 20:10:00 -0800",
+      "title": "राशियाँ",
+      "traffic": "2000+",
+      "published_at": "Sat, 19 Dec 2026 20:40:00 -0800",
       "news": [
         {
-          "title": "സ്വർ‌ണവില 2027ൽ എവിടെ എത്തും? കേരളത്തിൽ റെക്കോർഡ് തകർക്കുമോ? പുതിയ പ്രവചനം എത്തി, 3 സാധ്യതകൾ",
-          "url": "https://www.manoramaonline.com/business/commodity/2026/12/19/gold-price-2027-prediction-aks.html"
+          "title": "Aaj ka Rashifal 20 दिसंबर 2026: कुंभ राशि वालों को प्रोपर्टी का होगा लाभ, जानें क्या कहती है आपकी राशि",
+          "url": "https://www.aajtak.in/religion/rashiphal/story/aaj-ka-rashifal-20-december-2026-mesh-to-meen-ravivaar-rashi-daily-horoscope-today-in-hindi-dskc-2725828-2026-12-20"
         },
         {
-          "title": "Kerala Gold Price| സ്വർണവില കൂടിയോ കുറഞ്ഞോ? അറിയാം ഇന്നത്തെ നിരക്ക്",
-          "url": "https://malayalam.news18.com/news/money/kerala-gold-price-update-19th-december-2026-know-the-rates-srr-ws-l-799011.html"
+          "title": "लव राशिफल 20 दिसंबर 2026: तुला और धनु वालों को पार्टनर से मिल सकता है सरप्राइज, प्रेम जीवन में सुखद बदलाव आ",
+          "url": "https://www.indiatv.in/rashifal/20-december-2026-sunday-love-rashifal-ravivar-ka-prem-rashifal-mesh-to-meen-all-12-zodiac-signs-today-love-horoscope-2026-12-20-1260528"
         },
         {
-          "title": "സ്വർണവില വീണ്ടും താഴ്ന്നിറങ്ങി; ഡോളർ വീണിട്ടും പിടിച്ചുനിൽക്കാതെ സ്വർണം, പവൻ 90,000ലേക്ക്?",
-          "url": "https://www.manoramaonline.com/business/commodity/2026/12/18/kerala-gold-price-drop-aks.html"
+          "title": "मूलांक 2 और 6 के लिए लकी रहेगा रविवार, दूसरों से ज्यादा उम्मीदें न करें; पढ़ें 20 दिसंबर का अंक राशिफल",
+          "url": "https://www.jagran.com/astrology/numerology-aaj-ka-ank-rashifal-20-december-2026-ravivaar-daily-numerology-horoscope-mulank-1-to-9-40474195.html"
         }
       ]
     },
     {
-      "title": "രാഷ്ട്രപതി ഭരണം",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 19:50:00 -0800",
-      "news": [
-        {
-          "title": "‘തമിഴ്നാട്ടില്‍ രാഷ്ട്രപതി ഭരണം ഏര്‍പ്പെടുത്തും; സിആര്‍പിഎഫിനെ നിയോഗിക്കും’: മുന്നറിയിപ്പുമായി മദ്രാസ് ഹൈക്കോടതി",
-          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/17/madras-high-court-criticizes-tamil-nadu-government.html"
-        },
-        {
-          "title": "'രാഷ്ട്രപതി ഭരണം ഏർപ്പെടുത്തും, സിആർപിഎഫിനെ വിന്യസിക്കും'; വിജയ് സർക്കാരിന് മദ്രാസ് ഹൈക്കോടതിയുടെ മുന്നറിയിപ്പ്",
-          "url": "https://www.samakalikamalayalam.com/news/india/will-impose-presidents-rule-madras-high-courts-warning-to-vijay-government"
-        },
-        {
-          "title": "തമിഴ്നാട്ടിൽ രാഷ്ട്രപതി ഭരണം ഏർപ്പെടുത്തും; വിജയ് സർക്കാരിന് മുന്നറിയിപ്പുമായി മദ്രാസ് ഹൈക്കോടതി",
-          "url": "https://www.metrovaartha.com/news/national/madras-high-court-warns-the-government-presidents-rule-will-be-imposed-in-tamil-nadu-if-the-order-is-not-complied-with"
-        }
-      ]
-    },
-    {
-      "title": "daredevil first look",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 19:50:00 -0800",
-      "news": [
-        {
-          "title": "Ajith Kumar is fire and fury in Dare Devil first look, film locks October release",
-          "url": "https://www.indiatoday.in/movies/regional-cinema/story/ajith-kumar-is-fire-and-fury-in-dare-devil-first-look-film-locks-october-release-3065158-2026-12-20"
-        },
-        {
-          "title": "Daredevil First Look: Ajith Kumar Sports Rugged Look, Makes Rare Move With Disclaimer In Poster",
-          "url": "https://www.timesnownews.com/entertainment-news/south/daredevil-first-look-ajith-kumar-sports-rugged-look-makes-rare-move-with-disclaimer-in-poster-release-window-article-156700793"
-        },
-        {
-          "title": "Ajith Kumar recreates Mankatha moment with Arjun at Chennai airport",
-          "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/13/ajith-kumar-recreates-mankatha-moment-with-arjun-at-chennai-airport"
-        }
-      ]
-    },
-    {
-      "title": "sl-w vs au-w",
-      "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 19:40:00 -0800",
-      "news": [
-        {
-          "title": "WI Women beat PAK Women, WI Women won by 39 runs",
-          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-2nd-odi-1564612/live-cricket-score"
-        },
-        {
-          "title": "SLW vs AUSW, 2nd ODI, Australia Women tour of Sri Lanka, 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/178480/slw-vs-ausw-2nd-odi-australia-women-tour-of-sri-lanka-2026"
-        },
-        {
-          "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
-          "url": "https://www.cricinfo.com/series/australia-women-in-sri-lanka-2026-27-1563429/sri-lanka-women-vs-australia-women-2nd-odi-1563432/match-report"
-        }
-      ]
-    },
-    {
-      "title": "మద్యం",
-      "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 19:40:00 -0800",
-      "news": [
-        {
-          "title": "పెళ్లి విందులో కల్తీ మద్యం తాగి ఆరుగురు మృతి",
-          "url": "https://www.v6velugu.com/six-people-die-after-suspected-spurious-liquor-consumption-at-wedding-feast-in-west-bengal"
-        },
-        {
-          "title": "సంచ‌ల‌న నిర్ణ‌యం తీసుకున్న ఆ రాష్ట్ర ప్ర‌భుత్వం.. రూ. 40కే నాణ్య‌మైన మ‌ద్యం",
-          "url": "https://telugu.asianetnews.com/gallery/national/alcohol-assam-government-launches-new-liquor-brand-fully-at-rs-40-for-tea-garden-workers-pi7nn8k"
-        },
-        {
-          "title": "ఇకపై వారికి రూ. 40 కే మద్యం బాటిల్.. ప్రభుత్వం సంచలన నిర్ణయం.. కల్తీ మద్యానికి చెక్ పెట్టేలా",
-          "url": "https://telugu.oneindia.com/news/india/fully-a-new-liquor-brand-introduced-in-assam-now-priced-at-just-40-aimed-at-workers-in-tea-gardens-519943.html"
-        }
-      ]
-    },
-    {
-      "title": "share",
+      "title": "ડિસેમ્બર ૨૦",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 19:40:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 20:40:00 -0800",
       "news": [
         {
-          "title": "Oyo lists with 13% gains, Atomberg shares surge 40% on market debut",
-          "url": "https://www.telegraphindia.com/business/oyo-lists-with-13-gains-atomberg-shares-surge-40-on-market-debut-prnt/cid/2195098"
+          "title": "અમદાવાદમાં 20મીએ પ્રથમવાર ગુજરાત રાજ્ય શિક્ષણ સંમેલન: 2500થી વધુ અધ્યાપકો જોડાશે",
+          "url": "https://www.divyabhaskar.co.in/local/gujarat/patan/news/more-than-2500-teachers-will-join-dbp-140028759.html"
         },
         {
-          "title": "India’s Motel 6 owner Oyo goes public on third attempt",
-          "url": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1"
+          "title": "વિકસિત ભારત 2047ના નિર્માણમાં અધ્યાપકોની ભૂમિકા પર થશે મંથન, અમદાવાદમાં પ્રથમવાર રાજ્યકક્ષાનું સંમેલન યોજાશે",
+          "url": "https://www.gstv.in/news/gujarat/ahmedabad/the-role-of-teachers-in-building-a-developed-india-by-2047-will-be-discussed-and-for-the-first-time-a-state-level-conference-will-be-held-in-ahmedabad"
         },
         {
-          "title": "OYO listing: CEO Ritesh Agarwal announces stadium-style shareholder meet in May 2027; all 4 lakh investors to be invited",
-          "url": "https://www.fortuneindia.com/markets/ipo/oyo-listing-ceo-ritesh-agarwal-announces-stadium-style-shareholder-meet-in-may-2027-all-4-lakh-investors-to-be-invited/176791"
+          "title": "Gujarat News Today : આજે 20 ડિસેમ્બર 2026 ના દિવસે શું થશે ગુજરાતમાં?",
+          "url": "https://www.gujaratfirst.com/gandhinagar/gujarat-news-today-latest-news-from-gujarat-news-20-december-2026-read-full-article-on-gujarat-first/361653/"
         }
       ]
     }
