@@ -2,11 +2,87 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T11:29:16.315976+00:00",
+  "fetched_at": "2026-12-20T12:03:15.374582+00:00",
   "trends": [
     {
-      "title": "fiorentina vs bologna",
+      "title": "ട്രാവിസ് ഹെഡ്",
+      "traffic": "100+",
+      "published_at": "Sun, 20 Dec 2026 03:50:00 -0800",
+      "news": [
+        {
+          "title": "പാക്ക് ലീഗിൽ കളിക്കാൻ വിരാട് കോലിക്ക് വൻ തുകയുടെ ഓഫറുമായി ടീം ഉടമ; 3 വർഷത്തെ കരാർ, മുഴുവൻ തുകയും മുൻകൂറായി നൽകും!",
+          "url": "https://www.manoramaonline.com/sports/cricket/2026/12/19/psl-hyderabad-kingsmen-owner-reveals-dollar-50-million-annual-offer-for-virat-kohli-to-join-psl-2027.html"
+        },
+        {
+          "title": "ഓസീസിന്റെ 'തല'യ്ക്ക് മോഹവിലയിട്ട് പാകിസ്താൻ; പി.എസ്.എല്ലിന്റെ ഓഫർ റെക്കോഡ് തുക | ഐപിഎൽ വിട്ട ട്രാവിസ് ഹെഡിന് പിഎസ്എല്ലിൽ റെക്കോർഡ് തുകയുടെ വാഗ്ദാനം | Travis Head Receives Record Rs 138",
+          "url": "https://www.mathrubhumi.com/sports/cricket/travis-head-psl-offer-multan-sultans-ipl-bvkzqlow"
+        },
+        {
+          "title": "'പിഎസ്എല്ലിലേക്കുള്ള വിദേശ താരങ്ങളുടെ ഒഴുക്ക് തടയണം'; ബിസിസിഐയോട് ആവശ്യവുമായി ഫ്രാഞ്ചൈസി ഉടമകള്‍",
+          "url": "https://www.asianetnews.com/cricket-sports/ipl-franchise-owners-urge-the-bcci-that-must-stop-the-flow-of-foreign-players-to-the-psl-articleshow-n3x3q7f"
+        }
+      ]
+    },
+    {
+      "title": "black clover season 2",
+      "traffic": "100+",
+      "published_at": "Sun, 20 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "Black Clover Season 2 Episode 12 Preview: Asta Vs Lucifero",
+          "url": "https://www.imdb.com/news/ni66158679/?ref_=ttnw_art_perm"
+        },
+        {
+          "title": "Black Clover Season 2 Episode 11 Review: Yami Becomes the Light of Hope",
+          "url": "https://leisurebyte.com/black-clover-season-2-episode-11-review-yami-becomes-the-light-of-hope/"
+        },
+        {
+          "title": "'Black Clover' Down to Its Final 2 Episodes After Long-Awaited Comeback: When Will Season 2 Part 2 Be Released?",
+          "url": "https://www.ibtimes.co.uk/black-clover-season-2-part-2-release-date-1839018"
+        }
+      ]
+    },
+    {
+      "title": "coloros 17 oneplus oppo schedule",
       "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 03:20:00 -0800",
+      "news": [
+        {
+          "title": "OnePlus 11 gets stable ColorOS 17 update with Android 17 ahead of schedule",
+          "url": "https://www.androidauthority.com/oneplus-11-coloros-17-android-17-update-3747574/"
+        },
+        {
+          "title": "OnePlus 13 and OnePlus 13s Now Getting ColorOS 17.0.2.300 Update in India with December 2026 Security Patch, Ask AI Widget and More",
+          "url": "https://www.thetechoutlook.com/news/os/oneplus-13-and-oneplus-13s-now-getting-coloros-17-0-2-300-update-in-india-with-december-2026-security-patch-ask-ai-widget-and-more/"
+        },
+        {
+          "title": "OnePlus Nord 5 and Nord CE5 Get ColorOS 17 Early, Keeping OnePlus's Streak Alive",
+          "url": "https://www.androidheadlines.com/2026/12/oneplus-nord-5-nord-ce5-coloros-17-early-update.html"
+        }
+      ]
+    },
+    {
+      "title": "narendra modi",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 03:20:00 -0800",
+      "news": [
+        {
+          "title": "PM Modi addresses Mathru Shakthige Abhivandane programme in Bengaluru",
+          "url": "https://www.narendramodi.in/asm/prime-minister-narendra-modis-message-during-mathru-shakthige-abhivandhane-in-bengaluru-611299"
+        },
+        {
+          "title": "JD(S) promises to field women in 90 Assembly constituencies during K’taka polls",
+          "url": "https://theprint.in/india/jds-promises-to-field-women-in-90-assembly-constituencies-during-ktaka-polls/3131873/"
+        },
+        {
+          "title": "\"BJP, JD(S), NDA allies take women's reservation journey to historic milestone\": PM Modi hails Nari Shakti Vandan Adhiniyam",
+          "url": "https://www.aninews.in/news/national/politics/bjp-jds-nda-allies-take-womens-reservation-journey-to-historic-milestone-pm-modi-hails-nari-shakti-vandan-adhiniyam20261220145017/"
+        }
+      ]
+    },
+    {
+      "title": "fiorentina vs bologna",
+      "traffic": "1000+",
       "published_at": "Sun, 20 Dec 2026 03:10:00 -0800",
       "news": [
         {
@@ -18,46 +94,46 @@
           "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html"
         },
         {
-          "title": "Vanoli has club's backing, but needs points: Bologna clash crucial",
-          "url": "https://onefootball.com/en/news/vanoli-has-clubs-backing-but-needs-points-bologna-clash-crucial-43995535"
+          "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
+          "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070"
         }
       ]
     },
     {
       "title": "अमिताभ बच्चन",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Sun, 20 Dec 2026 03:10:00 -0800",
       "news": [
         {
-          "title": "जलसा विवाद: ‘प्रॉपर्टी कार्ड कभी ट्रांसफर नहीं किया गया’, जया बच्चन के खिलाफ राज्यसभा के सभापति से रमोला बच्चन ने की शिकायत",
-          "url": "https://www.jansatta.com/national/jalsa-ownership-dispute-property-card-was-never-transferred-ramola-bachchan-complains-to-rajya-sabha-chairman-against-jaya-bachchan/4825756/"
+          "title": "अमिताभ बच्चन ने तड़के 3.30 बजे पूछे जीवन-मृत्यु से जुड़े सवाल, 'सर्वशक्तिमान' पर जताया भरोसा, लिखा लंबा-चौड",
+          "url": "https://www.indiatv.in/entertainment/bollywood/amitabh-bachchan-raised-questions-about-life-and-death-at-3-30-am-expressed-faith-on-almighty-penned-a-long-post-2026-12-20-1260682"
         },
         {
-          "title": "रमोला ने ‘जलसा’ बंगले को जया बच्चन के नाम हस्तांतरित किए जाने को दी चुनौती",
-          "url": "https://hindi.theprint.in/india/ramola-challenges-transfer-of-jalsa-bungalow-to-jaya-bachchan/1096335/"
+          "title": "50 की उम्र में अमिताभ बच्चन ने कैसे पलटी अपनी किस्मत? इन 5 बातों से हर किसी को लेनी चाहिए सीख",
+          "url": "https://hindi.news18.com/news/lifestyle/trends-after-50-how-amitabh-bachchan-turned-his-life-5-life-lessons-everyone-should-learn-ws-l-11070218.html"
         },
         {
-          "title": "अमिताभ बच्चन के परिवार में कौन-कौन? सितारों से भरी है फैमिली, भाई अजिताभ के दामाद का 'रामायण' से खास कनेक्शन",
-          "url": "https://hindi.news18.com/news/entertainment/bollywood-amitabh-bachchan-sister-in-law-ramola-bachchan-property-dispute-know-big-b-full-family-tree-kunal-kapoor-abhishek-aishwarya-rai-11071087.html"
+          "title": "अमिताभ बच्चन: क्या स्वर्ग-नर्क और भगवान का अस्तित्व सच है? बिग बी ने उठाए जिंदगी और मौत से जुड़े बड़े सवाल",
+          "url": "https://www.amarujala.com/entertainment/amitabh-bachchan-shared-philosophical-reflection-on-life-human-limitations-2026-12-20"
         }
       ]
     },
     {
       "title": "sc delhi vs churchill brothers",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published_at": "Sun, 20 Dec 2026 03:00:00 -0800",
       "news": [
         {
-          "title": "Sporting Club Delhi vs Churchill Brothers Live Streaming: When and where to watch ISL 2026-27 match in India?",
-          "url": "https://www.india.com/sports/football/sporting-club-delhi-vs-churchill-brothers-live-streaming-when-and-where-to-watch-isl-2026-27-match-in-india-8555141/"
+          "title": "Stubborn Delhi Eye First Home Win Against The Red Machines",
+          "url": "https://www.indiansuperleague.com/news/stubborn-delhi-eye-first-home-win-against-the-red-machines"
+        },
+        {
+          "title": "Sporting Delhi vs Churchill Brothers: Indian Super League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cm879zlp5j18t"
         },
         {
           "title": "Churchill capable of top six finish: Dimitriou",
           "url": "https://timesofindia.indiatimes.com/city/goa/churchill-capable-of-top-six-finish-dimitriou/articleshow/136861255.cms"
-        },
-        {
-          "title": "ISL 2026/27: SC Delhi eye maiden home win against Churchill Brothers",
-          "url": "https://www.thehansindia.com/sports/isl-202627-sc-delhi-eye-maiden-home-win-against-churchill-brothers-1153476"
         }
       ]
     },
@@ -67,16 +143,16 @@
       "published_at": "Sun, 20 Dec 2026 03:00:00 -0800",
       "news": [
         {
+          "title": "OnlyFans star Chantal Danielle died from suspected overdose, 911 call reveals",
+          "url": "https://nypost.com/2026/12/15/us-news/onlyfans-star-chantal-danielle-died-from-suspected-overdose-911-call-reveals/"
+        },
+        {
           "title": "Adult Film Star Chantal Danielle Suffered Apparent ‘Overdose’ Before Her Death at 31: Police",
           "url": "https://people.com/chantal-danielle-suffered-apparent-overdose-before-her-death-police-12379316"
         },
         {
           "title": "Onlyfans Star Chantal Danielle's Boyfriend Big Keat Faces Criticism Over Emojis in His Instagram Tribute",
           "url": "https://www.ibtimes.co.uk/chantal-danielle-boyfriend-criticised-instagram-tribute-1838612"
-        },
-        {
-          "title": "Adult Entertainer Chantal Danielle Dead at 31",
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/adult-entertainer-chantal-danielle-dead-161332565.html"
         }
       ]
     },
@@ -94,103 +170,19 @@
           "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
         },
         {
-          "title": "We put OpenAI’s GPT-6.3 Astra to the test on pulse handwriting and lip reading. Does it trip up?",
-          "url": "https://www.telegraphindia.com/science-tech/signals-in-silence-we-put-openais-gpt-6-3-astra-to-the-test-on-pulse-handwriting-and-lip-reading-does-it-trip-up-prnt/cid/2195123"
+          "title": "Why Every Viral ChatGPT 6.3 Astra Feature Is Fake, Staged, or Exaggerated",
+          "url": "https://emeraldbook.org/news/dec-1726-5/"
         }
       ]
     },
     {
-      "title": "गौतम गंभीर",
+      "title": "ബാല",
       "traffic": "1000+",
       "published_at": "Sun, 20 Dec 2026 02:50:00 -0800",
       "news": [
         {
-          "title": "Gautam Gambhir Angry: अहमदाबाद में आगबबूला हो गए गौतम गंभीर, ड्रेसिंग रूम के पास गरमाया माहौल; देखें VIDEO",
-          "url": "https://navbharatlive.com/viral/gautam-gambhir-fan-argument-viral-video-ind-vs-sl-3rd-odi-ahmedabad-2026-aks03"
-        },
-        {
-          "title": "हैंडशेक, नजरें भी मिलीं... विवाद के बाद जब आमने-सामने आए विराट कोहली और गौतम गंभीर, Video",
-          "url": "https://www.aajtak.in/sports/cricket/story/virat-kohli-gautam-gambhir-viral-video-handshake-eye-contact-ind-vs-sl-3rd-odi-ntc-vhrw-dskc-2726249-2026-12-20"
-        },
-        {
-          "title": "फैंस ने गौतम गंभीर के सामने लगाए कोहली के नाम के नारे, गुस्से से तिलमिला गए हेड कोच; Video वायरल",
-          "url": "https://www.jagran.com/cricket/headlines-gautam-gambhir-angry-after-fans-chant-virat-kohli-name-near-dressing-room-40474998.html"
-        }
-      ]
-    },
-    {
-      "title": "भारतीय क्रिकेट टीम",
-      "traffic": "10000+",
-      "published_at": "Sun, 20 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "डबल धमाका नहीं, 150+ की हैट्रिक, कप्तान शुभमन गिल ने रचा ऐसा इतिहास जो आज तक कोई नहीं कर सका",
-          "url": "https://www.indiatv.in/sports/cricket/shubman-gill-is-the-first-batter-to-register-three-150-plus-scores-in-odi-as-captain-2026-12-19-1260594"
-        },
-        {
-          "title": "शुभमन गिल ने जीता दिल... श्रीलंका के खिलाफ ODI सीरीज जीत इन्हें थमाई ट्रॉफी, VIDEO",
-          "url": "https://www.aajtak.in/sports/cricket/story/shubman-gill-hands-over-odi-series-trophy-to-washington-sundar-continues-ms-dhoni-rohit-sharma-tradition-ind-vs-sl-tspoa-dskc-2726298-2026-12-20"
-        },
-        {
-          "title": "88वां शतक ठोक विराट कोहली ने बनाए 4 सबसे बड़े रिकॉर्ड, तीसरे ODI में किया कमाल",
-          "url": "https://www.abplive.com/sports/cricket/india-vs-sri-lanka-virat-kohli-smashes-88th-international-century-and-creates-four-major-records-in-3rd-odi-3229418"
-        }
-      ]
-    },
-    {
-      "title": "ఆసియా కప్",
-      "traffic": "1000+",
-      "published_at": "Sun, 20 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "U19 Asia Cup Final: భారత్‌తో ఫైనల్.. శ్రీలంక లక్ష్యం 173",
-          "url": "https://www.eenadu.net/telugu-news/sports/u19-asia-cup-2026-india-women-set-a-173-runs-target-for-srilanka/0401/126231921"
-        },
-        {
-          "title": "Asia Cup Final: రాణించిన భారత ఓపెనర్లు.. భారీ స్కోరు!",
-          "url": "https://www.sakshi.com/telugu-news/sports/acc-womens-u19-asia-cup-2026-final-ind-vs-sl-india-set-173-target-2992947"
-        },
-        {
-          "title": "ACC Women’s U19 : ఫైనల్‌కు భారత మహిళల జట్టు..",
-          "url": "https://prajasakti.com/te-IN/sports/cricket/indian-team-reaches-the-final-of-the-acc-women-under-19-asia-cup"
-        }
-      ]
-    },
-    {
-      "title": "പ്രതിഷേധം",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "മുഖ്യമന്ത്രിയുടെ അകമ്പടി വാഹനത്തിലെ റീൽസ് ചിത്രീകരണം; പിഴ പോരാ, കേസെടുക്കും വരെ പ്രതിഷേധം തുടരുമെന്ന് എഐവൈഎഫ്",
-          "url": "https://www.asianetnews.com/kerala-news/reels-shot-in-cm-escort-vehicle-aiyf-says-protests-will-continue-until-case-is-registered-articleshow-ikppe3d"
-        },
-        {
-          "title": "‘സര്‍ക്കാര്‍ പരിപാടിയുടെ റീലല്ലേ, അതിൽ എന്താണ് തെറ്റ്?; പത്മജയുടെ വരവും പോക്കും കേരളത്തിലെ പ്രധാന പ്രശ്നമല്ല’",
-          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/19/g-sudhakaran-escort-vehicle-reel-controversy-padmaja-venugopal.html"
-        },
-        {
-          "title": "മുഖ്യമന്ത്രിയുടെ അകമ്പടി വാഹനത്തിലെ റീൽസ് ചിത്രീകരണം; ക്രിമിനൽ കേസെടുക്കില്ല, പിഴ ചുമത്തും",
-          "url": "https://malayalam.news18.com/news/kerala/filming-reels-in-the-chief-ministers-escort-vehicle-no-criminal-case-to-be-registered-a-fine-will-be-imposed-nkn-ws-l-799083.html"
-        }
-      ]
-    },
-    {
-      "title": "google play arena",
-      "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "Six grandmasters, six clubs and MS Dhoni: all you need to know about chess at Google Play Arena",
-          "url": "https://chessbase.in/news-bites/google-play-arena-chess-lineup-format-tickets"
-        },
-        {
-          "title": "TVS Motor backs six esports clubs at Google Play Arena, with 12 bikes up for grabs",
-          "url": "https://www.adgully.com/post/25284/tvs-motor-backs-six-esports-clubs-at-google-play-arena-with-12-bikes-up-for-grabs"
-        },
-        {
-          "title": "NODWIN opens pathway to Dhoni’s esports team through Google Play Arena qualifiers, crosses 490,000+ registrations",
-          "url": "https://sportstar.thehindu.com/other-sports/dhoni-esports-team-mahi-clutchers-nodwin-gaming-google-play-arena-registrations-qualifiers-mumbai-lan-finale-india/article71813372.ece"
+          "title": "‘സ്വത്തുക്കൾ മുഴുവൻ ഭാര്യക്ക് എഴുതിക്കൊടുത്തു, ഇനി ഒന്നുമില്ല, അവൾ പുറത്താക്കിയാൽ പുറത്തുപോകണം’; വെളിപ്പെടുത്തലുമായി ബാല",
+          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/20/actor-bala-talks-about-wife-on-his-birthday-celebration.html"
         }
       ]
     }
