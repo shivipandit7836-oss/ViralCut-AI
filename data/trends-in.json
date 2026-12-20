@@ -2,182 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T17:27:59.784584+00:00",
+  "fetched_at": "2026-12-20T18:15:34.634278+00:00",
   "trends": [
     {
-      "title": "finn allen",
-      "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 09:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "piero hincapié",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 09:10:00 -0800",
-      "news": [
-        {
-          "title": "La crisis se agrava: todo lo que va mal en el Manchester United",
-          "url": "https://onefootball.com/es/noticias/la-crisis-se-agrava-todo-lo-que-va-mal-en-el-manchester-united-43995753"
-        },
-        {
-          "title": "Arteta rechaza las críticas sobre el «declive» de la Premier League antes de medirse al Manchester United: «Tiene el mejor nivel en 20 años»",
-          "url": "https://es-us.noticias.yahoo.com/deportes/arteta-rechaza-cr%C3%ADticas-declive-premier-090300114.html"
-        },
-        {
-          "title": "¡Gol de Piero Hincapié! Así fue el gran cabezazo del ecuatoriano en el Arsenal vs Manchester United",
-          "url": "https://www.365scores.com/es/news/gol-piero-hincapie-vs-manchester-united/"
-        }
-      ]
-    },
-    {
-      "title": "getafe vs levante",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 09:10:00 -0800",
-      "news": [
-        {
-          "title": "Watch Getafe vs Levante live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-getafe-v-levante/blta2b0cf41ef228af2"
-        },
-        {
-          "title": "Preview: Getafe vs Levante - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html"
-        },
-        {
-          "title": "Getafe vs Levante predictions today (5.30pm KO): Low-scoring hosts to edge it in a tight one",
-          "url": "https://www.squawka.com/en/news/previews/getafe-vs-levante-predictions-today-20-12-2026/"
-        }
-      ]
-    },
-    {
-      "title": "is scout evicted from bigg boss house",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 09:10:00 -0800",
-      "news": [
-        {
-          "title": "'Bigg Boss 20': ScoutOP Evicted From Salman Khan's Show",
-          "url": "https://news.abplive.com/entertainment/ott/bigg-boss-20-scoutop-tanmay-singh-evicted-from-salman-khan-s-show-1881010"
-        },
-        {
-          "title": "Bigg Boss 20 grand finale: ScoutOP evicted; top 2 announced",
-          "url": "https://www.siasat.com/bigg-boss-20-grand-finale-scoutop-evicted-top-2-announced-3605073/"
-        },
-        {
-          "title": "Scout OP's Emotional Journey Video Fuels Bigg Boss 20 Fin...",
-          "url": "https://x.com/i/trending/2133980961323045195"
-        }
-      ]
-    },
-    {
-      "title": "saudi arabia",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
-        },
-        {
-          "title": "Saudi coalition reports Houthi attack on Jeddah LPG firm",
-          "url": "https://www.thehindu.com/news/international/saudi-coalition-reports-houthi-attack-on-jeddah-lpg-firm/article71838216.ece"
-        },
-        {
-          "title": "Iran war updates: Houthis threaten Saudi ports after coalition hits Ras Isa",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
-        }
-      ]
-    },
-    {
-      "title": "tusshar kapoor",
-      "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Inside Golmaal 5 Star Tusshar Kapoor's Mumbai Home: Red Accents, Chandeliers, And Vintage Furniture",
-          "url": "https://www.ndtv.com/lifestyle/inside-golmaal-5-star-tusshar-kapoors-mumbai-home-red-accents-chandeliers-and-vintage-furniture-12486161"
-        },
-        {
-          "title": "Inside Tusshar Kapoor's Mumbai home: White interiors, glass panels, grand chandeliers, red and black acce",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-tusshar-kapoors-mumbai-home-white-interiors-glass-panels-grand-chandeliers-red-and-black-accents-and-a-vintage-room-with-football-nets-for-his-son/articleshow/136883122.cms"
-        },
-        {
-          "title": "Tusshar Kapoor Gives Fans a Peek Inside His Luxurious Mumbai Home as Farah Khan Visits for a Cooking Vlog",
-          "url": "https://www.iwmbuzz.com/movies/celebrities-movies/tusshar-kapoor-gives-fans-a-peek-inside-his-luxurious-mumbai-home-as-farah-khan-visits-for-a-cooking-vlog/2026/12/19"
-        }
-      ]
-    },
-    {
-      "title": "senne lammens",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Feyenoord gaat na rode kaart Van Persie hard onderuit tegen FC Twente",
-          "url": "https://www.ajaxshowtime.com/voetbalnieuws/feyenoord-gaat-na-rode-kaart-van-persie-hard-onderuit-tegen-fc-twente"
-        },
-        {
-          "title": "LIVE (17u30). Senne Lammens start en Youri Tielemans op de bank bij Manchester United, dat virtueel laatste staat in de Premier League",
-          "url": "https://www.hln.be/premier-league/live-17u30-senne-lammens-start-en-youri-tielemans-op-de-bank-bij-manchester-united-dat-virtueel-laatste-staat-in-de-premier-league~a03aa390/"
-        },
-        {
-          "title": "Het is vijf voor twaalf voor Manchester United: recordkampioen staat laatste in Premier League",
-          "url": "https://sportnieuws.nl/buitenlands-voetbal/nieuws/het-is-vijf-voor-twaalf-voor-manchester-united-recordkampioen-staat-laatste-in-premier-league-2026122015521532233/"
-        }
-      ]
-    },
-    {
-      "title": "al nassr",
-      "traffic": "10000+",
-      "published_at": "Sun, 20 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "Licensable picture: Aftermath of an explosion at Chinakuri No. 3 coal mine near Asansol",
-          "url": "https://www.reutersconnect.com/item/aftermath-of-an-explosion-at-chinakuri-no-3-coal-mine-near-asansol/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkJBUEEyNlhIWA"
-        },
-        {
-          "title": "Licensable picture: Aftermath of an explosion at Chinakuri No. 3 coal mine near Asansol",
-          "url": "https://www.reutersconnect.com/item/aftermath-of-an-explosion-at-chinakuri-no-3-coal-mine-near-asansol/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFBUEE3SzRESg"
-        },
-        {
-          "title": "Licensable picture: LaLiga - Celta Vigo v Atletico Madrid",
-          "url": "https://www.reutersconnect.com/item/laliga-celta-vigo-v-atletico-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxQTUzWVc"
-        }
-      ]
-    },
-    {
-      "title": "tabu",
+      "title": "pakistan women's national cricket team vs west indies women match scorecard",
       "traffic": "2000+",
-      "published_at": "Sun, 20 Dec 2026 08:40:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 10:00:00 -0800",
       "news": [
         {
-          "title": "Nagarjuna's Stunning Revelation: 'I Bought A House For Tabu'",
-          "url": "https://www.rediff.com/movies/report/nagarjunas-stunning-revelation-i-bought-a-house-for-tabu/20261217.htm"
+          "title": "WI-W vs PAK-W Cricket Scorecard, 2nd ODI at Roseau, December 17, 2026",
+          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-2nd-odi-1564612/full-scorecard"
         },
         {
-          "title": "Nagarjuna Talks Tabu, Gets Nostalgic on Chiranjeevi’s Talk Show",
-          "url": "https://www.deccanchronicle.com/entertainment/ott/nagarjuna-talks-tabu-gets-nostalgic-on-chiranjeevis-talk-show-2015431"
+          "title": "Henry, Campbelle power WI to win in Dominica high-scorer",
+          "url": "https://www.cricbuzz.com/cricket-news/141338/henry-campbell-power-wi-to-win-in"
         },
         {
-          "title": "Nagarjuna slams Netflix for 'clickbaiting' his remarks about Tabu | 'Don't owe anyone explanation except my family' | Inshorts",
-          "url": "https://inshorts.com/en/news/nagarjuna-slams-netflix-for--clickbaiting--his-remarks-about-tabu-1797589786352"
+          "title": "JOB NOT YET DONE",
+          "url": "https://trinidadexpress.com/sports/local/job-not-yet-done/article_0ef8722a-9e6a-4f90-91f8-4b1803203f87.html"
         }
       ]
     },
     {
-      "title": "alavés vs elche",
+      "title": "bb 20 voting",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 08:40:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 10:00:00 -0800",
       "news": [
         {
-          "title": "El Elche CF quiere atragantarse con el turrón y no con el descenso",
-          "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso"
+          "title": "Bigg Boss 20: Qazi Touqeer’s brother hints at ‘upsetting news’ ahead of grand finale; leaves fans worried",
+          "url": "https://www.aninews.in/news/entertainment/bollywood/bigg-boss-20-qazi-touqeer8217s-brother-hints-at-8216upsetting-news8217-ahead-of-grand-finale-leaves-fans-worried16020261220212203/"
         },
         {
-          "title": "El Alavés persigue corroborar su racha ante el Elche",
-          "url": "https://www.noticiasdealava.eus/alaves/2026/12/20/alaves-elche-laliga-previa-11874168.html"
+          "title": "Qazi Touqeer's Brother Touseef Gets Electric Shock At Mumbai Event, Video Goes Viral",
+          "url": "https://www.ndtv.com/entertainment/qazi-touqeers-brother-touseef-suffers-electric-shock-at-qazi-touqeers-mumbai-fan-meet-video-goes-viral-12486878"
         },
         {
-          "title": "Sánchez Flores hace un «llamamiento» para llenar Mendizorroza",
-          "url": "https://www.elcorreo.com/alaves/alaves-sanchez-flores-llamamiento-llenar-mendizorroza-20261220202110-nt.html"
+          "title": "Kuch Khabrein Aa Rahi Hain, Jo Dukhad Hai: Qazi Touqeers Brother Shares Cryptic VIDEO Ahead Of Bigg Boss 20",
+          "url": "https://www.freepressjournal.in/entertainment/kuch-khabrein-aa-rahi-hain-jo-dukhad-hai-qazi-touqeers-brother-shares-cryptic-video-ahead-of-bigg-boss-20-grand-finale-leaves-netizens-worried-watch"
+        }
+      ]
+    },
+    {
+      "title": "vote",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 10:00:00 -0800",
+      "news": [
+        {
+          "title": "Thea Ferrell, Isaac Morckel win Anderson Aid Pest Control Stark Athlete of the Week vote",
+          "url": "https://sports.yahoo.com/high-school-sports/articles/thea-ferrell-isaac-morckel-win-164211050.html"
+        },
+        {
+          "title": "Vote for Anderson Aid Pest Control Stark County Athlete of the Week Dec. 7-12",
+          "url": "https://www.cantonrep.com/story/sports/high-school/athlete-of-the-week/2026/12/15/stark-county-athlete-of-the-week-vote-anderson-aid-pest-control/93122807007/"
+        },
+        {
+          "title": "Vote for Anderson Aid Pest Control Stark County Athlete of the Week Dec. 7-12",
+          "url": "https://sports.yahoo.com/high-school-sports/articles/vote-anderson-aid-pest-control-104622081.html"
+        }
+      ]
+    },
+    {
+      "title": "harry maguire",
+      "traffic": "100+",
+      "published_at": "Sun, 20 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "Harry Maguire Net Worth 2026: Salary, Man Utd Contract and Career",
+          "url": "https://www.bbntimes.com/financial/harry-maguire-net-worth-2026-salary-man-utd-contract-and-career"
+        },
+        {
+          "title": "'The penalty is scandalous!' - Ian Wright and Roy Keane blast controversial penalty in Arsenal vs Man Utd as Red Devils hit rock bottom",
+          "url": "https://www.goal.com/en-in/news/-penalty-scandalous-ian-wright-roy-keane-controversial-arsenal-man-utd-/bltea7bc3dd0d9d1dd6"
+        },
+        {
+          "title": "Why Arsenal fans are booing Man Utd’s Harry Maguire after penalty controversy",
+          "url": "https://www.independent.co.uk/sport/football/harry-maguire-booing-arsenal-fans-why-b3105982.html"
+        }
+      ]
+    },
+    {
+      "title": "genoa vs udinese",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "Genoa vs Udinese: Italian Serie A stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c6pw4gkz075nt"
+        },
+        {
+          "title": "Preview: Genoa vs Udinese - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-udinese-prediction-team-news-lineups_611432.html"
+        },
+        {
+          "title": "Watch Genoa vs Udinese live today: who is showing the match on TV and streaming?",
+          "url": "https://www.goal.com/en-in/news/watch-genoa-vs-udinese-live-today-who-is-showing-the-match-on-tv-and-streaming/bltde635aaa2ed7b052"
+        }
+      ]
+    },
+    {
+      "title": "prison break",
+      "traffic": "100+",
+      "published_at": "Sun, 20 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "Mahany Park shooter Eric Abril attempted to escape from prison, officials say",
+          "url": "https://www.cbsnews.com/sacramento/news/mahany-park-shooter-eric-abril-attempted-prison-escape/"
+        },
+        {
+          "title": "Eric Abril, the man behind deadly 2023 Roseville park shootout, tries to escape prison",
+          "url": "https://www.kcra.com/article/eric-abril-attempted-prison-escape/74734958"
+        },
+        {
+          "title": "Convicted murderer attempts escape from California Men’s Colony",
+          "url": "https://www.ksby.com/san-luis-obispo/convicted-murderer-attempts-escape-from-california-mens-colony"
+        }
+      ]
+    },
+    {
+      "title": "pedro pascal",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "‘Fallout’ Meets the MCU in Pedro Pascal’s Latest Streaming Sensation",
+          "url": "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/"
+        },
+        {
+          "title": "‘Fallout’ Meets the MCU in Pedro Pascal’s Latest Streaming Sensation",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/fallout-meets-mcu-pedro-pascal-170012429.html"
+        },
+        {
+          "title": "Pedro Pascal & Tony Gilroy: No Fights, Just Star Wars Love!",
+          "url": "https://www.yahoo.com/entertainment/videos/pedro-pascal-tony-gilroy-no-170000311.html"
+        }
+      ]
+    },
+    {
+      "title": "england cricket team vs south africa national cricket team",
+      "traffic": "20000+",
+      "published_at": "Sun, 20 Dec 2026 09:40:00 -0800",
+      "news": [
+        {
+          "title": "South Africa vs England: Stephen Fleming era starts with statement win for tourists in first Test",
+          "url": "https://www.bbc.com/sport/cricket/articles/cw055jgm3dn2o"
+        },
+        {
+          "title": "'We've waited so long for a player like this' - Conrad on Ackerman",
+          "url": "https://www.cricinfo.com/story/marques-ackerman-century-shows-the-batter-sa-were-looking-for-1567733"
+        },
+        {
+          "title": "England deliver statement win after Atkinson and Robinson end South Africa resistance",
+          "url": "https://www.theguardian.com/sport/2026/dec/20/england-beat-south-africa-first-test-day-four-match-report-cricket"
+        }
+      ]
+    },
+    {
+      "title": "ben white",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 09:40:00 -0800",
+      "news": [
+        {
+          "title": "Bruno Fernandes sums up Man Utd's shooting problem as Ben White's overlaps unlock Arsenal - The Radar",
+          "url": "https://www.skysports.com/football/news/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar"
+        },
+        {
+          "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+          "url": "https://www.bbc.com/sport/football/articles/cm79p57xg881o"
+        },
+        {
+          "title": "Even if they beat Arsenal, Manchester United will go into Christmas with their worst record in a century!",
+          "url": "https://www.goal.com/en-in/news/even-if-they-beat-arsenal-manchester-united-will-go-into-christmas-with-their-worst-record-in-a-century/blt02c554c04bef9f8b"
+        }
+      ]
+    },
+    {
+      "title": "rc celta de vigo vs atlético madrid",
+      "traffic": "1000+",
+      "published_at": "Sun, 20 Dec 2026 09:30:00 -0800",
+      "news": [
+        {
+          "title": "Celta Vigo vs Atlético Madrid: Spanish La Liga stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cq1436vxmpk2t"
+        },
+        {
+          "title": "After three stumbles, Atletico regain their balance and tighten the squeeze on Real Madrid",
+          "url": "https://www.goal.com/en-in/news/after-three-stumbles-atletico-regain-their-balance-and-tighten-the-squeeze-on-real-madrid/blt1eb4f200cba1700f"
+        },
+        {
+          "title": "Celta - Atletico LIVE. LALIGA EA Sports latest updates",
+          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-live.html"
         }
       ]
     }
