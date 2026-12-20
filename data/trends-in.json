@@ -2,182 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T05:33:18.787543+00:00",
+  "fetched_at": "2026-12-20T06:48:39.442151+00:00",
   "trends": [
     {
-      "title": "quentin grimes",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 21:20:00 -0800",
+      "title": "సోనీ బేకర్",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
       "news": [
         {
-          "title": "Lakers' Quentin Grimes Sends Clear Message About Team's Blown Leads",
-          "url": "https://sports.yahoo.com/nba/articles/lakers-quentin-grimes-sends-clear-191135385.html"
+          "title": "Rs 24 Crore In First Ever IPL Auction: Sonny Baker Explains Reason Behind Stunning Bid",
+          "url": "https://sports.ndtv.com/ipl-2027/rs-24-crore-in-first-ever-ipl-auction-sonny-baker-explains-reason-behind-stunning-bid-12486012"
         },
         {
-          "title": "Lakers Struggle to Protect Leads After Narrow Timberwolves Win",
-          "url": "https://demokratis.co.id/en/lakers-blown-leads-timberwolves-win"
+          "title": "Sonny Baker, who got ₹24 crore deal with Delhi Capitals, followed IPL auction on ‘dodgy YouTube stream’: Originally I wanted to ignore it | Cricket",
+          "url": "https://www.hindustantimes.com/cricket/sonny-baker-who-got-rs-24-crore-deal-with-delhi-capitals-followed-ipl-auction-on-dodgy-youtube-stream-originally-i-wanted-to-ignore-it-101797657774740.html"
         },
         {
-          "title": "The Lakers' biggest opponent has been themselves",
-          "url": "https://www.thesportingtribune.com/2026/12/12/the-lakers-biggest-opponent-has-been-themselves"
+          "title": "IPL riches won't distract Baker from England duties, says Root",
+          "url": "https://www.thehindu.com/sport/cricket/ipl-riches-wont-distract-baker-from-england-duties-says-root/article71826043.ece"
         }
       ]
     },
     {
-      "title": "सीमेंट",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 21:20:00 -0800",
+      "title": "us supplement",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
       "news": [
         {
-          "title": "गोंडा में नकली सीमेंट फैक्ट्री का भंडाफोड़... 4 ब्रांड के नाम पर पैकिंग, 1030 बोरियां बरामद, गोदाम सील",
-          "url": "https://www.aajtak.in/uttar-pradesh/story/gonda-fake-cement-factory-busted-warehouse-1030-bags-sealed-lcla-strc-2726291-2026-12-20"
+          "title": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront",
+          "url": "https://pharma.economictimes.indiatimes.com/news/mergers-and-acquisitions/aurobindo-acquires-us-supplements-firm-lightning-intermediate-for-115-mn-upfront/136870479"
         },
         {
-          "title": "Gonda News: फैक्टरी संचालक व गोदाम मालिक पर एफआईआर",
-          "url": "https://www.amarujala.com/uttar-pradesh/gonda/fir-against-factory-operator-and-warehouse-owner-gonda-news-c-100-1-slko1026-172053-2026-12-19"
+          "title": "Aurobindo Pharma acquires 70% in U.S. supplements firm Lightning Intermediate for $115.5 million",
+          "url": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece"
         },
         {
-          "title": "कानपुर में नकली सीमेंट फैक्ट्री पर कार्रवाई में पुलिस की ढिलाई, मुख्य आरोपी अब गिरफ्त से बाहर",
-          "url": "https://www.jagran.com/uttar-pradesh/kanpur-city-kanpur-fake-cement-factory-police-probe-stalls-political-links-40474572.html"
+          "title": "Aurobindo Pharma to Acquire 70% Stake in US Supplements Business for USD 115.5 Million",
+          "url": "https://medicaldialogues.in/news/industry/pharma/aurobindo-pharma-to-acquire-70-stake-in-us-supplements-business-for-usd-1155-million-185653"
         }
       ]
     },
     {
-      "title": "செய்தி",
+      "title": "ఎయిర్ ఇండియా",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
+      "news": [
+        {
+          "title": "Cooking Oil: విమాన ఇంధనంలో.. ‘వాడిన వంటనూనె’",
+          "url": "https://www.eenadu.net/telugu-news/business/air-india-uses-cooking-oil-based-fuel-on-delhi-london-flight/0101/126231348"
+        },
+        {
+          "title": "వాడి పడేసిన వంట నూనెతో ఎగిరిన విమానం.. భారత్‌ సరికొత్త చరిత్ర!",
+          "url": "https://telugu.oneindia.com/news/india/air-india-operates-historic-delhi-to-london-flight-using-sustainable-aviation-fuel-made-from-used-co-519861.html"
+        },
+        {
+          "title": "వాడిన వంట నూనే ఇంధనంగా లండన్‌కు విమానం.. చరిత్ర సృష్టించిన ఎయిర్ ఇండియా!",
+          "url": "https://www.ap7am.com/tn/890745/air-india-creates-history-with-london-flight-using-used-cooking-oil"
+        }
+      ]
+    },
+    {
+      "title": "kashmir life",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
+      "news": [
+        {
+          "title": "Cold Tightens Grip on Kashmir as MeT Predicts Wet Spell",
+          "url": "https://kashmirlife.net/cold-tightens-grip-on-kashmir-as-met-predicts-wet-spell-466118/"
+        },
+        {
+          "title": "Snowfall turns Thanalla village into a winter wonderland | Aerial visuals capture its natural beauty | Inshorts",
+          "url": "https://inshorts.com/en/news/snowfall-turns-thanalla-village-into-a-winter-wonderland-1797690832982"
+        },
+        {
+          "title": "Biting cold grips Kashmir resorts as Gulmarg temperature drops to -11.2°C",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/biting-cold-grips-kashmir-resorts-as-gulmarg-temperature-drops-to-112c/article71830891.ece"
+        }
+      ]
+    },
+    {
+      "title": "ജീവനാംശം",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
+      "news": [
+        {
+          "title": "കുറഞ്ഞ കാലത്തെ ലിവിങ് ഇൻ ബന്ധം; ജീവനാംശം അവകാശപ്പെടാനാകില്ലെന്ന് സുപ്രീംകോടതി | കുറഞ്ഞ കാലത്തെ ലിവിങ് ഇന്‍ ബന്ധം; ജീവനാംശം അവകാശപ്പെടാനാകില്ലെന്ന് സുപ്രീംകോടതി",
+          "url": "https://www.mathrubhumi.com/news/india/supreme-court-short-term-live-in-relationship-maintenance-ruling-t4gnc2g7"
+        },
+        {
+          "title": "ഹ്രസ്വകാല ബന്ധത്തിൽ ജീവനാംശം തേടാനാവില്ലെന്ന് സുപ്രീംകോടതി",
+          "url": "https://pathanamthittamedia.com/supreme-court-rules-that-maintenance-cannot-be-claimed-in-a-short-term-relationship/"
+        },
+        {
+          "title": "ഹ്രസ്വകാല ബന്ധത്തിൽ ജീവനാംശം ആവശ്യപ്പെടാനാകില്ലെന്ന് സുപ്രീം കോടതി",
+          "url": "https://www.kvartha.com/news/national/supreme-court-maintenance-short-term-relationship/cid19741295.htm"
+        }
+      ]
+    },
+    {
+      "title": "philippines vs singapore",
       "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 22:20:00 -0800",
       "news": [
         {
-          "title": "Today Headlines | மாலை 6 மணி தலைப்புச் செய்திகள் (19.12.2026) | 6 PM Headlines | Thanthi TV",
-          "url": "https://www.thanthitv.com/headlines/6-pm-headlines-19122026"
+          "title": "PHI vs SIN, 6th Match, Thailand T20I Tri-Series, 2026 - Commentary",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/185802/phi-vs-sin-6th-match-thailand-t20i-tri-series-2026"
         },
         {
-          "title": "Today Headlines - DECEMBER 19 2026 | மாலை தலைப்புச் செய்திகள் | Evening Headlines | Maalaimalar",
-          "url": "https://www.maalaimalar.com/video/today-headlines-december-19-2026-evening-headlines-evening-headlines-maalaimalar"
+          "title": "PHI 162/4 (20) vs SIN 163/7 (Richard Goodwin 1(1) Josef Doctora 25(15)) | Philippines vs Singapore, 3rd Match, Thailand T20I Tri-Series, 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/185799/phi-vs-sin-3rd-match-thailand-t20i-tri-series-2026"
         },
         {
-          "title": "Today Headlines | இரவு 7 மணி தலைப்புச் செய்திகள் (19.12.2026) | 7 PM Headlines | Thanthi TV",
-          "url": "https://www.thanthitv.com/headlines/7-pm-headlines-19122026"
+          "title": "Singapore beat Philippines by 1 run",
+          "url": "https://bangla.aajtak.in/live-score/cricket/singapore-philippines-live-cricket-scorecard-276954"
         }
       ]
     },
     {
-      "title": "सोहेल ख़ान",
+      "title": "ಅನಿಲ್ ಕುಂಬ್ಳೆ",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 21:00:00 -0800",
-      "news": []
+      "published_at": "Sat, 19 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "ಹುಟ್ಟೂರಿಗೆ ಭೇಟಿ ನೀಡಿದ ಅನಿಲ್‌ ಕುಂಬ್ಳೆ, ‘BHAT ‘N’ BHAT’ ಫುಡ್‌ಗೆ ಮನಸೋತ ಸ್ಪಿನ್‌ ದಿಗ್ಗಜ",
+          "url": "https://kannada.asianetnews.com/bengaluru-urban/anil-kumble-visits-bhat-n-bhat-family-hometown-homemade-food-products-kvn/articleshow-is70qx2"
+        },
+        {
+          "title": "619 ಟೆಸ್ಟ್ ವಿಕೆಟ್‌ಗಳ ಒಡೆಯನಿಗೆ ತವರಿನ ಮಣ್ಣಿನಲ್ಲಿ ಸಿಕ್ಕ ಗೌರವ; ಅನಿಲ್ ಕುಂಬ್ಳೆ ಫೋಟೋ ಹಿಂದಿದೆ ಭಾವನಾತ್ಮಕ ಕಥೆ",
+          "url": "https://kannada.asianetnews.com/cricket-sports/anil-kumble-gets-a-road-named-after-him-in-kerala-his-pose-in-front-of-the-signboard-goes-viral/articleshow-sznxxa7"
+        },
+        {
+          "title": "ರಾಹುಲ್, ಉತ್ತಪ್ಪ ಅಲ್ಲ! ಕುಂಬ್ಳೆ ಕ್ಯಾಪ್ಟನ್ಸಿಯಲ್ಲಿ IPLನಲ್ಲಿ ಗರ್ಜಿಸಿದ್ದ ಈ ಕನ್ನಡಿಗನ ಕ್ರೇಜ್ 17 ವರ್ಷವಾದ್ರೂ ತಗ್ಗಿಲ್ಲ",
+          "url": "https://kannada.asianetnews.com/cricket-sports/manish-pandey-played-for-rcb-under-kumble-ipl-craze-after-17-years/articleshow-3lu07tq"
+        }
+      ]
     },
     {
-      "title": "சோனியா காந்தி",
+      "title": "ஹர்மன்பிரீத் கவுர்",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 22:10:00 -0800",
+      "news": [
+        {
+          "title": "மகளிா் தொடரையும் வெல்ல முனைப்பு",
+          "url": "https://www.dinamani.com/sports/cricket/2026/Dec/19/determined-to-win-the-womens-series-as-well"
+        },
+        {
+          "title": "IND-W vs SA-W: 2 ரன்னில் ஹாட்ரிக் சதத்தை தவறவிட்ட ஹர்மன்பிரீத்.. தென்னாப்பிரிக்க தொடரை வென்ற இந்தியா",
+          "url": "https://tamil.mykhel.com/cricket/ind-w-vs-sa-w-odi-harmanpreet-kaur-hit-98-runs-and-sayali-satghare-took-4-wicket-haul-seal-india-women-129025.html"
+        },
+        {
+          "title": "2-வது ஒருநாள் போட்டி: டாஸ் வென்ற இந்திய பெண்கள் அணி பேட்டிங் தேர்வு",
+          "url": "https://www.dailythanthi.com/sports/cricket/india-opts-to-bat-after-winning-the-toss-in-2nd-odi"
+        }
+      ]
+    },
+    {
+      "title": "रबर बैंड",
       "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 21:00:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "குடியுரிமை பெறும் முன்பே வாக்காளர் பட்டியலில் சோனியா பெயர் - எஃப்ஐஆர் பதிய டெல்லி நீதிமன்றம் உத்தரவு",
-          "url": "https://www.hindutamil.in/news/india/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship"
+          "title": "वंदे भारत में महिला के खाने से निकला रबर बैंड, शिकायत करने पहुंची तो पैंट्री मैनेजर ने कही ये बात",
+          "url": "https://www.aajtak.in/trending/story/vande-bharat-meal-rubber-band-woman-complaint-irctc-action-caterer-rttw-dskc-2726267-2026-12-20"
         },
         {
-          "title": "அரசியல் உள்நோக்கம் கொண்டது: சோனியா காந்தி குடியுரிமை விவகாரத்தில் பிரியங்கா காந்தி கருத்து!",
-          "url": "https://www.dinamani.com/india/2026/Dec/19/politically-motivated-priyanka-gandhis-comment-on-the-sonia-gandhi-citizenship-issue"
+          "title": "वंदे भारत के खाने में मिला रबर बैंड, IRCTC ने दी प्रतिक्रिया | हम भरोसा दिलाते हैं कि ऐसी घटना दोबारा न हो, इसके लिए... | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%B5-%E0%A4%A6--%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%95--%E0%A4%96-%E0%A4%A8--%E0%A4%AE---%E0%A4%AE-%E0%A4%B2--%E0%A4%B0%E0%A4%AC%E0%A4%B0-%E0%A4%AC--%E0%A4%A1--irctc-%E0%A4%A8--%E0%A4%A6--%E0%A4%AA-%E0%A4%B0%E0%A4%A4-%E0%A4%95-%E0%A4%B0-%E0%A4%AF--1797732301000"
         },
         {
-          "title": "வாக்காளர் பட்டியல் விவகாரம்; சோனியா காந்திக்கு எதிராக எஃப்.ஐ.ஆர் பதிவு செய்ய உத்தரவிட்ட டெல்லி நீதிமன்றம் கூறியது என்ன?",
-          "url": "https://tamil.indianexpress.com/india/delhi-court-said-while-ordering-fir-against-sonia-gandhi-in-electoral-rolls-case-12928668"
+          "title": "वंदे भारत के खाने में मिला प्लास्टिक का रबर बैंड, महिला यात्री ने तुरंत खोली पोल; रेलवे को देनी पड़ी सफाई",
+          "url": "https://www.amarujala.com/bizarre-news/plastic-rubber-band-found-in-vande-bharat-meal-female-passenger-exposes-incident-railways-issue-clarification-2026-12-19"
         }
       ]
     },
     {
-      "title": "पश्चिमी विक्षोभ",
-      "traffic": "200000+",
-      "published_at": "Sat, 19 Dec 2026 20:50:00 -0800",
-      "news": [
-        {
-          "title": "शीतलहर से कांपा उत्तर प्रदेश, पश्चिमी हवाओं ने बढ़ाई ठंड, मेरठ में सबसे सर्द रात",
-          "url": "https://navbharatlive.com/uttar-pradesh/uttar-pradesh-weather-update-20-december-2026-cold-wave-fog-alert-winter-npp09"
-        },
-        {
-          "title": "कहीं घना कोहरा तो कहीं शीतलहर का असर, कड़ाके की ठंड के बीच दिल्ली-UP समेत 10 राज्यों में घनी धुंध का अलर्ट",
-          "url": "https://www.aajtak.in/india/news/story/dense-fog-cold-wave-alert-delhi-up-10-states-weather-update-ntc-aktw-dskc-2725399-2026-12-19"
-        },
-        {
-          "title": "यूपी का मौसम: तीन दिन तक रहेगा कोहरे का असर, इन 11 जिलों में रेड अलर्ट; यहां के लिए शीत लहर की चेतावनी",
-          "url": "https://www.amarujala.com/lucknow/up-fog-to-persist-across-the-state-for-three-days-red-alert-issued-for-11-districts-2026-12-19"
-        }
-      ]
-    },
-    {
-      "title": "മമ്മൂട്ടി",
+      "title": "bihar cm",
       "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 20:50:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "മമ്മൂക്ക.. ചെറുപ്പക്കാര്‍ക്ക് കൂടെ ഗ്യാപ്പ് കൊടുത്തൂടെ...; പുതിയ ലുക്കില്‍ സോഷ്യല്‍ മീഡിയ തൂക്കി താരം",
-          "url": "https://www.doolnews.com/new-look-of-mammootty-in-mattanchhery-mafia-goes-viral-64-159.html"
+          "title": "Prashant Kishor questions Adani's higher power tariff in Bihar, cites Rs 51,000 crore cost",
+          "url": "https://www.telegraphindia.com/india/prashant-kishor-questions-adanis-pirpainti-plant-over-rs-6-10-tariff-rs-51000-crore-cost/cid/2195002"
         },
         {
-          "title": "Mammootty: മോഹൻലാലിന് പിന്നാലെ താടിയെടുത്ത് മമ്മൂട്ടിയും! കൊമ്പൻ മീശ കിടുക്കിയെന്ന് പ്രതികരണങ്ങൾ | Mammootty Stuns Fans With New Look: Megastar Shaves Beard, Photo Trending Online",
-          "url": "https://www.malayalamtv9.com/entertainment/mammootty-stuns-fans-with-new-look-megastar-shaves-beard-photo-trending-online-2258240.html"
+          "title": "'If you take Rs 10,000 and vote, how will there be jobs?' Prashant Kishor to Bihar women voters",
+          "url": "https://timesofindia.indiatimes.com/india/if-you-take-rs10000-and-vote-how-will-there-be-jobs-prashant-kishor-to-bihar-women-voters/articleshow/136848883.cms"
         },
         {
-          "title": "മെ​ഗാസ്റ്റാറിനൊപ്പം മോളീവുഡ് പ്രിൻസ്; മമ്മൂട്ടിയും നസ്ലെനും ആസിഫും ഒന്നിക്കുന്ന 'മട്ടാഞ്ചേരി മാഫിയ' ചിത്രീകരണം ആരംഭിക്കുന്നു",
-          "url": "https://www.samakalikamalayalam.com/movie-news/filming-for-mattancherry-mafia-begins"
-        }
-      ]
-    },
-    {
-      "title": "শ্রেয়া ঘোষাল",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 20:50:00 -0800",
-      "news": [
-        {
-          "title": "কৃত্রিম বুদ্ধিমত্তার সাহায্যে শ্রেয়ার কণ্ঠ নকল করা যাবে না! একাধিক সংস্থার বিরুদ্ধে কড়া নির্দেশ হাই কোর্টের",
-          "url": "https://www.anandabazar.com/entertainment/high-court-protects-singer-shreya-ghoshals-personality-rights-restrains-unauthorized-ai-voice-cloning-and-deepfake-content-dgtl/cid/1733926"
-        },
-        {
-          "title": "আর এআই দিয়ে নকল করা যাবে না শ্রেয়া ঘোষালের কণ্ঠ, কড়া নির্দেশ বম্বে হাই কোর্টের",
-          "url": "https://www.sangbadpratidin.in/app/entertainment/bombay-hc-bans-ai-platforms-from-cloning-shreya-ghoshal-voice/pid/1480337/"
-        },
-        {
-          "title": "সিনেমা দেখতে গিয়ে ব্যাগে ডিম? কলকাতা চলচ্চিত্র উৎসবে নিষিদ্ধ সামগ্রীর তালিকায় চমক!",
-          "url": "https://bengali.indianexpress.com/entertainment/32-kiff-restricted-items-egg-entry-rules-12928123"
-        }
-      ]
-    },
-    {
-      "title": "राशियाँ",
-      "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 20:40:00 -0800",
-      "news": [
-        {
-          "title": "Aaj ka Rashifal 20 दिसंबर 2026: कुंभ राशि वालों को प्रोपर्टी का होगा लाभ, जानें क्या कहती है आपकी राशि",
-          "url": "https://www.aajtak.in/religion/rashiphal/story/aaj-ka-rashifal-20-december-2026-mesh-to-meen-ravivaar-rashi-daily-horoscope-today-in-hindi-dskc-2725828-2026-12-20"
-        },
-        {
-          "title": "लव राशिफल 20 दिसंबर 2026: तुला और धनु वालों को पार्टनर से मिल सकता है सरप्राइज, प्रेम जीवन में सुखद बदलाव आ",
-          "url": "https://www.indiatv.in/rashifal/20-december-2026-sunday-love-rashifal-ravivar-ka-prem-rashifal-mesh-to-meen-all-12-zodiac-signs-today-love-horoscope-2026-12-20-1260528"
-        },
-        {
-          "title": "मूलांक 2 और 6 के लिए लकी रहेगा रविवार, दूसरों से ज्यादा उम्मीदें न करें; पढ़ें 20 दिसंबर का अंक राशिफल",
-          "url": "https://www.jagran.com/astrology/numerology-aaj-ka-ank-rashifal-20-december-2026-ravivaar-daily-numerology-horoscope-mulank-1-to-9-40474195.html"
-        }
-      ]
-    },
-    {
-      "title": "ડિસેમ્બર ૨૦",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 20:40:00 -0800",
-      "news": [
-        {
-          "title": "અમદાવાદમાં 20મીએ પ્રથમવાર ગુજરાત રાજ્ય શિક્ષણ સંમેલન: 2500થી વધુ અધ્યાપકો જોડાશે",
-          "url": "https://www.divyabhaskar.co.in/local/gujarat/patan/news/more-than-2500-teachers-will-join-dbp-140028759.html"
-        },
-        {
-          "title": "વિકસિત ભારત 2047ના નિર્માણમાં અધ્યાપકોની ભૂમિકા પર થશે મંથન, અમદાવાદમાં પ્રથમવાર રાજ્યકક્ષાનું સંમેલન યોજાશે",
-          "url": "https://www.gstv.in/news/gujarat/ahmedabad/the-role-of-teachers-in-building-a-developed-india-by-2047-will-be-discussed-and-for-the-first-time-a-state-level-conference-will-be-held-in-ahmedabad"
-        },
-        {
-          "title": "Gujarat News Today : આજે 20 ડિસેમ્બર 2026 ના દિવસે શું થશે ગુજરાતમાં?",
-          "url": "https://www.gujaratfirst.com/gandhinagar/gujarat-news-today-latest-news-from-gujarat-news-20-december-2026-read-full-article-on-gujarat-first/361653/"
+          "title": "Nitish is gone, now play cymbals: PK's Rs 10,000 jab at Bihar voters over jobs",
+          "url": "https://www.indiatoday.in/india/story/prashant-kishor-bihar-voters-women-jobs-nitish-kumar-cash-for-votes-3063960-2026-12-18"
         }
       ]
     }
