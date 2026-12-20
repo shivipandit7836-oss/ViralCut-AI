@@ -2,185 +2,171 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T09:33:03.148784+00:00",
+  "fetched_at": "2026-12-20T10:30:22.238525+00:00",
   "trends": [
     {
-      "title": "lhuan-dre pretorius",
+      "title": "प्रधानमंत्री",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "'सीएम कमल योजना' की पहली किस्त की डेट आ गई, PM मोदी खाते में भेजेंगे रुपये; जान लें डिटेल",
+          "url": "https://www.indiatv.in/uttar-pradesh/pm-modi-to-transfer-first-installment-of-cm-kamal-yojana-to-eligible-women-on-dec-22-2026-12-20-1260644"
+        },
+        {
+          "title": "UP की महिलाओं के लिए बड़ी सौगात: 22 दिसंबर को PM मोदी जारी करेंगे CM-कमल योजना की पहली किस्त",
+          "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-first-installment-pm-modi-to-release-10000-rupees-varanasi-december-22-ntc-apdy-dskc-2726502-2026-12-20"
+        },
+        {
+          "title": "CM Kamal Yojana: 22 दिसंबर को महिलाओं के खाते में आएंगे ₹10,000, वाराणसी से PM मोदी जारी करेंगे पहली किस्त!",
+          "url": "https://www.jagran.com/business/biz-pm-modi-to-release-cm-kamal-yojana-first-installment-22-december-10000-varanasi-40475124.html"
+        }
+      ]
+    },
+    {
+      "title": "ওয়েস্ট বেঙ্গল",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "শিল্পে পিছিয়ে থাকা অঞ্চলে বাড়তি ভর্তুকি, প্রতি তিন বছর অন্তর মহকুমা ধরে মূল্যায়ন করবে শিল্প দফতর",
+          "url": "https://www.anandabazar.com/west-bengal/additional-incentives-for-industrially-underdeveloped-regions-industry-department-to-review-subdivision-wise-status-every-three-years-dgtl/cid/1734301"
+        },
+        {
+          "title": "পিছিয়ে পড়া এলাকায় লগ্নি করলে রাজ্যের বাড়তি আর্থিক সুবিধায় ভারসাম্যের দিশা দেখছে শিল্পমহল",
+          "url": "https://www.thewall.in/business/west-bengal-industrial-policy-43-backward-subdivisions-thrust-area-incentives-bandana-yadav/tid/212213"
+        },
+        {
+          "title": "Investment Policy: শিল্পায়নে বড় পদক্ষেপ বাংলার! ৬৯টির মধ্যে ৪৩টি মহকুমাকে অগ্রাধিকার",
+          "url": "https://kolkata24x7.in/kolkata/west-bengal-industrial-investment-policy/"
+        }
+      ]
+    },
+    {
+      "title": "ರೋಹಿತ್ ಶರ್ಮಾ",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "ಅಂದು 208, ಇಂದು 116; ರೋಹಿತ್ ಶರ್ಮಾ ಪಾಲಿಗೆ ಡಿಸೆಂಬರ್ 13 ಯಾಕಿಷ್ಟು ಸ್ಪೆಷಲ್ ಗೊತ್ತಾ?",
+          "url": "https://kannada.asianetnews.com/relationship/rohit-sharma-century-wedding-anniversary-december-13-suh/articleshow-wz45lw2"
+        },
+        {
+          "title": "3ನೇ ಏಕದಿನ ಪಂದ್ಯ: ‘ಒಂದು ಪಂದ್ಯಕ್ಕೆ ಒಂದು ಹೆಜ್ಜೆ’; ಭವಿಷ್ಯದ ಬಗ್ಗೆ ತಲೆಕೆಡಿಸಿಕೊಳ್ಳಲ್ಲ ಎಂದ ರೋಹಿತ್ ಶರ್ಮಾ!",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/20/3rd-odi-wise-thing-to-do-rohit-sharma-makes-priorities-clear-after-stellar-sri-lanka-series"
+        },
+        {
+          "title": "INDvsSL: ಅಂತಾರಾಷ್ಟ್ರೀಯ ಕ್ರಿಕೆಟ್‌ನಲ್ಲಿ 21 ಸಾವಿರ ರನ್‌ ಸಾಧನೆ ಮಾಡಿದ ರೋಹಿತ್‌ ಶರ್ಮಾ",
+          "url": "https://udayavani.com/sports-news/rohit-sharma-achieves-the-milestone-of-21000-runs-in-international-cricket-155127?lang=kn"
+        }
+      ]
+    },
+    {
+      "title": "பாக்ஸ் ஆபிஸ்",
+      "traffic": "2000+",
+      "published_at": "Sun, 20 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+          "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ surpasses $100 million in international opening-day sales",
+          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-surpasses-100-million-095507552.html"
+        },
+        {
+          "title": "EARLY WEEKEND ESTIMATES: Domestic Box Office on Pace for Record Weekend as AVENGERS: DOOMSDAY Track to $377M, DUNE: PART THREE to $79M Debuts",
+          "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"
+        }
+      ]
+    },
+    {
+      "title": "श्रीलंका महिला राष्ट्रीय क्रिकेट टीम",
       "traffic": "1000+",
-      "published_at": "Sun, 20 Dec 2026 01:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:50:00 -0800",
       "news": [
         {
-          "title": "Pretorius ruled out of series as SA back struggling Markram",
-          "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670"
+          "title": "U19 Women Asia Cup: भारत ने बांग्लादेश को 86 रन पर समेटा, अब खिताब के लिए श्रीलंका से मुकाबला",
+          "url": "https://navbharatlive.com/sports/cricket/india-u19-women-beat-bangladesh-reach-asia-cup-2026-final-ars24"
         },
         {
-          "title": "SA vs ENG: Lhuan-dre Pretorius ruled out of series with fractured thumb, will bat in final innings if needed",
-          "url": "https://sportstar.thehindu.com/cricket/south-africa-vs-england-test-lhuan-dre-pretorius-ruled-out-of-series-fractured-thumb/article71837386.ece"
+          "title": "बांग्लादेश को रौंदकर U19 एशिया कप के फाइनल में पहुंची भारत की बेटियां, खिताबी मैच में श्रीलंका से होगी भिड़",
+          "url": "https://www.indiatv.in/sports/cricket/india-women-team-storm-into-the-u19-asia-cup-final-after-crushing-bangladesh-they-will-face-sri-lanka-in-the-title-match-2026-12-18-1260426"
         },
         {
-          "title": "South Africa's Lhuan-Dre Pretorius Fractures Thumb During 1st Test Against England",
-          "url": "https://sports.ndtv.com/cricket/south-africas-lhuan-dre-pretorius-fractures-thumb-during-1st-test-against-england-12487347"
+          "title": "IND W U19 vs SL W U19 Final Live Score: निधि-उमा की शानदार फिनिशिंग, भारत ने फाइनल में श्रीलंका को दिया 173 रनों का लक्ष्य",
+          "url": "https://www.jagran.com/cricket/match-report-ind-w-vs-sl-w-womens-u19-asia-cup-2026-final-live-cricket-score-india-vs-sri-lanka-scorecard-bhavika-ahire-chamudi-praboda-lb-30000886.html"
         }
       ]
     },
     {
-      "title": "उत्तर प्रदेश",
-      "traffic": "1000+",
-      "published_at": "Sun, 20 Dec 2026 01:20:00 -0800",
+      "title": "பங்குச்சந்தை",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 01:50:00 -0800",
       "news": [
         {
-          "title": "यूपी में गठबंधन का पेंच, संसद में क्या करेगी मोदी सरकार और छत्तीसगढ में बवाल की अनसुनी कहानी!: Reporters Off Air",
-          "url": "https://podcasts.aajtak.in/news-current-affairs/reporters-off-air/up-alliance-deadlock-modi-government-parliament-plans-and-the-untold-story-of-chhattisgarh-chaos-reporters-off-air-2725153-2026-12-18"
+          "title": "பங்குச் சந்தையில் ஏற்றத்துடன் வாரம் நிறைவு",
+          "url": "https://www.dinamani.com/trade/2026/Dec/18/stock-market-ends-the-week-on-a-high-note-5"
         },
         {
-          "title": "कांग्रेस ने यूपी विधानसभा चुनाव के लिए उम्मीदवारों से मांगे आवेदन, 11000 रुपये भी देने होंगे",
-          "url": "https://www.indiatv.in/uttar-pradesh/up-assembly-election-2027-congress-invites-applications-from-candidates-demands-fee-of-rs-11000-2026-12-17-1260271"
+          "title": "இந்திய பங்குச்சந்தை ஏற்றம்; இன்றைய நிலவரம்",
+          "url": "https://www.dailythanthi.com/business/indian-stock-market-rises-december-18-2026"
         },
         {
-          "title": "UP Politics: बदायूं में टूटेगा सपा-कांग्रेस गठबंधन? 2 के बजाय अब सभी 6 सीटों पर चुनाव लड़ने की तैयारी में कांग्रेस",
-          "url": "https://www.jagran.com/uttar-pradesh/badaun-badaun-congress-prepares-contest-all-6-assembly-seats-amid-sp-alliance-rift-40473496.html"
+          "title": "Stock News: சென்செக்ஸ் 500+ புள்ளிகள் சரிவு - அடிவாங்கும் ஐடி பங்குகள்!",
+          "url": "https://yourstory.com/tamil/stock-news-today-sensex-down-500-points-dec-16th"
         }
       ]
     },
     {
-      "title": "rishad hossain",
-      "traffic": "1000+",
-      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "Labuschagne stars with bat and ball as Brisbane Heat pick up first points",
-          "url": "https://www.cricbuzz.com/cricket-news/141332/labuschagne-stars-with-bat-and-ball-as-brisbane-heat-pick-up-first-points"
-        },
-        {
-          "title": "Ellis to miss Hurricanes opener as interim skipper revealed",
-          "url": "https://www.cricket.com.au/news/4624663/nathan-ellis-injury-update-ben-mcdermott-captain-shai-hope-nikhil-chaudhary-hobart-hurricanes-predicted-xi-latest-news"
-        },
-        {
-          "title": "Mitch Owen retires injured after thumping six",
-          "url": "https://www.theaustralian.com.au/sport/cricket/mitch-owen-retires-injured-after-thumping-six/video/d7f1936fa3069786a77496c6d956de74"
-        }
-      ]
+      "title": "प्रधानमंत्री किसान सन्मान निधी योजना",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 01:50:00 -0800",
+      "news": []
     },
     {
-      "title": "derail",
+      "title": "cm kamal yojana registration link",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:50:00 -0800",
       "news": [
         {
-          "title": "Mangaluru-Mumbai Express coach derails in Maharashtra; all passengers safe",
-          "url": "https://www.aninews.in/news/national/general-news/mangaluru-mumbai-express-coach-derails-in-maharashtra-all-passengers-safe20261220130645/"
+          "title": "UP govt launches CM KAMAL Yojana to promote women’s entrepreneurship",
+          "url": "https://newsonair.gov.in/up-govt-launches-cm-kamal-yojana-to-promote-womens-entrepreneurship/"
         },
         {
-          "title": "Mumbai-bound Mangaluru-CSMT Express train derails in Ratnagiri, no injuries reported",
-          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-bound-mangaluru-csmt-express-train-derails-in-ratnagiri-no-injuries-reported-23664832"
+          "title": "One crore women registered for CM KAMAL scheme so far: Adityanath",
+          "url": "https://government.economictimes.indiatimes.com/news/governance/one-crore-women-registered-for-cm-kamal-scheme-so-far-adityanath/136872133"
         },
         {
-          "title": "Mangaluru-CSMT Express coach derails at Ukshi; 300 passengers shifted to another train | Mumbai news",
-          "url": "https://www.hindustantimes.com/cities/mumbai-news/mangalurucsmt-express-coach-derails-at-ukshi-300-passengers-shifted-to-another-train-101797756055669.html"
+          "title": "Modi to address women’s conference in Varanasi on Dec. 22",
+          "url": "https://www.thehindu.com/news/cities/Delhi/modi-to-address-womens-conference-in-varanasi-on-dec-22/article71831351.ece"
         }
       ]
     },
     {
-      "title": "indw vs slw",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
+      "title": "सोने",
+      "traffic": "2000+",
+      "published_at": "Sun, 20 Dec 2026 01:30:00 -0800",
       "news": [
         {
-          "title": "IND W vs SL W Live: श्रीलंका ने जीता टॉस, भारत पहले करेगा बल्लेबाजी",
-          "url": "https://www.prabhatkhabar.com/live/indw-vs-slw-u19-asia-cup-final-live-score-updates-dubai-hindi-india-vs-sri-lanka-womens"
+          "title": "रायपुर में सोना 1.29 लाख के पार, चांदी भी 1.53 लाख प्रति किलो पहुंची, जानें आज के ताजा भाव",
+          "url": "https://navbharatlive.com/chhattisgarh/raipur/raipur-gold-rate-129-lakh-silver-price-today-rkb06"
+        },
+        {
+          "title": "Gold Price Today: सोना-चांदी ने लगाया बैक गियर, 10 दिन में चांदी ₹10,000 लुढ़की, कितना सस्‍ता हुआ गोल्‍ड, ज...",
+          "url": "https://hindi.news18.com/news/business/latest-why-are-gold-and-silver-prices-falling-gold-drops-rs-3700-and-silver-rs-10000-in-10-days-check-latest-rates-11070908.html"
+        },
+        {
+          "title": "सोने-चांदी का भाव, 20 दिसंबर: गोल्ड-सिल्वर खरीदना है? जानिए आज दिल्ली-मुंबई समेत देशभर में 24, 22 कैरेट का रेट",
+          "url": "https://www.livemint.com/hindi/money/gold-silver-rate-20-december-planning-to-buy-gold-check-today-24k-22k-prices-in-delhi-mumbai-to-across-india-241797750136078.html"
         }
       ]
     },
     {
-      "title": "minister keerthana",
+      "title": "मृणाल ठाकूर",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "Watch: Minister Keerthana’s supporters accused of allegedly assaulting, threatening journalists",
-          "url": "https://www.thehindu.com/videos/watch-minister-keerthanas-supporters-accused-of-allegedly-assaulting-threatening-journalists/article71836123.ece"
-        },
-        {
-          "title": "Tamil Nadu Minister Keerthana alleges harassment by journalist at temple, BJP targets TVK",
-          "url": "https://www.indiatoday.in/india/tamil-nadu/story/keerthana-temple-row-bjp-accuses-tvk-cadre-of-press-intimidation-3065138-2026-12-20"
-        },
-        {
-          "title": "DMK Slams TVK Over Clash Between Tamil Nadu Minister's Supporters And Journalists",
-          "url": "https://www.ndtv.com/india-news/dmk-slams-tvk-over-clash-between-tamil-nadu-ministers-supporters-and-journalists-12488570"
-        }
-      ]
-    },
-    {
-      "title": "idupu kayitham movie ott",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "Idupu Kayitham sets huge record in Telangana",
-          "url": "https://teluguone.com/tmdb/boxoffice/idupu-kayitham-sets-huge-record-in-telangana-en-239742c59.html"
-        },
-        {
-          "title": "Tabitha Sukumar Reveals Idupu Kayitham Actual Collections",
-          "url": "https://english.tupaki.com/boxoffice/idupu-kayitham-30-crore-gross-box-office-1520509"
-        },
-        {
-          "title": "“Even If a Movie Is Good, There’s No Guarantee It Will Run!” – Bunny Vasu on Movie Promotion",
-          "url": "https://www.telugu360.com/video-even-if-a-movie-is-good-theres-no-guarantee-it-will-run-bunny-vasu-on-movie-promotion/"
-        }
-      ]
-    },
-    {
-      "title": "దిగుమతి",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 01:00:00 -0800",
-      "news": [
-        {
-          "title": "Gold imports: భారత్‌లోకి 721 టన్నుల బంగారం దిగుమతి",
-          "url": "https://www.eenadu.net/telugu-news/business/721-tonnes-gold-imported-in-india/0101/126231264"
-        },
-        {
-          "title": "Gold News: ఏ దేశ ప్రజలు ఎక్కువగా బంగారం కొంటున్నారో తెలుసా? భారత్‌ 22వ స్థానం.. ఒక్కొక్కరు ఎన్ని గ్రాములు కొన్నారంటే?",
-          "url": "https://telugu.news18.com/photogallery/business/which-country-buys-the-most-gold-do-you-know-india-ranks-22nd-gold-buyers-per-person-kb-3284718.html"
-        },
-        {
-          "title": "Year Ender 2026: ఈ ఏడాది బంగారం బీభత్సంగా కొనుగోలు చేసిన దేశాలు!",
-          "url": "https://telugu.oneindia.com/news/business/year-ender-2026-which-countries-bought-the-most-gold-in-2026-as-poland-and-china-lead-central-bank-519535.html"
-        }
-      ]
-    },
-    {
-      "title": "adam zampa",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 01:00:00 -0800",
-      "news": [
-        {
-          "title": "एकही चेंडू न खेळता बाद झाला फलंदाज... झेल सुटला, तरीही विकेट मिळाली; असा विचित्र प्रसंग पाहिला नसावा Video",
-          "url": "https://www.esakal.com/krida/cricket/adam-zampa-diamond-duck-without-facing-ball-run-out-hobart-hurricanes-bbl-2026-27-viral-video-cricket-news-vsb99"
-        },
-        {
-          "title": "कैच छूटते ही रन आउट, ऐसा श‍िकार तो क्रिकेट में पहली बार हुआ! BBL में एडम जाम्पा की फूटी क‍िस्मत",
-          "url": "https://www.aajtak.in/sports/cricket/story/adam-zampa-rare-run-out-bbl-2026-27-hobart-vs-brisbane-tspok-dskc-2724176-2026-12-17"
-        }
-      ]
-    },
-    {
-      "title": "బౌలర్",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 01:00:00 -0800",
-      "news": [
-        {
-          "title": "ఐపీఎల్‌ వేలంలో జాక్‌పాట్‌ కొట్టిన బౌలర్‌కు చుక్కలు",
-          "url": "https://www.sakshi.com/telugu-news/sports/sa-vs-eng-1st-test-marques-ackerman-smashes-six-fours-over-sonny-baker-2992875"
-        },
-        {
-          "title": "హెడ్ విధ్వంసం.. కివీస్ బౌలర్ల దెబ్బకు ఆసీస్ ఆలౌట్",
-          "url": "https://www.v6velugu.com/travis-heads-151-goes-in-vain-as-australia-collapse"
-        },
-        {
-          "title": "AUS vs NZ: చరిత్ర సృష్టించిన ట్రావిస్‌ హెడ్‌.. ప్రపంచ రికార్డు",
-          "url": "https://www.sakshi.com/telugu-news/sports/travis-head-scripts-history-fifth-straight-adelaide-test-ton-2991960"
-        }
-      ]
+      "published_at": "Sun, 20 Dec 2026 01:30:00 -0800",
+      "news": []
     }
   ]
 }
