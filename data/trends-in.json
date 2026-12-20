@@ -2,195 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T06:48:39.442151+00:00",
+  "fetched_at": "2026-12-20T07:48:38.856116+00:00",
   "trends": [
     {
-      "title": "సోనీ బేకర్",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "Rs 24 Crore In First Ever IPL Auction: Sonny Baker Explains Reason Behind Stunning Bid",
-          "url": "https://sports.ndtv.com/ipl-2027/rs-24-crore-in-first-ever-ipl-auction-sonny-baker-explains-reason-behind-stunning-bid-12486012"
-        },
-        {
-          "title": "Sonny Baker, who got ₹24 crore deal with Delhi Capitals, followed IPL auction on ‘dodgy YouTube stream’: Originally I wanted to ignore it | Cricket",
-          "url": "https://www.hindustantimes.com/cricket/sonny-baker-who-got-rs-24-crore-deal-with-delhi-capitals-followed-ipl-auction-on-dodgy-youtube-stream-originally-i-wanted-to-ignore-it-101797657774740.html"
-        },
-        {
-          "title": "IPL riches won't distract Baker from England duties, says Root",
-          "url": "https://www.thehindu.com/sport/cricket/ipl-riches-wont-distract-baker-from-england-duties-says-root/article71826043.ece"
-        }
-      ]
-    },
-    {
-      "title": "us supplement",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront",
-          "url": "https://pharma.economictimes.indiatimes.com/news/mergers-and-acquisitions/aurobindo-acquires-us-supplements-firm-lightning-intermediate-for-115-mn-upfront/136870479"
-        },
-        {
-          "title": "Aurobindo Pharma acquires 70% in U.S. supplements firm Lightning Intermediate for $115.5 million",
-          "url": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece"
-        },
-        {
-          "title": "Aurobindo Pharma to Acquire 70% Stake in US Supplements Business for USD 115.5 Million",
-          "url": "https://medicaldialogues.in/news/industry/pharma/aurobindo-pharma-to-acquire-70-stake-in-us-supplements-business-for-usd-1155-million-185653"
-        }
-      ]
-    },
-    {
-      "title": "ఎయిర్ ఇండియా",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "Cooking Oil: విమాన ఇంధనంలో.. ‘వాడిన వంటనూనె’",
-          "url": "https://www.eenadu.net/telugu-news/business/air-india-uses-cooking-oil-based-fuel-on-delhi-london-flight/0101/126231348"
-        },
-        {
-          "title": "వాడి పడేసిన వంట నూనెతో ఎగిరిన విమానం.. భారత్‌ సరికొత్త చరిత్ర!",
-          "url": "https://telugu.oneindia.com/news/india/air-india-operates-historic-delhi-to-london-flight-using-sustainable-aviation-fuel-made-from-used-co-519861.html"
-        },
-        {
-          "title": "వాడిన వంట నూనే ఇంధనంగా లండన్‌కు విమానం.. చరిత్ర సృష్టించిన ఎయిర్ ఇండియా!",
-          "url": "https://www.ap7am.com/tn/890745/air-india-creates-history-with-london-flight-using-used-cooking-oil"
-        }
-      ]
-    },
-    {
-      "title": "kashmir life",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "Cold Tightens Grip on Kashmir as MeT Predicts Wet Spell",
-          "url": "https://kashmirlife.net/cold-tightens-grip-on-kashmir-as-met-predicts-wet-spell-466118/"
-        },
-        {
-          "title": "Snowfall turns Thanalla village into a winter wonderland | Aerial visuals capture its natural beauty | Inshorts",
-          "url": "https://inshorts.com/en/news/snowfall-turns-thanalla-village-into-a-winter-wonderland-1797690832982"
-        },
-        {
-          "title": "Biting cold grips Kashmir resorts as Gulmarg temperature drops to -11.2°C",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/biting-cold-grips-kashmir-resorts-as-gulmarg-temperature-drops-to-112c/article71830891.ece"
-        }
-      ]
-    },
-    {
-      "title": "ജീവനാംശം",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "കുറഞ്ഞ കാലത്തെ ലിവിങ് ഇൻ ബന്ധം; ജീവനാംശം അവകാശപ്പെടാനാകില്ലെന്ന് സുപ്രീംകോടതി | കുറഞ്ഞ കാലത്തെ ലിവിങ് ഇന്‍ ബന്ധം; ജീവനാംശം അവകാശപ്പെടാനാകില്ലെന്ന് സുപ്രീംകോടതി",
-          "url": "https://www.mathrubhumi.com/news/india/supreme-court-short-term-live-in-relationship-maintenance-ruling-t4gnc2g7"
-        },
-        {
-          "title": "ഹ്രസ്വകാല ബന്ധത്തിൽ ജീവനാംശം തേടാനാവില്ലെന്ന് സുപ്രീംകോടതി",
-          "url": "https://pathanamthittamedia.com/supreme-court-rules-that-maintenance-cannot-be-claimed-in-a-short-term-relationship/"
-        },
-        {
-          "title": "ഹ്രസ്വകാല ബന്ധത്തിൽ ജീവനാംശം ആവശ്യപ്പെടാനാകില്ലെന്ന് സുപ്രീം കോടതി",
-          "url": "https://www.kvartha.com/news/national/supreme-court-maintenance-short-term-relationship/cid19741295.htm"
-        }
-      ]
-    },
-    {
-      "title": "philippines vs singapore",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "PHI vs SIN, 6th Match, Thailand T20I Tri-Series, 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/185802/phi-vs-sin-6th-match-thailand-t20i-tri-series-2026"
-        },
-        {
-          "title": "PHI 162/4 (20) vs SIN 163/7 (Richard Goodwin 1(1) Josef Doctora 25(15)) | Philippines vs Singapore, 3rd Match, Thailand T20I Tri-Series, 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/185799/phi-vs-sin-3rd-match-thailand-t20i-tri-series-2026"
-        },
-        {
-          "title": "Singapore beat Philippines by 1 run",
-          "url": "https://bangla.aajtak.in/live-score/cricket/singapore-philippines-live-cricket-scorecard-276954"
-        }
-      ]
-    },
-    {
-      "title": "ಅನಿಲ್ ಕುಂಬ್ಳೆ",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "ಹುಟ್ಟೂರಿಗೆ ಭೇಟಿ ನೀಡಿದ ಅನಿಲ್‌ ಕುಂಬ್ಳೆ, ‘BHAT ‘N’ BHAT’ ಫುಡ್‌ಗೆ ಮನಸೋತ ಸ್ಪಿನ್‌ ದಿಗ್ಗಜ",
-          "url": "https://kannada.asianetnews.com/bengaluru-urban/anil-kumble-visits-bhat-n-bhat-family-hometown-homemade-food-products-kvn/articleshow-is70qx2"
-        },
-        {
-          "title": "619 ಟೆಸ್ಟ್ ವಿಕೆಟ್‌ಗಳ ಒಡೆಯನಿಗೆ ತವರಿನ ಮಣ್ಣಿನಲ್ಲಿ ಸಿಕ್ಕ ಗೌರವ; ಅನಿಲ್ ಕುಂಬ್ಳೆ ಫೋಟೋ ಹಿಂದಿದೆ ಭಾವನಾತ್ಮಕ ಕಥೆ",
-          "url": "https://kannada.asianetnews.com/cricket-sports/anil-kumble-gets-a-road-named-after-him-in-kerala-his-pose-in-front-of-the-signboard-goes-viral/articleshow-sznxxa7"
-        },
-        {
-          "title": "ರಾಹುಲ್, ಉತ್ತಪ್ಪ ಅಲ್ಲ! ಕುಂಬ್ಳೆ ಕ್ಯಾಪ್ಟನ್ಸಿಯಲ್ಲಿ IPLನಲ್ಲಿ ಗರ್ಜಿಸಿದ್ದ ಈ ಕನ್ನಡಿಗನ ಕ್ರೇಜ್ 17 ವರ್ಷವಾದ್ರೂ ತಗ್ಗಿಲ್ಲ",
-          "url": "https://kannada.asianetnews.com/cricket-sports/manish-pandey-played-for-rcb-under-kumble-ipl-craze-after-17-years/articleshow-3lu07tq"
-        }
-      ]
-    },
-    {
-      "title": "ஹர்மன்பிரீத் கவுர்",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "மகளிா் தொடரையும் வெல்ல முனைப்பு",
-          "url": "https://www.dinamani.com/sports/cricket/2026/Dec/19/determined-to-win-the-womens-series-as-well"
-        },
-        {
-          "title": "IND-W vs SA-W: 2 ரன்னில் ஹாட்ரிக் சதத்தை தவறவிட்ட ஹர்மன்பிரீத்.. தென்னாப்பிரிக்க தொடரை வென்ற இந்தியா",
-          "url": "https://tamil.mykhel.com/cricket/ind-w-vs-sa-w-odi-harmanpreet-kaur-hit-98-runs-and-sayali-satghare-took-4-wicket-haul-seal-india-women-129025.html"
-        },
-        {
-          "title": "2-வது ஒருநாள் போட்டி: டாஸ் வென்ற இந்திய பெண்கள் அணி பேட்டிங் தேர்வு",
-          "url": "https://www.dailythanthi.com/sports/cricket/india-opts-to-bat-after-winning-the-toss-in-2nd-odi"
-        }
-      ]
-    },
-    {
-      "title": "रबर बैंड",
+      "title": "कोयला खनन",
       "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 22:10:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "वंदे भारत में महिला के खाने से निकला रबर बैंड, शिकायत करने पहुंची तो पैंट्री मैनेजर ने कही ये बात",
-          "url": "https://www.aajtak.in/trending/story/vande-bharat-meal-rubber-band-woman-complaint-irctc-action-caterer-rttw-dskc-2726267-2026-12-20"
+          "title": "खदान हादसे की जांच तेज, कंपनी के एमडी समेत 6 आरोपी गिरफ्तार",
+          "url": "https://www.aajtak.in/short-videos/video/mine-accident-probe-intensifies-as-company-md-among-six-arrested-ytvd-2726481-2026-12-20"
         },
         {
-          "title": "वंदे भारत के खाने में मिला रबर बैंड, IRCTC ने दी प्रतिक्रिया | हम भरोसा दिलाते हैं कि ऐसी घटना दोबारा न हो, इसके लिए... | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%B5-%E0%A4%A6--%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%95--%E0%A4%96-%E0%A4%A8--%E0%A4%AE---%E0%A4%AE-%E0%A4%B2--%E0%A4%B0%E0%A4%AC%E0%A4%B0-%E0%A4%AC--%E0%A4%A1--irctc-%E0%A4%A8--%E0%A4%A6--%E0%A4%AA-%E0%A4%B0%E0%A4%A4-%E0%A4%95-%E0%A4%B0-%E0%A4%AF--1797732301000"
+          "title": "चिनाकुड़ी खदान हादसा मामले के 3 और आरोपियों ने कोर्ट में किया सरेंडर, आत्मसमर्पण करने वालों में कंपनी के डा",
+          "url": "https://www.indiatv.in/west-bengal/chinakuri-coal-mine-accident-three-more-accused-surrender-in-asansol-court-2026-12-19-1260538"
         },
         {
-          "title": "वंदे भारत के खाने में मिला प्लास्टिक का रबर बैंड, महिला यात्री ने तुरंत खोली पोल; रेलवे को देनी पड़ी सफाई",
-          "url": "https://www.amarujala.com/bizarre-news/plastic-rubber-band-found-in-vande-bharat-meal-female-passenger-exposes-incident-railways-issue-clarification-2026-12-19"
+          "title": "Exclusive: आसनसोल खदान में सातवें दिन भी बचाव अभियान जारी, समुद्री गोताखोरों को बुलाया गया",
+          "url": "https://hindi.theprint.in/india/exclusive-specialised-sea-divers-called-in-to-asansol-mine-as-rescue-efforts-enter-day-7/1095161/"
         }
       ]
     },
     {
-      "title": "bihar cm",
+      "title": "sco vs hur",
       "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 22:00:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 23:20:00 -0800",
       "news": [
         {
-          "title": "Prashant Kishor questions Adani's higher power tariff in Bihar, cites Rs 51,000 crore cost",
-          "url": "https://www.telegraphindia.com/india/prashant-kishor-questions-adanis-pirpainti-plant-over-rs-6-10-tariff-rs-51000-crore-cost/cid/2195002"
+          "title": "Perth Scorchers v Hobart Hurricanes: match preview",
+          "url": "https://www.cricket.com.au/news/4625926/copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
         },
         {
-          "title": "'If you take Rs 10,000 and vote, how will there be jobs?' Prashant Kishor to Bihar women voters",
-          "url": "https://timesofindia.indiatimes.com/india/if-you-take-rs10000-and-vote-how-will-there-be-jobs-prashant-kishor-to-bihar-women-voters/articleshow/136848883.cms"
+          "title": "Big Bash Tips Matches Seven and Eight: McSweeney to deliver at 4/1",
+          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-seven-and-eight-mcsweeney-to-deliver-at-4-1-191226-194.html"
         },
         {
-          "title": "Nitish is gone, now play cymbals: PK's Rs 10,000 jab at Bihar voters over jobs",
-          "url": "https://www.indiatoday.in/india/story/prashant-kishor-bihar-voters-women-jobs-nitish-kumar-cash-for-votes-3063960-2026-12-18"
+          "title": "Scorchers set for 'Gades clash",
+          "url": "https://www.perthscorchers.com.au/news/4626141/scorchers-set-for"
+        }
+      ]
+    },
+    {
+      "title": "ಸುದೀಪ್",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 23:20:00 -0800",
+      "news": [
+        {
+          "title": "ಹೀರೋ ಆಗಿಯೇ ಉಳಿಯಲು ಸಾಧ್ಯವಿಲ್ಲ: 2028ರ ವಿಧಾನಸಭೆ ಚುನಾವಣೆ ಬಗ್ಗೆ ಸುದೀಪ್ ಮಾತು",
+          "url": "https://kannada.asianetnews.com/entertainment/kannada-actor-sudeep-spoke-cryptically-about-his-entry-into-politics-stating-that-he-does-have-an-aspiration-mrq/articleshow-hwn7wx8"
+        },
+        {
+          "title": "2028ರ ಚುನಾವಣೆಯಲ್ಲಿ ಸುದೀಪ್ ಸ್ಪರ್ಧೆ? ರಾಜಕೀಯ ಪ್ರವೇಶದ ಬಗ್ಗೆ ನಟನ ಮಾರ್ಮಿಕ ಉತ್ತರ ಇಲ್ಲಿದೆ",
+          "url": "https://pratidhvani.com/will-sudeep-contest-the-2028-elections-actor-gives-an-enigmatic-response-regarding-his-entry-into-politics/"
+        },
+        {
+          "title": "ಕಾಂಗ್ರೆಸ್‌ಗೆ ಸೇರುತ್ತಾರಾ ಕಿಚ್ಚ ಸುದೀಪ್? ನಟನ ಪಾಲಿಟಿಕ್ಸ್ ಎಂಟ್ರಿ ಬಗ್ಗೆ ವಿಎಸ್ ಉಗ್ರಪ್ಪ ಏನಂದ್ರು?",
+          "url": "https://kannada.news18.com/news/entertainment/vs-ugrappa-reaction-on-actor-kiccha-sudeep-political-entry-ssr-ws-bl-2544958.html"
+        }
+      ]
+    },
+    {
+      "title": "glenn phillips",
+      "traffic": "2000+",
+      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "Highest successful run chases in Adelaide Test matches",
+          "url": "https://www.canberratimes.com.au/story/9412544/highest-successful-run-chases-in-adelaide-test-matches/"
+        },
+        {
+          "title": "Highest successful run chases in Adelaide Test matches",
+          "url": "https://www.bendigoadvertiser.com.au/story/9412544/highest-successful-run-chases-in-adelaide-test-matches/"
+        },
+        {
+          "title": "Highest successful run chases in Adelaide Test matches",
+          "url": "https://www.centralwesterndaily.com.au/story/9412544/highest-successful-run-chases-in-adelaide-test-matches/"
+        }
+      ]
+    },
+    {
+      "title": "रहा",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "Jio या Airtel, 299 रुपये वाला रिचार्ज में कौन दे रहा ज्यादा बेनेफिट्स, यहां जानें डिटेल्स",
+          "url": "https://www.aajtak.in/technology/tech-news/story/jio-recharge-airtel-plan-299-benefits-data-calling-ttecr-dskc-2725794-2026-12-20"
+        },
+        {
+          "title": "Jio का 70 दिन वाला प्लान: डेली 2GB हाई-स्पीड डेटा और अनलिमिटेड कॉलिंग के साथ JioHotstar भी",
+          "url": "https://www.jagran.com/technology/tech-news-jio-best-719-recharge-plan-offers-70-days-validity-2gb-daily-high-speed-5g-data-plus-jiohotstar-40471604.html"
+        },
+        {
+          "title": "जियो यूजर्स को रिचार्ज पर मिलेगा 100% तक कैशबैक, JioMart वॉलेट में आएंगे पैसे",
+          "url": "https://hindi.webdunia.com/latest-business-news/jio-jiomart-wallet-cashback-offer-200-ott-pass-399-unlimited-plan-126121500016_1.html"
+        }
+      ]
+    },
+    {
+      "title": "ईशान किशन",
+      "traffic": "500+",
+      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "ईशान किशन को मिलेगी टीम इंडिया की कप्तानी, वैभव-अभिषेक करेंगे ओपनिंग! ZIM सीरीज",
+          "url": "https://www.abplive.com/sports/cricket/ishan-kishan-captain-team-india-zimbabwe-odi-series-vaibhav-sooryavanshi-abhishek-sharma-to-play-50-over-format-3229448"
+        },
+        {
+          "title": "भारत बनाम जिम्बाब्वे: वनडे सीरीज में किसे मिलेगी कप्तानी? ये दो खिलाड़ी हैं दावेदार, क्या वैभव को मिलेगा मौका",
+          "url": "https://www.amarujala.com/cricket/india-vs-zimbabwe-odi-series-team-selection-captaincy-contenders-will-vaibhav-sooryavanshi-get-look-in-2026-12-19"
+        },
+        {
+          "title": "शुभमन ग‍िल नहीं जाएंगे ज‍िम्‍बाब्‍वे... कप्तान ने खुद बताई वनडे सीरीज नहीं खेलने की वजह",
+          "url": "https://hindi.news18.com/cricket/shubman-gill-not-play-in-zimbabwe-odi-series-cofirms-after-india-clinch-odi-series-against-sri-lanka-in-ahmedabad-ws-n-11070524.html"
+        }
+      ]
+    },
+    {
+      "title": "under",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "I’m Still Holiday Shopping, but These $50-and-Under Kitchen Gifts Will Look Like I Started Early",
+          "url": "https://www.foodandwine.com/amazon-kitchen-deals-under-50-december-2026-12390269"
+        },
+        {
+          "title": "The 15 Best Amazon ‘Super Sunday’ Clever Kitchen Deals",
+          "url": "https://www.southernliving.com/amazon-super-sunday-clever-kitchen-deals-2026-12289585"
+        },
+        {
+          "title": "These Amazon Kitchen Tools Are Actually Worth a Spot in Your Drawer—and They’re All Under $10",
+          "url": "https://www.allrecipes.com/amazon-kitchen-essentials-under-10-12382950"
+        }
+      ]
+    },
+    {
+      "title": "ममता बनर्जी",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "ममता बनर्जी पर जमीन कब्जाने का आरोप, बंगाल की मंत्री अग्निमित्रा पॉल ने दी चेतावनी, इंदौर की सफाई देख खुश",
+          "url": "https://navbharatlive.com/madhya-pradesh/indore/agnimitra-paul-land-encroachment-allegations-mamata-banerjee-praises-indore-cleanliness-srr21"
+        },
+        {
+          "title": "कलकत्ता, हावड़ा भी स्वच्छता में सिरमौर बनें, मेयर कांफ्रेंस में आईं बंगाल की मंत्री अग्निमित्रा पॉल बोलीं",
+          "url": "https://www.naidunia.com/madhya-pradesh/indore-like-indore-kolkata-and-howrah-should-also-become-leaders-in-cleanliness-8484739"
+        },
+        {
+          "title": "पिछले सरकार के कारण कचरा प्रबंधन में बंगाल पिछड़ा",
+          "url": "https://sanmarg.in/asansol/bengal-lagging-behind-in-waste-management"
+        }
+      ]
+    },
+    {
+      "title": "कर्मचारी",
+      "traffic": "200+",
+      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "ജോ റൂട്ട്",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "news": [
+        {
+          "title": "റൂട്ട് വീണ്ടും ഇംഗ്ലണ്ട് രക്ഷകനായി, 42-ാം ടെസ്റ്റ് സെഞ്ച്വറി; റിക്കി പോണ്ടിംഗിനെ മറികടന്ന് സച്ചിൻ്റെ റെക്കോർഡിനരികിൽ",
+          "url": "https://malayalam.webdunia.com/article/cricket-news-in-malayalam/42nd-test-hundred-joe-root-overtakes-ricky-ponting-to-claim-sole-no-3-spot-in-elite-list-126122000003_1.html"
+        },
+        {
+          "title": "ടെസ്റ്റ് സെഞ്ച്വറി 42!!! 'പോണ്ടിങ്' കടന്ന്... 'സച്ചിൻ' ദൂരം കുറച്ച് 'റൂട്ട്'!",
+          "url": "https://www.samakalikamalayalam.com/sports-news/joe-root-hits-42nd-test-ton-to-move-past-ricky-ponting-closes-in-on-sachin-tendulkar-record"
+        },
+        {
+          "title": "ജൊഹന്നാസ്ബർഗിൽ ഇംഗ്ലണ്ടിന്റെ ആധിപത്യം; ദക്ഷിണാഫ്രിക്ക 150 റൺസിന് പുറത്ത്, 310 റൺസിന്റെ ലീഡ്",
+          "url": "https://www.expresskerala.com/news/england-dominate-in-johannesburg-south-africa-all-out-for-150-a-lead-of-310-runs.html"
         }
       ]
     }
