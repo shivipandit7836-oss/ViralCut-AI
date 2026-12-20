@@ -2,43 +2,62 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T22:15:13.594292+00:00",
+  "fetched_at": "2026-12-20T23:15:08.100157+00:00",
   "trends": [
+    {
+      "title": "atalanta bc vs ssc napoli standings",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 14:40:00 -0800",
+      "news": [
+        {
+          "title": "Atalanta vs Napoli: Italian Serie A stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cmzx9lg141qyt"
+        },
+        {
+          "title": "Napoli director Giovanni Manna hints at Kevin De Bruyne and Amir Rrahmani exits amid Massimiliano Allegri crisis",
+          "url": "https://www.goal.com/en-us/news/napoli-director-giovanni-manna-kevin-de-bruyne-amir-rrahmani-exits-amid-massimiliano-allegri-crisis/blt7d4ff06229d29226"
+        },
+        {
+          "title": "Preview: Atalanta BC vs Napoli - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-napoli-prediction-team-news-lineups_611483.html"
+        }
+      ]
+    },
+    {
+      "title": "bhojpuri",
+      "traffic": "2000+",
+      "published_at": "Sun, 20 Dec 2026 14:20:00 -0800",
+      "news": [
+        {
+          "title": "Year Ender 2026: इस साल पवन सिंह के ये गानों ने यूट्यूब पर मचाया धमाल, मोर करेजा हो रहा सबसे आगे",
+          "url": "https://navbharatlive.com/photos/pawan-singh-viral-songs-2026-top-bhojpuri-youtube-hits-mor-kareja-ho-yss14"
+        },
+        {
+          "title": "दीवाना आई लव यू बोलेला भोजपुरी गाना फिर यूट्यूब पर वायरल,पवन सिंह और खुशबू जैन को मिल रहा प्यार",
+          "url": "https://ndtv.in/bhojpuri-cinema/bhojpuri-song-deewana-i-love-you-bolela-takes-youtube-by-storm-pawan-singh-and-khushboo-jains-vocals-win-hearts-12461330"
+        },
+        {
+          "title": "13 दिन में 110 करोड़ व्यूज, Pawan Singh के 'मोर करेजा हो' ने यूट्यूब पर मचाया गदर, आपने देखा ये धांसू सॉन्ग",
+          "url": "https://www.prabhatkhabar.com/entertainment/bhojpuri/pawan-singh-bhojpuri-song-mor-kareja-ho-crosses-110-crore-views-13-days-video"
+        }
+      ]
+    },
     {
       "title": "jude bellingham",
       "traffic": "100+",
       "published_at": "Sun, 20 Dec 2026 14:00:00 -0800",
       "news": [
         {
-          "title": "Bellingham wants a winning Real Madrid before signing a new deal",
-          "url": "https://onefootball.com/en/news/bellingham-wants-a-winning-real-madrid-before-signing-a-new-deal-43999112"
-        },
-        {
           "title": "Cristiano Ronaldo 6th: Real Madrid's top 100 most valuable players in history ranked",
           "url": "https://www.transfermarkt.com/cristiano-ronaldo-6th-real-madrids-top-100-most-valuable-players-in-history-ranked/view/news/492461"
         },
         {
-          "title": "Bellingham steals Mbappe's thunder as Vinicius emerges as Real Madrid's biggest loser",
-          "url": "https://www.goal.com/en/news/bellingham-steals-mbappe-s-thunder-as-vinicius-emerges-as-real-madrid-s-biggest-loser/blt4da36a4de316f946"
-        }
-      ]
-    },
-    {
-      "title": "la liga",
-      "traffic": "5000+",
-      "published_at": "Sun, 20 Dec 2026 13:50:00 -0800",
-      "news": [
-        {
-          "title": "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga",
-          "url": "https://www.managingmadrid.com/116916/deportivo-vs-real-madrid-2026-la-liga-live-online-stream"
+          "title": "Bellingham wants a winning Real Madrid before signing a new deal",
+          "url": "https://onefootball.com/en/news/bellingham-wants-a-winning-real-madrid-before-signing-a-new-deal-43999112"
         },
         {
-          "title": "Violent storm hits Deportivo La Coruña's stadium: what now for the Real Madrid clash?",
-          "url": "https://www.goal.com/en-in/news/violent-storm-hits-deportivo-la-coruna-s-stadium-what-now-for-the-real-madrid-clash/blt8a4c5c8ca15fcb87"
-        },
-        {
-          "title": "Deportivo vs Real Madrid, La Liga LIVE streaming info: When, where to watch RMA in action?",
-          "url": "https://sportstar.thehindu.com/football/la-liga/deportivo-vs-real-madrid-la-liga-live-streaming-info-where-to-watch/article71837600.ece"
+          "title": "Report: How Vinícius Júnior lost a significant amount of market value so quickly! (Foot Africa)",
+          "url": "https://foot-africa.com/en/news/report-how-vinicius-junior-lost-a-significant-amount-of-market-value-so-quickly-foot-africa-1450694/"
         }
       ]
     },
@@ -62,40 +81,21 @@
       ]
     },
     {
-      "title": "real madrid games",
-      "traffic": "100+",
-      "published_at": "Sun, 20 Dec 2026 13:50:00 -0800",
-      "news": [
-        {
-          "title": "Tavares equals Carroll as the foreign player with the most games in Real Madrid's history",
-          "url": "https://www.realmadrid.com/en-US/news/basket/first-team/latest-news/tavares-20-12-2026"
-        },
-        {
-          "title": "Real Madrid push for venue change ahead of Copa del Rey clash against Europa",
-          "url": "https://madriduniversal.com/real-madrid-push-for-venue-change-ahead-of-copa-del-rey-clash-against-europa/"
-        },
-        {
-          "title": "Artificial turf and the VAR could prevent Real Madrid from playing against Europa at Nou Sardenya",
-          "url": "https://www.democrata.es/en/sports/artificial-turf-and-the-var-could-prevent-real-madrid-from-playing-against-europa-at-nou-sardenya/"
-        }
-      ]
-    },
-    {
       "title": "rams vs cowboys",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Sun, 20 Dec 2026 13:40:00 -0800",
       "news": [
-        {
-          "title": "Los Angeles Rams - Dallas Cowboys LIVE. NFL latest updates",
-          "url": "https://www.marca.com/en/nfl/los-angeles-rams-dallas-cowboys/2026/12/20/08_0801_20261220_9960_9951-live.html"
-        },
         {
           "title": "How to watch Cowboys vs. Rams in the NFL online for free",
           "url": "https://mashable.com/entertainment/cowboys-rams-nfl-2026-live-stream-for-free"
         },
         {
-          "title": "Los Angeles Rams v Dallas Cowboys Prediction, Tips and Bet Builder",
-          "url": "https://news.bet365.com/en-gb/article/nfl-los-angeles-rams-dallas-cowboys-prediction-and-tips/2026122008051373838"
+          "title": "Dallas Cowboys vs Los Angeles Rams: Where to watch the game at SoFi Stadium and what time Dallas plays today",
+          "url": "https://www.marca.com/en/nfl/dallas-cowboys/2026/12/20/dallas-cowboys-vs-los-angeles-rams-where-to-watch-the-game-at-sofi-stadium-and-what-time-dallas-plays-today.html"
+        },
+        {
+          "title": "Cowboys vs. Rams Predictions, Player Props & Best Bets",
+          "url": "https://news.bet365.com/en-us/article/nfl-cowboys-rams-predictions-player-props-odds/2026122012380123207"
         }
       ]
     },
@@ -139,39 +139,20 @@
     },
     {
       "title": "deportivo de la coruna vs real madrid standings",
-      "traffic": "5000+",
+      "traffic": "20000+",
       "published_at": "Sun, 20 Dec 2026 13:30:00 -0800",
       "news": [
         {
-          "title": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
-          "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t"
+          "title": "Immediate Reaction: Deportivo de A Coruña 0-3 Real Madrid",
+          "url": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116922/immediate-reaction-deportivo-de-a-coruna-0-3-real-madrid"
+        },
+        {
+          "title": "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga",
+          "url": "https://www.managingmadrid.com/116916/deportivo-vs-real-madrid-2026-la-liga-live-online-stream"
         },
         {
           "title": "Mbappe celebrates his birthday with an unprecedented La Liga record!",
           "url": "https://www.goal.com/en-in/news/mbappe-celebrates-his-birthday-with-an-unprecedented-la-liga-record/blt68e30e4e638f5683"
-        },
-        {
-          "title": "Mbappé turns 28 years old",
-          "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-cumple-28-anos-13-12-2026"
-        }
-      ]
-    },
-    {
-      "title": "real madrid vs deportivo",
-      "traffic": "100+",
-      "published_at": "Sun, 20 Dec 2026 13:30:00 -0800",
-      "news": [
-        {
-          "title": "Aprobados y suspensos del Depor: dos errores dejan a Riazor sin noche meiga",
-          "url": "https://as.com/futbol/primera/aprobados-y-suspensos-del-depor-dos-errores-dejan-a-riazor-sin-noche-meiga-f202612-n/"
-        },
-        {
-          "title": "Uno a uno del Deportivo contra el Real Madrid: Loureiro sienta cátedra ante los nuevos galácticos",
-          "url": "https://www.laopinioncoruna.es/deportivo/2026/12/20/deportivo-real-madrid-loureiro-sienta-137695137.html"
-        },
-        {
-          "title": "Deportivo - Real Madrid: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo",
-          "url": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html"
         }
       ]
     },
@@ -181,16 +162,35 @@
       "published_at": "Sun, 20 Dec 2026 13:10:00 -0800",
       "news": [
         {
-          "title": "Mbappé, Diomandé, Valverde… Mourinho sort le grand jeu ce soir",
-          "url": "https://real-france.fr/mbappe-diomande-valverde-mourinho-sort-le-grand-jeu-ce-soir/"
-        },
-        {
-          "title": "Real Madrid : ce stade maudit où Zidane, Ronaldo et Beckham n’ont jamais réussi à gagner",
-          "url": "https://www.football365.fr/real-madrid-ce-stade-maudit-ou-zidane-ronaldo-et-beckham-nont-jamais-reussi-a-gagner-10334637.html"
+          "title": "Doublé de Mbappé : le Real Madrid s’impose chez le Deportivo",
+          "url": "https://onefootball.com/fr/news/double-de-mbappe-le-real-madrid-simpose-chez-le-deportivo-43999319"
         },
         {
           "title": "Kylian Mbappé s'offre un doublé pour son anniversaire",
           "url": "https://www.sofoot.com/breves/la-liga-le-deportivo-la-corogne-sincline-face-au-real-madrid-kylian-mbappe-auteur-dun-double"
+        },
+        {
+          "title": "Les regrets de Villares : \"Le 0-2 nous a beaucoup pénalisé\"",
+          "url": "https://fr.besoccer.com/info/les-regrets-de-villares-le-0-2-nous-a-beaucoup-penalise-1448898"
+        }
+      ]
+    },
+    {
+      "title": "kerala lottery results sm 86",
+      "traffic": "5000+",
+      "published_at": "Sun, 20 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "Kerala lottery Bhagyathara BT-84 result today 14/12/2026: ₹1 cr first prize for BP 306658 | Check complete list",
+          "url": "https://www.onmanorama.com/news/kerala/2026/12/14/bhagyathara-bt-84-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
+        },
+        {
+          "title": "Kerala Lottery results Samrudhi SM-86 weekly lottery Sunday (December 20, 2026) winner list and how to claim prizes",
+          "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/20/kerala-lottery-result-samrudhi-sm-weekly-list-of-winners-claim-prizes-every-sunday-draw-rs-1-crore-first-prize-30-lakh-second-prize-5-lakh-third-prize.html"
+        },
+        {
+          "title": "Kerala lottery Dhanalekshmi DL-82 result today 16/12/2026: ₹1 cr first prize for DN 814011 | Check complete list",
+          "url": "https://www.onmanorama.com/news/kerala/2026/12/16/dhanalekshmi-dl-82-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
         }
       ]
     }
