@@ -2,164 +2,50 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T15:13:54.753120+00:00",
+  "fetched_at": "2026-12-20T16:20:33.929897+00:00",
   "trends": [
     {
-      "title": "wtc points table",
-      "traffic": "1000+",
-      "published_at": "Sun, 20 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "WTC scenarios: South Africa favourites; tough road ahead for India, Australia",
-          "url": "https://www.cricinfo.com/story/wtc-scenarios-sa-lead-the-race-tough-road-ahead-for-india-australia-1566881"
-        },
-        {
-          "title": "Updated WTC Points Table after England beat South Africa in 1st Test: How the result keeps India alive",
-          "url": "https://indianexpress.com/article/sports/cricket/wtc-points-table-eng-beat-sa-1st-test-india-qualification-chances-11014041/"
-        },
-        {
-          "title": "Proteas eye another World Test Championship final | Post - newspaper",
-          "url": "https://www.magzter.com/stories/newspaper/Post/PROTEAS-EYE-ANOTHER-WORLD-TEST-CHAMPIONSHIP-FINAL"
-        }
-      ]
-    },
-    {
-      "title": "annamalai",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "Annamalai faces an uphill battle in Tamil Nadu’s changing political landscape",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-faces-an-uphill-battle-in-tamil-nadus-changing-political-landscape/article71838133.ece"
-        },
-        {
-          "title": "'New Name, Flag': K Annamalai's 'We The Leaders' Movement To Become Political Party",
-          "url": "https://www.ndtv.com/india-news/tamil-nadu-k-annamalais-we-the-leaders-movement-to-become-political-party-says-new-name-flag-will-be-unveiled-12488055"
-        },
-        {
-          "title": "K Annamalai's We The Leaders movement to become political party after Pongal",
-          "url": "https://www.indiatoday.in/india/story/k-annamalai-we-the-leaders-political-party-after-pongal-ptag-3065026-2026-12-19"
-        }
-      ]
-    },
-    {
-      "title": "അരി",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "വിലക്കയറ്റം നേരിടാൻ പ്രത്യേക അരി വരുന്നു, വിതരണം അന്ന ഭദ്രത പദ്ധതി എന്ന പേരിൽ, 25000 മെട്രിക് ടൺ അരി കേന്ദ്രം നൽകിയേക്കും",
-          "url": "https://www.asianetnews.com/kerala-news/centre-may-provide-25000-metric-tonnes-of-rice-for-distribution-under-a-scheme-named-anna-bhadratha-articleshow-gm7r8o9"
-        },
-        {
-          "title": "അരിവില വെരി വെരി ഹൈ! മാസങ്ങൾക്കുള്ളിൽ കൂടിയത് 20 രൂപ; സർക്കാർ ഇടപെടണമെന്നു ഗ്രോസറി ഹോൾസെയിൽ അസോസിയേഷൻ",
-          "url": "https://www.manoramaonline.com/district-news/ernakulam/2026/12/18/kerala-rice-price-hike.html"
-        },
-        {
-          "title": "വിലക്കയറ്റം നേരിടാൻ കേരളത്തിന് സ്പെഷ്യൽ അരി; 'അന്ന ഭദ്രത പദ്ധതി' വഴി ക്രിസ്മസിന് മുൻപ് വിതരണത്തിന് സാധ്യത | Kerala Forms 'Anna Bhadratha Scheme'",
-          "url": "https://timeskerala.com/kerala/kerala-forms-anna-bhadratha-scheme/"
-        }
-      ]
-    },
-    {
-      "title": "bigg boss 20 winner kon ho sakta hai",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "Bigg Boss 20 grand finale: Meet the highest-paid contestant, reportedly earning nearly Rs 20 lakh per week",
-          "url": "https://m.economictimes.com/entertainment/ott/bigg-boss-20-grand-finale-contestant-mary-kom-highest-paid-reportedly-earning-rs-20-lakh-per-week-not-qazi-touqeer-scoutop-gullu-yung-dsa/articleshow/136898412.cms"
-        },
-        {
-          "title": "Bigg Boss 20: Qazi Touqeer’s estimated earnings for 15 weeks",
-          "url": "https://www.siasat.com/bigg-boss-20-qazi-touqeers-estimated-earnings-for-15-weeks-3604546/"
-        },
-        {
-          "title": "Bigg Boss 20: How Much Has ScoutOP Earned During His 15-Week Stay?",
-          "url": "https://www.pratidintime.com/entertainment/bigg-boss-20-how-much-has-scoutop-earned-during-his-15-week-stay-12930691"
-        }
-      ]
-    },
-    {
-      "title": "precious metals forecast next week",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 07:00:00 -0800",
-      "news": [
-        {
-          "title": "Gold Price Forecast – Prices Must Turn Higher Next Week",
-          "url": "https://www.fxempire.com/forecasts/article/gold-price-forecast-prices-must-turn-higher-next-week-1653592"
-        },
-        {
-          "title": "Gold’s Fakeout: Bait or Breakout?",
-          "url": "https://www.investing.com/analysis/golds-fakeout-bait-or-breakout-200693838"
-        },
-        {
-          "title": "Gold Spot (XAU) Price Prediction: $3,663 gold slips below short-term trend as support at $3,637 comes into play",
-          "url": "https://blockchain.news/news/20261219-price-prediction-xau-3663-gold-slips-below-short-term"
-        }
-      ]
-    },
-    {
-      "title": "darío osorio",
+      "title": "aman gandhi",
       "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 06:50:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 08:00:00 -0800",
       "news": [
         {
-          "title": "Crystal Palace set to trigger £25m Osorio transfer clause",
-          "url": "https://www.standard.co.uk/sport/football/crystal-palace-transfer-news-osorio-contract-b1308860.html"
+          "title": "Bigg Boss 20: Aman Gandhi defends Uditi, Says 'Qazi's Intentions Weren't Wrong, But...' -Exclusiv",
+          "url": "https://www.tellychakkar.com/tv/tv-news/bigg-boss-20-aman-gandhi-defends-uditi-says-qazis-intentions-werent-wrong-exclusiv"
         },
         {
-          "title": "Crystal Palace have avoided Aston Villa trap after new signing agreed",
-          "url": "https://www.footballinsider247.com/crystal-palace-fc/crystal-palace-have-avoided-aston-villa-trap-after-new-signing-agreed"
+          "title": "\"Pretty Much Single\": Aman Gandhi On His Relationship Status | It's a Meal #Shorts",
+          "url": "https://www.indiaforums.com/video/pretty-much-single-aman-gandhi-on-his-relationship-status-its-a-meal-shorts_684994"
         },
         {
-          "title": "Who is Dario Osorio? Chilean winger catching the eye at Crystal Palace in Premier League",
-          "url": "https://khelnow.com/football/who-is-dario-osorio-crystal-palace-premier-league-202612"
+          "title": "Its A No Pressure, Fun Reality Show Based On Food: Bigg Boss 20s Aman Gandhi Talks About His New Show Its",
+          "url": "https://www.freepressjournal.in/entertainment/its-a-no-pressure-fun-reality-show-based-on-food-bigg-boss-20s-aman-gandhi-talks-about-his-new-show-its-a-meal-fpj-exclusive"
         }
       ]
     },
     {
-      "title": "david miller",
+      "title": "avengers kang dynasty",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 06:50:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 08:00:00 -0800",
       "news": [
         {
-          "title": "ऋषभ पंत-केएल राहुल ओपनर, मिलर-समीर रिजवी को मौका; IPL 2027 के लिए पूर्व बैटर ने चुनी दिल्ली कैपिटल्स की प्लेइंग इलेवन",
-          "url": "https://www.jansatta.com/khel/rishabh-pant-kl-rahul-opener-david-miller-sameer-rizvi-delhi-playing-11-for-ipl-2027-ajinkya-rahane-dc/4823710/"
+          "title": "Avengers: Doomsday May Have A Stealthy Reference To The Fate Of Kang The Conqueror",
+          "url": "https://www.imdb.com/news/ni66161218/?ref_=nm_nwr_1"
         },
         {
-          "title": "केएल राहुल बने दिल्ली कैपिटल्स के कप्तान",
-          "url": "https://www.cricinfo.com/hindi/story/ipl-2027-delhi-capitals-name-kl-rahul-as-new-captain-1566959"
+          "title": "Doctor Doom’s Kang Trophy Confirms What Happened To Avengers 5's Original Villain In Doomsday (SPOILERS)",
+          "url": "https://thedirect.com/article/doctor-doom-kang-trophy-avengers-5-villain-doomsday"
         },
         {
-          "title": "परफॉर्मेंस प्रेशर की वजह से अक्षर छोड़ेंगे कप्तानी, KL Rahul हो सकते हैं DC के नए कैप्टन | The Lallantop",
-          "url": "https://www.thelallantop.com/sports/post/ipl-2027-kl-rahul-set-to-be-new-captain-delhi-capitals-axar-patel"
+          "title": "Kevin Feige Says Kang the Conqueror Could Return to the MCU: “Of Course He Could Show Up Again Someday”",
+          "url": "https://geektyrant.com/news/kevin-feige-says-kang-the-conqueror-could-return-to-the-mcu-of-course-he-could-show-up-again-someday"
         }
       ]
     },
     {
-      "title": "australia women's national cricket team vs sri lanka women's national cricket team",
-      "traffic": "20000+",
-      "published_at": "Sun, 20 Dec 2026 06:40:00 -0800",
-      "news": [
-        {
-          "title": "Perry becomes Australia's most prolific scorer with series-clinching ton",
-          "url": "https://www.cricinfo.com/series/australia-women-in-sri-lanka-2026-27-1563429/sri-lanka-women-vs-australia-women-3rd-odi-1563433/match-report"
-        },
-        {
-          "title": "Perry becomes Australia's highest run-scorer in women's ODIs | Australia won the match by 51 runs | Inshorts",
-          "url": "https://inshorts.com/en/news/perry-becomes-australia-s-highest-run-scorer-in-women-s-odis-1797771139477"
-        },
-        {
-          "title": "Perry re-writes the record books as Aussies seal ODI series",
-          "url": "https://www.cricket.com.au/news/4626454/australia-sri-lanka-third-odi-dambulla-report-scores-highlights-ellyse-perry-record-breaking-odi-century-phoebe-litchfield"
-        }
-      ]
-    },
-    {
-      "title": "ilt20",
-      "traffic": "2000+",
-      "published_at": "Sun, 20 Dec 2026 06:40:00 -0800",
+      "title": "azmatullah omarzai",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 07:50:00 -0800",
       "news": [
         {
           "title": "GG vs DCP, Qualifier 2, International League T20 2026 - Commentary",
@@ -176,23 +62,124 @@
       ]
     },
     {
-      "title": "man utd vs tottenham",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 06:40:00 -0800",
+      "title": "al-nassr vs al kholood lineups",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 07:50:00 -0800",
       "news": [
         {
-          "title": "Man Utd and Tottenham offered electric striker who's already scored 27 goals this season - Exclusive",
-          "url": "https://www.teamtalk.com/news/man-utd-and-tottenham-offered-prolific-striker-vangelis-pavlidis-january-deal-exclusive"
+          "title": "How to Watch Lionel Messi, World Stars in Carlos Tevez’s Farewell Match",
+          "url": "https://www.si.com/soccer/how-to-watch-lionel-messi-world-stars-carlos-tevez-farewell-match-12-20-26"
         },
         {
-          "title": "How bad is Tottenham's attack?",
-          "url": "https://www.aol.com/articles/bad-tottenhams-attack-081010000.html"
+          "title": "Park Ji-sung Reunites With Tevez and Evra in Argentina",
+          "url": "https://www.chosun.com/english/sports-en/2026/12/20/PK3MRN7T2FASXNT7DS7SUJLM7U/"
         },
         {
-          "title": "Vangelis Pavlidis: Man United contacted over January deal for £83.7m striker",
-          "url": "https://sports.yahoo.com/soccer/articles/vangelis-pavlidis-man-united-contacted-143000676.html"
+          "title": "Messi & Ronaldo's Dream Team-Up Is Off For Tevez’s Farewell Over Al Nassr Match",
+          "url": "https://www.sportscapemagazine.com/blog/messi-ronaldo-tevez-farewell-al-nassr"
         }
       ]
+    },
+    {
+      "title": "jio hotstar",
+      "traffic": "2000+",
+      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "news": [
+        {
+          "title": "New OTT releases to watch this weekend: 10 new movies & shows on Netflix, JioHotstar, ZEE5 & more",
+          "url": "https://www.gqindia.com/content/new-ott-releases-to-watch-this-weekend-10-new-movies-and-shows-on-netflix-jiohotstar-zee5"
+        },
+        {
+          "title": "OTT Releases This Week: Ramayana, Udta Teer, OM",
+          "url": "https://www.rediff.com/movies/report/ott-releases-this-week-ramayana-udta-teer-om/20261218.htm"
+        },
+        {
+          "title": "OTT releases: Ray Gunn, Rangbaaz 4, Sukesh Chandrashekhar documentary and 2 more titles arrive on Netflix, JioHotstar",
+          "url": "https://www.livemint.com/entertainment/ott-releases-ray-gunn-rangbaaz-4-sukesh-chandrashekhar-documentary-and-2-more-titles-arrive-on-netflix-jiohotstar-11797596412182.html"
+        }
+      ]
+    },
+    {
+      "title": "bibisara assaubayeva",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "news": [
+        {
+          "title": "Gukesh: Calm through the storm",
+          "url": "https://chessbase.in/news-bites/gukesh-posts-on-instagram-after-world-championship"
+        },
+        {
+          "title": "Kata Karacsonyi's Reaction To D Gukesh's Viral Post Makes Relationship All But Official",
+          "url": "https://sports.ndtv.com/chess/kata-karacsonyis-reaction-to-d-gukeshs-viral-post-makes-relationship-all-but-official-12489067"
+        },
+        {
+          "title": "Grandmaster Bibisara reacts to people comparing her looks with Gukesh's girlfriend | Bibisara won the women’s world blitz title at 17 | Inshorts",
+          "url": "https://inshorts.com/en/news/grandmaster-bibisara-reacts-to-people-comparing-her-looks-with-gukesh-s-girlfriend-1797744495575"
+        }
+      ]
+    },
+    {
+      "title": "கால்நடை",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "news": [
+        {
+          "title": "புதுச்சேரி | கால்நடை காப்பீட்டு திட்டத்தில் மோசடி: 10 அதிகாரிகளுக்கு சிபிசிஐடி சம்மன்",
+          "url": "https://www.hindutamil.in/news/tamilnadu/fraud-in-livestock-insurance-payouts-puducherry-cbcid-issues-summons-to-officials"
+        },
+        {
+          "title": "கால்நடை காப்பீட்டு திட்டத்தில் ரூ.1.24 கோடி முறைகேடு: துறை அதிகாரிகள் மீது சிபிசிஐடி போலீஸாா் வழக்குப் பதிவு!",
+          "url": "https://www.dinamani.com/all-editions/edition-villupuram/villupuram/2026/Dec/12/rs-124-crore-fraud-in-livestock-insurance-scheme"
+        },
+        {
+          "title": "கோப்புகள் மாயம்? போலீசார் விசாரணை",
+          "url": "https://www.dinamalar.com/news/puducherry/files-missing-police-investigate/4404605"
+        }
+      ]
+    },
+    {
+      "title": "is xat admit card out",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "XAT Admit Card 2027 @xatonline.in LIVE: Download Link Today & Release Time Updates",
+          "url": "https://www.shiksha.com/news/mba-xat-admit-card-2027-download-link-xatonline-in-live-updates-blogId-249720"
+        },
+        {
+          "title": "XAT Admit Card 2027 Release Date: Hall Ticket Expected on December 20 at xatonline.in",
+          "url": "https://www.pw.live/news/xat-admit-card-2027-release-date"
+        },
+        {
+          "title": "XAT 2027 Admit Card Link Tomorrow; Expected Time & Download Steps",
+          "url": "https://www.shiksha.com/news/mba-xat-2027-admit-card-link-tomorrow-expected-time-download-steps-blogId-249640"
+        }
+      ]
+    },
+    {
+      "title": "cat 2026 expected result date",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "CAT 2026 Final Answer Key Out: Check Accepted Objections, Marking Scheme and Result Update",
+          "url": "https://www.telegraphindia.com/edugraph/news/iim-indore-releases-cat-2026-final-answer-key-check-accepted-objections-and-result-update/cid/2195102"
+        },
+        {
+          "title": "CAT 2026 Result LIVE: Scorecard Download Link Soon, Check IIM Selection Process Here",
+          "url": "https://www.ndtv.com/education/cat-2026-result-live-scorecard-download-link-merit-list-on-official-website-iim-selection-process-12489598"
+        },
+        {
+          "title": "CAT Cut off 2026 for MBA Colleges in Delhi: FMS, IIT Delhi, IIFT, Fees and Selection Weightage",
+          "url": "https://www.jagranjosh.com/articles/cat-cut-off-2026-for-mba-colleges-in-delhi-fms-iit-delhi-iift-fees-and-selection-weightage-1800020866-1"
+        }
+      ]
+    },
+    {
+      "title": "विठाबाई नारायणगावकर",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "news": []
     }
   ]
 }
