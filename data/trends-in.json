@@ -2,191 +2,183 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T08:40:12.805558+00:00",
+  "fetched_at": "2026-12-20T09:33:03.148784+00:00",
   "trends": [
     {
-      "title": "nikhil chaudhary",
+      "title": "lhuan-dre pretorius",
+      "traffic": "1000+",
+      "published_at": "Sun, 20 Dec 2026 01:20:00 -0800",
+      "news": [
+        {
+          "title": "Pretorius ruled out of series as SA back struggling Markram",
+          "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670"
+        },
+        {
+          "title": "SA vs ENG: Lhuan-dre Pretorius ruled out of series with fractured thumb, will bat in final innings if needed",
+          "url": "https://sportstar.thehindu.com/cricket/south-africa-vs-england-test-lhuan-dre-pretorius-ruled-out-of-series-fractured-thumb/article71837386.ece"
+        },
+        {
+          "title": "South Africa's Lhuan-Dre Pretorius Fractures Thumb During 1st Test Against England",
+          "url": "https://sports.ndtv.com/cricket/south-africas-lhuan-dre-pretorius-fractures-thumb-during-1st-test-against-england-12487347"
+        }
+      ]
+    },
+    {
+      "title": "उत्तर प्रदेश",
+      "traffic": "1000+",
+      "published_at": "Sun, 20 Dec 2026 01:20:00 -0800",
+      "news": [
+        {
+          "title": "यूपी में गठबंधन का पेंच, संसद में क्या करेगी मोदी सरकार और छत्तीसगढ में बवाल की अनसुनी कहानी!: Reporters Off Air",
+          "url": "https://podcasts.aajtak.in/news-current-affairs/reporters-off-air/up-alliance-deadlock-modi-government-parliament-plans-and-the-untold-story-of-chhattisgarh-chaos-reporters-off-air-2725153-2026-12-18"
+        },
+        {
+          "title": "कांग्रेस ने यूपी विधानसभा चुनाव के लिए उम्मीदवारों से मांगे आवेदन, 11000 रुपये भी देने होंगे",
+          "url": "https://www.indiatv.in/uttar-pradesh/up-assembly-election-2027-congress-invites-applications-from-candidates-demands-fee-of-rs-11000-2026-12-17-1260271"
+        },
+        {
+          "title": "UP Politics: बदायूं में टूटेगा सपा-कांग्रेस गठबंधन? 2 के बजाय अब सभी 6 सीटों पर चुनाव लड़ने की तैयारी में कांग्रेस",
+          "url": "https://www.jagran.com/uttar-pradesh/badaun-badaun-congress-prepares-contest-all-6-assembly-seats-amid-sp-alliance-rift-40473496.html"
+        }
+      ]
+    },
+    {
+      "title": "rishad hossain",
+      "traffic": "1000+",
+      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
+      "news": [
+        {
+          "title": "Labuschagne stars with bat and ball as Brisbane Heat pick up first points",
+          "url": "https://www.cricbuzz.com/cricket-news/141332/labuschagne-stars-with-bat-and-ball-as-brisbane-heat-pick-up-first-points"
+        },
+        {
+          "title": "Ellis to miss Hurricanes opener as interim skipper revealed",
+          "url": "https://www.cricket.com.au/news/4624663/nathan-ellis-injury-update-ben-mcdermott-captain-shai-hope-nikhil-chaudhary-hobart-hurricanes-predicted-xi-latest-news"
+        },
+        {
+          "title": "Mitch Owen retires injured after thumping six",
+          "url": "https://www.theaustralian.com.au/sport/cricket/mitch-owen-retires-injured-after-thumping-six/video/d7f1936fa3069786a77496c6d956de74"
+        }
+      ]
+    },
+    {
+      "title": "derail",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
       "news": [
         {
-          "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
-          "url": "https://www.cricbuzz.com/cricket-news/141330/pbks-to-take-legal-action-against-marco-jansen-cricbuzzcom"
+          "title": "Mangaluru-Mumbai Express coach derails in Maharashtra; all passengers safe",
+          "url": "https://www.aninews.in/news/national/general-news/mangaluru-mumbai-express-coach-derails-in-maharashtra-all-passengers-safe20261220130645/"
         },
         {
-          "title": "Ponting: 'Jansen left us in the lurch'",
-          "url": "https://www.espn.in/cricket/story/_/id/50825870/ipl-2027-ricky-ponting-marco-jansen-left-us-lurch"
+          "title": "Mumbai-bound Mangaluru-CSMT Express train derails in Ratnagiri, no injuries reported",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-bound-mangaluru-csmt-express-train-derails-in-ratnagiri-no-injuries-reported-23664832"
         },
         {
-          "title": "Jansen left us in the lurch a bit with late pull-out from IPL 2027, says PBKS coach Ponting",
-          "url": "https://www.ap7am.com/en/141778/jansen-left-us-in-the-lurch-a-bit-with-late-pull-out-from-ipl-2027-says-pbks-coach-ponting"
+          "title": "Mangaluru-CSMT Express coach derails at Ukshi; 300 passengers shifted to another train | Mumbai news",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/mangalurucsmt-express-coach-derails-at-ukshi-300-passengers-shifted-to-another-train-101797756055669.html"
         }
       ]
     },
     {
-      "title": "കെ. മുരളീധരന്",
+      "title": "indw vs slw",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
       "news": [
         {
-          "title": "ശബരിമലയിലെ തിരക്ക്: പൊലീസിനും ദേവസ്വം ബോർഡിനും വീഴ്ചയെന്ന് കമ്മിഷണറുടെ റിപ്പോർട്ട്",
-          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/20/sabarimala-crowd-surge-special-commissioner-report-points-to-major-lapses-by-police-and-devaswom-board.html"
-        },
-        {
-          "title": "ശബരിമലയിൽ ഭക്തജനപ്രവാഹം തുടരുന്നു; സ്പോട്ട് ബുക്കിങ് നിർത്തില്ല, ഭക്തരുടെ രോഷം ഉയരുമെന്ന് വിലയിരുത്തൽ",
-          "url": "https://www.asianetnews.com/kerala-news/the-influx-of-devotees-continues-at-sabarimala-articleshow-fvy5pfx"
-        },
-        {
-          "title": "'സ്ഥിതി കൈവിട്ടുപോകും വരെ കാത്തിരിക്കരുത്'; ശബരിമല വിഷയത്തിൽ അടിയന്തര ഇടപെടൽ ആവശ്യപ്പെട്ട് പിണറായി വിജയൻ",
-          "url": "https://malayalam.samayam.com/latest-news/kerala-news/do-not-wait-until-the-situation-spirals-out-of-control-pinarayi-vijayan-on-sabarimala-issue/articleshow/136872214.cms"
+          "title": "IND W vs SL W Live: श्रीलंका ने जीता टॉस, भारत पहले करेगा बल्लेबाजी",
+          "url": "https://www.prabhatkhabar.com/live/indw-vs-slw-u19-asia-cup-final-live-score-updates-dubai-hindi-india-vs-sri-lanka-womens"
         }
       ]
     },
     {
-      "title": "జో రూట్",
+      "title": "minister keerthana",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
       "news": [
         {
-          "title": "ENG vs SA: చరిత్ర సృష్టించిన జో రూట్‌.. పాంటింగ్‌ ఆల్‌టైమ్‌ రికార్డ్‌ బ్రేక్‌",
-          "url": "https://www.sakshi.com/telugu-news/sports/joe-root-goes-past-ricky-ponting-42nd-test-hundred-2991983"
+          "title": "Watch: Minister Keerthana’s supporters accused of allegedly assaulting, threatening journalists",
+          "url": "https://www.thehindu.com/videos/watch-minister-keerthanas-supporters-accused-of-allegedly-assaulting-threatening-journalists/article71836123.ece"
         },
         {
-          "title": "సచిన్ టెండూల్కర్ రికార్డుకు మరింత దగ్గరగా జో రూట్... విరాట్ కోహ్లీ కొట్టకపోయినా, రూట్ కొట్టేసేలా ఉన్నాడే...",
-          "url": "https://telugu.timesnownews.com/sports/joe-root-scores-his-42nd-test-hundred-now-only-behind-sachin-tendulkar-and-kallis-article-156699272"
+          "title": "Tamil Nadu Minister Keerthana alleges harassment by journalist at temple, BJP targets TVK",
+          "url": "https://www.indiatoday.in/india/tamil-nadu/story/keerthana-temple-row-bjp-accuses-tvk-cadre-of-press-intimidation-3065138-2026-12-20"
+        },
+        {
+          "title": "DMK Slams TVK Over Clash Between Tamil Nadu Minister's Supporters And Journalists",
+          "url": "https://www.ndtv.com/india-news/dmk-slams-tvk-over-clash-between-tamil-nadu-ministers-supporters-and-journalists-12488570"
         }
       ]
     },
     {
-      "title": "விமானம்",
+      "title": "idupu kayitham movie ott",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:10:00 -0800",
       "news": [
         {
-          "title": "பாங்காக்கில் இருந்து சென்னை வந்த விமானத்தில் தொழில்நுட்ப கோளாறு: 162 பயணிகள் தப்பினர்",
-          "url": "https://www.hindutamil.in/news/tamilnadu/technical-glitch-on-flight-from-bangkok-to-chennai-with-162-passengers"
+          "title": "Idupu Kayitham sets huge record in Telangana",
+          "url": "https://teluguone.com/tmdb/boxoffice/idupu-kayitham-sets-huge-record-in-telangana-en-239742c59.html"
         },
         {
-          "title": "சென்னையில் தரையிறங்க முயன்ற விமானத்தில் கோளாறு; உயிர் தப்பிய பயணிகள் 170 பேர்!",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/170-passengers-survive-after-plane-malfunctions-while-trying-to-land-in-chennai/4407806"
+          "title": "Tabitha Sukumar Reveals Idupu Kayitham Actual Collections",
+          "url": "https://english.tupaki.com/boxoffice/idupu-kayitham-30-crore-gross-box-office-1520509"
         },
         {
-          "title": "Chennai Airport | Flight | தரையிறங்கும் நேரத்தில் திடீர் இயந்திர கோளாறு - விமானத்தில் 170 பேர்.",
-          "url": "https://www.thanthitv.com/news/tamilnadu/sudden-technical-glitch-during-landing-170-passengers-onboard-the-aircraft"
+          "title": "“Even If a Movie Is Good, There’s No Guarantee It Will Run!” – Bunny Vasu on Movie Promotion",
+          "url": "https://www.telugu360.com/video-even-if-a-movie-is-good-theres-no-guarantee-it-will-run-bunny-vasu-on-movie-promotion/"
         }
       ]
     },
     {
-      "title": "সর্বোচ্চ আদালত",
+      "title": "దిగుమతి",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:00:00 -0800",
       "news": [
         {
-          "title": "নিয়োগ ঘিরে অনিশ্চয়তা, ফের আন্দোলনে শিক্ষকেরা",
-          "url": "https://www.anandabazar.com/west-bengal/teachers-will-protest-again-prnt/cid/1734001"
+          "title": "Gold imports: భారత్‌లోకి 721 టన్నుల బంగారం దిగుమతి",
+          "url": "https://www.eenadu.net/telugu-news/business/721-tonnes-gold-imported-in-india/0101/126231264"
         },
         {
-          "title": "স্থগিত কাউন্সেলিং, এসএসসির নিয়োগ নিয়ে কী পদক্ষেপ করবে রাজ্য? জানালেন স্কুলশিক্ষামন্ত্রী",
-          "url": "https://www.thewall.in/west-bengal/supreme-court-stays-wb-ssc-counselling-state-next-step/tid/212114"
+          "title": "Gold News: ఏ దేశ ప్రజలు ఎక్కువగా బంగారం కొంటున్నారో తెలుసా? భారత్‌ 22వ స్థానం.. ఒక్కొక్కరు ఎన్ని గ్రాములు కొన్నారంటే?",
+          "url": "https://telugu.news18.com/photogallery/business/which-country-buys-the-most-gold-do-you-know-india-ranks-22nd-gold-buyers-per-person-kb-3284718.html"
         },
         {
-          "title": "কাউন্সেলিং চলাকালীনই এল সুপ্রিম নির্দেশ! মাঝপথেই স্থগিত একাদশ-দ্বাদশের শিক্ষক নিয়োগ প্রক্রিয়া",
-          "url": "https://www.sangbadpratidin.in/india/counseling-for-the-recruitment-of-teachers-for-classes-11-and-12-has-been-halted-midway/pid/1476885/"
+          "title": "Year Ender 2026: ఈ ఏడాది బంగారం బీభత్సంగా కొనుగోలు చేసిన దేశాలు!",
+          "url": "https://telugu.oneindia.com/news/business/year-ender-2026-which-countries-bought-the-most-gold-in-2026-as-poland-and-china-lead-central-bank-519535.html"
         }
       ]
     },
     {
-      "title": "વિરાટ કોહલી",
+      "title": "adam zampa",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:00:00 -0800",
       "news": [
         {
-          "title": "અમદાવાદમાં વિરાટ ફેન અને ગૌતમ ગંભીર વચ્ચે બબાલ, VIDEO: 'કોહલી...કોહલી'ના નારા લાગતા ઈન્ડિયન હેડ કોચ અકળાયા;...",
-          "url": "https://www.divyabhaskar.co.in/sports/cricket/news/gautam-gambhir-virat-kohli-fan-controversy-ahmedabad-video-140042668.html"
+          "title": "एकही चेंडू न खेळता बाद झाला फलंदाज... झेल सुटला, तरीही विकेट मिळाली; असा विचित्र प्रसंग पाहिला नसावा Video",
+          "url": "https://www.esakal.com/krida/cricket/adam-zampa-diamond-duck-without-facing-ball-run-out-hobart-hurricanes-bbl-2026-27-viral-video-cricket-news-vsb99"
         },
         {
-          "title": "Virat Kohli 88th international century now just 12 steps away from the great record",
-          "url": "https://sandesh.com/cricket/news/virat-kohli-88th-international-century-now-just-12-steps-away-from-the-great-record"
-        },
-        {
-          "title": "કોહલીએ ગંભીરને બફાટ બંધ કરવાનો ઇશારો કરી દીધો કે શું?",
-          "url": "https://bombaysamachar.com/news/virat-kohli-56th-odi-century-celebration-gesture-gautam-gambhir-sri-lanka"
+          "title": "कैच छूटते ही रन आउट, ऐसा श‍िकार तो क्रिकेट में पहली बार हुआ! BBL में एडम जाम्पा की फूटी क‍िस्मत",
+          "url": "https://www.aajtak.in/sports/cricket/story/adam-zampa-rare-run-out-bbl-2026-27-hobart-vs-brisbane-tspok-dskc-2724176-2026-12-17"
         }
       ]
     },
     {
-      "title": "ક્રિકેટ",
-      "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 00:10:00 -0800",
-      "news": [
-        {
-          "title": "પ્રધાનમંત્રીએ આ સપ્તાહે થયેલા ત્રણ વેપાર કરારોથી આર્થિક વિકાસ અને યુવાનો માટે વિશાળ તકો પર પ્રકાશ પાડ્યો",
-          "url": "https://www.narendramodi.in/gu/prime-minister-narendra-modi-shares-a-sanskrit-subhashitam-highlighting-that-those-skilled-in-trade-earn-manifold-prosperity-through-enterprise-across-distant-lands"
-        },
-        {
-          "title": "Opinion Kashis Cricket Temple A new confluence of faith modernity and economy",
-          "url": "https://sandesh.com/opinion/news/opinion-kashis-cricket-temple-a-new-confluence-of-faith-modernity-and-economy"
-        },
-        {
-          "title": "પીયૂષ ગોયલના હાથમાંથી MoU પડી ગયું: PM મોદી સહિત યુરોપિયન નેતાઓ હસ્યા, ટ્રેડ ડીલ સાઇનિંગનો વીડિયો વાઇરલ",
-          "url": "https://www.divyabhaskar.co.in/modi-on-foreign-tour/news/pm-modi-piyush-goyal-trade-deal-video-viral-india-eu-140011134.html"
-        }
-      ]
-    },
-    {
-      "title": "నిరసన",
+      "title": "బౌలర్",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 00:10:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 01:00:00 -0800",
       "news": [
         {
-          "title": "Israel Protest: హైవేను దిగ్బంధించి.. నిప్పంటించి.. ఇజ్రాయెల్‌లో నిరసనలు తీవ్రరూపం",
-          "url": "https://www.eenadu.net/telugu-news/world/thousands-gather-for-israel-biggest-protest-yet-since-pm-eisenkot-took-office/0801/126231884"
+          "title": "ఐపీఎల్‌ వేలంలో జాక్‌పాట్‌ కొట్టిన బౌలర్‌కు చుక్కలు",
+          "url": "https://www.sakshi.com/telugu-news/sports/sa-vs-eng-1st-test-marques-ackerman-smashes-six-fours-over-sonny-baker-2992875"
         },
         {
-          "title": "ఇజ్రాయెల్‌లో రోడ్డెక్కిన వేలాది మంది.. కొత్త ప్రభుత్వానికి వ్యతిరేకంగా భారీ నిరసనలు",
-          "url": "https://www.ap7am.com/tn/890883/thousands-take-to-streets-in-israel-massive-protests-against-new-government"
+          "title": "హెడ్ విధ్వంసం.. కివీస్ బౌలర్ల దెబ్బకు ఆసీస్ ఆలౌట్",
+          "url": "https://www.v6velugu.com/travis-heads-151-goes-in-vain-as-australia-collapse"
         },
         {
-          "title": "ఇజ్రాయెల్‌లో కొత్త ప్రభుత్వంపై నిరసనల సెగ!",
-          "url": "https://www.sakshi.com/telugu-news/international/israel-protest-against-prime-minister-gadi-eisenkot-2992800"
-        }
-      ]
-    },
-    {
-      "title": "mahli beardman",
-      "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 00:00:00 -0800",
-      "news": [
-        {
-          "title": "IPL 2027 auction players list",
-          "url": "https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-player-list"
-        },
-        {
-          "title": "IPL 2027 Auction: Seven SMAT performers who could attract franchise interest",
-          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/ipl-2027-auction-seven-smat-players-to-watch/article71785741.ece"
-        },
-        {
-          "title": "What is mini auction and mega auction: Key difference in rules, retentions and more explained",
-          "url": "https://sports.yahoo.com/cricket/articles/mini-auction-mega-auction-key-095001713.html"
-        }
-      ]
-    },
-    {
-      "title": "bbl sydney sixers",
-      "traffic": "5000+",
-      "published_at": "Sun, 20 Dec 2026 00:00:00 -0800",
-      "news": [
-        {
-          "title": "Cricket match player highlights | SYT vs SYS, 6th Match, Big Bash League 2026-27",
-          "url": "https://www.cricbuzz.com/player-match-highlights/167467/2/15783/batting"
-        },
-        {
-          "title": "Ferguson stars as Thunder prevail in Sydney derby",
-          "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-sydney-sixers-6th-match-1545503/match-report"
-        },
-        {
-          "title": "Big Bash League 2026-27 LIVE: Sydney Thunder vs Sydney Sixers - cricket score & commentary",
-          "url": "https://www.bbc.com/sport/cricket/live/c6wy43048v4vt"
+          "title": "AUS vs NZ: చరిత్ర సృష్టించిన ట్రావిస్‌ హెడ్‌.. ప్రపంచ రికార్డు",
+          "url": "https://www.sakshi.com/telugu-news/sports/travis-head-scripts-history-fifth-straight-adelaide-test-ton-2991960"
         }
       ]
     }
