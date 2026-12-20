@@ -2,182 +2,191 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T07:48:38.856116+00:00",
+  "fetched_at": "2026-12-20T08:40:12.805558+00:00",
   "trends": [
     {
-      "title": "कोयला खनन",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 23:30:00 -0800",
+      "title": "nikhil chaudhary",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
       "news": [
         {
-          "title": "खदान हादसे की जांच तेज, कंपनी के एमडी समेत 6 आरोपी गिरफ्तार",
-          "url": "https://www.aajtak.in/short-videos/video/mine-accident-probe-intensifies-as-company-md-among-six-arrested-ytvd-2726481-2026-12-20"
+          "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
+          "url": "https://www.cricbuzz.com/cricket-news/141330/pbks-to-take-legal-action-against-marco-jansen-cricbuzzcom"
         },
         {
-          "title": "चिनाकुड़ी खदान हादसा मामले के 3 और आरोपियों ने कोर्ट में किया सरेंडर, आत्मसमर्पण करने वालों में कंपनी के डा",
-          "url": "https://www.indiatv.in/west-bengal/chinakuri-coal-mine-accident-three-more-accused-surrender-in-asansol-court-2026-12-19-1260538"
+          "title": "Ponting: 'Jansen left us in the lurch'",
+          "url": "https://www.espn.in/cricket/story/_/id/50825870/ipl-2027-ricky-ponting-marco-jansen-left-us-lurch"
         },
         {
-          "title": "Exclusive: आसनसोल खदान में सातवें दिन भी बचाव अभियान जारी, समुद्री गोताखोरों को बुलाया गया",
-          "url": "https://hindi.theprint.in/india/exclusive-specialised-sea-divers-called-in-to-asansol-mine-as-rescue-efforts-enter-day-7/1095161/"
+          "title": "Jansen left us in the lurch a bit with late pull-out from IPL 2027, says PBKS coach Ponting",
+          "url": "https://www.ap7am.com/en/141778/jansen-left-us-in-the-lurch-a-bit-with-late-pull-out-from-ipl-2027-says-pbks-coach-ponting"
         }
       ]
     },
     {
-      "title": "sco vs hur",
+      "title": "കെ. മുരളീധരന്",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "ശബരിമലയിലെ തിരക്ക്: പൊലീസിനും ദേവസ്വം ബോർഡിനും വീഴ്ചയെന്ന് കമ്മിഷണറുടെ റിപ്പോർട്ട്",
+          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/20/sabarimala-crowd-surge-special-commissioner-report-points-to-major-lapses-by-police-and-devaswom-board.html"
+        },
+        {
+          "title": "ശബരിമലയിൽ ഭക്തജനപ്രവാഹം തുടരുന്നു; സ്പോട്ട് ബുക്കിങ് നിർത്തില്ല, ഭക്തരുടെ രോഷം ഉയരുമെന്ന് വിലയിരുത്തൽ",
+          "url": "https://www.asianetnews.com/kerala-news/the-influx-of-devotees-continues-at-sabarimala-articleshow-fvy5pfx"
+        },
+        {
+          "title": "'സ്ഥിതി കൈവിട്ടുപോകും വരെ കാത്തിരിക്കരുത്'; ശബരിമല വിഷയത്തിൽ അടിയന്തര ഇടപെടൽ ആവശ്യപ്പെട്ട് പിണറായി വിജയൻ",
+          "url": "https://malayalam.samayam.com/latest-news/kerala-news/do-not-wait-until-the-situation-spirals-out-of-control-pinarayi-vijayan-on-sabarimala-issue/articleshow/136872214.cms"
+        }
+      ]
+    },
+    {
+      "title": "జో రూట్",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "ENG vs SA: చరిత్ర సృష్టించిన జో రూట్‌.. పాంటింగ్‌ ఆల్‌టైమ్‌ రికార్డ్‌ బ్రేక్‌",
+          "url": "https://www.sakshi.com/telugu-news/sports/joe-root-goes-past-ricky-ponting-42nd-test-hundred-2991983"
+        },
+        {
+          "title": "సచిన్ టెండూల్కర్ రికార్డుకు మరింత దగ్గరగా జో రూట్... విరాట్ కోహ్లీ కొట్టకపోయినా, రూట్ కొట్టేసేలా ఉన్నాడే...",
+          "url": "https://telugu.timesnownews.com/sports/joe-root-scores-his-42nd-test-hundred-now-only-behind-sachin-tendulkar-and-kallis-article-156699272"
+        }
+      ]
+    },
+    {
+      "title": "விமானம்",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "பாங்காக்கில் இருந்து சென்னை வந்த விமானத்தில் தொழில்நுட்ப கோளாறு: 162 பயணிகள் தப்பினர்",
+          "url": "https://www.hindutamil.in/news/tamilnadu/technical-glitch-on-flight-from-bangkok-to-chennai-with-162-passengers"
+        },
+        {
+          "title": "சென்னையில் தரையிறங்க முயன்ற விமானத்தில் கோளாறு; உயிர் தப்பிய பயணிகள் 170 பேர்!",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/170-passengers-survive-after-plane-malfunctions-while-trying-to-land-in-chennai/4407806"
+        },
+        {
+          "title": "Chennai Airport | Flight | தரையிறங்கும் நேரத்தில் திடீர் இயந்திர கோளாறு - விமானத்தில் 170 பேர்.",
+          "url": "https://www.thanthitv.com/news/tamilnadu/sudden-technical-glitch-during-landing-170-passengers-onboard-the-aircraft"
+        }
+      ]
+    },
+    {
+      "title": "সর্বোচ্চ আদালত",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "নিয়োগ ঘিরে অনিশ্চয়তা, ফের আন্দোলনে শিক্ষকেরা",
+          "url": "https://www.anandabazar.com/west-bengal/teachers-will-protest-again-prnt/cid/1734001"
+        },
+        {
+          "title": "স্থগিত কাউন্সেলিং, এসএসসির নিয়োগ নিয়ে কী পদক্ষেপ করবে রাজ্য? জানালেন স্কুলশিক্ষামন্ত্রী",
+          "url": "https://www.thewall.in/west-bengal/supreme-court-stays-wb-ssc-counselling-state-next-step/tid/212114"
+        },
+        {
+          "title": "কাউন্সেলিং চলাকালীনই এল সুপ্রিম নির্দেশ! মাঝপথেই স্থগিত একাদশ-দ্বাদশের শিক্ষক নিয়োগ প্রক্রিয়া",
+          "url": "https://www.sangbadpratidin.in/india/counseling-for-the-recruitment-of-teachers-for-classes-11-and-12-has-been-halted-midway/pid/1476885/"
+        }
+      ]
+    },
+    {
+      "title": "વિરાટ કોહલી",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "અમદાવાદમાં વિરાટ ફેન અને ગૌતમ ગંભીર વચ્ચે બબાલ, VIDEO: 'કોહલી...કોહલી'ના નારા લાગતા ઈન્ડિયન હેડ કોચ અકળાયા;...",
+          "url": "https://www.divyabhaskar.co.in/sports/cricket/news/gautam-gambhir-virat-kohli-fan-controversy-ahmedabad-video-140042668.html"
+        },
+        {
+          "title": "Virat Kohli 88th international century now just 12 steps away from the great record",
+          "url": "https://sandesh.com/cricket/news/virat-kohli-88th-international-century-now-just-12-steps-away-from-the-great-record"
+        },
+        {
+          "title": "કોહલીએ ગંભીરને બફાટ બંધ કરવાનો ઇશારો કરી દીધો કે શું?",
+          "url": "https://bombaysamachar.com/news/virat-kohli-56th-odi-century-celebration-gesture-gautam-gambhir-sri-lanka"
+        }
+      ]
+    },
+    {
+      "title": "ક્રિકેટ",
       "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 23:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 00:10:00 -0800",
       "news": [
         {
-          "title": "Perth Scorchers v Hobart Hurricanes: match preview",
-          "url": "https://www.cricket.com.au/news/4625926/copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
+          "title": "પ્રધાનમંત્રીએ આ સપ્તાહે થયેલા ત્રણ વેપાર કરારોથી આર્થિક વિકાસ અને યુવાનો માટે વિશાળ તકો પર પ્રકાશ પાડ્યો",
+          "url": "https://www.narendramodi.in/gu/prime-minister-narendra-modi-shares-a-sanskrit-subhashitam-highlighting-that-those-skilled-in-trade-earn-manifold-prosperity-through-enterprise-across-distant-lands"
         },
         {
-          "title": "Big Bash Tips Matches Seven and Eight: McSweeney to deliver at 4/1",
-          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-seven-and-eight-mcsweeney-to-deliver-at-4-1-191226-194.html"
+          "title": "Opinion Kashis Cricket Temple A new confluence of faith modernity and economy",
+          "url": "https://sandesh.com/opinion/news/opinion-kashis-cricket-temple-a-new-confluence-of-faith-modernity-and-economy"
         },
         {
-          "title": "Scorchers set for 'Gades clash",
-          "url": "https://www.perthscorchers.com.au/news/4626141/scorchers-set-for"
+          "title": "પીયૂષ ગોયલના હાથમાંથી MoU પડી ગયું: PM મોદી સહિત યુરોપિયન નેતાઓ હસ્યા, ટ્રેડ ડીલ સાઇનિંગનો વીડિયો વાઇરલ",
+          "url": "https://www.divyabhaskar.co.in/modi-on-foreign-tour/news/pm-modi-piyush-goyal-trade-deal-video-viral-india-eu-140011134.html"
         }
       ]
     },
     {
-      "title": "ಸುದೀಪ್",
+      "title": "నిరసన",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 23:20:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 00:10:00 -0800",
       "news": [
         {
-          "title": "ಹೀರೋ ಆಗಿಯೇ ಉಳಿಯಲು ಸಾಧ್ಯವಿಲ್ಲ: 2028ರ ವಿಧಾನಸಭೆ ಚುನಾವಣೆ ಬಗ್ಗೆ ಸುದೀಪ್ ಮಾತು",
-          "url": "https://kannada.asianetnews.com/entertainment/kannada-actor-sudeep-spoke-cryptically-about-his-entry-into-politics-stating-that-he-does-have-an-aspiration-mrq/articleshow-hwn7wx8"
+          "title": "Israel Protest: హైవేను దిగ్బంధించి.. నిప్పంటించి.. ఇజ్రాయెల్‌లో నిరసనలు తీవ్రరూపం",
+          "url": "https://www.eenadu.net/telugu-news/world/thousands-gather-for-israel-biggest-protest-yet-since-pm-eisenkot-took-office/0801/126231884"
         },
         {
-          "title": "2028ರ ಚುನಾವಣೆಯಲ್ಲಿ ಸುದೀಪ್ ಸ್ಪರ್ಧೆ? ರಾಜಕೀಯ ಪ್ರವೇಶದ ಬಗ್ಗೆ ನಟನ ಮಾರ್ಮಿಕ ಉತ್ತರ ಇಲ್ಲಿದೆ",
-          "url": "https://pratidhvani.com/will-sudeep-contest-the-2028-elections-actor-gives-an-enigmatic-response-regarding-his-entry-into-politics/"
+          "title": "ఇజ్రాయెల్‌లో రోడ్డెక్కిన వేలాది మంది.. కొత్త ప్రభుత్వానికి వ్యతిరేకంగా భారీ నిరసనలు",
+          "url": "https://www.ap7am.com/tn/890883/thousands-take-to-streets-in-israel-massive-protests-against-new-government"
         },
         {
-          "title": "ಕಾಂಗ್ರೆಸ್‌ಗೆ ಸೇರುತ್ತಾರಾ ಕಿಚ್ಚ ಸುದೀಪ್? ನಟನ ಪಾಲಿಟಿಕ್ಸ್ ಎಂಟ್ರಿ ಬಗ್ಗೆ ವಿಎಸ್ ಉಗ್ರಪ್ಪ ಏನಂದ್ರು?",
-          "url": "https://kannada.news18.com/news/entertainment/vs-ugrappa-reaction-on-actor-kiccha-sudeep-political-entry-ssr-ws-bl-2544958.html"
+          "title": "ఇజ్రాయెల్‌లో కొత్త ప్రభుత్వంపై నిరసనల సెగ!",
+          "url": "https://www.sakshi.com/telugu-news/international/israel-protest-against-prime-minister-gadi-eisenkot-2992800"
         }
       ]
     },
     {
-      "title": "glenn phillips",
-      "traffic": "2000+",
-      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "Highest successful run chases in Adelaide Test matches",
-          "url": "https://www.canberratimes.com.au/story/9412544/highest-successful-run-chases-in-adelaide-test-matches/"
-        },
-        {
-          "title": "Highest successful run chases in Adelaide Test matches",
-          "url": "https://www.bendigoadvertiser.com.au/story/9412544/highest-successful-run-chases-in-adelaide-test-matches/"
-        },
-        {
-          "title": "Highest successful run chases in Adelaide Test matches",
-          "url": "https://www.centralwesterndaily.com.au/story/9412544/highest-successful-run-chases-in-adelaide-test-matches/"
-        }
-      ]
-    },
-    {
-      "title": "रहा",
+      "title": "mahli beardman",
       "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 00:00:00 -0800",
       "news": [
         {
-          "title": "Jio या Airtel, 299 रुपये वाला रिचार्ज में कौन दे रहा ज्यादा बेनेफिट्स, यहां जानें डिटेल्स",
-          "url": "https://www.aajtak.in/technology/tech-news/story/jio-recharge-airtel-plan-299-benefits-data-calling-ttecr-dskc-2725794-2026-12-20"
+          "title": "IPL 2027 auction players list",
+          "url": "https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-player-list"
         },
         {
-          "title": "Jio का 70 दिन वाला प्लान: डेली 2GB हाई-स्पीड डेटा और अनलिमिटेड कॉलिंग के साथ JioHotstar भी",
-          "url": "https://www.jagran.com/technology/tech-news-jio-best-719-recharge-plan-offers-70-days-validity-2gb-daily-high-speed-5g-data-plus-jiohotstar-40471604.html"
+          "title": "IPL 2027 Auction: Seven SMAT performers who could attract franchise interest",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/ipl-2027-auction-seven-smat-players-to-watch/article71785741.ece"
         },
         {
-          "title": "जियो यूजर्स को रिचार्ज पर मिलेगा 100% तक कैशबैक, JioMart वॉलेट में आएंगे पैसे",
-          "url": "https://hindi.webdunia.com/latest-business-news/jio-jiomart-wallet-cashback-offer-200-ott-pass-399-unlimited-plan-126121500016_1.html"
+          "title": "What is mini auction and mega auction: Key difference in rules, retentions and more explained",
+          "url": "https://sports.yahoo.com/cricket/articles/mini-auction-mega-auction-key-095001713.html"
         }
       ]
     },
     {
-      "title": "ईशान किशन",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
+      "title": "bbl sydney sixers",
+      "traffic": "5000+",
+      "published_at": "Sun, 20 Dec 2026 00:00:00 -0800",
       "news": [
         {
-          "title": "ईशान किशन को मिलेगी टीम इंडिया की कप्तानी, वैभव-अभिषेक करेंगे ओपनिंग! ZIM सीरीज",
-          "url": "https://www.abplive.com/sports/cricket/ishan-kishan-captain-team-india-zimbabwe-odi-series-vaibhav-sooryavanshi-abhishek-sharma-to-play-50-over-format-3229448"
+          "title": "Cricket match player highlights | SYT vs SYS, 6th Match, Big Bash League 2026-27",
+          "url": "https://www.cricbuzz.com/player-match-highlights/167467/2/15783/batting"
         },
         {
-          "title": "भारत बनाम जिम्बाब्वे: वनडे सीरीज में किसे मिलेगी कप्तानी? ये दो खिलाड़ी हैं दावेदार, क्या वैभव को मिलेगा मौका",
-          "url": "https://www.amarujala.com/cricket/india-vs-zimbabwe-odi-series-team-selection-captaincy-contenders-will-vaibhav-sooryavanshi-get-look-in-2026-12-19"
+          "title": "Ferguson stars as Thunder prevail in Sydney derby",
+          "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-sydney-sixers-6th-match-1545503/match-report"
         },
         {
-          "title": "शुभमन ग‍िल नहीं जाएंगे ज‍िम्‍बाब्‍वे... कप्तान ने खुद बताई वनडे सीरीज नहीं खेलने की वजह",
-          "url": "https://hindi.news18.com/cricket/shubman-gill-not-play-in-zimbabwe-odi-series-cofirms-after-india-clinch-odi-series-against-sri-lanka-in-ahmedabad-ws-n-11070524.html"
-        }
-      ]
-    },
-    {
-      "title": "under",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "I’m Still Holiday Shopping, but These $50-and-Under Kitchen Gifts Will Look Like I Started Early",
-          "url": "https://www.foodandwine.com/amazon-kitchen-deals-under-50-december-2026-12390269"
-        },
-        {
-          "title": "The 15 Best Amazon ‘Super Sunday’ Clever Kitchen Deals",
-          "url": "https://www.southernliving.com/amazon-super-sunday-clever-kitchen-deals-2026-12289585"
-        },
-        {
-          "title": "These Amazon Kitchen Tools Are Actually Worth a Spot in Your Drawer—and They’re All Under $10",
-          "url": "https://www.allrecipes.com/amazon-kitchen-essentials-under-10-12382950"
-        }
-      ]
-    },
-    {
-      "title": "ममता बनर्जी",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "ममता बनर्जी पर जमीन कब्जाने का आरोप, बंगाल की मंत्री अग्निमित्रा पॉल ने दी चेतावनी, इंदौर की सफाई देख खुश",
-          "url": "https://navbharatlive.com/madhya-pradesh/indore/agnimitra-paul-land-encroachment-allegations-mamata-banerjee-praises-indore-cleanliness-srr21"
-        },
-        {
-          "title": "कलकत्ता, हावड़ा भी स्वच्छता में सिरमौर बनें, मेयर कांफ्रेंस में आईं बंगाल की मंत्री अग्निमित्रा पॉल बोलीं",
-          "url": "https://www.naidunia.com/madhya-pradesh/indore-like-indore-kolkata-and-howrah-should-also-become-leaders-in-cleanliness-8484739"
-        },
-        {
-          "title": "पिछले सरकार के कारण कचरा प्रबंधन में बंगाल पिछड़ा",
-          "url": "https://sanmarg.in/asansol/bengal-lagging-behind-in-waste-management"
-        }
-      ]
-    },
-    {
-      "title": "कर्मचारी",
-      "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "ജോ റൂട്ട്",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "റൂട്ട് വീണ്ടും ഇംഗ്ലണ്ട് രക്ഷകനായി, 42-ാം ടെസ്റ്റ് സെഞ്ച്വറി; റിക്കി പോണ്ടിംഗിനെ മറികടന്ന് സച്ചിൻ്റെ റെക്കോർഡിനരികിൽ",
-          "url": "https://malayalam.webdunia.com/article/cricket-news-in-malayalam/42nd-test-hundred-joe-root-overtakes-ricky-ponting-to-claim-sole-no-3-spot-in-elite-list-126122000003_1.html"
-        },
-        {
-          "title": "ടെസ്റ്റ് സെഞ്ച്വറി 42!!! 'പോണ്ടിങ്' കടന്ന്... 'സച്ചിൻ' ദൂരം കുറച്ച് 'റൂട്ട്'!",
-          "url": "https://www.samakalikamalayalam.com/sports-news/joe-root-hits-42nd-test-ton-to-move-past-ricky-ponting-closes-in-on-sachin-tendulkar-record"
-        },
-        {
-          "title": "ജൊഹന്നാസ്ബർഗിൽ ഇംഗ്ലണ്ടിന്റെ ആധിപത്യം; ദക്ഷിണാഫ്രിക്ക 150 റൺസിന് പുറത്ത്, 310 റൺസിന്റെ ലീഡ്",
-          "url": "https://www.expresskerala.com/news/england-dominate-in-johannesburg-south-africa-all-out-for-150-a-lead-of-310-runs.html"
+          "title": "Big Bash League 2026-27 LIVE: Sydney Thunder vs Sydney Sixers - cricket score & commentary",
+          "url": "https://www.bbc.com/sport/cricket/live/c6wy43048v4vt"
         }
       ]
     }
