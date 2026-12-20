@@ -2,195 +2,191 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-20T00:46:47.928439+00:00",
+  "fetched_at": "2026-12-20T01:44:56.958123+00:00",
   "trends": [
     {
-      "title": "कीर्ति आजाद",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "'गधे को भी...', कीर्ति आजाद के 'लिपस्टिक' वाले हमले का महुआ मोइत्रा ने दिया जवाब",
-          "url": "https://www.aajtak.in/india/news/story/mahua-moitra-kirti-azad-fight-lipstick-gadha-50-crore-tmc-delimitation-ntc-ksrj-dskc-2724613-2026-12-18"
-        },
-        {
-          "title": "कीर्ति आज़ाद ने महुआ मोइत्रा पर लगाए आरोप, जवाब में महुआ ने क्या कहा?",
-          "url": "https://www.bbc.com/hindi/live/c8zx99v4zzdxt?page=1"
-        },
-        {
-          "title": "लिपस्टिक, पाउडर और गधा...एक दूसरे से भिड़े TMC सांसद, कीर्ति आजाद और महुआ मोइत्रा में जुबानी जंग तेज",
-          "url": "https://www.indiatv.in/india/politics/lipstick-powder-and-now-donkey-war-of-words-between-tmc-mps-kirti-azad-and-mahua-moitra-2026-12-18-1260372"
-        }
-      ]
-    },
-    {
-      "title": "శుభ్మన్ గిల్",
+      "title": "bhagwant mann",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 16:20:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "India vs Sri Lanka: ఇటు కెప్టెన్‌.. అటు కింగ్‌...",
-          "url": "https://www.eenadu.net/telugu-news/sports/team-india-beats-srilanka-in-2nd-odi/0499/126231619"
+          "title": "Watch: AAP-Akali Dal Fierce Face-Off On Punjab Crime At NDTV Power Play",
+          "url": "https://www.ndtv.com/india-news/punjab-election-2027-watch-aap-akali-dal-fierce-face-off-on-punjab-crime-at-ndtv-power-play-12485718"
         },
         {
-          "title": "గిల్ 172, కోహ్లీ 107.. శ్రీలంకపై భారత్ ఘన విజయం.. సిరీస్ కైవసం",
-          "url": "https://www.v6velugu.com/team-india-defeat-sri-lanka-and-seal-the-series"
+          "title": "Law and order in Punjab much better than other states: Bhagwant Mann",
+          "url": "https://theprint.in/india/law-and-order-in-punjab-much-better-than-other-states-bhagwant-mann/3130715/"
         },
         {
-          "title": "IND vs SL 3rd ODI: శ్రీలంకపై భారత్ ఘన విజయం.. 2-1తో సిరీస్ కైవసం!",
-          "url": "https://telugu.news18.com/news/sports/ind-vs-sl-3rd-odi-kohli-shubman-gill-centuries-team-india-won-the-series-against-srilanka-arv-ws-l-3284894.html"
+          "title": "'Drugs Coming Into Punjab From Your Gujarat': Bhagwant Mann Targets Amit Shah At TN Summit Punjab",
+          "url": "https://www.timesnownews.com/india/drugs-coming-into-punjab-from-your-gujarat-bhagwant-mann-targets-amit-shah-at-times-now-summit-article-156699576"
         }
       ]
     },
     {
-      "title": "திருப்பரங்குன்றம்",
+      "title": "kohli beats viv richards tally",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "Virat Kohli Surpasses Viv Richards, Rohit Sharma Joins Sachin Tendulkar In Elite Club",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/virat-kohli-surpasses-viv-richards-rohit-sharma-joins-sachin-tendulkar-in-elite-club-12487975"
+        },
+        {
+          "title": "Two Records In One ODI! Virat Kohli Goes Past Viv Richards, Rohit Sharma Joins 21,000-Run Club",
+          "url": "https://www.ndtvprofit.com/sports/two-records-in-one-odi-virat-kohli-goes-past-viv-richards-rohit-sharma-joins-21-000-run-club-12488208"
+        },
+        {
+          "title": "Virat Kohli becomes second Indian to go past 17000 List A runs",
+          "url": "https://sportstar.thehindu.com/cricket/virat-kohli-17000-list-a-runs-record-india-vs-sri-lanka-odi-series/article71835384.ece"
+        }
+      ]
+    },
+    {
+      "title": "yesterday cricket match",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "GT’s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?",
+          "url": "https://www.cricbuzz.com/cricket-videos/224469/gts-ipl-auction-review-still-dependent-on-gill-sudharsan-buttler"
+        },
+        {
+          "title": "We Sign Anrich Nortje for INR 3.2 Crore",
+          "url": "https://www.gujarattitansipl.com/news/gujarat-titans-tata-ipl-2027-auction-players-bought"
+        },
+        {
+          "title": "GT Probable Playing XII, IPL 2027: Squad composition, full list of players; Gujarat Titans predicted lineup",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/gujarat-titans-probable-playing-12-after-ipl-2027-auction-gt-squad-composition-full-players-list/article71824507.ece"
+        }
+      ]
+    },
+    {
+      "title": "ಗೌತಮ್ ಗಂಭೀರ್",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "ಗೌತಮ್ ಗಂಭೀರ್ ವಿವಾದದ ಬೆನ್ನಲ್ಲೇ ಬಿಸಿಸಿಐ ಕಠಿಣ ನಿರ್ಧಾರ; ಟೀಮ್ ಇಂಡಿಯಾ ಪ್ರೆಸ್‌ಮೀಟ್‌ನಲ್ಲಿ ಇನ್ಮುಂದೆ ಹೊಸ ನಿಯಮ!",
+          "url": "https://kannada.mykhel.com/cricket/bcci-implements-strict-stick-to-cricket-guidelines-for-team-india-press-meets-after-gambhir-controversy-011-101409.html"
+        },
+        {
+          "title": "'ಅಹಂಕಾರದಿಂದ ಮಾತನಾಡುವ ಬದಲು ತಮ್ಮ ದೌರ್ಬಲ್ಯಗಳ ಬಗ್ಗೆ ಗಮನ ಹರಿಸಬೇಕು': ಗೌತಮ್ ಗಂಭೀರ್‌ ವಿರುದ್ಧ ಮೊಹಮ್ಮದ್ ಕೈಫ್ ಕಿಡಿ",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/17/even-greg-chappell-didnt-say-it-mohammad-kaif-criticises-gautam-gambhir-over-press-conference-remarks"
+        },
+        {
+          "title": "ಗೌತಮ್ ಗಂಭೀರ್ ಟೀಮ್ ಇಂಡಿಯಾ ಕೋಚ್ ಆಗಿರುವುದು ಅನೇಕರಿಗೆ ಇಷ್ಟವಿಲ್ಲ; ಮೊಹಮ್ಮದ್​ ಅಜರುದ್ದೀನ್ | Mohammad Azharuddin",
+          "url": "https://www.vijayavani.net/news/national/many-are-not-happy-with-gautam-gambhir-becoming-the-team-india-coach-mohammad-azharuddin"
+        }
+      ]
+    },
+    {
+      "title": "google deepmind neel nanda",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+        },
+        {
+          "title": "Second Google engineer resigns publicly amid AI concerns",
+          "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1"
+        },
+        {
+          "title": "‘AI Chernobyl’: Google DeepMind researcher Neel Nanda quits, says ‘industry doing something very risky’",
+          "url": "https://theprint.in/tech/ai-chernobyl-google-deepmind-researcher-neel-nanda-quits-says-industry-doing-something-very-risky/3131351/"
+        }
+      ]
+    },
+    {
+      "title": "ವಾಟಾಳ್ ನಾಗರಾಜ್",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಬಗ್ಗೆ ವಾಟಾಳ್ ನಾಗರಾಜ್ ಅವಮಾನಕರ ಹೇಳಿಕೆ: ಕಲಾವಿದರ ಸಂಘ ಆಕ್ರೋಶ, ಕ್ಷಮೆ ಕೇಳುವಂತೆ ಬಿಗಿ ಪಟ್ಟು",
+          "url": "https://vijaykarnataka.com/entertainment/news/vatal-nagaraj-controversial-statement-on-dr-rajkumar-and-gokak-movement-kannada-film-artists-association-demands-apology/articleshow/136879769.cms"
+        },
+        {
+          "title": "vatal nagaraj protest | ಮೈಸೂರು: ವಾಟಾಳ್ ನಾಗರಾಜ್ ವಿರುದ್ಧ ಲೋಕೇಶ್ ಪಿ. ನೇತೃತ್ವದಲ್ಲಿ ಪ್ರತಿಭಟನೆ",
+          "url": "https://www.prajavani.net/district/mysuru/protest-against-vatal-nagaraj-in-mysuru-over-remarks-on-dr-rajkumar-4474024"
+        }
+      ]
+    },
+    {
+      "title": "किसान क्रेडिट कार्ड",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "PM Kisan की 25वीं किस्त से पहले खुशखबरी, मधुबनी के लाभुकों को प्राथमिकता से मिलेगा KCC Loan",
+          "url": "https://www.jagran.com/bihar/madhubani-madhubani-farmers-get-priority-kcc-loans-before-pm-kisan-25th-installment-40472552.html"
+        },
+        {
+          "title": "योग्य किसानों को मिलेगा केसीसी का लोन: समन्वयक",
+          "url": "https://www.livehindustan.com/bihar/khagaria/kcc-loan-camp-verifies-applications-of-48-farmers-in-pakrail-panchayat-201797618830707.html"
+        },
+        {
+          "title": "मधुबनी: बैंक ऋण वितरण 8060 करोड़, अनुपात 52.36%!",
+          "url": "https://www.prabhatkhabar.com/state/bihar/madhubani/madhubani-dlcc-dlrc-meeting"
+        }
+      ]
+    },
+    {
+      "title": "चीनी",
+      "traffic": "100+",
+      "published_at": "Sat, 19 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "वर्ष 2027 में चीनी के खुदरा दाम 60 रुपये प्रति किलो के आसपास स्थिर रहने की उम्मीद, शुल्क-मुक्त आयात से मिलेगी मदद: बल्लानी",
+          "url": "https://www.chinimandi.com/retail-sugar-prices-are-expected-to-remain-stable-at-around-rs-60-per-kg-in-2027-duty-free-imports-will-help-ballani-in-hindi/"
+        },
+        {
+          "title": "चीनी की कीमतों में आएगी नरमी, सरकार 20-30 लाख टन आयात की तैयारी में",
+          "url": "https://www.aajtak.in/agriculture/agriculture-rural-news/story/india-to-import-30-lakh-tonnes-sugar-prices-rs-60-per-kg-ntcpsc-dskc-2724616-2026-12-18"
+        },
+        {
+          "title": "भारत 3 मिलियन टन तक चीनी का आयात कर सकता है द्वारा केडिया एडवाइजरी",
+          "url": "https://hi.investing.com/news/commodities-news/article-794394"
+        }
+      ]
+    },
+    {
+      "title": "जनवरी 14",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 16:10:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 17:10:00 -0800",
       "news": [
         {
-          "title": "திருப்பரங்குன்றம் மலையில் இனி எங்கெல்லாம் செல்ல முடியாது? சிஆர்பிஎஃப் அறிவித்த 23 முக்கிய கட்டுப்பாடுகள் விவரம்",
-          "url": "https://www.bbc.com/tamil/articles/cm5y1y57d9y9o"
+          "title": "Kharmas 2026: खरमास आज से शुरू, अगले एक महीने घर में न करें ये 4 काम, मुहूर्त भी नोट करें",
+          "url": "https://www.aajtak.in/religion/news/story/kharmas-2026-date-shubh-muhurt-maha-punyakaal-timing-shubh-muhurt-puja-vidhi-tvisu-dskc-2722378-2026-12-16"
         },
         {
-          "title": "கண்ணிய உடை முதல் அசைவம் தடை வரை.. திருப்பரங்குன்றம் மலைக்கு செல்ல.. 23 கட்டுப்பாடுகளை விதித்த CRPF!",
-          "url": "https://tamil.oneindia.com/news/madurai/crpf-imposes-23-law-and-order-restrictions-to-go-to-the-thiruparankundram-temple-hill-854723.html"
+          "title": "सूर्य गोचर 2026: सूर्य के धनु में होने से इन 5 राशियों की बढ़ सकती हैं परेशानियां, रहें सतर्क",
+          "url": "https://www.amarujala.com/astrology/predictions/kharmas-2026-5-zodiac-signs-should-be-careful-surya-gochar-ka-in-5-rashiyon-par-asar-2026-12-17"
         },
         {
-          "title": "திருப்பரங்குன்றம் மலைக்குச் செல்ல பக்தர்களுக்கு 23 கட்டுப்பாடுகள்; சி. ஆர் பி.எப் அறிவிப்பு",
-          "url": "https://www.dailythanthi.com/news/tamilnadu/23-restrictions-for-devotees-visiting-tirupparankundram-hill-crpf-announcement"
+          "title": "सावधान! खरमास में तुलसी के पास की गई छोटी-सी चूक पड़ सकती है भारी, मां लक्ष्मी को ऐसे करें प्रसन्न",
+          "url": "https://www.jagran.com/spiritual/religion-kharmas-2026-avoid-these-tulsi-plant-mistakes-to-please-goddess-lakshmi-40473200.html"
         }
       ]
     },
     {
-      "title": "साप्ताहिक राशिफल",
-      "traffic": "1000+",
-      "published_at": "Sat, 19 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "साल के जाते-जाते 5 राशियों के खुलेंगे भाग्य के द्वार, कारोबार और नौकरी में मिलेगी तरक्की, पढ़ें साप्ताहिक र",
-          "url": "https://www.indiatv.in/rashifal/weekly-horoscope-21st-to-27th-december-2026-5-lucky-zodiac-signs-business-job-me-milegi-tarakki-2026-12-19-1260551"
-        },
-        {
-          "title": "आज 20 दिसंबर 2026 मीन राशिफल: बड़प्पन रखेंगे, निसंकोच आगे बढ़ेंगे",
-          "url": "https://www.aajtak.in/religion/rashiphal/story/pisces-daily-horoscope-today-20-december-2026-aaj-ka-meen-rashifal-in-hindi-sunday-dskc-2725827-2026-12-20"
-        },
-        {
-          "title": "Weekly Horoscope 21 To 27 December 2026: इस सप्ताह इन राशियों को मिल सकती है गुड न्यूज, जानें मेष से मीन तक का साप्ताहिक राशिफल",
-          "url": "https://www.jansatta.com/horoscope/saptahik-rashifal-21-to-27-december-2026-weekly-horoscope-in-hindi/4824313/"
-        }
-      ]
-    },
-    {
-      "title": "real madrid football",
-      "traffic": "500+",
-      "published_at": "Sat, 19 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "Real Madrid Squad Against Deportivo",
-          "url": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-deportivo-19-12-2026"
-        },
-        {
-          "title": "Real Madrid announce squad for La Liga match against Deportivo",
-          "url": "https://www.managingmadrid.com/116896/real-madrid-announce-squad-for-la-liga-match-against-deportivo"
-        },
-        {
-          "title": "Orange alert threatens Real Madrid's clash with Deportivo La Coruña",
-          "url": "https://www.goal.com/en-in/news/orange-alert-threatens-real-madrid-s-clash-with-deportivo-la-coruna/blte8a1c32787e447f8"
-        }
-      ]
-    },
-    {
-      "title": "రోహిత్ శర్మ",
+      "title": "साइबर आक्रमण",
       "traffic": "200+",
-      "published_at": "Sat, 19 Dec 2026 16:00:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 17:10:00 -0800",
       "news": [
         {
-          "title": "Rohit Sharma: మరో మూడు అరుదైన రికార్డులపై రోహిత్‌ కన్ను..",
-          "url": "https://www.eenadu.net/telugu-news/sports/rohit-sharma-eyes-unique-odi-record-that-no-indian-cricketer-has-ever-achieved/0401/126230645"
+          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
         },
         {
-          "title": "ప్రతీకారం తీర్చుకున్న భారత్.. రెండో వన్డేలో శ్రీలంకపై గిల్ సేన ఘన విజయం",
-          "url": "https://www.v6velugu.com/team-india-secures-a-resounding-victory-over-sri-lanka-in-the-second-odi"
+          "title": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+          "url": "https://www.bbc.com/news/articles/cm879zv1v791o"
         },
         {
-          "title": "వన్డేల్లో ఏ భారత క్రికెటర్‌కూ సాధ్యం కాని రికార్డుపై రోహిత్ శర్మ కన్ను",
-          "url": "https://www.ap7am.com/tn/890739/rohit-sharma-eyes-record-no-indian-cricketer-has-achieved-in-odis"
-        }
-      ]
-    },
-    {
-      "title": "bigg boss 10 telugu",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 16:00:00 -0800",
-      "news": [
-        {
-          "title": "Bigg Boss Telugu 10: బిగ్ బాస్ హౌస్ లో సెలెబ్రిటీల సందడి.. ఇంటి సభ్యులకు హిట్ మూవీ స్టోరీ చెప్పిన ప్రియదర్శి",
-          "url": "https://telugu.asianetnews.com/gallery/entertainment/sree-vishnu-and-priyadarshi-in-bigg-boss-telugu-10-house-c3ufqc1"
-        },
-        {
-          "title": "BB 10 Grand Finale | ముగింపు దశకు ‘బిగ్‌బాస్ 10’.. ఈ ఆదివారం రాత్రి మా, జియోహాట్‌స్టార్‌లో గ్రాండ్ ఫినాలే!",
-          "url": "https://www.ntnews.com/cinema/bigg-boss-telugu-season-10-grand-finale-date-locked-five-finalists-battle-for-the-trophy-this-sunday-2586361"
-        },
-        {
-          "title": "Bigg Boss 10 Telugu Winner Vote: ఏంటీ త్రిగుణ్ బిగ్ బాస్ విన్నర్ కాదా.. ముకేష్‌కి అంత ఓటింగ్ ఎలా? ఫైనల్ రిజల్ట్ చూస్తే బుర్రపాడే",
-          "url": "https://telugu.samayam.com/tv/bigg-boss-telugu/bigg-boss-10-telugu-voting-winner-voting-results-tough-competition-between-mukesh-and-trigun/articleshow/136852701.cms"
-        }
-      ]
-    },
-    {
-      "title": "e",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 16:00:00 -0800",
-      "news": [
-        {
-          "title": "Emilie Kiser and Husband Brady Welcome Their Third Baby, Less Than 2 Years After Death of 3-Year-Old Son Trigg",
-          "url": "https://people.com/emilie-kiser-welcomes-third-baby-less-than-2-years-after-son-trigg-s-death-12175138"
-        },
-        {
-          "title": "Emilie Kiser & Husband Brady Welcome Baby No. 3 After Son Trigg's Death",
-          "url": "https://www.tmz.com/2026/12/19/emilie-kiser-gives-birth-after-trigg-death/"
-        },
-        {
-          "title": "Emilie Kiser Gives Birth, Welcomes Baby No. 3 With Husband",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/emilie-kiser-gives-birth-welcomes-231400881.html"
-        }
-      ]
-    },
-    {
-      "title": "telugu",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 15:40:00 -0800",
-      "news": [
-        {
-          "title": "Telugu Christians across Gulf region usher in Christmas with prayers, carols",
-          "url": "https://telanganatoday.com/gulf-nris-begin-christmas-season"
-        },
-        {
-          "title": "No Snow in the Gulf: How Christians Celebrate Christmas",
-          "url": "https://alhurra.com/en/62325"
-        },
-        {
-          "title": "World Children’s Telugu Conferences Begin In Ongole",
-          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/world-childrens-telugu-conferences-begin-in-ongole-2015595"
-        }
-      ]
-    },
-    {
-      "title": "રોહિત શર્મા",
-      "traffic": "100+",
-      "published_at": "Sat, 19 Dec 2026 15:30:00 -0800",
-      "news": [
-        {
-          "title": "રોહિત શર્માએ રચ્યો ઈતિહાસ, માત્ર 25 રન બનાવી આંતરરાષ્ટ્રીય ક્રિકેટમાં નોંધાવ્યો મહારેકોર્ડ",
-          "url": "https://www.gujaratsamachar.com/news/sports/rohit-sharma-created-history-scored-just-25-runs-and-set-a-great-record-in-international-cricket-31605368763"
-        },
-        {
-          "title": "સિરાજને બહાર રાખવાની ભૂલ ભારે પડી! શ્રીલંકા સામેની મેચ બાદ ગાવસ્કરે ટીમ ઈન્ડિયાને આપી ચેતવણી",
-          "url": "https://www.gstv.in/news/sports/the-mistake-of-keeping-siraj-out-proved-costly-gavaskar-warned-team-india-after-the-match-against-sri-lanka"
-        },
-        {
-          "title": "IND vs SL 2nd One Day: રોહિત શર્માના 179 રનની મદદથી બીજા વનડેમાં ભારતનો વિજય, સિરીઝ 1-1થી બરોબર",
-          "url": "https://www.gujaratijagran.com/sports/cricket/ind-vs-sl-2nd-odi-india-wins-the-second-odi-aided-by-rohit-sharmas-179-runs-series-leveled-at-11-1982836"
+          "title": "Cyber attacks 'escalating' as record number targeting personal data",
+          "url": "https://news.sky.com/story/cyber-attacks-escalating-as-record-number-targeting-personal-data-13624509"
         }
       ]
     }
