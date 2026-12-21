@@ -2,195 +2,169 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T13:58:21.107910+00:00",
+  "fetched_at": "2026-12-21T14:53:47.434816+00:00",
   "trends": [
     {
-      "title": "8th pay commission fitment factor",
+      "title": "गोचर",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 06:40:00 -0800",
+      "news": [
+        {
+          "title": "राहु-बुध 22 दिसंबर को बनाएंगे द्विद्वादश योग, मिथुन-सिंह सहित 3 राशियों की डगमगा सकती है आर्थिक स्थिति, बना",
+          "url": "https://www.indiatv.in/religion/news-dwidwadash-yog-22-december-2026-mithun-singh-sahit-3-rashiyon-ki-dagmaga-sakti-hai-aarthik-sthiti-2026-12-20-1260642"
+        },
+        {
+          "title": "Rahu Budh Yog 2026: राहु-बुध कल बनाएंगे अशुभ योग, 2027 से पहले 3 राशियों पर आफत का संकेत",
+          "url": "https://www.aajtak.in/religion/news/story/rahu-budh-yog-2026-budh-rashi-parivartan-bring-money-problems-poverty-debt-in-three-unlucky-zodiac-signs-tvisu-dskc-2726922-2026-12-21"
+        },
+        {
+          "title": "मिथुन की शादीशुदा जिंदगी, वृषभ का पैसा और कन्या का परिवार, 22 दिसंबर से इन 3 राशियों की बढ़ेगी मुश्किल?",
+          "url": "https://www.jagran.com/spiritual/grah-nakshatra-budh-nakshatra-gochar-2026-gemini-taurus-virgo-challenges-from-22-december-40476343.html"
+        }
+      ]
+    },
+    {
+      "title": "പെട്രോള്",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 06:30:00 -0800",
+      "news": []
+    },
+    {
+      "title": "india vs zimbabwe",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 06:30:00 -0800",
+      "news": [
+        {
+          "title": "India finalise core group of 20 players for 2027 ODI World Cup, says captain Shubman Gill",
+          "url": "https://www.telegraphindia.com/sports/india-finalise-core-group-of-20-players-for-2027-odi-world-cup-says-captain-shubman-gill-prnt/cid/2195339"
+        },
+        {
+          "title": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
+          "url": "https://www.thehindu.com/sport/cricket/gill-hints-at-test-bound-players-missing-zimbabwe-odis-for-australia-preparatory-camp-in-january/article71839197.ece"
+        },
+        {
+          "title": "India Squad Announcement For Zimbabwe ODIs Live: Vaibhav Sooryavanshi To Get Maiden ODI Call-Up?",
+          "url": "https://www.news18.com/cricket/india-squad-zimbabwe-odi-series-2027-live-updates-bcci-announcement-captain-gill-kohli-rohit-ishan-kishan-tilak-varma-liveblog-10477237.html"
+        }
+      ]
+    },
+    {
+      "title": "kaal",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 06:30:00 -0800",
+      "news": [
+        {
+          "title": "Panchang Today, December 21, 2026: Shukla Dwadashi under Bharani Nakshatra | Astrology",
+          "url": "https://www.hindustantimes.com/astrology/horoscope/panchang-today-december-21-2026-101797762244009.html"
+        },
+        {
+          "title": "Weekly Panchangam (December 21-27, 2026): Pradosham, Margazhi Pournami, Arudra Darisanam and Daily Rahu K",
+          "url": "https://timesofindia.indiatimes.com/astrology/horoscope/weekly-panchangam-december-21-27-2026-pradosham-margazhi-pournami-arudra-darisanam-and-daily-rahu-kalam/articleshow/136852542.cms"
+        },
+        {
+          "title": "Panchang Today, December 21 2026: Shukla Dwadashi Tithi, Muhurat And Rahu Kaal",
+          "url": "https://www.news18.com/astrology/horoscope/panchang-today-december-21-2026-tithi-vrat-muhurat-and-rahu-kaal-ws-e-10475394.html"
+        }
+      ]
+    },
+    {
+      "title": "ખેતી",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 06:30:00 -0800",
+      "news": []
+    },
+    {
+      "title": "india vs zimbabwe 3rd odi tickets",
       "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 05:40:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "8th Pay Commission: 30-40% salary hike for central govt employees? What estimates say",
-          "url": "https://www.financialexpress.com/money/8th-pay-commission-30-40-salary-hike-for-central-govt-employees-what-estimates-say-4415746/"
+          "title": "When does India next play ODIs after Sri Lanka series?",
+          "url": "https://sportstar.thehindu.com/cricket/india-odi-schedule-after-sri-lanka-zimbabwe-series/article71836136.ece"
         },
         {
-          "title": "8th Pay Commission: Axis Bank Sees Fitment Factor Of 1.83, Payout Not Before Oct 2027",
-          "url": "https://www.ndtvprofit.com/economy/8th-pay-commission-axis-bank-sees-fitment-factor-of-1-83-payout-not-before-oct-2027-12494670"
+          "title": "When will Virat Kohli & Rohit Sharma next play for India after Sri Lanka ODIs?",
+          "url": "https://khelnow.com/cricket/virat-kohli-rohit-sharma-next-odi-match-202612"
         },
         {
-          "title": "Eighth Pay Commission could lift wage and pension bill by up to 1% of GDP: Morgan Stanley",
-          "url": "https://hr.economictimes.indiatimes.com/news/trends/eighth-pay-commission-could-lift-wage-and-pension-bill-by-up-to-1-of-gdp-morgan-stanley/136874820"
+          "title": "IND Vs ZIM 3rd ODI Tickets: Booking Starts At 8 PM On District For Wankhede Clash",
+          "url": "https://www.freepressjournal.in/sports/ind-vs-zim-3rd-odi-tickets-booking-starts-at-8-pm-on-district-for-wankhede-clash"
         }
       ]
     },
     {
-      "title": "oppo a7 ultra",
+      "title": "दिसंबर",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Aaj Ka Rashifal, 21 Dec 2026: आचार्य इंदु प्रकाश से जानिए आज क्या कह रहे हैं आपके सितारे ?",
+          "url": "https://www.indiatv.in/video/bhavishyawani/aaj-ka-rashifal-21-dec-2026-find-out-what-your-stars-have-in-store-for-you-today-with-acharya-indu-prakash-2026-12-21-1260767"
+        },
+        {
+          "title": "Tula Tarot Rashifal 21 December 2026: स्थिति बेहतर रहेगी, अवसरों को भुनाएंगे",
+          "url": "https://www.aajtak.in/religion/rashiphal/story/libra-tarot-daily-horoscope-today-21-december-2026-aaj-ka-tula-card-reading-prediction-hindi-monday-dskc-2726605-2026-12-21"
+        },
+        {
+          "title": "Aaj Ka Tarot Horoscope 21 December 2026: मिथुन राशि वालों को नौकरी में मिलेंगे नए अवसर, वहीं ये सेहत को लेकर रहें सतर्क, जानें दैनिक टैरो राशिफल",
+          "url": "https://www.jansatta.com/horoscope/daily-tarot-horoscope-21-december-2026-monday-aaj-ka-tarot-rashifal-in-hindi/4825338/"
+        }
+      ]
+    },
+    {
+      "title": "vaibhav sooryavanshi",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Not just Vaibhav; there are 11 players in Team India: Shreyas Iyer",
+          "url": "https://www.cricbuzz.com/cricket-videos/225694/not-just-vaibhav-there-are-11-players-in-team-india-shreyas-iyer"
+        },
+        {
+          "title": "Match Predictions: Sri Lanka Tour of India 2026 - 1st T20I Match - India vs Sri Lanka - December 22nd",
+          "url": "https://www.cricketworld.com/match-predictions-sri-lanka-tour-of-india-2026-1st-t20i-match-india-vs-sri-lanka-december-22nd/114926.htm"
+        },
+        {
+          "title": "IND vs SRI: India vs Sri Lanka, 1st T20I, 24 Feb 2022 – Photos | Sri Lanka in India 2021/22 | Match Centre",
+          "url": "https://www.bcci.tv/matches/811289ad-9172-4b81-8610-779434f42514/india-vs-sri-lanka/photos"
+        }
+      ]
+    },
+    {
+      "title": "c. joseph vijay",
       "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 05:40:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 06:10:00 -0800",
       "news": [
         {
-          "title": "OPPO A7 Ultra to Feature OPPO’s Largest Battery in a Smartphone at 12,000mAh",
-          "url": "https://www.smartprix.com/bytes/oppo-a7-ultra-to-feature-oppos-largest-battery-in-a-smartphone-at-12000mah/"
+          "title": "Joseph Vijay's TVK to distribute gifts to babies born on Christmas in Keralam",
+          "url": "https://www.deccanherald.com/india/keralam/joseph-vijays-tvk-to-distribute-gifts-to-babies-born-on-christmas-in-keralam-4262303"
         },
         {
-          "title": "Oppo smartphone with a ~12,000mAh battery gets a launch date",
-          "url": "https://www.notebookcheck.net/Oppo-smartphone-with-a-12-000mAh-battery-gets-a-launch-date.1482577.0.html"
+          "title": "'Courts are running TN': Stalin tears into Vijay govt over MLA harassment case, land row",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/20/courts-are-running-tn-stalin-tears-into-vijay-govt-over-mla-harassment-case-land-row"
         },
         {
-          "title": "OPPO A7 Ultra Brings a 12,000mAh Battery on December 24",
-          "url": "https://www.gizchina.com/oppo-phones-2/oppo-a7-ultra-arrives-december-24-with-a-12000mah-battery-outlasting-the-10080mah-redmi-note-18-pro-max-on-paper"
+          "title": "\"I am addressing him as Bro Vijay\": DMK chief MK Stalin responds to Tamil Nadu CM's 'Stalin Uncle' remark",
+          "url": "https://www.aninews.in/news/national/politics/i-am-addressing-him-as-bro-vijay-dmk-chief-mk-stalin-responds-to-tamil-nadu-cms-stalin-uncle-remark20261220233016/"
         }
       ]
     },
     {
-      "title": "ഇറാന്",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 05:40:00 -0800",
+      "title": "al-riyadh vs al-hilal",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 06:00:00 -0800",
       "news": [
         {
-          "title": "അഞ്ച് അറബ് രാജ്യങ്ങളോട് നഷ്ടം ആവശ്യപ്പെട്ട് ഇറാൻ‌-Iran | US-Israel attacks",
-          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/20/iran-demands-compensation-from-five-arab-countries-over-us-israel-attacks.html"
+          "title": "Preview: Al Riyadh vs Al-Hilal - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/al-riyadh/preview/al-riyadh-vs-al-hilal-prediction-team-news-lineups_611533.html"
         },
         {
-          "title": "യുദ്ധം പുനരാരംഭിച്ചാൽ അമേരിക്കയ്ക്ക് കനത്ത തിരിച്ചടിയെന്ന് ഇറാൻ",
-          "url": "https://pathanamthittamedia.com/iran-says-a-resumption-of-war-would-mean-a-severe-setback-for-the-us/"
+          "title": "Fourth injury in two months: has Salem Al-Dawsari become Al-Hilal's new man of glass?",
+          "url": "https://www.goal.com/en-in/news/fourth-injury-in-two-months-has-salem-al-dawsari-become-al-hilal-s-new-man-of-glass/bltdd19bbcf50399aaa"
         },
         {
-          "title": "'പരിധി ലംഘിച്ചാല്‍ അമേരിക്കന്‍ യുദ്ധക്കപ്പലുകള്‍ തകര്‍ക്കും'; ഹോര്‍മുസില്‍ അദൃശ്യരേഖ വരച്ച് ഇറാന്‍",
-          "url": "https://www.mediaoneonline.com/world/iran-warns-us-warships-strait-of-hormuz-naval-blockade-tension-347738"
-        }
-      ]
-    },
-    {
-      "title": "రహదారి",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 05:30:00 -0800",
-      "news": [
-        {
-          "title": "Godavari River Erosion: గోదావరి వరదలతో లంక భూములు నదిపాలు.. ఆందోళనలో రైతులు..!",
-          "url": "https://telugu.news18.com/news/andhra-pradesh/west-godavari-godavari-lanka-lands-are-getting-eroded-in-west-godavari-district-wg-gvj-local18-ws-a-3284698.html"
-        },
-        {
-          "title": "కాళేశ్వరం–మహదేవపూర్ ప్రధాన రహదారిపై జెన్‌కో పైప్‌లైన్ లీకేజీ",
-          "url": "https://www.dishadaily.com/telangana/warangal/pipeline-leakage-from-genco-on-the-kaleshwarammahadevpur-main-road-610126"
-        },
-        {
-          "title": "చిప్పాడ–పోలిపల్లి రహదారి నిర్మాణంపై దృష్టి పెట్టండి",
-          "url": "https://www.sakshi.com/telugu-news/visakhapatnam/2993501"
-        }
-      ]
-    },
-    {
-      "title": "तबु",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 05:30:00 -0800",
-      "news": [
-        {
-          "title": "Tabu-Nagarjuna Affair: 'तब्बू, तुम मेरी दुनिया हो', फिर जिंदा हुआ 30 साल पुराना प्यार? नागार्जुन ने सरेआम बयां की फीलिंग्स",
-          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/tabu-nagarjuna-affair-actor-calls-actress-my-world-at-bigg-boss-finale-wife-amala-reacted-tmova-dskc-2727362-2026-12-21"
-        },
-        {
-          "title": "नागार्जुन ने तब्बू संग रिश्ते की अफवाहों पर तोड़ी चुप्पी, चिरंजीवी के शो में बताया सच, नागा चैतन्य-अखिल अक्",
-          "url": "https://www.indiatv.in/entertainment/ott/nagarjuna-akkineni-reacts-to-rumours-about-his-relationship-with-tabu-on-chiranjeevi-megaverse-naga-chaitanya-akhil-akkineni-join-2026-12-15-1259918"
-        },
-        {
-          "title": "बिग बॉस तेलुगु: ग्रैंड फिनाले में फिर साथ आए नागार्जुन और तब्बू, अभिनेता ने मंच पर कहा- तुम मेरी दुनिया हो",
-          "url": "https://www.amarujala.com/entertainment/south-cinema/nagarjuna-and-tabu-shared-a-warm-reunion-at-the-bigg-boss-telugu-10-finale-2026-12-21"
-        }
-      ]
-    },
-    {
-      "title": "ras result",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 05:30:00 -0800",
-      "news": [
-        {
-          "title": "RPSC RAS Prelims Result 2026 Out: Download Merit List PDF & Check Cutoff Blogs Home",
-          "url": "https://www.drishtiias.com/blog/rpsc-ras-prelims-result-2026"
-        },
-        {
-          "title": "RAS Prelims Result 2026 at rpsc.rajasthan.gov.in: Download Link Active shortly, Check Latest Update",
-          "url": "https://www.jagranjosh.com/articles/ras-prelims-result-2026-at-rpscrajasthangovin-download-link-active-shortly-check-latest-update-1800020940-1"
-        },
-        {
-          "title": "RPSC RAS Prelims Result 2026 Out: Merit List PDF डाउनलोड करें और Cutoff देखें",
-          "url": "https://www.drishtiias.com/hindi/blog/rpsc-ras-prelims-result-2026"
-        }
-      ]
-    },
-    {
-      "title": "fc bengaluru united vs chanmari fc standings",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "FC Bengaluru United hope to remain unbeaten at home as they face Chanmari",
-          "url": "https://indianfootballleague.in/fc-bengaluru-united-hope-to-remain-unbeaten-at-home-as-they-face-chanmari/"
-        },
-        {
-          "title": "Nine-man Chanmari pull off a stunning win in Bengaluru",
-          "url": "https://www.rediff.com/sports/report/nine-man-chanmari-fc-displays-mettle-to-edge-fc-bengaluru-united/20261221.htm"
-        },
-        {
-          "title": "Nine-man Chanmari FC displays mettle to edge FC Bengaluru United",
-          "url": "https://neindiabroadcast.com/2026/12/21/nine-man-chanmari-fc-displays-mettle-to-edge-fc-bengaluru-united/"
-        }
-      ]
-    },
-    {
-      "title": "calcutta high court",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "বরাদ্দ নিরাপত্তা নিচ্ছেনই না অভিষেক, হাই কোর্টে জানাল রাজ্য! হামলার দায় তবে কার, সাংসদকে প্রশ্ন বিচারপতির",
-          "url": "https://www.anandabazar.com/west-bengal/west-bengal-government-tells-calcutta-high-court-that-abhishek-banerjee-is-seeking-more-security-than-needed-dgtl/cid/1734498"
-        },
-        {
-          "title": "অভিষেকের নিরাপত্তা নিয়ে হাই কোর্টে রাজ্যের বিস্ফোরক দাবি! অস্বস্তিতে ডায়মন্ড হারবারের সাংসদ | Hindustan Times Bangla",
-          "url": "https://www.hindustantimes.com/bangla/bengal/state-makes-explosive-claim-in-high-court-regarding-abhisheks-security-diamond-harbour-mp-faces-discomfort-271797839200681.html"
-        },
-        {
-          "title": "নিরাপত্তারক্ষী ফিরিয়ে দিচ্ছেন অভিষেক, কিছু হলে দোষ রাজ্যের ? হাইকোর্টে নালিশ",
-          "url": "https://www.etvbharat.com/bn/state/abhishek-banerjee-has-challenged-the-downgrading-of-his-security-cover-state-government-also-objects-wbs26122101786"
-        }
-      ]
-    },
-    {
-      "title": "ousssc",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "OUSSSC warns aspirants against job fraud | The Pioneer Bhubaneswar - newspaper",
-          "url": "https://www.magzter.com/stories/newspaper/The-Pioneer-Bhubaneswar/OUSSSC-WARNS-ASPIRANTS-AGAINST-JOB-FRAUD"
-        },
-        {
-          "title": "Ahead of SI exams, fresh bid to lure aspirants triggers alarm",
-          "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/ahead-of-si-exams-fresh-bid-to-lure-aspirants-triggers-alarm/articleshow/136901513.cms"
-        },
-        {
-          "title": "Ahead Of SI, Constable Exams, OUSSSC Warns Candidates Against Recruitment Fraud | Odisha",
-          "url": "https://ommcomnews.com/odisha-news/ahead-of-si-constable-exams-ousssc-warns-candidates-against-recruitment-fraud/"
-        }
-      ]
-    },
-    {
-      "title": "బంగ్లాదేశ్",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "Sheikh Hasina: ‘పిట్టల్ని కాల్చినట్లు కాల్చారు’.. బంగ్లా సర్కారుపై షేక్‌ హసీనా ఫైర్‌",
-          "url": "https://www.eenadu.net/telugu-news/world/sheikh-hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/0801/126231940"
-        },
-        {
-          "title": "ప్రముఖ నటి అరెస్ట్‌.. అక్కడ తీవ్ర రాజకీయ ఉద్రిక్తతలు! ఏం జరిగిందంటే..",
-          "url": "https://tv9telugu.com/entertainment/political-crackdown-in-bangladesh-actress-mahia-mahi-arrested-in-2024-protest-case-1984982.html"
-        },
-        {
-          "title": "షేక్ హసీనా పునరాగమనం వేళ బంగ్లాదేశ్‌లో హై అలర్ట్.. సరిహద్దు బలగాలకు ప్రత్యేక అధికారాలిచ్చిన సర్కార్",
-          "url": "https://telugu.samayam.com/latest-news/international-news/bangladesh-grants-special-magistrate-powers-to-border-army-officers-ahead-of-sheikh-hasina-return/articleshow/136916178.cms"
+          "title": "One step separates Bouabré from returning to Al Hi… | Yalla Shoot",
+          "url": "https://www.ysscores.com/en/news/14121144/one-step-separates-bouabr%C3%A9-from-returning-to-al-hilal-training"
         }
       ]
     }
