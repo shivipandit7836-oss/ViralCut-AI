@@ -2,13 +2,188 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T04:57:24.738675+00:00",
+  "fetched_at": "2026-12-21T05:58:29.833301+00:00",
   "trends": [
     {
-      "title": "ರಾಜ್ಕುಮಾರ್",
+      "title": "pakistan women's national cricket team vs west indies women",
+      "traffic": "10000+",
+      "published_at": "Sun, 20 Dec 2026 21:40:00 -0800",
+      "news": [
+        {
+          "title": "WI-W vs PAK-W Cricket Scorecard, 2nd ODI at Roseau, December 17, 2026",
+          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-2nd-odi-1564612/full-scorecard"
+        },
+        {
+          "title": "Historic triumph for Pakistan with West Indies series victory",
+          "url": "https://www.icc-cricket.com/tournaments/icc-womens-championship/news/historic-triumph-for-pakistan-with-west-indies-series-victory"
+        },
+        {
+          "title": "Match Predictions: Pakistan Women Tour of West Indies 2026 - 3rd ODI - West Indies Women vs Pakistan Women - December 20th",
+          "url": "https://www.cricketworld.com/match-predictions-pakistan-women-tour-of-west-indies-2026-3rd-odi-west-indies-women-vs-pakistan-women-december-20th/114899.htm"
+        }
+      ]
+    },
+    {
+      "title": "tasmania women versus victoria women",
       "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 21:40:00 -0800",
+      "news": [
+        {
+          "title": "Match Predictions: Womens National Cricket League 2026 - 12th Match - Tasmania Women vs Victoria Women - December 21st",
+          "url": "https://www.cricketworld.com/match-predictions-womens-national-cricket-league-2026-12th-match-tasmania-women-vs-victoria-women-december-21st/114901.htm"
+        },
+        {
+          "title": "Tigers suffer final-ball heartbreak against Victoria",
+          "url": "https://www.crickettas.com.au/news/4626158/tigers-suffer-final-ball-heartbreak-against-victoria"
+        },
+        {
+          "title": "Victoria names squad for WNCL return against Tasmania",
+          "url": "https://www.cricketvictoria.com.au/news/news/victoria-names-squad-for-wncl-return-against-tasmania/"
+        }
+      ]
+    },
+    {
+      "title": "आज तक",
+      "traffic": "1000+",
+      "published_at": "Sun, 20 Dec 2026 21:30:00 -0800",
+      "news": [
+        {
+          "title": "सरकारी क्वार्टर में दोस्त के साथ मिली पत्नी, कांस्टेबल ने दोनों को राइफल से भून डाला",
+          "url": "https://www.aajtak.in/india/punjab/story/ludhiana-wife-found-with-friend-in-government-quarter-constable-killed-both-with-gun-lcly-dskc-2726941-2026-12-21"
+        },
+        {
+          "title": "हत्या के 4 दिन बाद मालेरकोटला से आरोपी कॉन्स्टेबल काबू, बोला-पत्नी के अवैध संबंध थे",
+          "url": "https://www.bhaskar.com/local/punjab/ludhiana/news/four-days-after-the-murder-the-accused-constable-was-arrested-in-malerkotla-and-claimed-that-his-wife-had-an-illicit-relationship-dbp-140049192.html"
+        },
+        {
+          "title": "लुधियाना पुलिस लाइन में देर रात डबल मर्डर, कांस्टेबल ने पत्नी और युवक को गोलियों से भूना",
+          "url": "https://www.indiatv.in/punjab/constable-kills-his-wife-and-young-man-at-ludhiana-police-lines-in-punjab-2026-12-17-1260159"
+        }
+      ]
+    },
+    {
+      "title": "संसद",
+      "traffic": "2000+",
+      "published_at": "Sun, 20 Dec 2026 21:20:00 -0800",
+      "news": [
+        {
+          "title": "Parliament Winter Session Live: 'नाराज फूफाओं के चेहरे पर मुस्कान आ जाए', संसद सत्र से पहले बोले PM मोदी",
+          "url": "https://www.jagran.com/news/national-parliament-winter-session-2026-live-updates-6-bills-to-be-tabled-amid-opposition-uproar-over-sir-price-rise-lb-30000891.html"
+        },
+        {
+          "title": "संसद के शीतकालीन सत्र से पहले खरगे और राहुल गांधी ने पीएम मोदी को लिखी चिट्ठी",
+          "url": "https://www.aajtak.in/short-videos/video/congress-writes-to-pm-modi-demanding-debate-on-key-issues-in-parliament-winter-session-ytvd-2727033-2026-12-21"
+        },
+        {
+          "title": "सुर्खियां: दिल्ली में चार डिग्री तक गिरेगा पारा; आज से संसद का शीतकालीन सत्र; यंग डीएसए ने जीता बिग बॉस 20",
+          "url": "https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-21-december-2026-updates-on-amar-ujala-2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "విద్యుత్తు",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 21:20:00 -0800",
+      "news": [
+        {
+          "title": "విద్యుత్తు శాఖలో కాసుల ‘కనెక్షన్‌’",
+          "url": "https://www.eenadu.net/telugu-news/districts/kurnool-news/7/126232160"
+        },
+        {
+          "title": "కాసులిస్తే కరెంట్‌ లైన్‌ క్లియర్‌!",
+          "url": "https://www.sakshi.com/telugu-news/ananthapur/2992790"
+        },
+        {
+          "title": "కనెక్షన్ల దందా!",
+          "url": "https://www.ntnews.com/hyderabad/power-connection-scam-tgspdcl-officials-accused-of-favoring-benami-contractors-2582870"
+        }
+      ]
+    },
+    {
+      "title": "appl containers ipo",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 21:10:00 -0800",
+      "news": [
+        {
+          "title": "APPL Containers IPO Day 2: Subscription Status, Timeline & Key Issue Details",
+          "url": "https://groww.in/blog/appl-containers-ipo-day-2-subscription-status-timeline-and-key-issue-details"
+        },
+        {
+          "title": "Paptech Corp IPO Result 2026: Check Allotment Status Online",
+          "url": "https://hdfcsky.com/news/paptech-corp-ipo-share-allotment-today"
+        },
+        {
+          "title": "APPL Containers IPO Allotment Status: Check Online on Bigshare, NSE & BSE for Live Updates",
+          "url": "https://www.kotakneo.com/news/ipos/appl-containers-ipo-allotment-status-check-online/"
+        }
+      ]
+    },
+    {
+      "title": "sagar defence engineering",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 21:00:00 -0800",
+      "news": [
+        {
+          "title": "Sagar Defence IPO: 23 fund managers’ personal bets turn into multi-crore windfalls",
+          "url": "https://www.moneycontrol.com/news/business/ipo/sagar-defence-ipo-fund-managers-personal-bets-turn-into-multi-crore-windfalls-14107990.html"
+        },
+        {
+          "title": "Six New IPOs to Hit Primary Market Next Week; Shares of 11 Companies Set to List",
+          "url": "https://english.hindusthansamachar.in/Encyc/2026/12/20/New-IPO-Launching-Listing.php"
+        },
+        {
+          "title": "Upcoming IPOs this week Dec 21-25: Sagar Defence, Krishna Buildspace, Supreet, 3 more | Price band, issue size, key date",
+          "url": "https://www.livemint.com/market/ipo/upcoming-ipos-this-week-dec-21-25-sagar-defence-krishna-buildspace-supreet-3-more-price-band-issue-size-key-date-11797753907181.html"
+        }
+      ]
+    },
+    {
+      "title": "വൈദ്യുതി",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 21:00:00 -0800",
+      "news": [
+        {
+          "title": "സംസ്ഥാനത്ത് വൈദ്യുതി ഉപഭോഗം കുതിച്ചുയരുന്നു; ഉത്പാദനം അഞ്ചുവർഷത്തെ കുറഞ്ഞനിലയിൽ | Kerala Power Use Surges; Generation at 5-Year Low in Dec",
+          "url": "https://www.mathrubhumi.com/news/kerala/power-consumption-keralam-surges-low-generation-wif6mkyy"
+        },
+        {
+          "title": "ഈ 'പോക്ക്' പ്രശ്നമാണ് ! സംസ്ഥാനത്ത് വൈദ്യുതി ഉപഭോഗം കുതിച്ചുയരുന്നു; ആഭ്യന്തര ഉത്പാദനം അഞ്ചുവർഷത്തെ താഴ്ന്ന നിലയിൽ",
+          "url": "https://www.expresskerala.com/news/this-trend-is-a-problem-electricity-consumption-in-the-state-is-soaring-while-domestic-production-has-hit-a-five-year-low.html"
+        },
+        {
+          "title": "കേരളത്തില്‍ വൈദ്യുതി പ്രതിസന്ധി രൂക്ഷമാകുന്നു: ഉപഭോഗം കുതിച്ചുയരുമ്പോള്‍ ഉത്പാദനം അഞ്ചുവര്‍ഷത്തെ താഴ്ന്ന...",
+          "url": "https://marunadanmalayalee.com/news/keralam/news-874665"
+        }
+      ]
+    },
+    {
+      "title": "suzlon share",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 21:00:00 -0800",
+      "news": [
+        {
+          "title": "Suzlon (NSEI:SUZLON) Stock May Be Undervalued On Earnings Power",
+          "url": "https://simplywall.st/stocks/in/capital-goods/nse-suzlon/suzlon-energy-shares/news/suzlon-nseisuzlon-stock-may-be-undervalued-on-earnings-power"
+        },
+        {
+          "title": "Suzlon Energy: Consensus price targets signal up to 52% upside; here's what analysts expect",
+          "url": "https://www.businesstoday.in/markets/stocks/story/suzlon-energy-consensus-price-targets-signal-upside-heres-what-analysts-expect-574374-2026-12-18"
+        },
+        {
+          "title": "3 Penny Stocks Down More Than 30% from Their 52-Week Highs",
+          "url": "https://www.equitymaster.com/detail.asp?date=12/17/2026&story=9&title=3-Penny-Stocks-Down-More-Than-30-from-Their-52-Week-Highs"
+        }
+      ]
+    },
+    {
+      "title": "ರಾಜ್ಕುಮಾರ್",
+      "traffic": "500+",
       "published_at": "Sun, 20 Dec 2026 20:40:00 -0800",
       "news": [
+        {
+          "title": "ಬರೋಬ್ಬರಿ 6 ವರ್ಷ ಬಳಿಕ ನಟಿಸಿದ ಡಾ.ರಾಜ್‌ಕುಮಾರ್ ಕೊನೆಯ ಸಿನಿಮಾ ಬ್ಲಾಕ್‌ಬಸ್ಟರ್ ಹಿಟ್, ಕಲೆಕ್ಷನ್ ದಾಖಲೆ",
+          "url": "https://kannada.asianetnews.com/sandalwood/dr-rajkumar-last-kannada-film-after-a-six-year-gap-became-a-blockbuster-hit/articleshow-m1bq90e"
+        },
         {
           "title": "ಅಣ್ಣಾವ್ರಿಗೆ ಒಲಿದ ಸಿದ್ಧಗಂಗಾ ಮಠದ ಪ್ರತಿಷ್ಠಿತ ಗೌರವ; ಮರಣೋತ್ತರ ಪ್ರಶಸ್ತಿ ಘೋಷಣೆ",
           "url": "https://kannada.asianetnews.com/karnataka-districts/dr-rajkumar-siddaganga-shri-award-posthumous-honour-suh/articleshow-azmxn0h"
@@ -16,164 +191,6 @@
         {
           "title": "ಮಠಕ್ಕೆ ಹಿರಿಯ ವಿದ್ಯಾರ್ಥಿಗಳ ಸಂಘದ ಸೇವೆ ಅನನ್ಯ: ಸಿದ್ದಲಿಂಗ ಸ್ವಾಮೀಜಿ",
           "url": "https://www.kannadaprabha.in/karnataka-news/the-service-rendered-by-the-alumni-association-to-the-matha-is-unique-siddalinga-swamiji/articleshow-w2tdkmu"
-        },
-        {
-          "title": "rajkumar siddagangashree award | ತುಮಕೂರು: ನಟ ರಾಜ್‌ಕುಮಾರ್‌ ಅವರಿಗೆ ಮರಣೋತ್ತರ ‘ಸಿದ್ಧಗಂಗಾಶ್ರೀ’ ಪ್ರಶಸ್ತಿ ಪ್ರದಾನ",
-          "url": "https://www.prajavani.net/district/tumakuru/tumakuru-actor-rajkumar-posthumously-conferred-siddagangashree-award-at-siddaganga-mutt-4477896"
-        }
-      ]
-    },
-    {
-      "title": "rrb ntpc graduate admit card 2026",
-      "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 20:40:00 -0800",
-      "news": [
-        {
-          "title": "RRB NTPC Graduate Admit Card 2026 Out, Download Link Active at rrb.digialm.com",
-          "url": "https://www.adda247.com/exams/railway/rrb-ntpc-graduate-cbt-1-admit-card-2026/"
-        },
-        {
-          "title": "RRB NTPC Graduate Admit Card 2026 Shortly for December 23 Exam; Check Download Steps Here",
-          "url": "https://www.telegraphindia.com/edugraph/news/rrb-ntpc-graduate-admit-card-2026-shortly-for-december-23-exam-check-download-steps-here/cid/2195150"
-        },
-        {
-          "title": "RRB NTPC Graduate Exam Day Guidelines 2026: Documents Required, Dress Code, Reporting Time and Prohibited Items",
-          "url": "https://www.jagranjosh.com/articles/rrb-ntpc-graduate-exam-day-guidelines-2026-documents-required-dress-code-reporting-time-and-prohibited-items-1800020901-1"
-        }
-      ]
-    },
-    {
-      "title": "aadhar card update",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 20:40:00 -0800",
-      "news": [
-        {
-          "title": "Update Your Aadhaar Before December 31, 2026: Here's What You Need to Know",
-          "url": "https://www.caclubindia.com/articles/update-your-aadhaar-before-december-31-2026-heres-what-you-need-to-know-56937.asp"
-        },
-        {
-          "title": "60 lakh users update email IDs for free on Aadhaar App; UIDAI's ₹75 fee waiver ends on 31 December: Step-by-step guide",
-          "url": "https://www.livemint.com/money/personal-finance/60-lakh-users-update-email-ids-for-free-on-aadhaar-app-uidais-75-fee-waiver-ends-on-31-december-step-by-step-guide-11797651614843.html"
-        },
-        {
-          "title": "UIDAI witnessing wider adoption of Aadhaar App with 8.5 crore downloads",
-          "url": "https://newsonair.gov.in/uidai-witnessing-wider-adoption-of-aadhaar-app-with-8-5-crore-downloads/"
-        }
-      ]
-    },
-    {
-      "title": "மு. க. ஸ்டாலின்",
-      "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 20:30:00 -0800",
-      "news": [
-        {
-          "title": "“அடுத்த 25 ஆண்டுகளுக்கு எந்தக் கொம்பனாலும் மாற்ற முடியாது” - மு.க. ஸ்டாலின் பேச்சு!",
-          "url": "https://www.nakkheeran.in/24-by-7-news/mk-stalin-says-no-one-no-matter-how-powerful-will-be-able-to-change-this-for-the-next-25-years-12931220"
-        },
-        {
-          "title": "தவெக ஆட்சியை நீதிமன்றம்தான் நடத்துகிறது! மு.க. ஸ்டாலின் விமர்சனம்",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/20/the-court-is-the-one-running-the-tvk-government-mk-stalins-criticism"
-        },
-        {
-          "title": "கிறிஸ்தவர்களுக்கு ஒரு பிரச்சினை என்றால் முதல் ஆளாக ஓடிவரும் கட்சி திமுக: மு.க.ஸ்டாலின் பேச்சு",
-          "url": "https://www.dailythanthi.com/news/tamilnadu/dmk-is-the-first-party-to-rush-to-the-aid-of-christians-whenever-they-face-a-problem-says-mk-stalin"
-        }
-      ]
-    },
-    {
-      "title": "तापमान",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 20:30:00 -0800",
-      "news": [
-        {
-          "title": "झांसी में टेम्प्रेचर 8.5°C: तीन दिन बादल छाए रहेंगे, तापमान में और गिरावट होगी, अगले हफ्ते से और बढ़ेगी ठंड",
-          "url": "https://www.bhaskar.com/local/uttar-pradesh/jhansi/news/jhansi-weather-update-western-disturbance-temperature-rise-forecast-140051895.html"
-        },
-        {
-          "title": "हवाओं का कहर, दिन धूप से सुधर, जाड़े में जकड़ी रात",
-          "url": "https://www.livehindustan.com/uttar-pradesh/jhansi/jhansi-weather-temperature-falls-to-7-c-as-cold-winds-intensify-201797607863839.html"
-        },
-        {
-          "title": "Jhansi News:झांसी में भी कोहरे की हो सकती है दस्तक - Fog Could Also Make An Appearance In Jhansi - Jhansi News",
-          "url": "https://www.amarujala.com/uttar-pradesh/jhansi/fog-could-also-make-an-appearance-in-jhansi-jhansi-news-c-11-jhs1004-936324-2026-12-18"
-        }
-      ]
-    },
-    {
-      "title": "बातमी",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 20:30:00 -0800",
-      "news": [
-        {
-          "title": "Video | Bank of Maharashtra सायबर हल्ल्याबाबत सायबर तज्ज्ञ Prashant Mali यांनी काय दिली माहिती ?",
-          "url": "https://marathi.ndtv.com/videos/cyber-expert-prashant-mali-provides-insights-on-bank-of-maharashtra-cyber-attack-details-1212383"
-        },
-        {
-          "title": "Video | Bank of Maharashtra | सिस्टीम हॅक करुन 92 कोटींचा गंडा, पुण्यात बँक ऑफ महाराष्ट्रावर सायबर हल्ला",
-          "url": "https://marathi.ndtv.com/videos/cyber-attack-on-bank-of-maharashtra-in-pune-causes-fraud-of-rs-92-crore-via-system-hacking-1212096"
-        }
-      ]
-    },
-    {
-      "title": "ಅಂತರರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 20:30:00 -0800",
-      "news": [
-        {
-          "title": "ಹೊಸಪೇಟೆಯಲ್ಲಿ ಉತ್ತರ ಕರ್ನಾಟಕ ಮೊದಲ ಅಂತಾರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ; ಇಲ್ಲಿದೆ ನೋಡಿ ಅತ್ಯದ್ಭುತ ಹೊರನೋಟ!",
-          "url": "https://kannada.asianetnews.com/karnataka-districts/north-karnataka-first-international-airport-in-hospet-stunning-exterior-view-mb-patil-sat/articleshow-d7cgq8a"
-        },
-        {
-          "title": "ಹೊಸ ವರ್ಷಕ್ಕೂ ಮುನ್ನ ಭರ್ಜರಿ ಬೇಟೆ: ಕೆಂಪೇಗೌಡ ವಿಮಾನ ನಿಲ್ದಾಣದಲ್ಲಿ ₹36 ಕೋಟಿ ಮೌಲ್ಯದ 101 ಕೆಜಿ ಹೈಬ್ರಿಡ್ ಗಾಂಜಾ ವಶ!",
-          "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/20/rs-36-cr-ganja-seized-at-bengaluru-airport-ahead-of-new-years-eve"
-        },
-        {
-          "title": "ಅಕ್ರಮವಾಗಿ ಸಾಗಿಸುತ್ತಿದ್ದ ₹ 44 ಲಕ್ಷ ಮೌಲ್ಯದ ಚಿನ್ನ ಏರ್ಪೋರ್ಟಲ್ಲಿ ಜಪ್ತಿ",
-          "url": "https://udayavani.com/bangalore-city-news/gold-worth-indian-rupee44-lakh-being-smuggled-seized-at-the-airport-192207?lang=kn"
-        }
-      ]
-    },
-    {
-      "title": "సునీల్ నరైన్",
-      "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 20:20:00 -0800",
-      "news": []
-    },
-    {
-      "title": "ruturaj gaikwad",
-      "traffic": "1000+",
-      "published_at": "Sun, 20 Dec 2026 20:10:00 -0800",
-      "news": [
-        {
-          "title": "India's selection questions remain in focus ahead of series decider",
-          "url": "https://www.cricbuzz.com/cricket-news/141346/india-vs-sri-lanka-ahmedabad-series-decider-offers-more-selection-clues-for-india"
-        },
-        {
-          "title": "Siraj firmly in contention for CWC27, says India coach",
-          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/siraj-firmly-in-contention-for-cwc27-says-india-coach"
-        },
-        {
-          "title": "IND vs SL ODIs: Bahutule hints at India trying out different players and combinations",
-          "url": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-bahutule-hints-at-india-trying-out-different-players-and-combinations/article71831472.ece"
-        }
-      ]
-    },
-    {
-      "title": "तुकाराम मुंढे",
-      "traffic": "500+",
-      "published_at": "Sun, 20 Dec 2026 20:10:00 -0800",
-      "news": [
-        {
-          "title": "पुणे : 'तो' किस्सा सांगताना तुकाराम मुंडे स्वतः उठून उभे का राहिले? Tukaram Mundhe, Tukaram Mundhe Speech, IAS Officer Maharashtra, Pune News, Inspirational Speech #TukaramMundhe #IASOfficer #PuneNews #InspirationalSp",
-          "url": "https://www.instagram.com/reel/DhIBEIHJI38/"
-        },
-        {
-          "title": "Amin Patel VS Ram Kadam : तुकाराम मुंढेंच्या कारवाईवरून राम कदम-अमिन पटेल आमनेसामने; विधानभवन परिसरात...",
-          "url": "https://www.tv9marathi.com/videos/ram-kadam-amin-patel-clash-gauri-khan-restaurant-action-adulteration-allegations-1828677.html"
-        },
-        {
-          "title": "Tukaram Mundhe वरून भाजप-काँग्रेस आमदार भिडले! राम कदम-अमीन पटेल यांच्यात वाद | Nagpur",
-          "url": "https://www.esakal.com/videos/ram-kadam-vs-amin-patel-heated-exchange-over-tukaram-mundhes-fda-action"
         }
       ]
     }
