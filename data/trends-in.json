@@ -2,195 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T11:44:36.938694+00:00",
+  "fetched_at": "2026-12-21T12:54:32.150348+00:00",
   "trends": [
     {
-      "title": "rinku singh",
+      "title": "जगत प्रकाश नड्डा",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 04:40:00 -0800",
+      "news": []
+    },
+    {
+      "title": "क्रिकेट खिलाड़ी",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 04:30:00 -0800",
+      "news": [
+        {
+          "title": "आईपीएल छोड़कर पीएसएल जाने वालों पर सख़्त बीसीसीआई, पाकिस्तान में हो रही हैं ये बातें",
+          "url": "https://www.bbc.com/hindi/articles/cmdx1176d03vo"
+        },
+        {
+          "title": "'यहां वापस मत आना', मिचेल मार्श के IPL छोड़कर PSL में जाने पर बुरी तरह भड़के रवि शास्त्री",
+          "url": "https://www.jagran.com/cricket/apni-baat-ravi-shastri-angry-on-mitchell-marsh-after-he-retire-from-ipl-and-join-pakistan-super-league-40476295.html"
+        },
+        {
+          "title": "वेतन असमानता पर पाकिस्तान के सीनियर खिलाड़ियों के मन में वाजिब सवाल उठ सकते हैं: पेन",
+          "url": "https://hindi.theprint.in/sports/senior-pakistani-players-may-have-legitimate-questions-about-pay-disparity-paine/1097408/"
+        }
+      ]
+    },
+    {
+      "title": "संयुक्त राष्ट्र",
+      "traffic": "500+",
+      "published_at": "Mon, 21 Dec 2026 04:30:00 -0800",
+      "news": [
+        {
+          "title": "संयुक्त राष्ट्र प्रमुख की उम्मीदवार पर गतिरोध, सूडान में यूएई की भूमिका को लेकर उठे सवाल बने अड़चन",
+          "url": "https://hindi.theprint.in/world/deadlock-over-un-chief-candidate-questions-raised-about-uaes-role-in-sudan-become-hurdle/1097355/"
+        },
+        {
+          "title": "नए महासचिव के चयन पर सहमति नहीं बनने के बाद संयुक्त राष्ट्र में कार्यवाहक महासचिव नियुक्त करने का फैसला",
+          "url": "https://newsonair.gov.in/hi/united-nations-following-a-failure-to-reach-a-consensus-on-the-selection-of-a-new-secretary-general/"
+        },
+        {
+          "title": "संयुक्त राष्ट्र में अंतरिम नेतृत्व के लिए कैथरीन पोलार्ड का प्रस्ताव",
+          "url": "https://www.gktoday.in/hindi/%E0%A4%B8%E0%A4%82%E0%A4%AF%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%A4-%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0/"
+        }
+      ]
+    },
+    {
+      "title": "தொல்லியல்",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 04:30:00 -0800",
+      "news": [
+        {
+          "title": "தென்காசி: முழங்கால் மடங்கிய நிலையில் 2 மனித எலும்புக்கூடுகள் கண்டெடுப்பு",
+          "url": "https://www.bbc.com/tamil/watch/cmlyywenx197o"
+        },
+        {
+          "title": "தமிழர் வரலாற்றின் பெருமை உலகெங்கும் பரவட்டும்: முதல்வர் விஜய்",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/may-the-glory-of-tamil-history-spread-all-over-the-world-cm-vijay/4409363"
+        },
+        {
+          "title": "3,000 ஆண்டுகளுக்கு முந்தைய எலும்புக்கூடு; பழந்தமிழர் ஆய்வில் முக்கிய மைல்கல்: முதல்வர் விஜய்",
+          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/21/3000-year-old-skeleton-a-major-milestone-in-the-study-of-ancient-tamils-chief-minister-vijay"
+        }
+      ]
+    },
+    {
+      "title": "ramanujan",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 04:30:00 -0800",
+      "news": [
+        {
+          "title": "Sarah Peluse presented SASTRA-Ramanujan Award",
+          "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/sarah-peluse-presented-sastra-ramanujan-award/article71837990.ece"
+        },
+        {
+          "title": "Srinivasa Ramanujan Birth Anniversary 2026, Biography, Achievements",
+          "url": "https://vajiramandravi.com/current-affairs/srinivasa-ramanujan-birth-anniversary-2026/"
+        },
+        {
+          "title": "Convergence of AI and Math opens up wider opportunities, says DST Secretary",
+          "url": "https://www.thehindubusinessline.com/info-tech/convergence-of-ai-and-math-opens-up-wider-opportunities-says-dst-secretary/article71838059.ece"
+        }
+      ]
+    },
+    {
+      "title": "அரசு",
       "traffic": "1000+",
-      "published_at": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 04:20:00 -0800",
       "news": [
         {
-          "title": "Uttar Pradesh vs Odisha at Ranchi, Vijay Hazare Trophy Elite, 21 Dec 2026",
-          "url": "https://www.bcci.tv/matches/f299615a-2158-4ebe-9343-f1ab89619b81/uttar-pradesh-vs-odisha/commentary"
+          "title": "மீண்டும் மீண்டும் ஊழல் சக்தி என நிரூபிக்கும் த.வெ.க... அண்ணனின் சீர் திட்டம் குறித்து உதயநிதி ஸ்டாலின் விமர்சனம்",
+          "url": "https://www.polimernews.com/justnownews/annan-seer-silk-saree-tender-issue-udhayanidhi-stalin-criticises-tvk-government-12932391"
         },
         {
-          "title": "UP vs Odisha VHT Live Streaming: Watch Rinku Singh & Bhuvneshwar Kumar Here",
-          "url": "https://www.sportsdunia.com/cricket-news/up-vs-odisha-vht-live-streaming-elite-group-d-2026-27"
+          "title": "அண்ணன் சீர் திட்டத்தில் வழங்கப்படும் பட்டுப் புடவைகளுக்கான டெண்டரில் தமிழக அரசின் கதர் வாரியம் நிராகரிப்பு",
+          "url": "https://www.hindutamil.in/news/tamilnadu/tn-khadi-board-rejects-tender-for-silk-sarees-to-be-supplied-under-the-annan-seer-scheme"
         },
         {
-          "title": "UP vs ODI: Uttar Pradesh vs Odisha, Match 64, 21 Dec 2026 – Stats | Vijay Hazare Trophy Elite 2026/27 | Match Centre",
-          "url": "https://www.bcci.tv/matches/f299615a-2158-4ebe-9343-f1ab89619b81/uttar-pradesh-vs-odisha/stats"
+          "title": "அண்ணன் சீர் திட்டம் : முதல்-அமைச்சரின் அடுத்த ஊழல்! - உதயநிதி ஸ்டாலின்",
+          "url": "https://www.dailythanthi.com/news/tamilnadu/the-elder-brothers-seer-giftendowment-scheme-the-chief-ministers-next-act-of-corruption-udhayanidhi-stalin"
         }
       ]
     },
     {
-      "title": "priyansh arya",
+      "title": "raja bherwani",
       "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 04:10:00 -0800",
       "news": [
         {
-          "title": "Cricket match player highlights | MUM vs JHKD, Group B, Vijay Hazare Trophy Elite 2026-27",
-          "url": "https://www.cricbuzz.com/player-match-highlights/165791/2/1467788/bowling"
+          "title": "Tujhe Meri Kasam Actor Raja Bherwani Dies Of Cardiac Arrest At 55",
+          "url": "https://www.ndtv.com/entertainment/tujhe-meri-kasam-actor-raja-bherwani-dies-of-cardiac-arrest-at-55-12494410"
         },
         {
-          "title": "Mumbai vs Jharkhand at Bengaluru, Vijay Hazare Trophy Elite, 19 Dec 2026",
-          "url": "https://www.bcci.tv/matches/d7740818-6ecb-4f34-a901-1389a40c157c/mumbai-vs-jharkhand/stats"
+          "title": "Naagin Actor Raja Bherwani Dies At 55 After Cardiac Arrest, Attended Sohail Khan's Party A Day Earlier",
+          "url": "https://www.news18.com/movies/bollywood/naagin-actor-raja-bherwani-dies-at-55-after-cardiac-arrest-attended-sohail-khans-party-a-day-earlier-ws-kl-10477166.html"
         },
         {
-          "title": "Vijay Hazare Trophy: Jaiswal, Sarfaraz make it a stroll in the park for Mumbai",
-          "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-jaiswal-sarfaraz-make-it-a-stroll-in-the-park-for-mumbai/article71836239.ece"
+          "title": "'Tujhe Meri Kasam' actor Raja Bherwani dies at 55 due to cardiac arrest, a day after attending Sohail Khan's birthday party",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tujhe-meri-kasam-actor-raja-bherwani-dies-at-55-due-to-cardiac-arrest-a-day-after-attending-sohail-khans-birthday-party/articleshow/136921805.cms"
         }
       ]
     },
     {
-      "title": "अमित शाह",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "title": "aiims",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 04:10:00 -0800",
       "news": [
         {
-          "title": "अमित शाह का अयोध्या दौरा, अखिलेश यादव के राम मंदिर जाने के बाद राजनीति गरमाई",
-          "url": "https://www.aajtak.in/short-videos/video/amit-shah-to-visit-ayodhya-for-ram-lalla-darshan-amid-political-shift-ytvd-2726097-2026-12-19"
+          "title": "Six killed, over 30 injured as DTC bus runs over people, crashes into vehicles in south Delhi",
+          "url": "https://www.thehindu.com/news/cities/Delhi/speeding-dtc-runs-over-several-people-in-south-delhis-sangam-vihar/article71840505.ece"
         },
         {
-          "title": "अयोध्या में 23 दिसंबर को बड़ा आयोजन, राम मंदिर परिसर में स्मृति स्तंभ का लोकार्पण करेंगे अमित शाह",
-          "url": "https://www.indiatv.in/uttar-pradesh/amit-shah-to-inaugurate-ram-mandir-memorial-pillar-in-ayodhya-on-december-23rd-2026-12-20-1260691"
+          "title": "'Body Parts Stuck To Tyres, Organs Fell Off': Eyewitness On Delhi Bus Horror",
+          "url": "https://www.ndtv.com/india-news/delhi-sangam-vihar-dtc-bus-accident-body-parts-stuck-to-tyres-organs-fell-off-eyewitness-on-delhi-bus-horror-12494314"
         },
         {
-          "title": "गृह मंत्री अमित शाह तीन दिन में दो बार आएंगे राम नगरी अयोध्या, जन आशीर्वाद यात्रा की करेंगे शुरुआत",
-          "url": "https://www.jagran.com/uttar-pradesh/ayodhya-amit-shah-will-visit-ayodhya-two-times-in-three-days-will-start-jan-aashirwad-yatra-40475324.html"
+          "title": "Sangam Vihar tragedy: 4 videos show DTC bus carnage; 7 dead, 30 injured, PM expresses grief, Delhi govt o",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/sangam-vihar-tragedy-5-videos-show-dtc-bus-carnage-6-dead-30-injured-pm-expresses-grief-delhi-govt-orders-probe-as-brake-failure-suspected/articleshow/136918944.cms"
         }
       ]
     },
     {
-      "title": "2026 t20 series india sri lanka",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "title": "आईसीसी विश्व टेस्ट चैम्पियनशिप",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 04:10:00 -0800",
       "news": [
         {
-          "title": "Decoding the Samson enigma",
-          "url": "https://www.thehindu.com/sport/cricket/decoding-the-samson-enigma/article71797081.ece"
+          "title": "New Zealand beat Australia in thrilling second Test in Adelaide",
+          "url": "https://www.bbc.com/sport/cricket/articles/cmpqqjwe7918o"
         },
         {
-          "title": "Preview: India vs Sri Lanka, T20I series",
-          "url": "http://www.cricbuzz.com/cricket-videos/225382/preview-india-vs-sri-lanka-t20i-series"
+          "title": "'Pretty surreal, isn't it?' - New Zealand's match-winners celebrate drought-breaking win",
+          "url": "https://www.cricinfo.com/story/aus-v-nz-2nd-test-2026-27-rachin-ravindra-tom-latham-matt-fisher-and-michael-rae-celebrate-adelaide-win-1567899"
         },
         {
-          "title": "IND vs SRI: India vs Sri Lanka, 2nd T20I, 26 Feb 2022 – Photos | Sri Lanka in India 2021/22 | Match Centre",
-          "url": "https://www.bcci.tv/matches/5d8a45a6-10ae-46b5-9b53-4d530ea9297d/india-vs-sri-lanka/photos"
+          "title": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/australia-new-zealand-second-test-day-five-report"
         }
       ]
     },
     {
-      "title": "iifl finance tax notice",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "title": "शुक्र",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 04:10:00 -0800",
       "news": [
         {
-          "title": "I-T department questions IIFL Finance over Rs 9,292-crore cash splitting, initiates penalty proceedings",
-          "url": "https://www.moneycontrol.com/news/business/i-t-department-questions-iifl-finance-over-rs-9-292-crore-cash-splitting-initiates-penalty-proceedings-14108473.html"
+          "title": "22 दिसंबर को शुक्र करेंगे नक्षत्र परिवर्तन, इन 3 राशियों का शुरू हो सकता है गोल्डन टाइम",
+          "url": "https://www.indiatv.in/religion/news-shukra-nakshatra-parivartan-2026-shukra-gochar-in-vishakha-nakshatra-in-3-rashiyon-ka-shuru-ho-sakta-hai-golden-time-2026-12-20-1260688"
         },
         {
-          "title": "IIFL Finance gets tax notice over ₹9,292 crore cash repayments | Tap to know more | Inshorts",
-          "url": "https://inshorts.com/en/news/iifl-finance-gets-tax-notice-over--9-292cr-cash-repayments-1797848728176"
+          "title": "शुक्र नक्षत्र परिवर्तन 2026: इन 3 राशियों की चमकेगी किस्मत, धन और करियर में मिलेगी तरक्की",
+          "url": "https://www.amarujala.com/photo-gallery/astrology/predictions/shukra-gochar-vishakha-nakshatra-2026-lucky-zodiac-signs-2026-12-21"
         },
         {
-          "title": "IIFL Finance shares plunge 13% on reports of potential Rs 9,292 crore tax penalty",
-          "url": "https://m.economictimes.com/markets/stocks/news/iifl-finance-shares-plunge-13-on-reports-of-potential-rs-9292-crore-tax-penalty/articleshow/136917172.cms"
-        }
-      ]
-    },
-    {
-      "title": "virat kohli anushka sharma villa",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 03:20:00 -0800",
-      "news": [
-        {
-          "title": "Virat Kohli and Anushka Sharma spotted on date night in Bengaluru- WATCH",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/virat-kohli-and-anushka-sharma-spotted-on-date-night-in-bengaluru-watch/articleshow/136774980.cms"
-        },
-        {
-          "title": "Virat Kohli, Anushka Sharma’s Rs 320 million villa brings them back to Gateway of India",
-          "url": "https://gulfnews.com/sport/virat-kohli-anushka-sharmas-rs-320-million-villa-brings-them-back-to-gateway-of-india-1.500791259"
-        },
-        {
-          "title": "Virat and Anushka return to their Bengaluru date spot; fans rejoice",
-          "url": "https://www.indiatoday.in/movies/celebrities/story/virat-kohli-anushka-sharma-revisit-lupa-restaurant-bengaluru-3062576-2026-12-16"
-        }
-      ]
-    },
-    {
-      "title": "fraud",
-      "traffic": "5000+",
-      "published_at": "Mon, 21 Dec 2026 03:20:00 -0800",
-      "news": [
-        {
-          "title": "Rs 92 Crore Gone In 4 Days. Why Hackers Are Now Hitting Indian Banks",
-          "url": "https://www.ndtv.com/artificial-intelligence/rs-92-crore-gone-in-4-days-why-hackers-are-now-hitting-indian-banks-12493051"
-        },
-        {
-          "title": "Bank of Maharashtra shares tumble 6.5% after ₹92.5-crore cyber fraud",
-          "url": "https://www.thehindu.com/business/markets/bank-of-maharashtra-shares-tumble-65-after-925-crore-cyber-fraud/article71840855.ece"
-        },
-        {
-          "title": "BCCI funds secure as Bank of Maharashtra reverses Rs 3.92 crore lost in cyber fraud",
-          "url": "https://www.telegraphindia.com/sports/bcci-suffers-no-financial-loss-as-bank-of-maharashtra-reverses-rs-3-92-crore-cyber-fraud-prnt/cid/2195345"
-        }
-      ]
-    },
-    {
-      "title": "কলকাতা",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 03:20:00 -0800",
-      "news": [
-        {
-          "title": "কলকাতায় পারদ কিছুটা চড়ল, বুধবার থেকে কমতে পারে ঠান্ডা! দক্ষিণবঙ্গে সবচেয়ে কম তাপমাত্রা কোথায়?",
-          "url": "https://www.anandabazar.com/west-bengal/kolkata/temperature-in-kolkata-stays-well-below-normal-on-monday-as-well-dgtl/cid/1734486"
-        },
-        {
-          "title": "পৌষের শীতে জবুথবু বাংলা! বড়দিনের আগে চড়বে পারদ, তাপমাত্রা বাড়লেও কুয়াশার দাপট কমবে না",
-          "url": "https://www.thewall.in/west-bengal/west-bengal-weather-update-temperature-rise-before-christmas-fog-alert/tid/212369"
-        },
-        {
-          "title": "Kolkata Winter: জাঁকিয়ে শীতের দাপট! দক্ষিণবঙ্গের একাধিক জেলায় ৯ ডিগ্রিতে নামবে পারদ, কলকাতায় কত?",
-          "url": "https://bangla.asianetnews.com/west-bengal/kolkata-winter-update-check-the-latest-forecast-of-cold-alerts-and-temperature-anbmp/photoshow-zmev99v"
-        }
-      ]
-    },
-    {
-      "title": "ഇന്ത്യ",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 03:10:00 -0800",
-      "news": [
-        {
-          "title": "നുഴഞ്ഞുകയറ്റം: പാക്കിസ്ഥാന് മറുപടിയുമായി ഇന്ത്യ; പാക്ക് പ്രതിനിധിയെ വിളിച്ചുവരുത്തി പ്രതിഷേധമറിയിച്ചു",
-          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/20/india-summons-pakistan-diplomat-border-infiltration.html"
-        },
-        {
-          "title": "ഇന്ത്യ-പാകിസ്ഥാൻ അതിർത്തിയിലെ നുഴഞ്ഞുകയറ്റ ശ്രമം; പാകിസ്ഥാന് കടുത്ത മുന്നറിയിപ്പുമായി ഇന്ത്യ",
-          "url": "https://www.asianetnews.com/india-news/infiltration-attempt-at-the-india-pakistan-border-articleshow-doag5hk"
-        },
-        {
-          "title": "പഞ്ചാബ് അതിർത്തിയിൽ ബി.എസ്.എഫിന് നേരെയുണ്ടായ വെടിവയ്പ്പ്; പാകിസ്ഥാൻ നയതന്ത്ര ഉദ്യോഗസ്ഥനെ വിളിച്ചുവരുത്തി ഇന്ത്യ",
-          "url": "https://malayalam.news18.com/news/india/firing-at-bsf-along-the-punjab-border-india-summons-pakistani-diplomat-nkn-ws-l-799115.html"
-        }
-      ]
-    },
-    {
-      "title": "ஆஸ்திரேலியா தேசிய கிரிக்கெட் அணி",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 03:10:00 -0800",
-      "news": [
-        {
-          "title": "2-வது டெஸ்ட்: ஆஸ்திரேலியாவுக்கு 351 ரன்கள் இலக்கு நிர்ணயித்த நியூசிலாந்து!",
-          "url": "https://www.dinamani.com/sports/cricket/2026/Dec/20/2nd-test-new-zealand-sets-australia-a-target-of-351-runs"
-        },
-        {
-          "title": "ஆஸி.,க்கு கடின இலக்கு: அடிலெய்டு டெஸ்டில்",
-          "url": "https://www.dinamalar.com/news/sports-cricket/difficult-target-for-aussies-adelaide-test/4408936"
-        },
-        {
-          "title": "நியூசிலாந்து 329/8 டிக்ளேர்ஆஸி.க்கு 351 ரன் இலக்கு: கான்வே, பிலிப்ஸ் அரைசதம்",
-          "url": "https://www.dinakaran.com/news/new-zealand-declare-target-set-for-australia-conway-phillips-score-half-centuries/amp"
+          "title": "Shukra Chandra Yuti 2027: मोटे धनलाभ की तैयारी कर लें इन 3 राशियों के लोग, चंद्रमा-शुक्र बनाने जा रहे हैं कलात्मक योग",
+          "url": "https://www.aajtak.in/religion/news/story/shukra-chandra-yuti-form-kalatmak-rajyog-2027-these-3-zodiac-signs-will-sign-in-new-year-tviss-dskc-2723503-2026-12-16"
         }
       ]
     }
