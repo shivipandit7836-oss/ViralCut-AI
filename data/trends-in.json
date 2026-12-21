@@ -2,37 +2,145 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T14:53:47.434816+00:00",
+  "fetched_at": "2026-12-21T15:47:13.393750+00:00",
   "trends": [
     {
-      "title": "गोचर",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 06:40:00 -0800",
+      "title": "বাংলাদেশ সরকার",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 07:20:00 -0800",
       "news": [
         {
-          "title": "राहु-बुध 22 दिसंबर को बनाएंगे द्विद्वादश योग, मिथुन-सिंह सहित 3 राशियों की डगमगा सकती है आर्थिक स्थिति, बना",
-          "url": "https://www.indiatv.in/religion/news-dwidwadash-yog-22-december-2026-mithun-singh-sahit-3-rashiyon-ki-dagmaga-sakti-hai-aarthik-sthiti-2026-12-20-1260642"
+          "title": "জাপানে বাংলাদেশি কর্মীদের কর্মসংস্থান বাড়াতে নতুন সমঝোতা",
+          "url": "https://newsnow24.com/national/h6Uf6dSIId"
         },
         {
-          "title": "Rahu Budh Yog 2026: राहु-बुध कल बनाएंगे अशुभ योग, 2027 से पहले 3 राशियों पर आफत का संकेत",
-          "url": "https://www.aajtak.in/religion/news/story/rahu-budh-yog-2026-budh-rashi-parivartan-bring-money-problems-poverty-debt-in-three-unlucky-zodiac-signs-tvisu-dskc-2726922-2026-12-21"
+          "title": "বাংলাদেশিদের জন্য জাপানে কাজের সুযোগ, প্রশিক্ষণ শেষে মিলবে দীর্ঘমেয়াদি চাকরি",
+          "url": "https://bangla.dhakatribune.com/jobs/115270/japan-work-opportunity-bangladesh-esdp-program"
         },
         {
-          "title": "मिथुन की शादीशुदा जिंदगी, वृषभ का पैसा और कन्या का परिवार, 22 दिसंबर से इन 3 राशियों की बढ़ेगी मुश्किल?",
-          "url": "https://www.jagran.com/spiritual/grah-nakshatra-budh-nakshatra-gochar-2026-gemini-taurus-virgo-challenges-from-22-december-40476343.html"
+          "title": "জাপানে দক্ষ কর্মী পাঠাতে সমঝোতার ঘোষণা দিল সরকার",
+          "url": "https://www.dinajpurtv.com/national/47210"
         }
       ]
     },
     {
-      "title": "പെട്രോള്",
+      "title": "anthropic stock",
       "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 06:30:00 -0800",
-      "news": []
+      "published_at": "Mon, 21 Dec 2026 07:20:00 -0800",
+      "news": [
+        {
+          "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+          "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
+        },
+        {
+          "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
+          "url": "https://finance.yahoo.com/markets/article/anthropic-entering-the-nasdaq-100-proves-profits-can-wait-in-the-ai-era-101606846.html"
+        },
+        {
+          "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+        }
+      ]
     },
     {
-      "title": "india vs zimbabwe",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 06:30:00 -0800",
+      "title": "બંગાળની ખાડીમાં",
+      "traffic": "5000+",
+      "published_at": "Mon, 21 Dec 2026 07:10:00 -0800",
+      "news": [
+        {
+          "title": "શ્રીનગરની જેમ કેમ ઠરે છે નલિયા: ત્રણ વર્ષ પહેલાં પાઈપમાં બરફ જામ્યો હતો, આ વખતે શું થશે; કચ્છનું નાનકડું ગા...",
+          "url": "https://www.divyabhaskar.co.in/bhaskar-khaas/gujarat-explainer/news/naliya-kutch-cold-weather-record-temperature-winter-explainer-140045495.html"
+        },
+        {
+          "title": "ગુજરાતમાં વાદળછાયું હવામાન, વરસાદ વિશે શું છે આગાહી?",
+          "url": "https://www.bbc.com/gujarati/watch/c6n90905v72po"
+        },
+        {
+          "title": "banskatha The killer cold wave will return by the end of December",
+          "url": "https://sandesh.com/gujarat/news/maru-saher-maru-gaam/banaskantha/banskatha-the-killer-cold-wave-will-return-by-the-end-of-december"
+        }
+      ]
+    },
+    {
+      "title": "shahbaz ahmed",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 07:00:00 -0800",
+      "news": [
+        {
+          "title": "Vijay Hazare Trophy: Shami set to captain Bengal a game early as Shahbaz Ahmed leaves for Sri Lanka T20Is",
+          "url": "https://sportstar.thehindu.com/cricket/vijay-hazare-trophy-mohammed-shami-bengal-captain-shahbaz-ahmed-sri-lanka-t20i/article71831608.ece"
+        },
+        {
+          "title": "IND vs SL : మంగ‌ళ‌వారం నుంచి భార‌త్ వ‌ర్సెస్ శ్రీలంక టీ20 సిరీస్‌.. సోనీలో రాదు.. మ‌రీ ఎక్క‌డ చూడొచ్చంటే?",
+          "url": "https://www.10tv.in/telugu-news/sports/when-and-where-to-watch-ind-vs-sl-1st-t20-match-vm-1172642.html"
+        },
+        {
+          "title": "వైభవ్‌ సూర్యవంశీ ఔట్‌",
+          "url": "https://www.sakshi.com/telugu-news/sports/vaibhav-sooryavanshi-exits-bihar-squad-remainder-vht-2026-27-2993710"
+        }
+      ]
+    },
+    {
+      "title": "cm kamal application status check",
+      "traffic": "500+",
+      "published_at": "Mon, 21 Dec 2026 07:00:00 -0800",
+      "news": [
+        {
+          "title": "PM to visit Varanasi on 22 December",
+          "url": "https://www.narendramodi.in/prime-minister-narendra-modi-to-visit-varanasi-on-22-december-2026"
+        },
+        {
+          "title": "cmkamal.up.gov.in CM Kamal Yojana 1st Installment LIVE: PM Modi to Send ₹10,000 to Women on December 22",
+          "url": "https://www.jagranjosh.com/general-knowledge/cm-kamal-yojana-first-installment-live-check-all-the-latest-updates-here-lb-206923"
+        },
+        {
+          "title": "PM Modi to transfer 1st instalment of Rs 10,000 under CM Kamal scheme to women beneficiaries in UP",
+          "url": "https://theprint.in/india/pm-modi-to-transfer-1st-instalment-of-rs-10000-under-cm-kamal-scheme-to-women-beneficiaries-in-up/3132503/"
+        }
+      ]
+    },
+    {
+      "title": "lottery sambad",
+      "traffic": "50000+",
+      "published_at": "Mon, 21 Dec 2026 06:50:00 -0800",
+      "news": [
+        {
+          "title": "Nagaland Dear Lottery Result Today, December 21, 2026: Rs 1 Crore First Prize; Check Out 6 PM And 8 PM Winning Numbers",
+          "url": "https://newsable.asianetnews.com/india/nagaland-dear-lottery-result-today-december-21-2026-rs-1-crore-first-prize-check-out-6-pm-and-8-pm-winning-numbers-articleshow-evsyiou"
+        },
+        {
+          "title": "Nagaland Dear Lottery Result Today 20.12.2026 1PM 6PM 8PM: Sunday Lottery Sambad Live: Winners List",
+          "url": "https://www.goodreturns.in/news/nagaland-dear-lottery-result-today-20-12-2026-1pm-6pm-8pm-sunday-lottery-sambad-live-winners-list-1555391.html"
+        },
+        {
+          "title": "Sikkim Lottery Result Today: December 19, 2026, Labhlaxmi 4 PM and Dear 6 PM Draws, Check Latest Updates",
+          "url": "https://theopenpress.in/article/sikkim-lottery-result-today-december-19-2026"
+        }
+      ]
+    },
+    {
+      "title": "ajay brahmbhatt",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 06:50:00 -0800",
+      "news": [
+        {
+          "title": "Ajaybhai Brambhatt named Gujarat BJP chief",
+          "url": "https://indianexpress.com/article/cities/ahmedabad/ajaybhai-brambhatt-appointed-gujarat-bjp-president-11015474/"
+        },
+        {
+          "title": "'82 Out of 182' to Out of Office: Vishwakarma Replaced as G…",
+          "url": "https://english.gujaratsamachar.com/news/gandhinagar/82-out-of-182-to-out-of-office-vishwakarma-replaced-as-gujarat-bjp-chief-39375722011"
+        },
+        {
+          "title": "BJP appoints Ajaybhai Brahmbhatt as Gujarat state president",
+          "url": "https://timesofindia.indiatimes.com/india/bjp-appoints-ajaybhai-brahmbhatt-as-gujarat-state-president/articleshow/136926093.cms"
+        }
+      ]
+    },
+    {
+      "title": "india squad for zimbabwe odi 2027",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 06:50:00 -0800",
       "news": [
         {
           "title": "India finalise core group of 20 players for 2027 ODI World Cup, says captain Shubman Gill",
@@ -43,128 +151,46 @@
           "url": "https://www.thehindu.com/sport/cricket/gill-hints-at-test-bound-players-missing-zimbabwe-odis-for-australia-preparatory-camp-in-january/article71839197.ece"
         },
         {
-          "title": "India Squad Announcement For Zimbabwe ODIs Live: Vaibhav Sooryavanshi To Get Maiden ODI Call-Up?",
-          "url": "https://www.news18.com/cricket/india-squad-zimbabwe-odi-series-2027-live-updates-bcci-announcement-captain-gill-kohli-rohit-ishan-kishan-tilak-varma-liveblog-10477237.html"
+          "title": "India Squad vs Zimbabwe ODIs LIVE Updates: All Eyes On BCCI's Captaincy Choice, Vaibhav Sooryvanshi's Potential Call-up?",
+          "url": "https://sports.ndtv.com/cricket/india-squad-vs-zimbabwe-odi-series-live-updates-ind-vs-zim-team-india-squad-announcement-bcci-selection-tilak-varma-ishan-kishan-vaibhav-sooryavanshi-12495132"
         }
       ]
     },
     {
-      "title": "kaal",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 06:30:00 -0800",
-      "news": [
-        {
-          "title": "Panchang Today, December 21, 2026: Shukla Dwadashi under Bharani Nakshatra | Astrology",
-          "url": "https://www.hindustantimes.com/astrology/horoscope/panchang-today-december-21-2026-101797762244009.html"
-        },
-        {
-          "title": "Weekly Panchangam (December 21-27, 2026): Pradosham, Margazhi Pournami, Arudra Darisanam and Daily Rahu K",
-          "url": "https://timesofindia.indiatimes.com/astrology/horoscope/weekly-panchangam-december-21-27-2026-pradosham-margazhi-pournami-arudra-darisanam-and-daily-rahu-kalam/articleshow/136852542.cms"
-        },
-        {
-          "title": "Panchang Today, December 21 2026: Shukla Dwadashi Tithi, Muhurat And Rahu Kaal",
-          "url": "https://www.news18.com/astrology/horoscope/panchang-today-december-21-2026-tithi-vrat-muhurat-and-rahu-kaal-ws-e-10475394.html"
-        }
-      ]
-    },
-    {
-      "title": "ખેતી",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 06:30:00 -0800",
-      "news": []
-    },
-    {
-      "title": "india vs zimbabwe 3rd odi tickets",
+      "title": "night result",
       "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 06:20:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 06:50:00 -0800",
       "news": [
         {
-          "title": "When does India next play ODIs after Sri Lanka series?",
-          "url": "https://sportstar.thehindu.com/cricket/india-odi-schedule-after-sri-lanka-zimbabwe-series/article71836136.ece"
+          "title": "The Best Pictures From ONE Fight Night 50: Bravo Vs. Kouyate",
+          "url": "https://www.onefc.com/features/the-best-pictures-from-one-fight-night-50-bravo-vs-kouyate/"
         },
         {
-          "title": "When will Virat Kohli & Rohit Sharma next play for India after Sri Lanka ODIs?",
-          "url": "https://khelnow.com/cricket/virat-kohli-rohit-sharma-next-odi-match-202612"
+          "title": "Bampara Kouyate Says Knee-Surgery Layoff Made Him More Complete Before ONE Return",
+          "url": "https://middleeasy.com/interviews/bampara-kouyate-knee-surgery-layoff-ricardo-bravo-return/"
         },
         {
-          "title": "IND Vs ZIM 3rd ODI Tickets: Booking Starts At 8 PM On District For Wankhede Clash",
-          "url": "https://www.freepressjournal.in/sports/ind-vs-zim-3rd-odi-tickets-booking-starts-at-8-pm-on-district-for-wankhede-clash"
+          "title": "ONE Fight Night 50 Results: Ricardo Bravo Seizes Chaotic Finish, Diogo Reis Outlasts Bebeto Oliveira",
+          "url": "https://www.mykhel.com/more-sports/one-fight-night-50-results-ricardo-bravo-seizes-chaotic-finish-diogo-reis-outlasts-bebeto-oliveira-462411.html"
         }
       ]
     },
     {
-      "title": "दिसंबर",
-      "traffic": "1000+",
-      "published_at": "Mon, 21 Dec 2026 06:20:00 -0800",
+      "title": "pm",
+      "traffic": "5000+",
+      "published_at": "Mon, 21 Dec 2026 06:50:00 -0800",
       "news": [
         {
-          "title": "Aaj Ka Rashifal, 21 Dec 2026: आचार्य इंदु प्रकाश से जानिए आज क्या कह रहे हैं आपके सितारे ?",
-          "url": "https://www.indiatv.in/video/bhavishyawani/aaj-ka-rashifal-21-dec-2026-find-out-what-your-stars-have-in-store-for-you-today-with-acharya-indu-prakash-2026-12-21-1260767"
+          "title": "\"His Nature To Taunt\": Mallikarjun Kharge On PM Modi's \"Naraz Fufa\" Remark",
+          "url": "https://www.ndtv.com/india-news/his-nature-to-taunt-mallikarjun-kharge-on-pm-modis-naraz-fufa-remark-12495188"
         },
         {
-          "title": "Tula Tarot Rashifal 21 December 2026: स्थिति बेहतर रहेगी, अवसरों को भुनाएंगे",
-          "url": "https://www.aajtak.in/religion/rashiphal/story/libra-tarot-daily-horoscope-today-21-december-2026-aaj-ka-tula-card-reading-prediction-hindi-monday-dskc-2726605-2026-12-21"
+          "title": "Parliament Winter Session Day 1: GST amendment bills introduced; both Houses adjourned amid Opposition uproar",
+          "url": "https://www.newindianexpress.com/live/2026/Dec/21/parliament-winter-session-live-updates-lok-sabha-proceedings-resume-after-two-hour-adjournment"
         },
         {
-          "title": "Aaj Ka Tarot Horoscope 21 December 2026: मिथुन राशि वालों को नौकरी में मिलेंगे नए अवसर, वहीं ये सेहत को लेकर रहें सतर्क, जानें दैनिक टैरो राशिफल",
-          "url": "https://www.jansatta.com/horoscope/daily-tarot-horoscope-21-december-2026-monday-aaj-ka-tarot-rashifal-in-hindi/4825338/"
-        }
-      ]
-    },
-    {
-      "title": "vaibhav sooryavanshi",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "Not just Vaibhav; there are 11 players in Team India: Shreyas Iyer",
-          "url": "https://www.cricbuzz.com/cricket-videos/225694/not-just-vaibhav-there-are-11-players-in-team-india-shreyas-iyer"
-        },
-        {
-          "title": "Match Predictions: Sri Lanka Tour of India 2026 - 1st T20I Match - India vs Sri Lanka - December 22nd",
-          "url": "https://www.cricketworld.com/match-predictions-sri-lanka-tour-of-india-2026-1st-t20i-match-india-vs-sri-lanka-december-22nd/114926.htm"
-        },
-        {
-          "title": "IND vs SRI: India vs Sri Lanka, 1st T20I, 24 Feb 2022 – Photos | Sri Lanka in India 2021/22 | Match Centre",
-          "url": "https://www.bcci.tv/matches/811289ad-9172-4b81-8610-779434f42514/india-vs-sri-lanka/photos"
-        }
-      ]
-    },
-    {
-      "title": "c. joseph vijay",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "Joseph Vijay's TVK to distribute gifts to babies born on Christmas in Keralam",
-          "url": "https://www.deccanherald.com/india/keralam/joseph-vijays-tvk-to-distribute-gifts-to-babies-born-on-christmas-in-keralam-4262303"
-        },
-        {
-          "title": "'Courts are running TN': Stalin tears into Vijay govt over MLA harassment case, land row",
-          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/20/courts-are-running-tn-stalin-tears-into-vijay-govt-over-mla-harassment-case-land-row"
-        },
-        {
-          "title": "\"I am addressing him as Bro Vijay\": DMK chief MK Stalin responds to Tamil Nadu CM's 'Stalin Uncle' remark",
-          "url": "https://www.aninews.in/news/national/politics/i-am-addressing-him-as-bro-vijay-dmk-chief-mk-stalin-responds-to-tamil-nadu-cms-stalin-uncle-remark20261220233016/"
-        }
-      ]
-    },
-    {
-      "title": "al-riyadh vs al-hilal",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 06:00:00 -0800",
-      "news": [
-        {
-          "title": "Preview: Al Riyadh vs Al-Hilal - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/al-riyadh/preview/al-riyadh-vs-al-hilal-prediction-team-news-lineups_611533.html"
-        },
-        {
-          "title": "Fourth injury in two months: has Salem Al-Dawsari become Al-Hilal's new man of glass?",
-          "url": "https://www.goal.com/en-in/news/fourth-injury-in-two-months-has-salem-al-dawsari-become-al-hilal-s-new-man-of-glass/bltdd19bbcf50399aaa"
-        },
-        {
-          "title": "One step separates Bouabré from returning to Al Hi… | Yalla Shoot",
-          "url": "https://www.ysscores.com/en/news/14121144/one-step-separates-bouabr%C3%A9-from-returning-to-al-hilal-training"
+          "title": "'No limit to Modi govt’s authoritarianism': Congress takes aim at Centre over Adivasi rights row",
+          "url": "https://www.telegraphindia.com/india/no-limit-to-narendra-modi-governments-authoritarianism-congress-takes-aim-at-centre-over-adivasi-rights-row/cid/2195443"
         }
       ]
     }
