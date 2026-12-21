@@ -2,24 +2,138 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T16:44:57.249754+00:00",
+  "fetched_at": "2026-12-21T17:39:44.754216+00:00",
   "trends": [
     {
-      "title": "trabzonspor vs kocaelispor",
+      "title": "contra",
       "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 09:20:00 -0800",
+      "news": [
+        {
+          "title": "Abierta la reventa de entradas para el partido en casa contra el Mainz",
+          "url": "https://onefootball.com/es/noticias/abierta-la-reventa-de-entradas-para-el-partido-en-casa-contra-el-mainz-44003690"
+        },
+        {
+          "title": "Cómo conseguir entradas para el Borussia Dortmund-Mainz 05: precios, fecha del partido y venta de última hora",
+          "url": "https://www.goal.com/es-cl/entradas-viajes/partido/como-conseguir-entradas-para-el-borussia-dortmund-mainz-05-precios-fecha-del-partido-y-venta-de-ultima-hora/A~bltf18e1ff76dba3f03"
+        },
+        {
+          "title": "Más entradas disponibles para el partido en casa contra el Mainz",
+          "url": "https://onefootball.com/es/noticias/mas-entradas-disponibles-para-el-partido-en-casa-contra-el-mainz-43970414"
+        }
+      ]
+    },
+    {
+      "title": "dangal",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 09:00:00 -0800",
+      "news": [
+        {
+          "title": "Ramayana Box Office Collection Day 43",
+          "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_43"
+        },
+        {
+          "title": "Ramayana Box Office Collection Day 46 : Ranbir Kapoor-Yash Starrer Keeps The Momentum Going",
+          "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-46-ranbir-kapoor-yash-starrer-keeps-the-momentum-going-12490826"
+        },
+        {
+          "title": "Ranbir Kapoor's Ramayana Just Rs 118 Crore Away From Beating Aamir Khan's Dangal's Worldwide Collection",
+          "url": "https://www.ndtv.com/entertainment/ranbir-kapoors-ramayana-just-rs-118-crore-away-from-beating-aamir-khans-dangals-worldwide-collection-12486379"
+        }
+      ]
+    },
+    {
+      "title": "al-riyadh vs al hilal sfc standings",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 08:50:00 -0800",
+      "news": [
+        {
+          "title": "Video: Al-Hilal strike four times to go clear at the top of the Roshn Saudi League ahead of Al-Nassr",
+          "url": "https://www.goal.com/en/news/video-al-hilal-strike-four-times-to-go-clear-at-the-top-of-the-roshn-saudi-league-ahead-of-al-nassr/bltb03ae223d15fdfbf"
+        },
+        {
+          "title": "Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal but can catch them on New Year’s Day",
+          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day"
+        },
+        {
+          "title": "Al Hilal Extends Saudi Pro League Lead Ahead of 2027 Derby",
+          "url": "https://demokratis.co.id/en/al-hilal-saudi-league-lead"
+        }
+      ]
+    },
+    {
+      "title": "dax index",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 08:50:00 -0800",
+      "news": [
+        {
+          "title": "Germany shares higher at close of trade; DAX up 1.26% By Investing.com",
+          "url": "https://in.investing.com/news/stock-market-news/germany-shares-higher-at-close-of-trade-dax-up-126-5768401"
+        },
+        {
+          "title": "GER40 on 21 December 2026: MTU Rebounds, Chip Stocks Gain",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/ger40-21-december-2026"
+        },
+        {
+          "title": "Dax extends recovery, Infineon and Thyssenkrupp in demand",
+          "url": "https://www.marketscreener.com/news/dax-extends-recovery-infineon-and-thyssenkrupp-in-demand-ce7850d2d089ff23"
+        }
+      ]
+    },
+    {
+      "title": "manchester united football",
+      "traffic": "20000+",
+      "published_at": "Mon, 21 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+          "url": "https://www.bbc.com/sport/football/articles/cj200r4ev26po"
+        },
+        {
+          "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+          "url": "https://www.espn.in/football/story/_/id/50847289/man-united-relegation-premier-league-arsenal"
+        },
+        {
+          "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+          "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league"
+        }
+      ]
+    },
+    {
+      "title": "sukesh chandrasekhar",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "Delhi Court Allows Nora Fatehi Virtual Appearance In Rs 200-Crore Extortion Case",
+          "url": "https://www.rediff.com/news/report/nora-fatehi-to-testify-virtually-from-dubai-in-extortion-case/20261221.htm"
+        },
+        {
+          "title": "Court allows actor Nora Fatehi's plea to appear virtually as witness in case involving 'conman' Sukesh Chandrasekhar",
+          "url": "https://www.ptinews.com/story/entertainment/court-allows-actor-nora-fatehi-s-plea-to-appear-virtually-as-witness-in-case-involving-conman-sukesh-chandrasekhar/4379309"
+        },
+        {
+          "title": "Delhi Court Allows Nora Fatehi To Appear Virtually From Dubai In Sukesh Chandrasekhar Case: Details Inside",
+          "url": "https://www.news18.com/movies/bollywood/delhi-court-allows-nora-fatehi-to-appear-virtually-from-dubai-in-sukesh-chandrasekhar-case-details-inside-ws-l-10477410.html"
+        }
+      ]
+    },
+    {
+      "title": "trabzonspor vs kocaelispor",
+      "traffic": "500+",
       "published_at": "Mon, 21 Dec 2026 08:20:00 -0800",
       "news": [
         {
-          "title": "Süper Lig'de Trabzonspor-Kocaelispor mücadelesi",
-          "url": "https://www.ahaber.com.tr/spor/trabzonspor/2026/12/21/super-ligde-trabzonspor-kocaelispor-mucadelesi"
+          "title": "Trabzonspor'da Salah 90 dakika oynayabilecek mi? Thomas Reis açıkladı",
+          "url": "https://www.61saat.com/trabzonsporda-salah-90-dakika-oynayabilecek-mi-thomas-reis-acikladi"
         },
         {
           "title": "Selçuk İnan’dan ilk 11’de tek değişiklik",
           "url": "https://www.ozgurkocaeli.com.tr/haber/29375119/selcuk-inandan-ilk-11de-tek-degisiklik"
         },
         {
-          "title": "Trabzonspor'un eski yıldızları Akyazı'da! Kocaelispor maçına geldiler",
-          "url": "https://www.haber61.net/trabzonspor/trabzonspor-un-eski-yildizlari-akyazi-da-kocaelispor-macina-geldiler/653408"
+          "title": "Mohammed Salah geri döndü! Trabzonspor'a müjdeli haber",
+          "url": "https://www.fanatik.com.tr/trabzonspor/galeri-mohammed-salah-geri-dondu-trabzonspora-mujdeli-haber-2649056"
         }
       ]
     },
@@ -33,18 +147,18 @@
           "url": "https://www.bbc.com/hindi/articles/cm04492qr47go"
         },
         {
-          "title": "Mahiya Mahi Latest News, Updates in Hindi | महिया माही के समाचार और अपडेट",
-          "url": "https://www.aajtak.in/topic/mahiya-mahi"
+          "title": "भारत से लौटीं 5 महीने की गर्भवती अभिनेत्री माहिया ढाका में गिरफ्तार, ऐसा क्या कहा कि बांग्लादेश को चुभा?",
+          "url": "https://www.aajtak.in/world/story/mahiya-mahi-bangladeshi-actress-arrested-sheikh-hasina-return-india-ntcppl-dskc-2727401-2026-12-21"
         },
         {
-          "title": "बांग्लादेश में 5 महीने की गर्भवती माहिया माही की गिरफ्तारी क्यों?",
-          "url": "https://www.prabhatkhabar.com/world/bangladesh-actress-mahia-mahi-5-months-pregnant-arrested-after-facebook-post"
+          "title": "बांग्लादेशी एक्ट्रेस माहिया माही गिरफ्तार, शेख हसीना के समर्थन में सोशल मीडिया पोस्ट करने का आरोप",
+          "url": "https://hindi.webdunia.com/bollywood-gossip/bangladeshi-actress-mahiya-mahi-arrested-in-dhaka-sheikh-hasina-support-social-media-post-viral-video-126122100039_1.html"
         }
       ]
     },
     {
       "title": "al-ittihad vs al-shabab",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published_at": "Mon, 21 Dec 2026 08:10:00 -0800",
       "news": [
         {
@@ -56,8 +170,8 @@
           "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-shabab-prediction-team-news-lineups_611534.html"
         },
         {
-          "title": "Al Ittihad vs Al Shabab Preview & Prediction",
-          "url": "https://www.thestatszone.com/al-ittihad-vs-al-shabab-preview-prediction-251695"
+          "title": "Al Ittihad vs Al Shabab Prediction: A High-Scoring Encounter",
+          "url": "https://www.telecomasia.net/sports-betting/tips/football/al-ittihad-vs-al-shabab-match-prediction-21-december-2026/"
         }
       ]
     },
@@ -77,120 +191,6 @@
         {
           "title": "ಚಾಮುಂಡೇಶ್ವರಿ ಕ್ಷೇತ್ರದಿಂದಲ್ಲೇ ನನ್ನ ಸ್ಪರ್ಧೆ: ಜಿ‌.ಟಿ‌.ದೇವೇಗೌಡ ಸ್ಪಷ್ಟನೆ",
           "url": "https://www.etvbharat.com/kn/state/i-will-contest-from-the-chamundeshwari-constituency-gt-devegowda-clarifies-kas26121806869"
-        }
-      ]
-    },
-    {
-      "title": "இந்திய உச்ச நீதிமன்றம்",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 07:50:00 -0800",
-      "news": [
-        {
-          "title": "இந்தியாவின் முதல் பெண் தலைமை நீதிபதியாகிறார் பி.வி.நாகரத்னா",
-          "url": "https://www.tamilmurasu.com.sg/india/b-v-nagarathna-become-indias-first-female-chief-justice"
-        },
-        {
-          "title": "சுப்ரீம் கோர்ட் வரலாற்றில் முதல் முறை: 36 நாள் தலைமை நீதிபதியாக பதவி வகிக்கப்போகிறார் பி.வி.நாகரத்னா",
-          "url": "https://www.dinamalar.com/news/india-tamil-news/for-the-first-time-in-the-history-of-the-supreme-court-he-will-serve-as-the-chief-justice-for-36-days/4407849"
-        },
-        {
-          "title": "77 ஆண்டு கண்ணாடிக் கூரையை உடைக்கும் நீதிபதி நாகரத்னா: வரலாறா, வெறும் குறியீடா?",
-          "url": "https://tamil.indianexpress.com/opinion/supreme-court-justice-bv-nagarathna-set-to-become-indias-first-woman-chief-justice-in-2027-tamil-news-12930308"
-        }
-      ]
-    },
-    {
-      "title": "cm kamal yojana first installment",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 07:40:00 -0800",
-      "news": [
-        {
-          "title": "PM to visit Varanasi on 22 December",
-          "url": "https://www.narendramodi.in/asm/prime-minister-narendra-modi-to-visit-varanasi-on-22-december-2026-611322"
-        },
-        {
-          "title": "cmkamal.up.gov.in CM Kamal Yojana 1st Installment LIVE: PM Modi to Send ₹10,000 to Women on December 22",
-          "url": "https://www.jagranjosh.com/general-knowledge/cm-kamal-yojana-first-installment-live-check-all-the-latest-updates-here-lb-206923"
-        },
-        {
-          "title": "PM Modi to transfer 1st instalment of Rs 10,000 under CM Kamal scheme to women beneficiaries in UP",
-          "url": "https://theprint.in/india/pm-modi-to-transfer-1st-instalment-of-rs-10000-under-cm-kamal-scheme-to-women-beneficiaries-in-up/3132503/"
-        }
-      ]
-    },
-    {
-      "title": "मुख्य न्यायाधीश",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 07:40:00 -0800",
-      "news": [
-        {
-          "title": "सुप्रीम कोर्ट को मिले 2 नए न्यायाधीश, राष्ट्रपति ने की नियुक्ति, सर्वोच्च अदालत में अब 38 जजों की संख्या पू",
-          "url": "https://www.indiatv.in/india/national/justice-ashwani-mishra-senior-advocate-km-nataraj-appointed-supreme-court-judges-court-reaches-its-full-sanctioned-strength-of-38-2026-12-21-1260868"
-        },
-        {
-          "title": "राष्ट्रपति ने जस्टिस अश्वनी कुमार मिश्रा और ASG के.एम. नटराज को सुप्रीम कोर्ट का जज नियुक्त किया, कल लेंगे शपथ",
-          "url": "https://lawtrend.in/ashwani-mishra-km-nataraj-supreme-court-judges-appointment/"
-        },
-        {
-          "title": "SC में 2 नए जस्टिस की नियुक्ति, जानिए कौन हैं जस्टिस अश्विनी कुमार मिश्रा और केएम नटराज",
-          "url": "https://www.abplive.com/news/india/two-new-justices-appointed-to-supreme-court-who-justices-ashwani-kumar-mishra-and-km-nataraj-3230072"
-        }
-      ]
-    },
-    {
-      "title": "pyaar ka pressure cooker",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 07:40:00 -0800",
-      "news": [
-        {
-          "title": "‘Pyaar Ka Pressure Cooker’: JioHotstar, COLORS host couples’ event with Karan Veer Mehra",
-          "url": "https://mediabrief.com/pyaar-ka-pressure-cooker-jiohotstar-colors-host-couples-event-with-karan-veer-mehra/"
-        },
-        {
-          "title": "After 'BB 20', Shilpa Shetty Brings 'Pyaar Ka Pressure Cooker', All About The Show And Its Couples",
-          "url": "https://www.bollywoodshaadis.com/articles/pyaar-ka-pressure-cooker-about-the-show-and-the-contestants-87880"
-        },
-        {
-          "title": "Pyaar Ka Pressure Cooker on Colors HD: full details and when it's on",
-          "url": "https://www.tvguide.co.uk/schedule/980cbf3d-b207-5d2a-a4bf-982e0295bf2a/pyaar-ka-pressure-cooker"
-        }
-      ]
-    },
-    {
-      "title": "rrb je cbt 1",
-      "traffic": "10000+",
-      "published_at": "Mon, 21 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "RRB JE Result 2026 Out, Check Scorecard Download Link (Zone Wise) and Merit List",
-          "url": "https://www.adda247.com/engineering-jobs/rrb-je-cbt-1-result-2026-released/"
-        },
-        {
-          "title": "RRB JE CBT 1 Cut Off 2026 OUT: Check Zone-Wise & Category-Wise Qualifying Marks Here",
-          "url": "https://www.jagranjosh.com/articles/rrb-je-cbt-1-cut-off-2026-out-check-zone-wise-and-category-wise-qualifying-marks-here-1800020950-1"
-        },
-        {
-          "title": "RRB ALP DV Schedule 2026 Out (CEN 01/2025), Check Document Verification Date & Time",
-          "url": "https://www.careerpower.in/blog/rrb-alp-document-verification-schedule-2026"
-        }
-      ]
-    },
-    {
-      "title": "বাংলাদেশ সরকার",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "আওয়ামী লীগের কার্যকলাপ এ বার কঠোর হাতে দমন করবে তারেক সরকার! মাঠে নামছে বিএনএপি-ও",
-          "url": "https://www.anandabazar.com/world/bangladesh-government-and-bnp-will-control-situation-with-stern-steps-dgtl/cid/1734578"
-        },
-        {
-          "title": "Zee 24 Ghanta. . Bangladesh Choas | অশান্ত পদ্মপাড়। সংঘর্ষ অব্যাহত, কঠিন এক দফা আন্দোলনের পথে আওয়ামী লীগ? জি ২৪ ঘণ্টায় Exclusive আওয়ামী লীগের প্রেসিডিয়াম সদস্য জাহাঙ্গীর কবীর নানক \n\n#BangladeshChaos #BangladeshNews #AwamiLeague #JahangirKabirNanak #BangladeshPolitics #ExclusiveInterview #Zee24Ghanta",
-          "url": "https://www.facebook.com/Zee24Ghanta/videos/bangladesh-choas-%E0%A6%85%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AA%E0%A6%A6%E0%A7%8D%E0%A6%AE%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%85%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%A4-%E0%A6%95%E0%A6%A0%E0%A6%BF%E0%A6%A8-%E0%A6%8F%E0%A6%95-%E0%A6%A6%E0%A6%AB%E0%A6%BE-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%A5%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80/1710062127393916/"
-        },
-        {
-          "title": "নেতৃত্বের সংকট, তৃণমূলের হতাশা—কোন পথে ‘নিষিদ্ধ’ আ.লীগ",
-          "url": "https://dhakamail.com/politics/350992"
         }
       ]
     }
