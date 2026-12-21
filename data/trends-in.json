@@ -2,195 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T02:53:02.855259+00:00",
+  "fetched_at": "2026-12-21T03:53:28.862167+00:00",
   "trends": [
     {
-      "title": "root matches tendulkar test milestone",
+      "title": "christmas",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 19:40:00 -0800",
+      "news": [
+        {
+          "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
+          "url": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate"
+        },
+        {
+          "title": "US: Watch weather forecast in run-up to Christmas",
+          "url": "https://www.bbc.com/news/videos/c8zxx613qq41o"
+        },
+        {
+          "title": "A large cross-country storm to bring snow, heavy rain and severe thunderstorms for many before Christmas",
+          "url": "https://www.accuweather.com/en/weather-news/a-large-cross-country-storm-to-bring-snow-heavy-rain-and-severe-thunderstorms-for-many-before-christmas/1976326"
+        }
+      ]
+    },
+    {
+      "title": "clippers vs pacers",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 18:40:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 19:40:00 -0800",
       "news": [
         {
-          "title": "England captain Joe Root will pass Sachin Tendulkar as leading all-time Test run-scorer, says Sir James Anderson",
-          "url": "https://www.skysports.com/cricket/news/13625864/england-captain-joe-root-will-pass-sachin-tendulkar-as-leading-all-time-test-run-scorer-says-sir-james-anderson"
+          "title": "Ivica Zubac discusses returning to LA to face the Clippers",
+          "url": "https://www.usatoday.com/videos/sports/nba/pacers/2026/12/19/ivica-zubac-discusses-returning-to-la-to-face-the-clippers/93311981007/"
         },
         {
-          "title": "Will Joe Root break Sachin Tendulkar's Test record?",
-          "url": "https://www.rediff.com/cricket/report/will-joe-root-break-sachin-tendulkars-test-record/20261220.htm"
+          "title": "NBA Prop Bets: Pacers at Clippers Best Bets for Sunday 12/20/26",
+          "url": "https://dknetwork.draftkings.com/2026/12/20/nba-prop-bets-pacers-at-clippers-best-bets-for-sunday-12-20-26/"
         },
         {
-          "title": "Can Joe Root break Sachin Tendulkar's 51 centuries record in Test cricket? Exploring England captain's chances of setting new record",
-          "url": "https://sports.yahoo.com/cricket/articles/joe-root-break-sachin-tendulkars-130832310.html"
+          "title": "Clippers vs Pacers Injury Report: Brandon Ingram, Aaron Gordon Statuses Revealed",
+          "url": "https://roundtable.io/sports/nba/clippers/news/clippers-vs-pacers-injury-report-brandon-ingram-aaron-gordon-statuses-revealed"
         }
       ]
     },
     {
-      "title": "स्मित मच्छर",
-      "traffic": "100+",
-      "published_at": "Sun, 20 Dec 2026 18:40:00 -0800",
-      "news": [
-        {
-          "title": "174 यात्रियों की जान बचाने वाले कैप्टन स्मित की आध्यात्मिक यात्रा, परिवार संग मंदिर पहुंचे, Photos",
-          "url": "https://www.aajtak.in/world/photo/captain-smit-machchhar-in-baps-hindu-mandir-abu-dhabi-temple-flydubai-pilot-ntc-ksrj-2726805-2026-12-20"
-        },
-        {
-          "title": "मौत को मात देने के बाद कैप्टन स्मित मच्छर की पहली सार्वजनिक यात्रा, अबूधाबी के BAPS हिंदू मंदिर में पहुंचे; फ्लाईदुबई कांड में हुए थे गंभीर रूप से घायल- देखें तस्वीरें",
-          "url": "https://www.indiatv.in/gallery/world-captain-smit-machchhar-first-public-appearance-after-recovery-visit-baps-hindu-temple-in-abu-dhabi-severe-injuries-in-flydubai-incident-2026-12-20-1260703"
-        },
-        {
-          "title": "हीरो स्मित मच्छर पहली बार निकले घर से बाहर, सीधे पहुंचे खाड़ी के सबसे बड़े मंदिर, पूरी फैमिली संग लिया आशीर...",
-          "url": "https://hindi.news18.com/world/middle-east-captain-smit-machchhar-makes-first-public-appearance-after-recovery-at-baps-hindu-mandir-abu-dhabi-with-family-photogallery-11072253.html"
-        }
-      ]
-    },
-    {
-      "title": "nz vs aus test",
-      "traffic": "100+",
-      "published_at": "Sun, 20 Dec 2026 18:40:00 -0800",
-      "news": [
-        {
-          "title": "AUS vs NZ, 2nd Test, Day 5, LIVE score: Latest updates, ball-by-ball commentary",
-          "url": "https://sportstar.thehindu.com/cricket/aus-vs-nz-2nd-test-day-5-live-score-australia-v-new-zealand-adelaide-match-scorecard-highlights/article71839959.ece"
-        },
-        {
-          "title": "Adelaide Test: Australia in trouble as New Zealand set record 351-run target",
-          "url": "https://www.rediff.com/cricket/report/adelaide-test-australia-in-trouble-as-new-zealand-set-record-351-run-target/20261220.htm"
-        },
-        {
-          "title": "Scott Boland reveals injury concerns around Starc, Carey; drops big hint on Cummins, Hazlewood returns",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/scott-boland-reveals-injury-concerns-around-starc-carey-drops-big-hint-on-cummins-hazlewood-returns/articleshow/136896279.cms"
-        }
-      ]
-    },
-    {
-      "title": "డిసెంబర్ 21",
-      "traffic": "100+",
-      "published_at": "Sun, 20 Dec 2026 18:40:00 -0800",
-      "news": [
-        {
-          "title": "Intinti Ramayanam Today డిసెంబర్ 21 ఎపిసోడ్: రమ్యకు అక్షయ్‌తో రంకు అంటగట్టి.. అవని కాపురం నాశనం చేసేందుకు పల్లవి ప్లాన్.. సాయం చేస్తున్న రమేష్",
-          "url": "https://telugu.samayam.com/tv/news/pallavi-plots-against-akshay-in-intinti-ramayanam-2026-december-21-episode-preview/articleshow/136908229.cms"
-        },
-        {
-          "title": "Intinti Ramayanam Today Episode: పల్లవికి దిమ్మతిరిగే షాక్.. రమ్య మాటతో ఫైర్.. పల్లవికి అవని స్ట్రాంగ్ వార్నింగ్..",
-          "url": "https://www.bigtvlive.com/tv/intinti-ramayanam-today-episode-december-13th-2026-written-update-in-telugu.html"
-        },
-        {
-          "title": "Intinti Ramayanam Today Episode: రమ్యను కొట్టిన పల్లవి.. కమల్ స్ట్రాంగ్ వార్నింగ్.. పల్లవి పని ఖతం అయ్యినట్లే..",
-          "url": "https://www.bigtvlive.com/tv/intinti-ramayanam-today-episode-december-16th-2026-written-update-in-telugu.html"
-        }
-      ]
-    },
-    {
-      "title": "china mers cases",
+      "title": "आग",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 18:30:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 19:40:00 -0800",
       "news": [
         {
-          "title": "China confirms first MERS cases since 2015, with one death",
-          "url": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death"
+          "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के सूरत में हुई एक दुर्घटना में लोगों की जान जाने पर शोक व्यक्त किया",
+          "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-condoles-the-loss-of-lives-due-to-a-mishap-in-surat-gujarat-20th-december-twenty-twenty-six-611303"
         },
         {
-          "title": "China confirms 3 new cases of MERS virus | Symptoms are fever, cough, shortness of breath | Inshorts",
-          "url": "https://inshorts.com/en/news/another-pandemic--china-confirms-3-new-cases-of-mers-virus-1797699820229"
+          "title": "सूरत के सोफा गोदाम में लगी भीषण आग, 9 लोगों की दर्दनाक मौत",
+          "url": "https://www.aajtak.in/india/news/video/surat-sofa-warehouse-fire-kills-9-people-in-rajadh-textile-park-ytvd-2726768-2026-12-20"
         },
         {
-          "title": "Middle East Respiratory Syndrome returns to China after 11 years: 3 infected, 1 dead",
-          "url": "https://www.firstpost.com/world/middle-east-respiratory-syndrome-returns-to-china-after-11-years-3-infected-1-dead-14067962.html"
+          "title": "सूरत अग्निकांड में गोंडा के सात युवकों की मौत, किसी का सुहाग उजड़ा तो किसी ने खोया बुढ़ापे का सहारा",
+          "url": "https://www.jagran.com/uttar-pradesh/gonda-surat-factory-fire-7-gonda-laborers-die-families-devastated-40475804.html"
         }
       ]
     },
     {
-      "title": "vampire party games",
+      "title": "খনি",
+      "traffic": "100+",
+      "published_at": "Sun, 20 Dec 2026 19:40:00 -0800",
+      "news": [
+        {
+          "title": "খনি বিপর্যয়ের সুযোগ নিয়ে ঘরে ঘরে ঢুকে লুটপাট, সিসি ক্যামেরা ভেঙে চেষ্টা প্রমাণ লোপাটের! কুলটিতে ধৃত দুই",
+          "url": "https://www.anandabazar.com/west-bengal/bardhaman/police-have-arrest-several-persons-in-connection-with-the-mine-disaster-in-asansol-dgtld/cid/1734290"
+        },
+        {
+          "title": "উদ্ধারকাজ এগোতে খনি থেকে দূরে মাটি খুঁড়তে হবে, মানবিকতার খাতিরে সরকারকে জমি দিলেন কৃষক",
+          "url": "https://www.thewall.in/west-bengal/chinakuri-mine-tragedy-farmer-gives-land-for-rescue-as-toll-hits-42-coal-india-shifts-to-drilling/tid/212358"
+        },
+        {
+          "title": "চিনাকুড়ি বিপর্যয়ে মৃত্যুমিছিল! মৃতের সংখ্যা বেড়ে ৪২, হদিশ মিললেও বের করা যায়নি ৭ দেহ...উদ্ধারে বাধা হয়ে দাঁড়াচ্ছে কী?",
+          "url": "https://bengali.news18.com/news/west-bengal/chinakuri-cole-mine-disaster-death-toll-rises-upto-42-what-is-hindering-the-rescue-efforts-ank-3003922.html"
+        }
+      ]
+    },
+    {
+      "title": "imd",
       "traffic": "200+",
-      "published_at": "Sun, 20 Dec 2026 18:30:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 19:40:00 -0800",
       "news": [
         {
-          "title": "Deal | Vampire Survivors developer gives away new PvP game – but only for a limited time",
-          "url": "https://www.notebookcheck.net/Vampire-Survivors-developer-gives-away-new-PvP-game-but-only-for-a-limited-time.1483384.0.html"
+          "title": "Delhi’s air quality remains ‘poor’ as temperature dips to 7.4°C",
+          "url": "https://www.thehindu.com/news/cities/Delhi/delhis-air-quality-remains-poor-as-temperature-dips-to-74c/article71837506.ece"
         },
         {
-          "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
-          "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/"
+          "title": "Delhi’s AQI soars to 304 as air quality worsens to ‘very poor’; relief unlikely for 3 days",
+          "url": "https://theprint.in/india/delhis-aqi-soars-to-304-as-air-quality-worsens-to-very-poor-relief-unlikely-for-3-days/3131960/"
         },
         {
-          "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
-          "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of"
+          "title": "Delhi pollution woes: AQI rises to 340 in very poor zone, NCR also chokes",
+          "url": "https://www.business-standard.com/india-news/delhi-pollution-woes-aqi-rises-to-340-in-very-poor-zone-ncr-also-chokes-126122100058_1.html"
         }
       ]
     },
     {
-      "title": "લગ્ન",
+      "title": "anjali labtech ipo",
       "traffic": "100+",
-      "published_at": "Sun, 20 Dec 2026 18:30:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 19:40:00 -0800",
       "news": [
         {
-          "title": "લગ્ન પછી આધાર કાર્ડમાં પતિનું નામ ઉમેરવું ફરજિયાત છે ? જાણો UIDAIના નિયમ",
-          "url": "https://tv9gujarati.com/photo-gallery/aadhaar-card-update-after-marriage-is-it-mandatory-to-add-husband-name-uidai-rules-1568554.html"
+          "title": "Anjali LabTech IPO review: rich machine margins, riskier diamonds",
+          "url": "https://www.valueresearchonline.com/stories/230538/anjali-labtech-ipo-review/"
         },
         {
-          "title": "લગ્ન બાદ આધાર કાર્ડમાં પતિનું નામ ઉમેરવું ફરજિયાત છે? UIDAIના નિયમો જાણી લો",
-          "url": "https://gujarati.abplive.com/photo-gallery/news/india-uidai-aadhaar-rules-after-marriage-husband-name-mandatory-or-not-surname-address-update-fees-997503"
+          "title": "IPO Values Indian Lab-Grown Producer at Nearly $1B – Reports",
+          "url": "https://rapaport.com/news/ipo-values-indian-lab-grown-producer-at-nearly-1b-reports/"
         },
         {
-          "title": "Lucknow News: Man Allegedly Kidnaps Two Sisters-in-Law, Marries One in Temple",
-          "url": "https://sandesh.com/india/news/crime/lucknow-man-kidnaps-two-sisters-in-law-marries-one"
+          "title": "Can Anjali Labtech IPO deliver long-term growth for high-risk investors?",
+          "url": "https://m.economictimes.com/markets/ipos/fpos/can-anjali-labtech-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136907247.cms"
         }
       ]
     },
     {
-      "title": "नेटफ्लिक्स",
+      "title": "chitra wagh",
       "traffic": "100+",
-      "published_at": "Sun, 20 Dec 2026 18:30:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 19:40:00 -0800",
       "news": [
         {
-          "title": "नेटफ्लिक्स पर ग्लोबली छाईं 4 इंडियन फिल्में, जानिए टॉप-10 में कौन कितने नंबर पर हैं?",
-          "url": "https://www.abplive.com/entertainment/ott/netflix-latest-top-10-film-scene-prahar-drishyam-3-proxies-permafrost-3229307"
+          "title": "अग्रलेख : आणखी एक डॉक्टर की मौत!",
+          "url": "https://www.loksatta.com/sampadkiya/editorial/dr-balaji-phalke-suicide-maharashtra-health-department-editorial-rub-99-6335110/"
         },
         {
-          "title": "बॉक्स ऑफिस पर धमाल मचाने के बाद अब OTT पर सूर्या की सीन का जलवा, नेटफ्लिक्स के नॉन इंग्लिश चार्ट में हासिल की बड़ी उपलब्धि",
-          "url": "https://www.tv9hindi.com/entertainment/bollywood-news/scene-ott-streaming-record-netflix-suriya-movie-box-office-collection-3995423.html"
+          "title": "Chitra Wagh and Sushma Andhare: डॉ. फाळके मृत्यूप्रकरणात मोठा ट्विस्ट, सुषमा अंधारेंनी चित्रा वाघांच्या",
+          "url": "https://marathi.abplive.com/news/politics/sushma-andhare-slams-bjp-chitra-wagh-balaji-phalke-death-case-kishor-wagh-connection-with-mgm-hospital-mumbai-marathi-news-1448516"
         },
         {
-          "title": "Netflix Top 5 Movies: ‘दृश्यम 3’ और ‘मिशन इम्पॉसिबल’ ने बनाई टॉप 4 में जगह, जानिए पहले नंबर पर कौन?",
-          "url": "https://www.jansatta.com/entertainment/netflix-top-4-movie-worldwide-which-is-on-number-1-scene-drishyam-3-mission-impossible-the-final-reckoning-ajay-devgn-tom-cruise-suriya/4816240/"
+          "title": "Video | Jayshree Shelke | ठाकरे गटाच्या जयश्री शेळके यांचा चित्रा वाघ यांच्यावर निशाणा | NDTV",
+          "url": "https://marathi.ndtv.com/videos/jayshree-shelke-of-thackeray-group-targets-chitra-wagh-in-political-dispute-1212167"
         }
       ]
     },
     {
-      "title": "kohli beats viv richards tally",
-      "traffic": "100+",
-      "published_at": "Sun, 20 Dec 2026 18:30:00 -0800",
+      "title": "scorpio horoscope today",
+      "traffic": "500+",
+      "published_at": "Sun, 20 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "Virat Kohli Surpasses Viv Richards, Rohit Sharma Joins Sachin Tendulkar In Elite Club",
-          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/virat-kohli-surpasses-viv-richards-rohit-sharma-joins-sachin-tendulkar-in-elite-club-12487975"
+          "title": "Cancer Horoscope Today: December 21, 2026",
+          "url": "https://www.vogue.in/content/cancer-horoscope-today-december-21-2026"
         },
         {
-          "title": "IND vs SL 3rd ODI: Virat Kohli overtakes Sir Vivian Richards to join elite list; Rohit Sharma also sets a new milestone",
-          "url": "https://www.livemint.com/sports/cricket-news/ind-vs-sl-3rd-odi-virat-kohli-overtakes-sir-vivian-richards-to-join-elite-list-rohit-sharma-also-sets-a-new-milestone-11797736382284.html"
+          "title": "Today's Horoscope - December 21, 2026: Check horoscope for all sun signs",
+          "url": "https://www.deccanherald.com/astrology/todays-horoscope-december-21-2026-check-horoscope-for-all-sun-signs-4261729"
         },
         {
-          "title": "Virat Kohli becomes second Indian to go past 17000 List A runs",
-          "url": "https://sportstar.thehindu.com/cricket/virat-kohli-17000-list-a-runs-record-india-vs-sri-lanka-odi-series/article71835384.ece"
+          "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 21, 2026",
+          "url": "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-21-december-2026/18099326"
         }
       ]
     },
     {
-      "title": "avengers doomsday 180 million debut",
-      "traffic": "1000+",
-      "published_at": "Sun, 20 Dec 2026 18:30:00 -0800",
+      "title": "stephen curry",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
-          "url": "https://www.imdb.com/news/ni66162213/?ref_=ttnw_art_perm"
+          "title": "Luguentz Dort hits three triples, scores 15 points",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/luguentz-dort-hits-three-triples-scores-15-points"
         },
         {
-          "title": "'Doomsday': Kevin Feige Praises Theater Workers, Russo Brothers Thank Fans",
-          "url": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/"
+          "title": "Jalen Duren (hamstring) downgraded to out Sunday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/jalen-duren-hamstring-downgraded-to-out-sunday"
         },
         {
-          "title": "Avengers Doomsday Collection Day 4 Live Updates: Marvel film crosses Rs 427 cr mark in India; earns over Rs 82 cr on Sunday",
-          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-live-updates-india-worldwide-11013116/"
+          "title": "Stephen Curry (elbow) upgraded to available Sunday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/stephen-curry-elbow-upgraded-to-available-sunday"
+        }
+      ]
+    },
+    {
+      "title": "carlsberg ipo",
+      "traffic": "200+",
+      "published_at": "Sun, 20 Dec 2026 19:30:00 -0800",
+      "news": [
+        {
+          "title": "IPO Subscription Status Today highlights: APPL Containers at 3.25x, Silverton at 1.91x; Carlsberg India at 0.76x",
+          "url": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-1-subscription-status-live-news-updates/article71825607.ece"
+        },
+        {
+          "title": "Carlsberg India IPO fully subscribed as investors back premium beer push",
+          "url": "https://www.vccircle.com/carlsbergindia-ipo-fully-subscribed-as-investors-back-premium-beer-push"
+        },
+        {
+          "title": "Carlsberg India IPO: what’s actually brewing for investors?",
+          "url": "https://www.livemint.com/videos/carlsberg-india-ipo-what-s-actually-brewing-for-investors-11797672040827.html"
         }
       ]
     }
