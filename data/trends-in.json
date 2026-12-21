@@ -2,30 +2,163 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T09:56:09.435047+00:00",
+  "fetched_at": "2026-12-21T10:51:29.450388+00:00",
   "trends": [
     {
-      "title": "భారత జాతీయ క్రికెట్ జట్టు",
-      "traffic": "5000+",
-      "published_at": "Mon, 21 Dec 2026 01:40:00 -0800",
+      "title": "ஓய்வூதியம்",
+      "traffic": "500+",
+      "published_at": "Mon, 21 Dec 2026 02:30:00 -0800",
       "news": [
         {
-          "title": "Suryakumar Yadav: ఎక్కడో చూసినట్లు ఉందే..: మహిళల జట్టు సంబరాలపై సూర్య ప్రశంసలు",
-          "url": "https://www.eenadu.net/telugu-news/sports/suryakumar-yadav-praises-india-u19-women-for-trophy-less-asia-cup-celebration/0401/126232477"
+          "title": "மாற்றுத்திறனாளிகளுக்கு உதவித்தொகை உயருகிறது: 5,000 முதியோருக்கு புதிதாக ஓய்வூதியம்",
+          "url": "https://www.dinamalar.com/news/puducherry/hike-in-stipends-for-persons-with-disabilities-new-pension-for-5000-senior-citizens/4407507"
         },
         {
-          "title": "India U19 Women:నఖ్వీకి మళ్లీ షాక్‌.. ట్రోఫీ అందుకునేందుకు నిరాకరించిన భారత అండర్-19 అమ్మాయిలు!",
-          "url": "https://telugu.newsbytesapp.com/news/sports/india-u19-women-another-shock-for-naqvi-india-s-under-19-girls-refuse-to-accept-the-trophy-19/story"
+          "title": "ரயில்வே ஊழியர்களுக்கு முக்கிய அறிவிப்பு: பழைய ஓய்வூதியத் திட்டம் (OPS) நிலுவை வழக்குகளுக்கு 15 நாள் இறுதிக்கெடு!",
+          "url": "https://tamil.economictimes.com/news/business/pending-railway-employee-applications-to-switch-to-ops-railway-board-sets-final-15-day-deadline-for-decisions/articleshow/136843226.cms"
         },
         {
-          "title": "అండర్‌-19 మహిళల ఆసియా కప్‌ భారత్‌ కైవసం..",
-          "url": "https://prabhanews.com/india-wins-the-under-19-womens-asia-cup/"
+          "title": "மீண்டும் பழைய ஓய்வூதியத் திட்டம்.. ரயில்வே ஊழியர்களுக்கு ஹேப்பி நியூஸ்",
+          "url": "https://tamil.samayam.com/business/business-news/decisions-on-pending-ops-cases-for-railway-employees-will-be-made-within-15-days/articleshow/136869381.cms"
+        }
+      ]
+    },
+    {
+      "title": "सोनमर्ग",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 02:30:00 -0800",
+      "news": [
+        {
+          "title": "जम्मू-कश्मीर में शून्य से नीचे बना हुआ है तापमान, भारी बारिश और बर्फबारी की संभावना",
+          "url": "https://ddnews.gov.in/temperatures-in-jammu-and-kashmir-remain-below-freezing-heavy-rain-and-snowfall-are-expected/"
+        },
+        {
+          "title": "जम्मू-कश्मीर के पुंछ में भारी बर्फबारी, रास्ते में फंसे लोगों का रेस्क्यू",
+          "url": "https://www.aajtak.in/short-videos/video/rescue-operation-launched-after-heavy-snowfall-traps-vehicles-in-jammu-and-kashmirs-poonch-ytvd-2727171-2026-12-21"
+        },
+        {
+          "title": "कश्मीर में बर्फ से ढके आवासीय इलाके, पेड़-सड़कों पर बिछी मोटी परतें, बर्फबारी का नया दौर आज से शुरू; देखें",
+          "url": "https://www.indiatv.in/jammu-and-kashmir/snow-covered-residential-areas-with-thick-layers-blanketing-rooftops-in-kashmir-snowfall-fresh-spell-2026-12-19-1260498"
+        }
+      ]
+    },
+    {
+      "title": "ಪ್ರತಿಭಟನೆ",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಯರಸಂಕಷ್ಟಕ್ಕೆ ಸ್ಪಂದಿಸದ ಸರ್ಕಾರ",
+          "url": "https://sanjevani.com/government-fails-to-respond-to-the-plight-of-anganwadi-workers/"
+        },
+        {
+          "title": "ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಯರು ಪ್ರತಿಭಟನೆ ಕೈಬಿಟ್ಟು ಕರ್ತವ್ಯಕ್ಕೆ ಮರಳಿ: ಸಿಎಂ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಮನವಿ",
+          "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/21/call-off-protest-return-to-duty-cm-dk-shivakumar-appeals-to-anganwadi-workers"
+        },
+        {
+          "title": "ANGANWADI PROTEST :ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಯರ ಹೋರಾಟ ಆರನೇ ದಿನಕ್ಕೆ – 20ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಅಸ್ವಸ್ಥ!",
+          "url": "https://kannadanewsnow.com/news.php?title=anganwadi-protest-the-struggle-of-anganwadi-workers-for-the-sixth-day-more-than-20-people-are-sick"
+        }
+      ]
+    },
+    {
+      "title": "સુરત",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "પ્રધાનમંત્રીએ ગુજરાતના સુરતમાં થયેલી દુર્ઘટનામાં જાનહાનિ પર શોક વ્યક્ત કર્યો",
+          "url": "https://www.narendramodi.in/gu/prime-minister-narendra-modi-condoles-the-loss-of-lives-due-to-a-mishap-in-surat-gujarat-20th-december-twenty-twenty-six"
+        },
+        {
+          "title": "સુરતની ફેક્ટરીમાં આગથી 9 શ્રમિકોના મોત: મોરારિબાપુએ મૃતકોના પરિવારોને કુલ રૂ. 1.35 લાખની સહાય મોકલી",
+          "url": "https://www.divyabhaskar.co.in/local/gujarat/bhavnagar/talgajarda/news/moraribapu-surat-factory-fire-aid-victims-families-140052079.html"
+        },
+        {
+          "title": "SURAT PM Modi saddened by the death of 9 in fire 2 lakh assistance to the families of the deceased",
+          "url": "https://sandesh.com/gujarat/news/surat/surat-pm-modi-saddened-by-the-death-of-9-in-fire-2-lakh-assistance-to-the-families-of-the-deceased"
+        }
+      ]
+    },
+    {
+      "title": "योजना",
+      "traffic": "5000+",
+      "published_at": "Mon, 21 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "CM Kamal Yojana: कल खाते में आएगी ₹10000 की पहली किस्त, CM-कमल योजना का स्टेटस फटाफट ऐसे करें चेक",
+          "url": "https://www.aajtak.in/business/utility/photo/cm-kamal-yojana-first-installment-of-10000-rupee-release-tomorrow-check-status-like-this-tutc-2727169-2026-12-21"
+        },
+        {
+          "title": "यूपी में CM कमल योजना में 20 दिसंबर को कितने फॉर्म भरे गए? सामने आ गई जानकारी",
+          "url": "https://www.indiatv.in/uttar-pradesh/over-2-point-01-crore-forms-filled-today-under-the-cm-kamal-scheme-in-up-2026-12-20-1260745"
+        },
+        {
+          "title": "सीएम कमल योजना: कहीं आपका आवेदन तो नहीं हुआ रिजेक्ट? घर बैठे ऐसे चेक करें स्टेटस, वरना अटक सकते हैं 20 हजार",
+          "url": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-how-to-check-your-application-status-online-avoid-mistakes-that-could-delay-20-000-benefits-2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "bt85",
+      "traffic": "10000+",
+      "published_at": "Mon, 21 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "Kerala lottery Bhagyathara BT-85 to be announced shortly",
+          "url": "https://www.onmanorama.com/news/kerala/2026/12/21/bhagyathara-bt-85-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
+        },
+        {
+          "title": "Kerala Lottery result live today, December 21, 2026: Bhagyathara BT-85 winning numbers",
+          "url": "https://english.mathrubhumi.com/news/kerala/kerala-lottery-bhagyathara-bt-85-result-today-december-21-2026-xwvui6go"
+        },
+        {
+          "title": "Kerala Lottery results Samrudhi SM-86 weekly lottery Sunday (December 20, 2026) winner list and how to claim prizes",
+          "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/20/kerala-lottery-result-samrudhi-sm-weekly-list-of-winners-claim-prizes-every-sunday-draw-rs-1-crore-first-prize-30-lakh-second-prize-5-lakh-third-prize.html"
+        }
+      ]
+    },
+    {
+      "title": "రేషన్ కార్డు",
+      "traffic": "500+",
+      "published_at": "Mon, 21 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "రేషన్ కార్డులో కొత్త పేర్లు చేర్చాలా.. ప్రాసెస్ ఇదే",
+          "url": "https://telugu.getlokalapp.com/telangana-news/should-new-names-be-added-to-the-ration-card-this-is-the-process-17558652"
+        },
+        {
+          "title": "Ration Card: కొత్త కోడలి పేరు రేషన్ కార్డులో నమోదు చేయాలా? ఆన్‌లైన్, ఆఫ్‌లైన్ ప్రాసెస్ ఇదే!",
+          "url": "https://www.hmtvlive.com/telugu-news/telangana/how-to-add-spouse-name-in-ration-card-after-marriage-step-by-step-online-offline-process-required-documents-226395"
+        },
+        {
+          "title": "రేషన్ కార్డులో కొత్త సభ్యుడి పేరును ఇలా చేర్చండి",
+          "url": "https://telugu.getlokalapp.com/telangana-news/how-to-add-a-new-member-s-name-in-the-ration-card-17542603"
+        }
+      ]
+    },
+    {
+      "title": "शेख हसीना",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 01:50:00 -0800",
+      "news": [
+        {
+          "title": "बांग्लादेश में और उग्र हुआ अवामी लीग समर्थकों का प्रदर्शन, झड़पों में आठ की मौत",
+          "url": "https://www.bbc.com/hindi/articles/cqwyy5pe61nko"
+        },
+        {
+          "title": "शेख हसीना की वतन वापसी से बांग्लादेश में बढ़ा सियासी तनाव, झड़पों में कई लोगों की मौत",
+          "url": "https://www.aajtak.in/india/news/video/bangladesh-violence-escalates-over-sheikh-hasinas-planned-return-ytvd-2727437-2026-12-21"
+        },
+        {
+          "title": "बांग्लादेश अशांति: सेना के अधिकारियों को मजिस्ट्रेट की व्यापक शक्तियां मिलीं",
+          "url": "https://hindi.theprint.in/world/bangladesh-unrest-army-officers-given-sweeping-magisterial-powers-2/1097250/"
         }
       ]
     },
     {
       "title": "కుల్దీప్ యాదవ్",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Mon, 21 Dec 2026 01:40:00 -0800",
       "news": [
         {
@@ -43,25 +176,6 @@
       ]
     },
     {
-      "title": "मार्को जानसेन",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 01:40:00 -0800",
-      "news": [
-        {
-          "title": "IPL 2027: पंजाब किंग्स से पंगा, अब टेस्ट में फुस्स... जानसेन पर कप्तान बावुमा ने दागे तीखे सवाल",
-          "url": "https://www.aajtak.in/sports/cricket/story/marco-jansen-ipl-controversy-temba-bavuma-test-performance-bmsp-dskc-2727251-2026-12-21"
-        },
-        {
-          "title": "यानसन को खुद से पूछना होगा कि क्या बाहरी चीजें उनके प्रदर्शन को प्रभावित कर रही हैं: बावुमा",
-          "url": "https://hindi.theprint.in/sports/yanson-needs-to-ask-himself-if-external-factors-are-affecting-his-performance-bavuma-3/1097396/"
-        },
-        {
-          "title": "क्या IPL विवाद का असर मार्को यानसेन के खेल पर दिख रहा है? इंग्लैंड टेस्ट में पीटरसन ने उठाए सवाल",
-          "url": "https://www.indiatv.in/sports/cricket/ipl-exit-row-affecting-marco-jansen-kevin-pietersen-spots-worrying-signs-during-south-africa-england-test-2026-12-19-1260463"
-        }
-      ]
-    },
-    {
       "title": "upi transaction alert policy 2027",
       "traffic": "200+",
       "published_at": "Mon, 21 Dec 2026 01:40:00 -0800",
@@ -71,126 +185,12 @@
           "url": "https://timesofindia.indiatimes.com/technology/tech-news/hdfc-icici-axis-and-all-other-banks-are-changing-upi-transactions-alert-policy-starting-this-january-as-per-rbi-guidelines-what-the-changes-mean-for-you/articleshow/136915671.cms"
         },
         {
-          "title": "Jammu Kashmir Bank To Discontinue SMS Alerts For Transactions Up To Rs 500",
-          "url": "https://kashmirlife.net/jammu-kashmir-bank-to-discontinue-sms-alerts-for-transactions-up-to-rs-500-466083/"
+          "title": "No SMS Alerts For JK Bank Transactions Up To Rs 500",
+          "url": "https://kashmirobserver.net/2026/12/19/no-sms-alerts-for-jk-bank-transactions-up-to-rs-500/"
         },
         {
           "title": "​RBI updates SMS alert guidelines for digital payments under ₹500 starting 2027",
           "url": "https://the420.in/rbi-updates-sms-alert-guidelines-for-digital-payments-under-%E2%82%B9500-starting-2027/"
-        }
-      ]
-    },
-    {
-      "title": "मैच",
-      "traffic": "10000+",
-      "published_at": "Mon, 21 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "श्रेयस अय्यर के पास श्रीलंका सीरीज में गोल्डन चांस, रोहित शर्मा का रिकॉर्ड हो सकता है ध्वस्त",
-          "url": "https://www.indiatv.in/sports/cricket/shreyas-iyer-has-golden-chance-in-sri-lanka-t02i-series-most-runs-record-of-rohit-sharma-can-break-2026-12-21-1260789"
-        },
-        {
-          "title": "IND vs SL: टीम इंडिया का मैच देखने बेसब्र हुए कटक के फैन, टिकट खरीदने के लिए किया रात भर इंतजार",
-          "url": "https://www.jagran.com/cricket/headlines-ind-vs-sl-2nd-t20i-cuttack-barabati-stadium-offline-tickets-sales-start-40476013.html"
-        },
-        {
-          "title": "इशान किशन हैं रैना से पीछे, श्रेयस टॉप-5 में, रोहित टॉप पर; श्रीलंका के खिलाफ T20I में सबसे ज्यादा रन बनाने वाले टॉप-8 भारतीय",
-          "url": "https://www.jansatta.com/khel/ishan-kishan-behind-suresh-raina-shreyas-iyer-on-5th-position-rohit-on-top-most-runs-in-t20i-for-india-vs-sri-lanka-ind-vs-sl/4826436/"
-        }
-      ]
-    },
-    {
-      "title": "వృషకర్మ",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "Vrushakarma: ఓటీటీలోకి ‘వృషకర్మ’.. అధికారికంగా ప్రకటించిన ‘జీ5’",
-          "url": "https://www.eenadu.net/telugu-news/movies/vrushakarma-is-ready-to-streaming-on-zee5/0209/126232515"
-        },
-        {
-          "title": "Vrushakarma OTT Date: థియేటర్‌లో ఉండగానే ఓటీటీలోకి వచ్చేస్తోన్న వృషకర్మ.. స్ట్రీమింగ్ ఎప్పుడంటే?",
-          "url": "https://telugu.news18.com/photogallery/movies/naga-chaitanya-vrushakarma-ott-release-date-zee5-december-25-kb-3285629.html"
-        },
-        {
-          "title": "Vrushakarma OTT: ఓటీటీకి నాగచైతన్య వృషకర్మ.. అఫీషియల్ ప్రకటన",
-          "url": "https://www.sakshi.com/telugu-news/movies/naga-chaitanya-vrushakarma-ott-streaming-date-announced-official-2993666"
-        }
-      ]
-    },
-    {
-      "title": "க. பொன்முடி",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 01:20:00 -0800",
-      "news": [
-        {
-          "title": "பொன்முடி விடுதலைக்கு எதிரான மேல்முறையீட்டு மனுவை விசாரணைக்கு பட்டியலிட உத்தரவு!",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/21/order-issued-to-list-the-appeal-against-ponmudi-acquittal-for-hearing"
-        },
-        {
-          "title": "செம்மண் முறைகேடு: பொன்முடி விடுதலைக்கு எதிரான மேல்முறையீட்டை விசாரணைக்கு பட்டியலிட உத்தரவு",
-          "url": "https://www.dailythanthi.com/news/tamilnadu/red-soil-irregularities-order-issued-to-list-the-appeal-against-ponmudis-acquittal-for-hearing"
-        },
-        {
-          "title": "அடுத்த ஃபைலை ரீ-ஓபன் செய்த சிஎம் விஜய்? பொன்முடி விடுதலைக்கு எதிராக ஹைகோர்ட்டுக்கு போன குற்றப்பிரிவு",
-          "url": "https://tamil.oneindia.com/news/chennai/ponmudy-acquittal-challenged-in-madras-high-court-villupuram-crime-branch-files-appeal-855081.html"
-        }
-      ]
-    },
-    {
-      "title": "जयपुर",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 01:20:00 -0800",
-      "news": [
-        {
-          "title": "रात में पत्नी का बर्थडे, सुबह गर्लफ्रेंड संग... 6 महीने की दोस्ती होटल के कमरे तक कैसे पहुंची",
-          "url": "https://www.aajtak.in/rajasthan/story/wife-birthday-at-night-with-girlfriend-in-morning-6-month-friendship-five-star-hotel-room-lclg-strc-2727417-2026-12-21"
-        },
-        {
-          "title": "कोकीन, शराब और दूसरी महिला से संबंध... जयपुर के होटल में पूर्व विधायक के बेटे की मौत के और कितने राज?",
-          "url": "https://www.jagran.com/rajasthan/jaipur-narayan-jhanwar-death-woman-arrested-in-jaipur-hotel-case-40475632.html"
-        },
-        {
-          "title": "जयपुर के होटल में नारायण झंवर की मौत मामले में खुलासा; बाथटब में धक्का-मुक्की और शॉक से गई थी जान, आरोपी मह",
-          "url": "https://www.indiatv.in/rajasthan/jaipur-hotel-narayan-jhanwar-death-case-24-year-old-woman-arrested-cctv-sit-2026-12-19-1260582"
-        }
-      ]
-    },
-    {
-      "title": "बहन",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 01:20:00 -0800",
-      "news": [
-        {
-          "title": "मंगेतर की सरप्राइज बर्थडे पार्टी में जा रहे थे 6 भाई-बहन, रास्ते में ट्रक से टकराई कार... 3 बहनों की मौत",
-          "url": "https://www.aajtak.in/rajasthan/story/six-siblings-going-fiancee-surprise-birthday-party-jaipur-delhi-ajmer-expressway-accident-three-sister-died-lclg-strc-2727230-2026-12-21"
-        },
-        {
-          "title": "जयपुर हाईवे पर भीषण हादसा: जन्मदिन मनाने जा रहे परिवार की 3 युवतियों की मौत, 3 युवक गंभीर",
-          "url": "https://navbharatlive.com/rajasthan/jaipur-highway-fortuner-truck-crash-3-women-dead-news-aks03"
-        },
-        {
-          "title": "जिस घर से डोली उठनी थी,वहां से निकली 3 अर्थियां: बर्थडे पार्टी मनाने जा रहे थे, 150 की स्पीड से भिड़ी फॉर्च्...",
-          "url": "https://www.bhaskar.com/local/rajasthan/jaipur/news/ajmer-wedding-house-tragedy-sisters-death-news-140046576.html"
-        }
-      ]
-    },
-    {
-      "title": "இராசி",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "இன்றைய ராசி பலன்கள் (21.12.2026) 12 ராசிகளுக்கும்! உதவி கிடைக்கும் மிதுன ராசிக்கு!",
-          "url": "https://www.dinamani.com/astrology/2026/Dec/20/today-horoscope-in-tamil-43"
-        },
-        {
-          "title": "இன்றைய ராசிப்பலன் - 21.12.2026",
-          "url": "https://www.nakkheeran.in/360-news/today-rasi-palan-21122026-12931728"
-        },
-        {
-          "title": "Today Rasipalan: இன்றைய ராசிபலன் 21.12.2026 - இந்த ராசிக்காரர்களுக்கு இன்று எதிலும் விழிப்புணர்ச்சி தேவை...",
-          "url": "https://www.maalaimalar.com/spirituality/today-rasipalan-21-december-2026"
         }
       ]
     }
