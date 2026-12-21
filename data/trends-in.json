@@ -2,195 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T19:42:38.609937+00:00",
+  "fetched_at": "2026-12-21T20:37:54.933870+00:00",
   "trends": [
+    {
+      "title": "danny welbeck",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 12:20:00 -0800",
+      "news": [
+        {
+          "title": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
+          "url": "https://www.espn.in/football/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league"
+        },
+        {
+          "title": "Britain Premier League Soccer",
+          "url": "https://www.wvnews.com/sports/pro/britain-premier-league-soccer/image_895c6538-5f41-58d0-8b2f-156120525ab8.html"
+        },
+        {
+          "title": "Chelsea Fans Slam Ace Who Was ‘Utterly Useless’ vs Man City - They Want Him Gone",
+          "url": "https://www.givemesport.com/chelsea-fans-slam-welbeck-utterly-useless-manchester-city/"
+        }
+      ]
+    },
+    {
+      "title": "nicolas jackson",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 12:20:00 -0800",
+      "news": [
+        {
+          "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea"
+        },
+        {
+          "title": "Chelsea’s £65m summer transfer proving Palmer right ahead of reunion",
+          "url": "https://www.standard.co.uk/sport/football/chelsea-fc-palmer-jackson-transfer-b1309810.html"
+        },
+        {
+          "title": "McGinn labels Jackson move to Villa as 'a match made in heaven'",
+          "url": "https://www.fotmob.com/news/lxpu1ykv0v0k1ebfiouaanh5y-mcginn-labels-jackson-move-villa-match-made-heaven"
+        }
+      ]
+    },
+    {
+      "title": "pedro pascal",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Bourne Director's New R-Rated Movie Officially Exits 1800+ Theaters After Landing Stellar RT Scores",
+          "url": "https://movieweb.com/behemoth-box-office-theater-drop-december-2026/"
+        },
+        {
+          "title": "Pedro Pascal's 'Behemoth!' loses 1,800 cinemas as 'Avengers: Doomsday' dominates",
+          "url": "https://www.easterneye.biz/pedro-pascal-s-behemoth-loses-1800-cinemas-as-avengers-doomsday-dominates/"
+        },
+        {
+          "title": "Olivia Wilde’s R-Rated Bomb Continues To Crash Hard at Box Office, Loses 1800 Theaters",
+          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/olivia-wilde-r-rated-bomb-142500155.html"
+        }
+      ]
+    },
+    {
+      "title": "anil kapoor",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "Anil Kapoor Celebrates 19 Years Of Welcome, Remembers Nana Patekar: \"Miss You Today And Every Day\"",
+          "url": "https://www.ndtv.com/entertainment/anil-kapoor-celebrates-19-years-of-welcome-remembers-nana-patekar-miss-you-today-and-every-day-12494165"
+        },
+        {
+          "title": "Anil Kapoor misses Nana Patekar, pens emotional note as 'Welcome' completes 19 years: 'Miss you today and",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/anil-kapoor-misses-nana-patekar-pens-emotional-note-as-welcome-completes-19-years-miss-you-today-and-everyday/articleshow/136920805.cms"
+        },
+        {
+          "title": "19 Years of Welcome: Why we're still not over this comedy riot!",
+          "url": "https://www.socialketchup.in/binge/welcome-12915154"
+        }
+      ]
+    },
+    {
+      "title": "opus 5.6",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+        },
+        {
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        }
+      ]
+    },
+    {
+      "title": "ayushmann khurrana udta teer",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Udta Teer OTT Release: Missed Ayushmann Khurrana And Sara Ali Khan's Film? Here's Where To Watch It",
+          "url": "https://www.news18.com/movies/bollywood/udta-teer-ott-release-missed-ayushmann-khurrana-and-sara-ali-khans-film-heres-where-to-watch-it-ws-kl-10474918.html"
+        },
+        {
+          "title": "Netflix premieres Ayushmann Khurrana & Sara Ali Khan’s ‘Udta Teer’",
+          "url": "https://www.bizasialive.com/netflix-premieres-ayushmann-khurrana-sara-ali-khans-udta-teer/"
+        },
+        {
+          "title": "Ayushmann Khurrana's 'Udta Teer' to release on Netflix this December",
+          "url": "https://www.telegraphindia.com/entertainment/ayushmann-khurranas-udta-teer-to-release-on-netflix-this-december/cid/2194867"
+        }
+      ]
+    },
+    {
+      "title": "deadpool",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
+          "url": "https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/"
+        },
+        {
+          "title": "Avengers: Doomsday Rumor Reveals Over 10 Scenes That Were Cut From MCU Movie",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-rumor-reveals-over-164833632.html"
+        },
+        {
+          "title": "Avengers: Doomsday Actor Trolls Marvel for Deleting Fight Scenes",
+          "url": "https://www.superherohype.com/news/719217-letitia-wright-avengers-doomsday-trolls-marvel-deleted-fights"
+        }
+      ]
+    },
+    {
+      "title": "koffee with karan",
+      "traffic": "500+",
+      "published_at": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "'Bohot Ganda Tha': Samay Raina Mocks Malaika Arora's Stand-Up Act On Koffee With Karan Season 9",
+          "url": "https://www.ndtv.com/entertainment/bohot-ganda-tha-samay-raina-mocks-malaika-aroras-stand-up-act-on-koffee-with-karan-season-9-12495945"
+        },
+        {
+          "title": "Koffee With Karan Season 9 New Episode Promo: Farah Khan pulls Tanmay Bhat's leg, Samay Raina roasts Malaika Arora",
+          "url": "https://www.pinkvilla.com/cinema/koffee-with-karan-season-9-new-episode-promo-farah-khan-pulls-tanmay-bhats-leg-samay-raina-roasts-malaika-arora-1407056"
+        },
+        {
+          "title": "‘Sharam Bhi Nahi Hai Aapko’: Samay Raina Roasts Malaika Arora On Koffee With Karan 9 | Watch",
+          "url": "https://www.news18.com/movies/bollywood/sharam-bhi-nahi-hai-aapko-samay-raina-roasts-malaika-arora-on-koffee-with-karan-9-watch-ws-klt-10477491.html"
+        }
+      ]
+    },
+    {
+      "title": "elizabeth olsen",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "In Just 1 Day, Elizabeth Olsen's 2-Season Drama Is 1 of the Most-Watched Shows on Streaming",
+          "url": "https://www.cbr.com/sorry-for-your-loss-netflix-streaming-december-2026/"
+        },
+        {
+          "title": "Netflix’s Best New Show Has A 97% Rotten Tomatoes Score And Elizabeth Olsen",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/21/netflixs-best-new-show-has-a-97-rotten-tomatoes-score-and-elizabeth-olsen/"
+        },
+        {
+          "title": "7 reasons to binge Elizabeth Olsen’s Sorry for Your Loss on Netflix",
+          "url": "https://netflixlife.com/7-reasons-binge-elizabeth-olsen-sorry-for-your-loss-on-netflix"
+        }
+      ]
+    },
     {
       "title": "jumanji open world",
       "traffic": "100+",
       "published_at": "Mon, 21 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Jumanji Final Chapter Brings Back Dwayne Johnson and Original Cast",
-          "url": "https://dpiff.in/news/jumanji-final-chapter-dwayne-johnson-cast/"
+          "title": "'Jumanji: Open World' Director Explains Why the Sequel Took So Long: 'We Wanted To Change Up What We Were Doing'",
+          "url": "https://thedirect.com/article/jumanji-open-world-sequel-long"
         },
         {
-          "title": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
-          "url": "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/"
+          "title": "Colman Domingo to class up Dwayne Johnson's \"motorcycle stuntman with dementia\" movie",
+          "url": "https://www.avclub.com/colman-domingo-dwayne-johnson-free-byrd-greg-kwedar-motorcyle-dementia-movie"
         },
         {
-          "title": "\"Jumanji: Open World\" Premiere Held in Los Angeles",
-          "url": "https://www.upi.com/News_Photos/view/upi/f10a7088d25f37a9265193ac4c297b63/Jumanji-Open-World-Premiere-Held-in-Los-Angeles/"
-        }
-      ]
-    },
-    {
-      "title": "राजा भरवानी",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Raja Bherwani Dies: 'नागिन' एक्टर राजा भेरवानी का निधन, 55 की उम्र में ली अंतिम सांस, आखिरी बार सोहेल खान की पार्टी में हुए थे शामिल",
-          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naagin-actor-raja-bherwani-dies-at-55-attended-sohail-khan-party-mumbai-last-rites-tmovj-dskc-2727569-2026-12-21"
-        },
-        {
-          "title": "ऐक्टर राजा भेरवानी का हुआ निधन | उनका अंतिम संस्कार 21 दिसंबर को हुआ | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%90%E0%A4%95-%E0%A4%9F%E0%A4%B0-%E0%A4%B0-%E0%A4%9C--%E0%A4%AD-%E0%A4%B0%E0%A4%B5-%E0%A4%A8--%E0%A4%95--%E0%A4%B9-%E0%A4%86-%E0%A4%A8-%E0%A4%A7%E0%A4%A8--------------------------1797857238751"
-        },
-        {
-          "title": "सोहेल की पार्टी में एक दिन पहले हुए थे शामिल, अगले दिन 'नागिन' एक्टर राजा भेरवानी का निधन, 'मातृभूमि' में किया था काम",
-          "url": "https://hindi.news18.com/news/entertainment/bollywood-actor-raja-bherwani-passes-away-due-to-cardiac-arrest-at-55-age-worked-in-maatrubhumi-movie-salman-khan-ws-l-11074643.html"
-        }
-      ]
-    },
-    {
-      "title": "tom holland",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Tom Holland Reveals How He Snuck His Non-Alcoholic Beverage Brand Into ‘Spider-Man: No Way Home’",
-          "url": "https://www.imdb.com/news/ni66162502/?ref_=ttnw_art_perm"
-        },
-        {
-          "title": "Tom Holland Reveals Pulling Shady Marketing Stunt on Spider-Man Set",
-          "url": "https://www.realitytea.com/2026/12/21/tom-holland-sneaks-bero-into-spider-man/"
-        },
-        {
-          "title": "Tom Holland Reveals How He Snuck His Non-Alcoholic Beverage Brand Into ‘Spider-Man: No Way Home’",
-          "url": "https://www.justjared.com/2026/12/21/tom-holland-reveals-how-he-snuck-his-non-alcoholic-beverage-brand-into-spider-man-no-way-home/"
-        }
-      ]
-    },
-    {
-      "title": "athletic vs betis",
-      "traffic": "1000+",
-      "published_at": "Mon, 21 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "El Betis busca despedir 2026 con un triunfo de récord en San Mamés",
-          "url": "https://mundobetis.com/2026/12/21/betis-athletic-san-mames-record/"
-        },
-        {
-          "title": "Edin Terzic enseña la puerta de salida a 2 jugadores del Athletic Club",
-          "url": "https://www.fichajes.com/a3591526074509308283-edin-terzic-ensena-la-puerta-de-salida-a-2-jugadores-del-athletic-club"
-        },
-        {
-          "title": "Alineaciones de Athletic Bilbao y Betis por la LaLiga: formaciones probables",
-          "url": "https://bolavip.com/laliga/alineaciones-de-athletic-bilbao-y-betis-por-la-laliga-formaciones-probables"
-        }
-      ]
-    },
-    {
-      "title": "marathi",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Mumbai Crawford Market: मुंबईच्या मासळी बाजारात तणाव, आंदोलक-मुंबई पोलिसांमध्ये झटापट, अंधार पडताच आंदोलकां...",
-          "url": "https://www.lokmat.com/mumbai/mumbai-crawford-market-tension-in-mumbais-fish-market-clash-between-fishermen-protesters-and-mumbai-police-action-begins-as-soon-as-darkness-falls-a571/"
-        },
-        {
-          "title": "क्रॉफर्ड मच्छीमार मार्केटचा गेट तोडला, कोळीबांधव आणि पोलिसांमध्ये बाचाबाची, मच्छिमारांवर लाठीचार्ज",
-          "url": "https://saamtv.esakal.com/video/mumbai-crawford-market-fish-market-row-fishermen-protest-against-relocation-tensions-rise-bbj88"
-        },
-        {
-          "title": "Crawford Fish Market : ‘मग, आम्ही पण सर्व काढू..’ शिंदे सेना,उद्धव ठाकरे मुंबईच्या मूळ...",
-          "url": "https://www.tv9marathi.com/maharashtra/mumbai/eknath-shinde-shivsena-and-uddhav-thackeray-party-unanimously-oppose-crawford-fish-market-migration-for-koli-community-but-allegations-against-each-other-1833450.html"
-        }
-      ]
-    },
-    {
-      "title": "cuet",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "NTA CUET PG 2027 Application Form OUT @nta.gov.in; Get Registration Link, List of Documents & Fee",
-          "url": "https://www.shiksha.com/news/science-nta-cuet-pg-2027-registration-live-updates-application-link-nta-gov-in-blogId-249842"
-        },
-        {
-          "title": "CUET PG Minimum Age Limit 2027 Age Requirement For PG Exam",
-          "url": "https://university.careers360.com/articles/cuet-pg-2027-age-limit"
-        },
-        {
-          "title": "CUET PG Cutoff 2027: Check Previous Year Qualifying Marks for DU, JNU, and BHU",
-          "url": "https://www.jagranjosh.com/articles/cuet-pg-cutoff-2027-check-previous-year-qualifying-marks-for-du-jnu-and-bhu-1800020762-1"
-        }
-      ]
-    },
-    {
-      "title": "asim riaz",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/bjp-blames-omar-abdullahs-tweet-for-qazi-touqueers-loss-in-reality-tv-show/article71842484.ece"
-        },
-        {
-          "title": "Gautam Gulati welcomes Qazi Touqeer to ‘club of unexpected results’ after ‘Bigg Boss 20’ loss",
-          "url": "https://www.telegraphindia.com/entertainment/gautam-gulati-welcomes-qazi-touqeer-to-club-of-unexpected-results-after-bigg-boss-20-loss/cid/2195428"
-        },
-        {
-          "title": "\"Will always be your cheerleader\": Bipasha Basu's message for Qazi Touqeer",
-          "url": "https://www.aninews.in/news/entertainment/bollywood/will-always-be-your-cheerleader-bipasha-basus-message-for-qazi-touqeer16020261221173307/"
-        }
-      ]
-    },
-    {
-      "title": "chelsea vs aston villa",
-      "traffic": "5000+",
-      "published_at": "Mon, 21 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
-        },
-        {
-          "title": "Chelsea vs Aston Villa LIVE! Premier League match updates, news, score and how to watch and stream",
-          "url": "https://www.skysports.com/football/live-blog/13610662/chelsea-vs-aston-villa-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
-        },
-        {
-          "title": "'We are in a new chapter!' - Unai Emery insists Aston Villa have moved on ahead of Morgan Rogers and Emiliano Martinez reunions",
-          "url": "https://www.goal.com/en-in/news/unai-emery-aston-villa-moved-on-morgan-rogers-emiliano-martinez-chelsea/blt9eb626c1c4d477ae"
-        }
-      ]
-    },
-    {
-      "title": "valentina ferrer",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "La cordobesa Valentina Ferrer modela para SKIMS, la marca de lencería de Kim Kardashian",
-          "url": "https://www.lavoz.com.ar/espectaculos/cordobesa-valentina-ferrer-modela-skims-marca-lenceria-kim-kardashian_0_zUHjY1JE8p.html"
-        },
-        {
-          "title": "Los truenes de parejas en 2026 que nos hicieron dejar de creer en el amor",
-          "url": "https://es-us.vida-estilo.yahoo.com/truenes-dejar-creer-amor-222446935.html"
-        },
-        {
-          "title": "Anillos fuera, abogados dentro: los divorcios de famosos en 2026",
-          "url": "https://www.informador.mx/anillos-fuera-abogados-dentro-los-divorcios-de-famosos-en-2026-l202612200004.html"
-        }
-      ]
-    },
-    {
-      "title": "svatantra microfin ipo allotment status",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 10:30:00 -0800",
-      "news": [
-        {
-          "title": "Svatantra Microfin IPO allotment: How to check status online on MUFG Intime India, NSE, BSE; listing date, time revealed",
-          "url": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-allotment-how-to-check-status-online-on-nse-bse-mufg-intime-india-listing-date-time-revealed/article-205331/"
-        },
-        {
-          "title": "These IPOs will hit the Indian market next week",
-          "url": "https://www.newsbytesapp.com/news/business/upcoming-ipos-this-week-in-india-check-details/story"
-        },
-        {
-          "title": "Svatantra Microfin IPO allotment today: How to check if you got shares on BSE, NSE and registrar",
-          "url": "https://m.economictimes.com/markets/ipos/fpos/svatantra-microfin-ipo-allotment-today-how-to-check-if-you-got-shares-on-bse-nse-and-registrar/articleshow/136908315.cms"
+          "title": "Johnson, Domingo Are Brothers In \"Free Byrd\"",
+          "url": "https://www.darkhorizons.com/johnson-domingo-are-brothers-in-free-byrd/"
         }
       ]
     }
