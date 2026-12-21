@@ -2,195 +2,191 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T17:39:44.754216+00:00",
+  "fetched_at": "2026-12-21T18:44:22.727484+00:00",
   "trends": [
     {
-      "title": "contra",
+      "title": "speed chess championship 2026",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "news": [
+        {
+          "title": "Speed Chess Championship live: Nakamura vs Nihal",
+          "url": "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal"
+        },
+        {
+          "title": "Nihal Sarin wins five bullet games in a row to beat Hans Niemann, Hikaru Nakamura is next!",
+          "url": "https://chessbase.in/news/nihal-sarin-beats-hans-niemann-at-speed-chess-championships-2026"
+        },
+        {
+          "title": "Speed Chess Championship live: Movahed challenges Carlsen",
+          "url": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen"
+        }
+      ]
+    },
+    {
+      "title": "svatantra microfin ipo allotment status",
       "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "news": [
+        {
+          "title": "Svatantra Microfin IPO allotment: How to check status online on MUFG Intime India, NSE, BSE; listing date, time revealed",
+          "url": "https://upstox.com/news/market-news/ipo/svatantra-microfin-ipo-allotment-how-to-check-status-online-on-nse-bse-mufg-intime-india-listing-date-time-revealed/article-205331/"
+        },
+        {
+          "title": "These IPOs will hit the Indian market next week",
+          "url": "https://www.newsbytesapp.com/news/business/upcoming-ipos-this-week-in-india-check-details/story"
+        },
+        {
+          "title": "Svatantra Microfin IPO allotment today: How to check if you got shares on BSE, NSE and registrar",
+          "url": "https://m.economictimes.com/markets/ipos/fpos/svatantra-microfin-ipo-allotment-today-how-to-check-if-you-got-shares-on-bse-nse-and-registrar/articleshow/136908315.cms"
+        }
+      ]
+    },
+    {
+      "title": "king advance booking",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "news": [
+        {
+          "title": "Box Office: Will King Be A 1,000 Crore Blockbuster?",
+          "url": "https://www.rediff.com/movies/report/box-office-will-king-be-a-1000-crore-blockbuster/20261221.htm"
+        },
+        {
+          "title": "King Advance Booking: Christmas Day and Saturday Already Account for Over 40% of Pre-Sales",
+          "url": "https://www.sacnilk.com/news/king-advance-booking-christmas-day-and-saturday-already-account-for-over-40-of-pre-sales"
+        },
+        {
+          "title": "Anil Kapoor is back with Shah Rukh Khan in King. He once called two-hero films ‘scary’",
+          "url": "https://theprint.in/entertainment/anil-kapoor-shah-rukh-khan-king/3131670/"
+        }
+      ]
+    },
+    {
+      "title": "lakshadweep",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 10:20:00 -0800",
+      "news": [
+        {
+          "title": "Protests Erupt In Lakshadweep as Cargo Ships Carrying Food and Construction Supplies are Denied Entry",
+          "url": "https://thewire.in/rights/protests-erupt-in-lakshadweep-as-cargo-ships-carrying-food-and-construction-supplies-are-denied-entry"
+        },
+        {
+          "title": "Congress demands immediate withdrawal of cargo curbs in Lakshadweep",
+          "url": "https://www.thehindu.com/news/national/congress-demands-immediate-withdrawal-of-cargo-curbs-in-lakshadweep/article71842285.ece"
+        },
+        {
+          "title": "'Colonial overlord' mindset: Venugopal tears into Centre over Lakshadweep cargo curbs",
+          "url": "https://www.telegraphindia.com/india/colonial-overlord-mindset-venugopal-tears-into-centre-over-lakshadweep-cargo-curbs/cid/2195453"
+        }
+      ]
+    },
+    {
+      "title": "mumbai city fc vs inter kashi",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "Mumbai City vs Inter Kashi: Indian Super League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cq62pp4rdge8t"
+        },
+        {
+          "title": "Noufal Strike Hands Mumbai City FC First Win Of MG ISL Season",
+          "url": "https://www.indiansuperleague.com/news/noufal-strike-hands-mumbai-city-fc-first-win-of-mg-isl-season"
+        },
+        {
+          "title": "ISL: Noufal’s strike helps Mumbai City beat visitors Inter Kashi | Football News",
+          "url": "https://www.hindustantimes.com/sports/football/isl-noufal-s-strike-helps-mumbai-city-beat-visitors-inter-kashi-101797873565515.html"
+        }
+      ]
+    },
+    {
+      "title": "rio ave vs benfica",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "Rio Ave x Benfica – Análise, Onde Assistir, Hora e Escalações 21-12",
+          "url": "https://onefootball.com/pt-br/apostas/palpites/rio-ave-x-benfica-21-12-2026"
+        },
+        {
+          "title": "Vasco Seabra pede Rio Ave «na perfeição» e dá receita para travar Prestianni",
+          "url": "https://www.abola.pt/noticias/vasco-seabra-pede-rio-ave-na-perfeicao-e-da-receita-para-travar-prestianni-2026122015282468440"
+        },
+        {
+          "title": "Jhon Durán falha Rio Ave: avançado lesionou-se no lance do penálti frente ao Tondela",
+          "url": "https://sapo.pt/artigo/jhon-duran-falha-rio-ave-avancado-lesionou-se-no-lance-do-penalti-frente-ao-tondela-6b296a0254412a97a3e0eb5a"
+        }
+      ]
+    },
+    {
+      "title": "অ্যালেন পার্ক",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "কুলটির বিপর্যয়ে বাতিল অ্যালেন পার্কের অনুষ্ঠান, বন্ধ থাকবে রাস্তার পাশের ফুড স্টল",
+          "url": "https://eisamay.com/west-bengal-news/kolkata-news/allen-park-christmas-festival-cancel-for-kulti-mine-blast-disaster/200582450.cms"
+        },
+        {
+          "title": "রোস্ট টার্কি, পুডিং আর লাইভ মিউজিক! বড়দিনে তাজ ও আইএইচসিএলের হোটেলে থাকছে লোভনীয় ডিনার-ব্রাঞ্চ মেনু",
+          "url": "https://www.thewall.in/food/celebrate-christmas-2026-kolkata-taj-vivanta-raajkutir-ihcl-hotels/tid/212334"
+        },
+        {
+          "title": "বড়দিনের আগে আলোর রোশনাইয়ে সাজবে পার্ক স্ট্রিট! কাটল অনিশ্চয়তা, আশ্বাস কলকাতা পুরসভার",
+          "url": "https://bartamanpatrika.com/news/park-street-to-be-decked-out-in-festive-lights-ahead-of-christmas-uncertainty-ends-following-assurances-from-the-kolkata-municipal-corporation"
+        }
+      ]
+    },
+    {
+      "title": "n chandrasekaran",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 -0800",
+      "news": [
+        {
+          "title": "N Chandrasekaran can continue as Tata Sons chairman until AGM decides on reappointment",
+          "url": "https://www.telegraphindia.com/business/n-chandrasekaran-can-continue-as-tata-sons-chairman-until-agm-decides-on-reappointment/cid/2195478"
+        },
+        {
+          "title": "Chandrasekaran to continue as Tata Sons board member till next AGM, sources say",
+          "url": "https://www.thehindubusinessline.com/companies/chandrasekaran-to-continue-as-tata-sons-board-member-till-next-agm-sourcessay/article71840257.ece"
+        },
+        {
+          "title": "Chandra to continue as chairman if AGM delayed, no automatic vacation of office: Tata Sons sources",
+          "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/chandra-to-continue-as-chairman-if-agm-delayed-no-automatic-vacation-of-office-tata-sons-sources/136913291"
+        }
+      ]
+    },
+    {
+      "title": "goodachari",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 09:30:00 -0800",
+      "news": [
+        {
+          "title": "Adivi Sesh Celebrates Birthday With The 'Light' Of His Life",
+          "url": "https://www.rediff.com/movies/report/adivi-sesh-celebrates-birthday-with-the-light-of-his-life/20261219.htm"
+        },
+        {
+          "title": "6 countries, 150 days and 23 sets: G2 BTS video teases Adivi Sesh’s return as Agent Gopi",
+          "url": "https://indianexpress.com/article/entertainment/telugu/g2-bts-video-teases-adivi-seshs-return-as-agent-gopi-watch-11015155/"
+        },
+        {
+          "title": "Goodachari 2 ‘Thunder’ teaser release time announced: 12:06 pm on December 21",
+          "url": "https://hyderabadmail.com/goodachari-2-thunder-teaser-release-time-adivi-sesh/"
+        }
+      ]
+    },
+    {
+      "title": "dr anjali malpani passes away",
+      "traffic": "2000+",
       "published_at": "Mon, 21 Dec 2026 09:20:00 -0800",
       "news": [
         {
-          "title": "Abierta la reventa de entradas para el partido en casa contra el Mainz",
-          "url": "https://onefootball.com/es/noticias/abierta-la-reventa-de-entradas-para-el-partido-en-casa-contra-el-mainz-44003690"
+          "title": "IVF specialist and investor Dr Anjali Malpani passes away",
+          "url": "https://yourstory.com/2026/12/dr-anjali-malpani-passes-away"
         },
         {
-          "title": "Cómo conseguir entradas para el Borussia Dortmund-Mainz 05: precios, fecha del partido y venta de última hora",
-          "url": "https://www.goal.com/es-cl/entradas-viajes/partido/como-conseguir-entradas-para-el-borussia-dortmund-mainz-05-precios-fecha-del-partido-y-venta-de-ultima-hora/A~bltf18e1ff76dba3f03"
-        },
-        {
-          "title": "Más entradas disponibles para el partido en casa contra el Mainz",
-          "url": "https://onefootball.com/es/noticias/mas-entradas-disponibles-para-el-partido-en-casa-contra-el-mainz-43970414"
-        }
-      ]
-    },
-    {
-      "title": "dangal",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "Ramayana Box Office Collection Day 43",
-          "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_43"
-        },
-        {
-          "title": "Ramayana Box Office Collection Day 46 : Ranbir Kapoor-Yash Starrer Keeps The Momentum Going",
-          "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-46-ranbir-kapoor-yash-starrer-keeps-the-momentum-going-12490826"
-        },
-        {
-          "title": "Ranbir Kapoor's Ramayana Just Rs 118 Crore Away From Beating Aamir Khan's Dangal's Worldwide Collection",
-          "url": "https://www.ndtv.com/entertainment/ranbir-kapoors-ramayana-just-rs-118-crore-away-from-beating-aamir-khans-dangals-worldwide-collection-12486379"
-        }
-      ]
-    },
-    {
-      "title": "al-riyadh vs al hilal sfc standings",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Video: Al-Hilal strike four times to go clear at the top of the Roshn Saudi League ahead of Al-Nassr",
-          "url": "https://www.goal.com/en/news/video-al-hilal-strike-four-times-to-go-clear-at-the-top-of-the-roshn-saudi-league-ahead-of-al-nassr/bltb03ae223d15fdfbf"
-        },
-        {
-          "title": "Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal but can catch them on New Year’s Day",
-          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day"
-        },
-        {
-          "title": "Al Hilal Extends Saudi Pro League Lead Ahead of 2027 Derby",
-          "url": "https://demokratis.co.id/en/al-hilal-saudi-league-lead"
-        }
-      ]
-    },
-    {
-      "title": "dax index",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Germany shares higher at close of trade; DAX up 1.26% By Investing.com",
-          "url": "https://in.investing.com/news/stock-market-news/germany-shares-higher-at-close-of-trade-dax-up-126-5768401"
-        },
-        {
-          "title": "GER40 on 21 December 2026: MTU Rebounds, Chip Stocks Gain",
-          "url": "https://admiralmarkets.com/analytics/traders-blog/ger40-21-december-2026"
-        },
-        {
-          "title": "Dax extends recovery, Infineon and Thyssenkrupp in demand",
-          "url": "https://www.marketscreener.com/news/dax-extends-recovery-infineon-and-thyssenkrupp-in-demand-ce7850d2d089ff23"
-        }
-      ]
-    },
-    {
-      "title": "manchester united football",
-      "traffic": "20000+",
-      "published_at": "Mon, 21 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-          "url": "https://www.bbc.com/sport/football/articles/cj200r4ev26po"
-        },
-        {
-          "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
-          "url": "https://www.espn.in/football/story/_/id/50847289/man-united-relegation-premier-league-arsenal"
-        },
-        {
-          "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-          "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league"
-        }
-      ]
-    },
-    {
-      "title": "sukesh chandrasekhar",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "Delhi Court Allows Nora Fatehi Virtual Appearance In Rs 200-Crore Extortion Case",
-          "url": "https://www.rediff.com/news/report/nora-fatehi-to-testify-virtually-from-dubai-in-extortion-case/20261221.htm"
-        },
-        {
-          "title": "Court allows actor Nora Fatehi's plea to appear virtually as witness in case involving 'conman' Sukesh Chandrasekhar",
-          "url": "https://www.ptinews.com/story/entertainment/court-allows-actor-nora-fatehi-s-plea-to-appear-virtually-as-witness-in-case-involving-conman-sukesh-chandrasekhar/4379309"
-        },
-        {
-          "title": "Delhi Court Allows Nora Fatehi To Appear Virtually From Dubai In Sukesh Chandrasekhar Case: Details Inside",
-          "url": "https://www.news18.com/movies/bollywood/delhi-court-allows-nora-fatehi-to-appear-virtually-from-dubai-in-sukesh-chandrasekhar-case-details-inside-ws-l-10477410.html"
-        }
-      ]
-    },
-    {
-      "title": "trabzonspor vs kocaelispor",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "Trabzonspor'da Salah 90 dakika oynayabilecek mi? Thomas Reis açıkladı",
-          "url": "https://www.61saat.com/trabzonsporda-salah-90-dakika-oynayabilecek-mi-thomas-reis-acikladi"
-        },
-        {
-          "title": "Selçuk İnan’dan ilk 11’de tek değişiklik",
-          "url": "https://www.ozgurkocaeli.com.tr/haber/29375119/selcuk-inandan-ilk-11de-tek-degisiklik"
-        },
-        {
-          "title": "Mohammed Salah geri döndü! Trabzonspor'a müjdeli haber",
-          "url": "https://www.fanatik.com.tr/trabzonspor/galeri-mohammed-salah-geri-dondu-trabzonspora-mujdeli-haber-2649056"
-        }
-      ]
-    },
-    {
-      "title": "माहिया माही",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "बांग्लादेश: शेख़ हसीना का समर्थन करने पर गिरफ़्तार हुईं एक्ट्रेस माहिया माही कौन हैं?",
-          "url": "https://www.bbc.com/hindi/articles/cm04492qr47go"
-        },
-        {
-          "title": "भारत से लौटीं 5 महीने की गर्भवती अभिनेत्री माहिया ढाका में गिरफ्तार, ऐसा क्या कहा कि बांग्लादेश को चुभा?",
-          "url": "https://www.aajtak.in/world/story/mahiya-mahi-bangladeshi-actress-arrested-sheikh-hasina-return-india-ntcppl-dskc-2727401-2026-12-21"
-        },
-        {
-          "title": "बांग्लादेशी एक्ट्रेस माहिया माही गिरफ्तार, शेख हसीना के समर्थन में सोशल मीडिया पोस्ट करने का आरोप",
-          "url": "https://hindi.webdunia.com/bollywood-gossip/bangladeshi-actress-mahiya-mahi-arrested-in-dhaka-sheikh-hasina-support-social-media-post-viral-video-126122100039_1.html"
-        }
-      ]
-    },
-    {
-      "title": "al-ittihad vs al-shabab",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "Fissing opens up on his Al-Ittihad future and reveals the biggest problem",
-          "url": "https://www.goal.com/en-in/news/fissing-opens-up-on-his-al-ittihad-future-and-reveals-the-biggest-problem/blt80da601a7596ce55"
-        },
-        {
-          "title": "Preview: Al Ittihad vs Al Shabab - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-shabab-prediction-team-news-lineups_611534.html"
-        },
-        {
-          "title": "Al Ittihad vs Al Shabab Prediction: A High-Scoring Encounter",
-          "url": "https://www.telecomasia.net/sports-betting/tips/football/al-ittihad-vs-al-shabab-match-prediction-21-december-2026/"
-        }
-      ]
-    },
-    {
-      "title": "ಜಿ. ಟಿ. ದೇವೇಗೌಡ",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 08:00:00 -0800",
-      "news": [
-        {
-          "title": "ಗಟ್ಟಿ ನಿರ್ಧಾರ ಮಾಡಿ ಆಗಿದೆ: ಹೆಚ್‌ಡಿಕೆಗೆ ತಿರುಗೇಟು ನೀಡಿದ ಶಾಸಕ G.T. ದೇವೇಗೌಡ",
-          "url": "https://kannada.asianetnews.com/politics/jds-mla-g-t-devegowda-has-hit-back-at-h-d-kumaraswamy-s-statement-that-the-people-s-decision-is-final-mrq/articleshow-ipg5c93"
-        },
-        {
-          "title": "'ಈ ಡ್ರಾಮಾ ನಡೆಯಲ್ಲ, ನಾನು ನೋಡ್ಕೋತೀನಿ': ಚಾಮುಂಡೇಶ್ವರಿಗೆ ಹೊಸ ಅಭ್ಯರ್ಥಿ ಎಂದ HDKಗೆ ಜಿ.ಟಿ ದೇವೇಗೌಡ ಟಾಂಗ್",
-          "url": "https://www.kannadaprabha.com/politics/2026/Dec/18/mla-gt-devegowda-hits-back-at-hd-kumaraswamy-for-new-candidate-for-chamundeshwari-constituency"
-        },
-        {
-          "title": "ಚಾಮುಂಡೇಶ್ವರಿ ಕ್ಷೇತ್ರದಿಂದಲ್ಲೇ ನನ್ನ ಸ್ಪರ್ಧೆ: ಜಿ‌.ಟಿ‌.ದೇವೇಗೌಡ ಸ್ಪಷ್ಟನೆ",
-          "url": "https://www.etvbharat.com/kn/state/i-will-contest-from-the-chamundeshwari-constituency-gt-devegowda-clarifies-kas26121806869"
+          "title": "Dr. Anjali Malpani, Co-founder of Malpani Infertility Clinic, Passes Away",
+          "url": "https://theindianpractitioner.com/dr-anjali-malpani-co-founder-of-malpani-infertility-clinic-passes-away/"
         }
       ]
     }
