@@ -2,24 +2,176 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-21T18:44:22.727484+00:00",
+  "fetched_at": "2026-12-21T19:42:38.609937+00:00",
   "trends": [
     {
-      "title": "speed chess championship 2026",
+      "title": "jumanji open world",
       "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Speed Chess Championship live: Nakamura vs Nihal",
-          "url": "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal"
+          "title": "Jumanji Final Chapter Brings Back Dwayne Johnson and Original Cast",
+          "url": "https://dpiff.in/news/jumanji-final-chapter-dwayne-johnson-cast/"
         },
         {
-          "title": "Nihal Sarin wins five bullet games in a row to beat Hans Niemann, Hikaru Nakamura is next!",
-          "url": "https://chessbase.in/news/nihal-sarin-beats-hans-niemann-at-speed-chess-championships-2026"
+          "title": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
+          "url": "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/"
         },
         {
-          "title": "Speed Chess Championship live: Movahed challenges Carlsen",
-          "url": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen"
+          "title": "\"Jumanji: Open World\" Premiere Held in Los Angeles",
+          "url": "https://www.upi.com/News_Photos/view/upi/f10a7088d25f37a9265193ac4c297b63/Jumanji-Open-World-Premiere-Held-in-Los-Angeles/"
+        }
+      ]
+    },
+    {
+      "title": "राजा भरवानी",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 11:20:00 -0800",
+      "news": [
+        {
+          "title": "Raja Bherwani Dies: 'नागिन' एक्टर राजा भेरवानी का निधन, 55 की उम्र में ली अंतिम सांस, आखिरी बार सोहेल खान की पार्टी में हुए थे शामिल",
+          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naagin-actor-raja-bherwani-dies-at-55-attended-sohail-khan-party-mumbai-last-rites-tmovj-dskc-2727569-2026-12-21"
+        },
+        {
+          "title": "ऐक्टर राजा भेरवानी का हुआ निधन | उनका अंतिम संस्कार 21 दिसंबर को हुआ | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%90%E0%A4%95-%E0%A4%9F%E0%A4%B0-%E0%A4%B0-%E0%A4%9C--%E0%A4%AD-%E0%A4%B0%E0%A4%B5-%E0%A4%A8--%E0%A4%95--%E0%A4%B9-%E0%A4%86-%E0%A4%A8-%E0%A4%A7%E0%A4%A8--------------------------1797857238751"
+        },
+        {
+          "title": "सोहेल की पार्टी में एक दिन पहले हुए थे शामिल, अगले दिन 'नागिन' एक्टर राजा भेरवानी का निधन, 'मातृभूमि' में किया था काम",
+          "url": "https://hindi.news18.com/news/entertainment/bollywood-actor-raja-bherwani-passes-away-due-to-cardiac-arrest-at-55-age-worked-in-maatrubhumi-movie-salman-khan-ws-l-11074643.html"
+        }
+      ]
+    },
+    {
+      "title": "tom holland",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 11:20:00 -0800",
+      "news": [
+        {
+          "title": "Tom Holland Reveals How He Snuck His Non-Alcoholic Beverage Brand Into ‘Spider-Man: No Way Home’",
+          "url": "https://www.imdb.com/news/ni66162502/?ref_=ttnw_art_perm"
+        },
+        {
+          "title": "Tom Holland Reveals Pulling Shady Marketing Stunt on Spider-Man Set",
+          "url": "https://www.realitytea.com/2026/12/21/tom-holland-sneaks-bero-into-spider-man/"
+        },
+        {
+          "title": "Tom Holland Reveals How He Snuck His Non-Alcoholic Beverage Brand Into ‘Spider-Man: No Way Home’",
+          "url": "https://www.justjared.com/2026/12/21/tom-holland-reveals-how-he-snuck-his-non-alcoholic-beverage-brand-into-spider-man-no-way-home/"
+        }
+      ]
+    },
+    {
+      "title": "athletic vs betis",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 11:10:00 -0800",
+      "news": [
+        {
+          "title": "El Betis busca despedir 2026 con un triunfo de récord en San Mamés",
+          "url": "https://mundobetis.com/2026/12/21/betis-athletic-san-mames-record/"
+        },
+        {
+          "title": "Edin Terzic enseña la puerta de salida a 2 jugadores del Athletic Club",
+          "url": "https://www.fichajes.com/a3591526074509308283-edin-terzic-ensena-la-puerta-de-salida-a-2-jugadores-del-athletic-club"
+        },
+        {
+          "title": "Alineaciones de Athletic Bilbao y Betis por la LaLiga: formaciones probables",
+          "url": "https://bolavip.com/laliga/alineaciones-de-athletic-bilbao-y-betis-por-la-laliga-formaciones-probables"
+        }
+      ]
+    },
+    {
+      "title": "marathi",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 11:10:00 -0800",
+      "news": [
+        {
+          "title": "Mumbai Crawford Market: मुंबईच्या मासळी बाजारात तणाव, आंदोलक-मुंबई पोलिसांमध्ये झटापट, अंधार पडताच आंदोलकां...",
+          "url": "https://www.lokmat.com/mumbai/mumbai-crawford-market-tension-in-mumbais-fish-market-clash-between-fishermen-protesters-and-mumbai-police-action-begins-as-soon-as-darkness-falls-a571/"
+        },
+        {
+          "title": "क्रॉफर्ड मच्छीमार मार्केटचा गेट तोडला, कोळीबांधव आणि पोलिसांमध्ये बाचाबाची, मच्छिमारांवर लाठीचार्ज",
+          "url": "https://saamtv.esakal.com/video/mumbai-crawford-market-fish-market-row-fishermen-protest-against-relocation-tensions-rise-bbj88"
+        },
+        {
+          "title": "Crawford Fish Market : ‘मग, आम्ही पण सर्व काढू..’ शिंदे सेना,उद्धव ठाकरे मुंबईच्या मूळ...",
+          "url": "https://www.tv9marathi.com/maharashtra/mumbai/eknath-shinde-shivsena-and-uddhav-thackeray-party-unanimously-oppose-crawford-fish-market-migration-for-koli-community-but-allegations-against-each-other-1833450.html"
+        }
+      ]
+    },
+    {
+      "title": "cuet",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "news": [
+        {
+          "title": "NTA CUET PG 2027 Application Form OUT @nta.gov.in; Get Registration Link, List of Documents & Fee",
+          "url": "https://www.shiksha.com/news/science-nta-cuet-pg-2027-registration-live-updates-application-link-nta-gov-in-blogId-249842"
+        },
+        {
+          "title": "CUET PG Minimum Age Limit 2027 Age Requirement For PG Exam",
+          "url": "https://university.careers360.com/articles/cuet-pg-2027-age-limit"
+        },
+        {
+          "title": "CUET PG Cutoff 2027: Check Previous Year Qualifying Marks for DU, JNU, and BHU",
+          "url": "https://www.jagranjosh.com/articles/cuet-pg-cutoff-2027-check-previous-year-qualifying-marks-for-du-jnu-and-bhu-1800020762-1"
+        }
+      ]
+    },
+    {
+      "title": "asim riaz",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "news": [
+        {
+          "title": "BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/bjp-blames-omar-abdullahs-tweet-for-qazi-touqueers-loss-in-reality-tv-show/article71842484.ece"
+        },
+        {
+          "title": "Gautam Gulati welcomes Qazi Touqeer to ‘club of unexpected results’ after ‘Bigg Boss 20’ loss",
+          "url": "https://www.telegraphindia.com/entertainment/gautam-gulati-welcomes-qazi-touqeer-to-club-of-unexpected-results-after-bigg-boss-20-loss/cid/2195428"
+        },
+        {
+          "title": "\"Will always be your cheerleader\": Bipasha Basu's message for Qazi Touqeer",
+          "url": "https://www.aninews.in/news/entertainment/bollywood/will-always-be-your-cheerleader-bipasha-basus-message-for-qazi-touqeer16020261221173307/"
+        }
+      ]
+    },
+    {
+      "title": "chelsea vs aston villa",
+      "traffic": "5000+",
+      "published_at": "Mon, 21 Dec 2026 10:40:00 -0800",
+      "news": [
+        {
+          "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
+        },
+        {
+          "title": "Chelsea vs Aston Villa LIVE! Premier League match updates, news, score and how to watch and stream",
+          "url": "https://www.skysports.com/football/live-blog/13610662/chelsea-vs-aston-villa-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
+        },
+        {
+          "title": "'We are in a new chapter!' - Unai Emery insists Aston Villa have moved on ahead of Morgan Rogers and Emiliano Martinez reunions",
+          "url": "https://www.goal.com/en-in/news/unai-emery-aston-villa-moved-on-morgan-rogers-emiliano-martinez-chelsea/blt9eb626c1c4d477ae"
+        }
+      ]
+    },
+    {
+      "title": "valentina ferrer",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 10:40:00 -0800",
+      "news": [
+        {
+          "title": "La cordobesa Valentina Ferrer modela para SKIMS, la marca de lencería de Kim Kardashian",
+          "url": "https://www.lavoz.com.ar/espectaculos/cordobesa-valentina-ferrer-modela-skims-marca-lenceria-kim-kardashian_0_zUHjY1JE8p.html"
+        },
+        {
+          "title": "Los truenes de parejas en 2026 que nos hicieron dejar de creer en el amor",
+          "url": "https://es-us.vida-estilo.yahoo.com/truenes-dejar-creer-amor-222446935.html"
+        },
+        {
+          "title": "Anillos fuera, abogados dentro: los divorcios de famosos en 2026",
+          "url": "https://www.informador.mx/anillos-fuera-abogados-dentro-los-divorcios-de-famosos-en-2026-l202612200004.html"
         }
       ]
     },
@@ -39,154 +191,6 @@
         {
           "title": "Svatantra Microfin IPO allotment today: How to check if you got shares on BSE, NSE and registrar",
           "url": "https://m.economictimes.com/markets/ipos/fpos/svatantra-microfin-ipo-allotment-today-how-to-check-if-you-got-shares-on-bse-nse-and-registrar/articleshow/136908315.cms"
-        }
-      ]
-    },
-    {
-      "title": "king advance booking",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 10:30:00 -0800",
-      "news": [
-        {
-          "title": "Box Office: Will King Be A 1,000 Crore Blockbuster?",
-          "url": "https://www.rediff.com/movies/report/box-office-will-king-be-a-1000-crore-blockbuster/20261221.htm"
-        },
-        {
-          "title": "King Advance Booking: Christmas Day and Saturday Already Account for Over 40% of Pre-Sales",
-          "url": "https://www.sacnilk.com/news/king-advance-booking-christmas-day-and-saturday-already-account-for-over-40-of-pre-sales"
-        },
-        {
-          "title": "Anil Kapoor is back with Shah Rukh Khan in King. He once called two-hero films ‘scary’",
-          "url": "https://theprint.in/entertainment/anil-kapoor-shah-rukh-khan-king/3131670/"
-        }
-      ]
-    },
-    {
-      "title": "lakshadweep",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 10:20:00 -0800",
-      "news": [
-        {
-          "title": "Protests Erupt In Lakshadweep as Cargo Ships Carrying Food and Construction Supplies are Denied Entry",
-          "url": "https://thewire.in/rights/protests-erupt-in-lakshadweep-as-cargo-ships-carrying-food-and-construction-supplies-are-denied-entry"
-        },
-        {
-          "title": "Congress demands immediate withdrawal of cargo curbs in Lakshadweep",
-          "url": "https://www.thehindu.com/news/national/congress-demands-immediate-withdrawal-of-cargo-curbs-in-lakshadweep/article71842285.ece"
-        },
-        {
-          "title": "'Colonial overlord' mindset: Venugopal tears into Centre over Lakshadweep cargo curbs",
-          "url": "https://www.telegraphindia.com/india/colonial-overlord-mindset-venugopal-tears-into-centre-over-lakshadweep-cargo-curbs/cid/2195453"
-        }
-      ]
-    },
-    {
-      "title": "mumbai city fc vs inter kashi",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 10:10:00 -0800",
-      "news": [
-        {
-          "title": "Mumbai City vs Inter Kashi: Indian Super League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cq62pp4rdge8t"
-        },
-        {
-          "title": "Noufal Strike Hands Mumbai City FC First Win Of MG ISL Season",
-          "url": "https://www.indiansuperleague.com/news/noufal-strike-hands-mumbai-city-fc-first-win-of-mg-isl-season"
-        },
-        {
-          "title": "ISL: Noufal’s strike helps Mumbai City beat visitors Inter Kashi | Football News",
-          "url": "https://www.hindustantimes.com/sports/football/isl-noufal-s-strike-helps-mumbai-city-beat-visitors-inter-kashi-101797873565515.html"
-        }
-      ]
-    },
-    {
-      "title": "rio ave vs benfica",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 10:10:00 -0800",
-      "news": [
-        {
-          "title": "Rio Ave x Benfica – Análise, Onde Assistir, Hora e Escalações 21-12",
-          "url": "https://onefootball.com/pt-br/apostas/palpites/rio-ave-x-benfica-21-12-2026"
-        },
-        {
-          "title": "Vasco Seabra pede Rio Ave «na perfeição» e dá receita para travar Prestianni",
-          "url": "https://www.abola.pt/noticias/vasco-seabra-pede-rio-ave-na-perfeicao-e-da-receita-para-travar-prestianni-2026122015282468440"
-        },
-        {
-          "title": "Jhon Durán falha Rio Ave: avançado lesionou-se no lance do penálti frente ao Tondela",
-          "url": "https://sapo.pt/artigo/jhon-duran-falha-rio-ave-avancado-lesionou-se-no-lance-do-penalti-frente-ao-tondela-6b296a0254412a97a3e0eb5a"
-        }
-      ]
-    },
-    {
-      "title": "অ্যালেন পার্ক",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 10:10:00 -0800",
-      "news": [
-        {
-          "title": "কুলটির বিপর্যয়ে বাতিল অ্যালেন পার্কের অনুষ্ঠান, বন্ধ থাকবে রাস্তার পাশের ফুড স্টল",
-          "url": "https://eisamay.com/west-bengal-news/kolkata-news/allen-park-christmas-festival-cancel-for-kulti-mine-blast-disaster/200582450.cms"
-        },
-        {
-          "title": "রোস্ট টার্কি, পুডিং আর লাইভ মিউজিক! বড়দিনে তাজ ও আইএইচসিএলের হোটেলে থাকছে লোভনীয় ডিনার-ব্রাঞ্চ মেনু",
-          "url": "https://www.thewall.in/food/celebrate-christmas-2026-kolkata-taj-vivanta-raajkutir-ihcl-hotels/tid/212334"
-        },
-        {
-          "title": "বড়দিনের আগে আলোর রোশনাইয়ে সাজবে পার্ক স্ট্রিট! কাটল অনিশ্চয়তা, আশ্বাস কলকাতা পুরসভার",
-          "url": "https://bartamanpatrika.com/news/park-street-to-be-decked-out-in-festive-lights-ahead-of-christmas-uncertainty-ends-following-assurances-from-the-kolkata-municipal-corporation"
-        }
-      ]
-    },
-    {
-      "title": "n chandrasekaran",
-      "traffic": "1000+",
-      "published_at": "Mon, 21 Dec 2026 10:00:00 -0800",
-      "news": [
-        {
-          "title": "N Chandrasekaran can continue as Tata Sons chairman until AGM decides on reappointment",
-          "url": "https://www.telegraphindia.com/business/n-chandrasekaran-can-continue-as-tata-sons-chairman-until-agm-decides-on-reappointment/cid/2195478"
-        },
-        {
-          "title": "Chandrasekaran to continue as Tata Sons board member till next AGM, sources say",
-          "url": "https://www.thehindubusinessline.com/companies/chandrasekaran-to-continue-as-tata-sons-board-member-till-next-agm-sourcessay/article71840257.ece"
-        },
-        {
-          "title": "Chandra to continue as chairman if AGM delayed, no automatic vacation of office: Tata Sons sources",
-          "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/chandra-to-continue-as-chairman-if-agm-delayed-no-automatic-vacation-of-office-tata-sons-sources/136913291"
-        }
-      ]
-    },
-    {
-      "title": "goodachari",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 09:30:00 -0800",
-      "news": [
-        {
-          "title": "Adivi Sesh Celebrates Birthday With The 'Light' Of His Life",
-          "url": "https://www.rediff.com/movies/report/adivi-sesh-celebrates-birthday-with-the-light-of-his-life/20261219.htm"
-        },
-        {
-          "title": "6 countries, 150 days and 23 sets: G2 BTS video teases Adivi Sesh’s return as Agent Gopi",
-          "url": "https://indianexpress.com/article/entertainment/telugu/g2-bts-video-teases-adivi-seshs-return-as-agent-gopi-watch-11015155/"
-        },
-        {
-          "title": "Goodachari 2 ‘Thunder’ teaser release time announced: 12:06 pm on December 21",
-          "url": "https://hyderabadmail.com/goodachari-2-thunder-teaser-release-time-adivi-sesh/"
-        }
-      ]
-    },
-    {
-      "title": "dr anjali malpani passes away",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 09:20:00 -0800",
-      "news": [
-        {
-          "title": "IVF specialist and investor Dr Anjali Malpani passes away",
-          "url": "https://yourstory.com/2026/12/dr-anjali-malpani-passes-away"
-        },
-        {
-          "title": "Dr. Anjali Malpani, Co-founder of Malpani Infertility Clinic, Passes Away",
-          "url": "https://theindianpractitioner.com/dr-anjali-malpani-co-founder-of-malpani-infertility-clinic-passes-away/"
         }
       ]
     }
