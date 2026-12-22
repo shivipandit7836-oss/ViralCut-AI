@@ -2,8 +2,141 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T19:47:35.745836+00:00",
+  "fetched_at": "2026-12-22T20:40:45.462526+00:00",
   "trends": [
+    {
+      "title": "fabrizio romano",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Liverpool accelerate huge £59m January transfer as FSG green light double sale",
+          "url": "https://www.teamtalk.com/liverpool/lamine-camara-latest-deal-on-fsg-green-light-double-sale"
+        },
+        {
+          "title": "Monaco 'ready to sell' Lamine Camara to Liverpool now",
+          "url": "https://www.liverpoolfc.com/news/monaco-ready-to-sell-lamine-camara-to-liverpool-now"
+        },
+        {
+          "title": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for £59m arrival",
+          "url": "https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival"
+        }
+      ]
+    },
+    {
+      "title": "meta ai",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        },
+        {
+          "title": "Meta Muses can now talk to each other",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        },
+        {
+          "title": "Meta AI agents can now coordinate plans through Muse Network",
+          "url": "https://yourstory.com/ai-story/meta-ai-agents-coordinate-plans-muse-network"
+        }
+      ]
+    },
+    {
+      "title": "cap",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Wetzel: Does college sports need protecting? This year's CFP says otherwise",
+          "url": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games"
+        },
+        {
+          "title": "Protect College Sports Act",
+          "url": "https://scarletknights.com/news/2026/12/22/general-protect-college-sports-act"
+        },
+        {
+          "title": "Kirby Smart reacts to Congress passing Protect College Sports Act",
+          "url": "https://247sports.com/college/georgia/article/georgia-bulldogs-football-kirby-smart-reacts-to-congress-passing-protect-college-sports-act-pcsa-byu-kalani-sitake-ted-cruz-294707405/"
+        }
+      ]
+    },
+    {
+      "title": "ಕ್ರಿಸ್ಮಸ್",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "Christmas celebration order: ಕ್ರಿಸ್‌ಮಸ್‌ ಆಚರಣೆ: ಪೋಷಕರ ಅನುಮತಿ ಕಡ್ಡಾಯ ಆದೇಶ ರದ್ದು",
+          "url": "https://www.prajavani.net/news/india-news/nhrc-quashes-parents-permission-order-for-christmas-celebrations-4482088"
+        },
+        {
+          "title": "ಕ್ರಿಸ್‌ಮಸ್ ಆಚರಣೆಗೆ ಕ್ರೈಸ್ತೇತರ ಮಕ್ಕಳನ್ನು ಒತ್ತಾಯಿಸುವಂತಿಲ್ಲ: NHRC ಮಹತ್ವದ ಸೂಚನೆ!",
+          "url": "https://www.vijayavani.net/news/non-christian-children-cannot-be-compelled-to-participate-in-christmas-celebrations-significant-directive-from-the-nhrc"
+        },
+        {
+          "title": "ಶಾಲಾ ಕ್ರಿಸ್‌ಮಸ್ : ಕ್ರಿಶ್ಚಿಯನ್ನೇತರ ವಿದ್ಯಾರ್ಥಿಗಳ ಭಾಗವಹಿಸುವಿಕೆಗೆ ಪೋಷಕರ ಒಪ್ಪಿಗೆ ಕಡ್ಡಾಯಗೊಳಿಸಿದ್ದ ಆದೇಶ ರದ್ದುಗೊಳಿಸಿದ NHRC",
+          "url": "https://naanugauri.com/nhrc-sets-aside-order-mandating-parental-consent-for-non-christian-students-participation-in-school-christmas-celebrations/"
+        }
+      ]
+    },
+    {
+      "title": "క్రిస్మస్",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 11:50:00 -0800",
+      "news": [
+        {
+          "title": "Vijayawada: క్రిస్మస్‌ వేడుకల్లో సీఎం చంద్రబాబు",
+          "url": "https://www.eenadu.net/photos/playimages/cm-chandrababu-participated-in-semi-christmas-celebrations/1/17339"
+        },
+        {
+          "title": "జెరూసలెం యాత్రికులకు ఏపీ ప్రభుత్వం ఆర్థిక సాయం.. మార్గదర్శకాలు రెడీ చేసిన మైనార్టీ శాఖ",
+          "url": "https://visalaandhra.com/financial-aid-for-jerusalem-pilgrims-from-the-ap-government-minority-welfare-department-prepares-guidelines/"
+        },
+        {
+          "title": "Christmas : నేడు విజయవాడలో క్రిస్మస్ వేడుకలు",
+          "url": "https://www.telugupost.com/andhra-pradesh/christmas-celebrations-ap-government-in-vijayawada-today-1628249"
+        }
+      ]
+    },
+    {
+      "title": "kiss",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 11:50:00 -0800",
+      "news": [
+        {
+          "title": "Luis Rubiales sexual assault conviction upheld by Spain's Supreme Court",
+          "url": "https://www.bbc.com/news/articles/ck799nqplw8eo"
+        },
+        {
+          "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+          "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso"
+        },
+        {
+          "title": "Spain Supreme Court upholds Rubiales conviction for unsolicited kiss on Hermoso",
+          "url": "https://www.espn.in/football/story/_/id/50857879/spain-supreme-court-upholds-rubiales-conviction-hermoso"
+        }
+      ]
+    },
+    {
+      "title": "jumanji open world",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+          "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle"
+        },
+        {
+          "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+          "url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/"
+        },
+        {
+          "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series",
+          "url": "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/"
+        }
+      ]
+    },
     {
       "title": "dawood ibrahim karachi",
       "traffic": "200+",
@@ -25,26 +158,26 @@
     },
     {
       "title": "timothee chalamet",
-      "traffic": "200+",
+      "traffic": "100+",
       "published_at": "Tue, 22 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
-          "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers"
+          "title": "Kylie Jenner Turns Up The Heat In A Leather Gucci Mini Dress At SNL After-Party With Timothee Chalamet",
+          "url": "https://www.ndtv.com/lifestyle/kylie-jenner-turns-up-the-heat-in-a-leather-gucci-mini-dress-at-snl-after-party-with-timothee-chalamet-12492726"
         },
         {
-          "title": "Chani Was Never Meant To Follow Paul? Villeneuve Explains His BIG 'Dune 3' Change",
-          "url": "https://timesofindia.indiatimes.com/short-videos/briefs/chani-was-never-meant-to-follow-paul-villeneuve-explains-his-big-dune-3-change/videoshow/136960745.cms"
+          "title": "Kylie Jenner and Timothée Chalamet flaunt their romance with loved-up display at ‘SNL’ after-party",
+          "url": "https://pagesix.com/2026/12/20/celebrity-news/kylie-jenner-and-timothee-chalamet-flaunt-their-romance-at-snl-after-party/"
         },
         {
-          "title": "'Dune: Part Three': Inside Shooting Opening Battle of Enfeil",
-          "url": "https://www.indiewire.com/features/podcast/dune-3-inside-opening-battle-1235237924/"
+          "title": "Kylie Jenner Shares Cheeky Backstage Glimpse From Timothée Chalamet’s SNL Appearance",
+          "url": "https://www.eonline.com/news/1439010/kylie-jenner-supports-timothee-chalamet-during-snl-hosting-gig"
         }
       ]
     },
     {
       "title": "inter vs lazio",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published_at": "Tue, 22 Dec 2026 11:20:00 -0800",
       "news": [
         {
@@ -58,139 +191,6 @@
         {
           "title": "Inter boss Chivu calls for courage in Supercoppa showdown with Lazio",
           "url": "https://www.fotmob.com/news/1wbyvs0umufxh1d19ej6ob8bbc-inter-boss-chivu-calls-courage-supercoppa-showdown-lazio"
-        }
-      ]
-    },
-    {
-      "title": "anya taylor-joy",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Netflix Officially Says Goodbye to Anya Taylor-Joy’s Psychological Thriller Masterclass",
-          "url": "https://collider.com/anya-taylor-joy-split-leaving-netflix-january-2027/"
-        },
-        {
-          "title": "Netflix Officially Says Goodbye to Anya Taylor-Joy’s Psychological Thriller Masterclass",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-officially-says-goodbye-anya-023812131.html"
-        },
-        {
-          "title": "Red Carpet Rewind, Anya Taylor-Joy's Out-Of-This-World Style Evolution",
-          "url": "https://www.yahoo.com/entertainment/videos/red-carpet-rewind-anya-taylor-141300258.html"
-        }
-      ]
-    },
-    {
-      "title": "கிறிஸ்துமஸ்",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "விஜய் சொன்ன குட்டிக்கதை: கனிமொழியின் விமர்சனம் என்ன?",
-          "url": "https://www.bbc.com/tamil/watch/cm7556464l4do"
-        },
-        {
-          "title": "“எத்தனை அவதூறு வந்தாலும் இப்படித்தான் நம் அரசு இருக்கும்” - முதல்வர் விஜய் பேச்சு!",
-          "url": "https://www.nakkheeran.in/24-by-7-news/vijays-speech-at-the-christmas-celebration-organized-by-tvk-12936492"
-        },
-        {
-          "title": "தவெக சமத்துவ கிறிஸ்துமஸ் விழாவில் முதல்வர் விஜய் பங்கேற்பு!",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/22/tvk-leader-vijay-participates-in-the-partys-samathuva-christmas-celebration"
-        }
-      ]
-    },
-    {
-      "title": "gotham",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "Sam Kerr transfer: Chelsea's record scorer returns on permanent deal",
-          "url": "https://www.bbc.com/sport/football/articles/c63rrl4p4zlyo"
-        },
-        {
-          "title": "Sam Kerr returns to Chelsea! | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/sam-kerr-returns-to-chelsea"
-        },
-        {
-          "title": "Sam Kerr: Chelsea's joint-record women's goalscorer rejoins on three-and-a-half-year deal",
-          "url": "https://www.skysports.com/football/news/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal"
-        }
-      ]
-    },
-    {
-      "title": "one night only",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "New OTT releases (December 21-December 27): 9 new movies & shows arriving on Netflix, ZEE5 & more",
-          "url": "https://www.gqindia.com/content/new-ott-releases-december-21-december-27-9-new-movies-and-shows-arriving-on-netflix-zee5-and-more"
-        },
-        {
-          "title": "Harry Potter and the Philosopher’s Stone to Emily in Paris: the seven best shows to stream this week",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/the-seven-best-shows-to-stream-this-week-harry-potter-emily-in-paris"
-        },
-        {
-          "title": "OTT & Theatrical Releases This Week From December 21 To 27: King, Adhure Hum Adhure Tum & More",
-          "url": "https://www.mensxp.com/entertainment/bollywood/187394-ott-theatrical-releases-this-week-king-adhure-hum-adhure-tum.html"
-        }
-      ]
-    },
-    {
-      "title": "maradona",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 10:50:00 -0800",
-      "news": [
-        {
-          "title": "La Justicia argentina condena a penas de hasta 10 años al equipo médico de Maradona por homicidio",
-          "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html"
-        },
-        {
-          "title": "El médico personal de Maradona fue condenado a 10 años de prisión 👉 https://bbc.in/4lqlG91",
-          "url": "https://www.facebook.com/BBCnewsMundo/photos/el-m%C3%A9dico-personal-de-maradona-fue-condenado-a-10-a%C3%B1os-de-prisi%C3%B3n/1725106502310996/"
-        },
-        {
-          "title": "Fanáticos a las puertas de los tribunales a la espera del veredicto del juicio Maradona",
-          "url": "https://www.beinsports.com/es-us/football/articles/fan%C3%A1ticos-a-las-puertas-de-los-tribunales-a-la-espera-del-veredicto-del-juicio-maradona-2026-12-22"
-        }
-      ]
-    },
-    {
-      "title": "क्रिसमस",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "पेड़ के नीचे शुरू हुआ क्रिसमस का सफर आज देश-विदेश से जुटता है मसीह समाज",
-          "url": "https://www.bhaskar.com/local/rajasthan/baran/jalwara/news/the-christmas-journey-began-under-the-tree-today-the-christian-community-gathers-from-across-the-country-and-abroad-dbp-140059413.html"
-        },
-        {
-          "title": "Christmas 2026: कहीं KFC खाते हैं, तो कहीं मकड़ी के जाले सजाते हैं! दुनिया की 10 अनोखी परंपराएं",
-          "url": "https://www.dnaindia.com/hindi/india/photo-gallery-christmas-2026-10-unique-traditions-around-the-world-4251612"
-        },
-        {
-          "title": "क्रिसमस क्यों मनाया जाता है? जानें इस त्योहार से जुड़ी 10 रोचक बातें और अनसुनी परंपराएं",
-          "url": "https://hindi.webdunia.com/christian-religion/christmas-festival-10-interesting-facts-traditions-126122100041_1.html"
-        }
-      ]
-    },
-    {
-      "title": "rrb je result",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "RRB Section Controller Score Card 2026 Out, Download Scorecard PDF",
-          "url": "https://www.adda247.com/exams/railway/rrb-section-controller-score-card-2026-out/"
-        },
-        {
-          "title": "RRB JE CBT 2 Exam Date 2026 OUT: Check CEN 4/2026 Complete Exam Schedule PDF Here",
-          "url": "https://www.jagranjosh.com/articles/rrb-je-cbt-2-exam-date-2026-out-check-cen-4-2026-complete-exam-schedule-pdf-here-1800020974-1"
-        },
-        {
-          "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
-          "url": "https://www.careerpower.in/blog/rrb-ntpc-graduate-final-result-2026-out"
         }
       ]
     }
