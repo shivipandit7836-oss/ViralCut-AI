@@ -2,8 +2,65 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T22:38:33.314765+00:00",
+  "fetched_at": "2026-12-22T23:34:28.923078+00:00",
   "trends": [
+    {
+      "title": "xcx",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 15:00:00 -0800",
+      "news": [
+        {
+          "title": "Sky Ferreira Claims Charli XCX’s ‘Chains of Love’ Was Based on Her Old Demos",
+          "url": "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/"
+        },
+        {
+          "title": "Sky Ferreira calls out Wuthering Heights soundtrack in Instagram posts",
+          "url": "https://www.pastemagazine.com/music/sky-ferreira/sky-ferreira-reprimands-wuthering-heights-in-instagram-posts"
+        },
+        {
+          "title": "Sky Ferreira Says She Was \"Treated Like Garbage\" Over 'Wuthering Heights' Soundtrack",
+          "url": "https://stereogum.com/2638476/sky-ferreira-says-she-was-treated-like-garbage-over-wuthering-heights-soundtrack/news"
+        }
+      ]
+    },
+    {
+      "title": "mumbai",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 14:50:00 -0800",
+      "news": [
+        {
+          "title": "Bombay High Court slams BMC for \"insensitive\" approach in Mumbai fish market relocation row",
+          "url": "https://www.barandbench.com/news/bombay-high-court-slams-bmc-for-insensitive-approach-in-mumbai-fish-market-relocation-row"
+        },
+        {
+          "title": "Mumbai Koli Fish Sellers Resist Crawford Market Relocation Amid Tensions",
+          "url": "https://www.thequint.com/news/breaking-news/mumbai-koli-fish-sellers-resist-market-relocation"
+        },
+        {
+          "title": "Fishermen clash with police over relocation of South Mumbai fish market",
+          "url": "https://theprint.in/india/fishermen-clash-with-police-over-relocation-of-south-mumbai-fish-market/3133011/"
+        }
+      ]
+    },
+    {
+      "title": "రైలు",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 14:30:00 -0800",
+      "news": [
+        {
+          "title": "Indian Railways: ఆ రెండు రోజులూ 14 రైళ్లు రద్దు: ద.మ.రైల్వే ప్రకటన",
+          "url": "https://www.eenadu.net/telugu-news/telangana/sc-railway-temporarily-cancelled-14-daily-trains/1801/126233337"
+        },
+        {
+          "title": "దక్షిణ మధ్య రైల్వే కీలక ప్రకటన.. 14 రైళ్లు రద్దు, క్రిస్మస్-సంక్రాంతికి స్పెషల్ ట్రైన్స్ | Hindustan Times Telugu",
+          "url": "https://www.hindustantimes.com/telugu/telangana/south-central-railway-14-trains-cancelled-special-trains-to-run-for-christmas-and-sankranti-service-extensions-announced-261797956348371.html"
+        },
+        {
+          "title": "14 రైళ్లు రద్దు: ద.మ.రైల్వే ప్రకటన",
+          "url": "https://telugu.getlokalapp.com/telangana-news/14-trains-cancelled-south-indian-railways-announcement-17567199"
+        }
+      ]
+    },
     {
       "title": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
       "traffic": "500+",
@@ -25,20 +82,20 @@
     },
     {
       "title": "sporting vs estoril",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Tue, 22 Dec 2026 13:30:00 -0800",
       "news": [
-        {
-          "title": "Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa",
-          "url": "https://www.abola.pt/noticias/ai-esta-o-onze-do-sporting-paulo-fonseca-muda-oito-e-com-uma-grande-surpresa-2026122219411475001"
-        },
         {
           "title": "▶️ Contra a corrente do jogo, Yanis Begraoui abre o marcador para o Estoril",
           "url": "https://www.sporttv.pt/noticias/920639/-contra-a-corrente-do-jogo-yanis-begraoui-abre-o-marcador-para-o-estoril"
         },
         {
-          "title": "Sporting-Estoril (equipas): Salvador Blopa em estreia no lugar de Maxi Araújo",
-          "url": "https://tvi.iol.pt/noticias/liga/sporting/sporting-estoril-equipas-salvador-blopa-estreia-se-na-liga"
+          "title": "Leão deu a volta ao Estoril Praia",
+          "url": "https://www.ligaportugal.pt/news/29475/leao-deu-a-volta-ao-estoril-praia"
+        },
+        {
+          "title": "VÍDEO: Zalazar faz o golo do empate do Sporting e dedica-o a Nuno Santos",
+          "url": "https://sapo.pt/artigo/video-zalazar-faz-o-golo-do-empate-do-sporting-e-dedica-o-a-nuno-santos-6b2af6d4a27590ca0e9645d0"
         }
       ]
     },
@@ -71,12 +128,12 @@
           "url": "https://www.espn.com/soccer/story/_/id/50860513/nico-oreilly-sign-new-manchester-city-deal-report"
         },
         {
-          "title": "Man City reportedly agree new long-term Nico O'Reilly deal amid Chelsea interest and looming Premier League appeal verdict",
-          "url": "https://www.goal.com/en-us/news/man-city-reportedly-agree-new-long-term-nico-oreilly-deal-chelsea-interest-looming-premier-league-appeal-verdict/blt6c3c8fa362d526f8"
+          "title": "Man City agree deal with ‘top talent’ to stun Chelsea – Fabrizio Romano",
+          "url": "https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea"
         },
         {
-          "title": "Nico O'Reilly Agrees New Long-Term Manchester City Contract Despite Sanctions Uncertainty",
-          "url": "https://sports.yahoo.com/soccer/articles/nico-oreilly-agrees-long-term-171638776.html"
+          "title": "Nico O’Reilly agrees to extend Man City deal despite looming punishment",
+          "url": "https://www.thetimes.com/sport/football/article/nico-oreilly-manchester-city-contract-extension-guilty-charges-vs9mzc6r7"
         }
       ]
     },
@@ -94,8 +151,8 @@
           "url": "https://sports.yahoo.com/nba/article/nbpa-president-fred-vanvleet-backs-gary-trent-jr-after-bucks-cap-circumvention-punishment-its-just-a-slippery-slope-050237189.html"
         },
         {
-          "title": "Bucks coach Taylor Jenkins, players react to NBA punishment",
-          "url": "https://madison.com/sports/professional/nba/bucks/article_b03fb82d-20a1-59ac-b7ae-84a8a2f00e70.html"
+          "title": "The Bucks Cap-Circumvention Punishment Could Ruin Them",
+          "url": "https://www.si.com/nba/video/the-bucks-cap-circumvention-punishment-could-ruin-them-01mafvysja80e2sz7c9x"
         }
       ]
     },
@@ -120,77 +177,20 @@
     },
     {
       "title": "క్రిస్మస్",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "Christmas 2026: క్రిస్మస్‌ పండుగ వేళ బిజీ షెడ్యూల్‌లోనూ ఇంటిని అందంగా అలంకరించే చిట్కాలు",
-          "url": "https://telugu.samayam.com/lifestyle/home-decor/last-minute-christmas-home-decoration-tips-in-busy-schedule/articleshow/136952163.cms"
-        },
-        {
-          "title": "ఇంట్లో క్రిస్మస్ పార్టీ ప్లాన్ చేస్తున్నారా? బడ్జెట్‌లో ఇలా చేస్తే సెలబ్రేషన్స్ అదిరిపోతాయి",
-          "url": "https://www.bigtvlive.com/lifestyle/want-a-memorable-christmas-party-try-these-easy-ideas-at-home.html"
-        },
-        {
-          "title": "కనువిందుచేసే క్రిస్మస్‌ ట్రీలు",
-          "url": "https://www.eenadu.net/telugu-article/recipes/general/1605/126231384"
-        }
-      ]
-    },
-    {
-      "title": "kiss",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "Luis Rubiales sexual assault conviction upheld by Spain's Supreme Court",
-          "url": "https://www.bbc.com/news/articles/ck799nqplw8eo"
-        },
-        {
-          "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-          "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso"
-        },
-        {
-          "title": "Spain Supreme Court upholds Rubiales conviction for unsolicited kiss on Hermoso",
-          "url": "https://www.espn.in/football/story/_/id/50857879/spain-supreme-court-upholds-rubiales-conviction-hermoso"
-        }
-      ]
-    },
-    {
-      "title": "jumanji open world",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 11:50:00 -0800",
       "news": [
         {
-          "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
-          "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle"
+          "title": "క్రీస్తు బాట... అనుసరణీయం",
+          "url": "https://www.eenadu.net/telugu-news/districts/amaravati-krishna-news/6/126233748"
         },
         {
-          "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
-          "url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/"
+          "title": "ఏపీలో క్రైస్తవులకు క్రిస్మస్ కానుక.. ఒక్కొక్కరికి రూ.60వేలు ఇస్తారు, జెరూసలెం యాత్రకు కొత్త మార్గదర్శకాలు",
+          "url": "https://telugu.samayam.com/andhra-pradesh/news/andhra-pradesh-government-finalized-new-guidelines-for-jerusalem-tour-for-christians/articleshow/136939514.cms"
         },
         {
-          "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series",
-          "url": "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/"
-        }
-      ]
-    },
-    {
-      "title": "kanye west",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 11:40:00 -0800",
-      "news": [
-        {
-          "title": "North West, 13, Wears All-White Outfit and Signature Blue Braids Following Dad Kanye West’s Apparent Vow Renewal",
-          "url": "https://people.com/north-west-13-wears-white-outfit-signature-blue-braids-kanye-wests-apparent-vow-renewal-12404704"
-        },
-        {
-          "title": "Ye & Bianca Censori Host Star-Studded Vow Renewal Ceremony With Travis Scott, Don Toliver, 2 Chainz & More in Attendance",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/ye-bianca-censori-host-star-192614171.html"
-        },
-        {
-          "title": "Kanye West and Bianca Censori renew vows 4 years after wedding",
-          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/21/kanye-west-bianca-censori-renew-vows/93336686007/"
+          "title": "టిడిపి కార్యాలయంలో సెమీ క్రిస్మస్‌ వేడుకలు",
+          "url": "https://prajasakti.com/te-IN/ap-news/amaravati/semi-christmas-celebrations-at-the-tdp-office"
         }
       ]
     }
