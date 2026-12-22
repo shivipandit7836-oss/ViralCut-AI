@@ -2,195 +2,169 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T10:20:14.450081+00:00",
+  "fetched_at": "2026-12-22T11:14:24.742432+00:00",
   "trends": [
     {
-      "title": "മഴ",
+      "title": "അനിരുദ്ധ് രവിചന്ദര്",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 02:00:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 03:00:00 -0800",
       "news": [
         {
-          "title": "സംസ്ഥാനത്ത് ചൂടിന് ആശ്വാസമായി മഴ എത്തുന്നു; നാളെ മുതൽ ഡിസംബർ 28 വരെ വിവിധ ജില്ലകളിൽ മഴയ്ക്ക് സാധ്യത",
-          "url": "https://malayalam.indianexpress.com/kerala-news/kerala-rain-forecast-december-2026-northeast-monsoon-deficit-el-nino-12936415"
+          "title": "വിവാഹസമ്മാനമായി കോടികൾ വിലമതിക്കുന്ന സ്റ്റുഡിയോ; അനിരുദ്ധിനെ കാത്തിരിക്കുന്നത് വമ്പൻ സർപ്രൈസോ?",
+          "url": "https://www.manoramaonline.com/music/music-news/2026/12/22/kalanithi-maran-recording-studio-gift-anirudh-ravichader.html"
         },
         {
-          "title": "തുലാവർഷവും പിണങ്ങി, ഇനി നേരിയ മഴമാത്രം",
-          "url": "https://www.keralakaumudi.com/kerala/special/rain-1839773"
+          "title": "അനിരുദ്ധിന് വിവാഹസമ്മാനം; ഭാര്യാപിതാവ് കലാനിധി മാരൻ വമ്പൻ സ്റ്റുഡിയോ ഒരുക്കുന്നെന്ന് റിപ്പോർട്ട് | Kalanithi Maran wedding gift",
+          "url": "https://timeskerala.com/entertainment/kalanithi-maran-wedding-gift/"
         },
         {
-          "title": "ആശ്വാസവാര്‍ത്ത! ക്രിസ്മസിന് പിന്നാലെ കേരളത്തില്‍ വീണ്ടും മഴയെത്തുന്നു; ആ മൂന്ന് ദിവസങ്ങളില്‍ ജാഗ്രത",
-          "url": "https://m.dailyhunt.in/news/india/malayalam/truevisionnews-epaper-truvsnm/aashvasavartha+krismasin+pinnale+keralathil+veendum+mazhayethunnu+aa+munn+dhivasangalil+jagratha-newsid-n737390410"
+          "title": "അനിരുദ്ധിനായി കോടികൾ ചെലവഴിച്ച് കലാനിധി മാരൻ; ഭാവി തന്നെ മാറ്റിമറിക്കുന്ന സമ്മാനമെന്ന് ആരാധകർ",
+          "url": "https://www.keralakaumudi.com/cinema/news/anirudh-kalanithi-maran-recording-studio-1839866"
         }
       ]
     },
     {
-      "title": "பயிர்",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 01:50:00 -0800",
-      "news": [
-        {
-          "title": "தண்ணீர் தட்டுப்பாடு: சம்பா பயிர்கள் கருகியதால் மனமுடைந்த விவசாயி தற்கொலை!",
-          "url": "https://www.dinamani.com/all-editions/edition-trichy/tanjore/2026/Dec/22/farmer-dies-by-suicide-heartbroken-over-the-withering-of-his-samba-crops-due-to-water-scarcity"
-        },
-        {
-          "title": "’பயிர்களுடன் கருகும் விவசாயிகளின் உயிர்’: தவெக அரசுக்கு நயினார் நாகேந்திரன் கண்டனம்",
-          "url": "https://www.dailythanthi.com/news/tamilnadu/farmers-lives-withering-away-along-with-their-crops-nainar-nagendran-condemns-the-tvk-government"
-        },
-        {
-          "title": "“விவசாயி உயிரிழப்புக்கு யார் பொறுப்பு?” - தவெக அரசுக்கு வானதி ஸ்ரீநிவாசன் கண்டனம்!",
-          "url": "https://news7tamil.live/who-is-responsible-for-the-farmers-death-vanathi-srinivasan-condemns-the-tvk-government.html"
-        }
-      ]
-    },
-    {
-      "title": "నటుడు",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 01:40:00 -0800",
-      "news": [
-        {
-          "title": "సినీ నటుడు వెంకట కృష్ణారావు కన్నుమూత",
-          "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126232843"
-        },
-        {
-          "title": "Tollywood Actor: సినీ ఇండస్ట్రీలో తీవ్ర విషాదం.. సీనియర్ నటుడు మృతి",
-          "url": "https://telugu.news18.com/news/movies/tollywood-senior-actor-bollu-venkata-krishna-rao-passes-away-slb-3285927.html"
-        },
-        {
-          "title": "Kallu Krishnarao: టాలీవుడ్‌లో విషాదం.. సీనియర్‌ నటుడు కళ్లు కృష్ణారావు కన్నుమూత",
-          "url": "https://telugu.asianetnews.com/entertainment/senior-actor-kallu-krishna-rao-passed-away-articleshow-gc9p0bb"
-        }
-      ]
-    },
-    {
-      "title": "कुशाल मेंडिस",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 01:40:00 -0800",
-      "news": [
-        {
-          "title": "भारत और श्रीलंका के बीच आज राजकोट में पहला टी-20 मुकाबला",
-          "url": "https://newsonair.gov.in/hi/first-t20-match-between-india-and-sri-lanka-in-rajkot-today/"
-        },
-        {
-          "title": "अभिषेक शर्मा और ईशान किशन के बीच एक दूसरे से आगे निकलने की होड़, इस साल T20I में बनाए हैं सबसे ज्यादा रन",
-          "url": "https://www.indiatv.in/sports/cricket/abhishek-sharma-and-ishan-kishan-lead-the-run-charts-in-t20is-for-2026-race-outdo-2026-12-22-1260934"
-        },
-        {
-          "title": "श्रेयस अय्यर की अग्निपरीक्षा: कप्तान के लिए अहम होगी टी20 सीरीज, बराड़ करेंगे डेब्यू? देखें संभावित प्लेइंग-11",
-          "url": "https://www.amarujala.com/photo-gallery/cricket/india-vs-sri-lanka-1st-t20i-2026-playing-xi-dream11-prediction-captain-vice-captain-player-list-news-in-hindi-2026-12-21"
-        }
-      ]
-    },
-    {
-      "title": "నసీరుద్దీన్ షా",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "Dhurandhar: ఇంట్లో నుంచి గెంటేస్తాను.. ‘ధురంధర్‌’పై నటుడి షాకింగ్‌ కామెంట్స్‌..",
-          "url": "https://www.eenadu.net/telugu-news/movies/naseeruddin-shah-shocking-comments-on-dhurandhar/0210/126233212"
-        },
-        {
-          "title": "దురంధర్‌ బ్లాక్‌బస్టర్.. సీనియర్ నటుడి అక్కసు..!",
-          "url": "https://www.sakshi.com/telugu-news/movies/naseeruddin-shah-says-he-kick-guy-offering-film-dhurandhar-2994499"
-        },
-        {
-          "title": "అలాంటి కథతో నా దగ్గరికి వస్తే తన్ని తరిమేస్తా... ‘ధురంధర్’పై నసీరుద్దీన్ షా షాకింగ్ కామెంట్స్",
-          "url": "https://telugu.samayam.com/telugu-movies/bollywood/naseeruddin-shah-slams-dhurandhar-series-says-he-would-kick-out-anyone-offering-him-such-a-script/articleshow/136942913.cms"
-        }
-      ]
-    },
-    {
-      "title": "അറസ്റ്റ്",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "‘പാക്കിസ്ഥാനിലേക്ക് പോ’; ഊബർ ഡ്രൈവറെ മതപരമായി അധിക്ഷേപിച്ചയാള്‍ അറസ്റ്റില്‍",
-          "url": "https://www.manoramanews.com/kerala/latest/2026/12/22/kochi-uber-driver-religious-abuse-case-accused-gilbert-arrested.html"
-        },
-        {
-          "title": "ഊബര്‍ ഡ്രൈവറെ മതപരമായി അധിക്ഷേപിച്ചെന്ന കേസ്: പ്രതി ഗില്‍ബര്‍ട്ട് അറസ്റ്റില്‍",
-          "url": "https://www.deepika.com/kerala/police-case/uber-driver-issue/case-of-abuse-against-an-uber-driver-accused-gilbert-arrested-233247"
-        },
-        {
-          "title": "കൊച്ചിയിൽ ഊബർ ഡ്രൈവറെ മതപരമായി അധിക്ഷേപിച്ച കേസ്: പ്രതി ഗിൽബർട്ട് അറസ്റ്റിൽ;...",
-          "url": "https://timeskerala.com/kerala/kochi-uber-driver-religious-abuse-case-accused-gilbert-arrested-and-released-on-bail/"
-        }
-      ]
-    },
-    {
-      "title": "મોરબી",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "મોરબીના એસ.પી. રોડ સહિતના રહેણાક વિસ્તારોમાં પેપર મિલોના પ્રદૂષણથી રહીશો ત્રાહિમામ",
-          "url": "https://morbiupdate.com/2026/12/22/residents-in-residential-areas-of-morbi-including-s-p-road-are-suffering-immensely-due-to-pollution-from-paper-mills"
-        },
-        {
-          "title": "મોરબી : લીલાપર-રફાળેશ્વરની પેપર મિલોના પ્રદૂષણ સામે સ્થાનિકોનો આક્રોશ",
-          "url": "https://morbiupdate.com/2026/12/22/morbi-locals-outrage-over-pollution-from-lilapar-rafaleshwar-paper-mills"
-        },
-        {
-          "title": "22 ડિસેમ્બર: મોરબી યાર્ડમાં 723 ક્વિન્ટલ કપાસ, 580 ક્વિન્ટલ મગફળીની આવક, જાણો આજના બજાર ભાવ",
-          "url": "https://morbiupdate.com/2026/12/22/december-22-723-quintals-of-cotton-and-580-quintals-of-groundnuts-arrived-at-the-morbi-yard-check-today-s-market-prices"
-        }
-      ]
-    },
-    {
-      "title": "अजमेर",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 01:20:00 -0800",
-      "news": [
-        {
-          "title": "अजमेर कोर्ट में 2 गैंगस्टर्स की गोली मारकर हत्या, वकील के ड्रेस में आए थे हमलावर",
-          "url": "https://www.aajtak.in/rajasthan/story/ajmer-adj-5-court-firing-sanjay-meena-sanjay-meena-history-sheeter-died-lcly-strc-2728008-2026-12-22"
-        },
-        {
-          "title": "अजमेर कोर्ट में अपराधियों ने की अंधाधुंध फायरिंग, Court में घुसकर हिस्ट्रीशीटर सहित दो को भून डाला",
-          "url": "https://www.indiatv.in/rajasthan/firing-in-ajmer-court-well-dressed-as-lawyer-criminals-shot-history-sheeter-in-court-2026-12-22-1260959"
-        },
-        {
-          "title": "राजस्थान- अजमेर कोर्ट में गैंगवार, 2 की गोली मारकर हत्या: वकील गंभीर घायल, वकीलों ने आरोपी को पीटा; काले को...",
-          "url": "https://www.bhaskar.com/local/rajasthan/ajmer/news/ajmer-court-firing-incident-lawyers-clash-harkamp-140062788.html"
-        }
-      ]
-    },
-    {
-      "title": "pink line",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "Pune Metro Pink Line expansion to bring 4 new stations in Baner, Bhosalenagar, Shivajinagar by Feb-end as 50,000 commuters use corridor daily, with better connectivity expected for Hinjewadi IT hub and western city residents",
-          "url": "https://timesofindia.indiatimes.com/city/pune/pune-metro-pink-line-expansion-to-bring-4-new-stations-in-baner-bhosalenagar-shivajinagar-by-feb-end-as-50000-commuters-use-corridor-daily-with-better-connectivity-expected-for-hinjewadi-it-hub-and-western-city-residents/photostory/136893581.cms"
-        },
-        {
-          "title": "Pune Metro Lines Could Go Underground In Next 15 Years: CM Advisor",
-          "url": "https://punemirror.com/city/pune/pune-metro-lines-could-go-underground-in-next-15-years-cm-advisor/"
-        },
-        {
-          "title": "Pune Metro Pink Line: Four Remaining Stations to Open by February-End, No Additional Trains Planned",
-          "url": "https://metrorailnews.in/pune-metro-pink-line-4-remaining-station-open-feb/"
-        }
-      ]
-    },
-    {
-      "title": "காந்திபுரம்",
+      "title": "premier league football",
       "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 01:00:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 03:00:00 -0800",
       "news": [
         {
-          "title": "கோவை காந்திபுரம் பேருந்து நிலையத்திற்குப் புதிய அடையாளம்! ரூ.35 கோடி மதிப்பில் நவீன மறுசீரமைப்புத் திட்டம்: முழு விவரம்!",
-          "url": "https://tamil.samayam.com/tamil-nadu/coimbatore/coimbatore-gandhipuram-bus-stand-rs-35-crore-redevelopment-plan-hi-tech-makeover-detailed-report/articleshow/136941823.cms"
+          "title": "Does the Premier League need Manchester United?",
+          "url": "https://www.nytimes.com/athletic/7880257/2026/12/22/premier-league-manchester-united-relegation-brand-impact/"
         },
         {
-          "title": "வெள்ளலூா் ஒருங்கிணைந்த பேருந்து முனைய கட்டுமானப் பணிகள் 40 நாள்களில் தொடங்கும்! அமைச்சா் க.விக்னேஷ் உறுதி",
-          "url": "https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/20/%E0%AE%B5%E0%AF%86%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%B2%E0%AF%82%E0%AE%BE%E0%AF%8D-%E0%AE%92%E0%AE%B0%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%A3%E0%AF%88%E0%AE%A8%E0%AF%8D%E0%AE%A4-%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81-%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%88%E0%AE%AF-%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%A9%E0%AE%AA%E0%AF%8D-%E0%AE%AA%E0%AE%A3%E0%AE%BF%E0%AE%95%E0%AE%B3%E0%AF%8D-40-%E0%AE%A8%E0%AE%BE%E0%AE%B3%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%A4%E0%AF%8A%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D-%E0%AE%85%E0%AE%AE%E0%AF%88%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BE%E0%AF%8D-%E0%AE%95%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B7%E0%AF%8D-%E0%AE%89%E0%AE%B1%E0%AF%81%E0%AE%A4%E0%AE%BF"
+          "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+          "url": "https://www.bbc.com/sport/football/articles/c6jrrd7gr1d2o"
         },
         {
-          "title": "கிடப்பில் போட்ட திமுக; முன்னெடுத்த தவெக - புத்துயிர் பெறும் வெள்ளலூர் பேருந்து நிலைய திட்டம்!",
-          "url": "https://www.vikatan.com/government-and-politics/minister-vigneswarans-initiative-breathes-new-life-into-the-vellalur-bus-stand-project"
+          "title": "Will not be relegated: Fernandes confident despite United's Christmas slump",
+          "url": "https://www.telegraphindia.com/sports/football/will-not-be-relegated-fernandes-confident-despite-uniteds-christmas-slump-prnt/cid/2195543"
+        }
+      ]
+    },
+    {
+      "title": "অমিত শাহ",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 03:00:00 -0800",
+      "news": [
+        {
+          "title": "বাংলাদেশের পরিস্থিতি নিয়ে উচ্চপর্যায়ের নিরাপত্তা বৈঠকে অমিত শাহ",
+          "url": "https://bn.dailynewnation.com/news/190512/"
+        },
+        {
+          "title": "বাংলাদেশ পরিস্থিতি নিয়ে উচ্চপর্যায়ের গোপন নিরাপত্তা বৈঠক অমিত শাহের",
+          "url": "https://thedailycampus.com/world-news/288353"
+        },
+        {
+          "title": "শেখ হাসিনার ফেরা নিয়ে ভারতের উচ্চপর্যায়ের বৈঠক",
+          "url": "https://newsnow24.com/world/egGin64RRd"
+        }
+      ]
+    },
+    {
+      "title": "பாலம்",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 03:00:00 -0800",
+      "news": []
+    },
+    {
+      "title": "पाकिस्तान",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 02:50:00 -0800",
+      "news": [
+        {
+          "title": "'बार-बार वही पुरानी और घिसी-पिटी बातें', रेको डिक़ हमले के आरोपों पर भारत ने पाकिस्तान को क्या सलाह दी?",
+          "url": "https://www.bbc.com/hindi/articles/cvp88eep0weno"
+        },
+        {
+          "title": "भारत का पाकिस्तान को दोटूक जवाब, कहा- अपनी सुरक्षा नाकामी के लिए दूसरों को दोष देना बंद करे",
+          "url": "https://ddnews.gov.in/indias-blunt-response-to-pakistan-stop-blaming-others-for-your-own-security-failures/"
+        },
+        {
+          "title": "\"झूठ बार-बार दोहराने से सच नहीं हो जाएगा\", पाकिस्तान के आरोपों पर भारत का करारा जवाब",
+          "url": "https://www.indiatv.in/india/national/india-rejects-pakistan-baseless-allegations-reko-diq-attack-mea-statement-2026-12-22-1260919"
+        }
+      ]
+    },
+    {
+      "title": "રોકાણ",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 02:50:00 -0800",
+      "news": [
+        {
+          "title": "FII Inflows: વિદેશી રોકાણકારોએ ડિસેમ્બરના 15 દિવસમાં ઠાલવ્યા 22,000 કરોડ- IT અને બેન્કિંગમાં તેજી, પ",
+          "url": "https://gujarati.moneycontrol.com/news/business/fii-investment-december-2026-fpi-inflow-it-banking-power-sector-selloff-share-market-2056364.html"
+        },
+        {
+          "title": "વિદેશી રોકાણકારોએ નવેમ્બરમાં ભારતીય બજારમાં ઠાલવ્યા રૂ. 1.56 લાખ કરોડ, ડિસેમ્બરમાં પણ જળવાશે તેજી?",
+          "url": "https://www.gstv.in/news/business/in-november-foreign-investors-poured-rs-156-lakh-crore-will-the-uptrend-continue-in-december-as-well"
+        },
+        {
+          "title": "એફઆઈઆઈએ ૧૫ દિવસમાં કર્યું ૨૨,૦૦૦ કરોડનું રોકાણ",
+          "url": "https://bombaysamachar.com/news/fii-investment-22000-crore-in-15-days-nsdl-data"
+        }
+      ]
+    },
+    {
+      "title": "वंदे भारत एक्सप्रेस",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 02:40:00 -0800",
+      "news": []
+    },
+    {
+      "title": "നസീറുദ്ദീന് ഷാ",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 02:40:00 -0800",
+      "news": [
+        {
+          "title": "‘ധുരന്ധർ’ പോലൊരു കഥയുമായി എന്നെ സമീപിച്ചാൽ അടിച്ചു പുറത്താക്കും: നസീറുദ്ദീൻ ഷാ",
+          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/22/naseeruddin-shah-slams-dhurander-ranveer-singh.html"
+        },
+        {
+          "title": "ധുരന്ധറിനെപ്പോലൊരു സിനിമയിൽ എത്ര പണം തന്നാലും അഭിനയിക്കില്ല; തുറന്നടിച്ച് നസീറുദ്ദീൻ ഷാ | Madhyamam",
+          "url": "https://www.madhyamam.com/entertainment/celebrities/naseeruddin-shah-says-he-will-never-do-a-film-like-dhurandhar-1584386"
+        },
+        {
+          "title": "'ധുരന്ദർ പോലുള്ള സിനിമകളിൽ അഭിനയിക്കില്ല, ഓഫറുമായി വീട്ടിൽ വന്നാൽ പുറത്താക്കും': നസറുദ്ദീൻ ഷാ",
+          "url": "https://www.mediaoneonline.com/entertainment/naseeruddin-shah-says-would-not-work-in-film-like-dhurandhar-348450"
+        }
+      ]
+    },
+    {
+      "title": "কর্মকর্তা",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 02:30:00 -0800",
+      "news": [
+        {
+          "title": "ফটিকছড়িতে শিক্ষা কর্মকর্তার কার্যালয়ে তালা, অবরুদ্ধ কর্মকর্তা-কর্মচারীরা",
+          "url": "https://www.dailybhorerdak.com/news/266727"
+        },
+        {
+          "title": "শিক্ষা কর্মকর্তাকে কক্ষে তালা, ফটিকছড়িতে শিক্ষিকা বরখাস্ত",
+          "url": "https://newsnow24.com/prio-chattogram/LJSNc0qm1C"
+        },
+        {
+          "title": "শিক্ষা কর্মকর্তার কক্ষে তালা/ শিক্ষিকার বিরুদ্ধে হেনস্তার অভিযোগ",
+          "url": "https://bangla.tob.news/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87-%E0%A6%B9%E0%A7%87%E0%A6%A8%E0%A6%B8%E0%A7%8D/"
+        }
+      ]
+    },
+    {
+      "title": "तुकाराम मुंढे",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "Motivational Quotes By Tukaram Mundhe: 'सेलेक्ट होने पर माता-पिता ने कहा कि जितना हो सके, हमें लोगों का जीवन सुधारना है'",
+          "url": "https://navbharattimes.indiatimes.com/viral/wishes/motivational-quotes/2005-batch-ias-officer-of-maharashtra-cadre-and-fda-commissioner-tukaram-haribhau-mundhe-motivational-and-inspirational-quotes-for-genz/articleshow/136923973.cms"
+        },
+        {
+          "title": "पुणे : 'तो' किस्सा सांगताना तुकाराम मुंडे स्वतः उठून उभे का राहिले? Tukaram Mundhe, Tukaram Mundhe Speech, IAS Officer Maharashtra, Pune News, Inspirational Speech #TukaramMundhe #IASOfficer #PuneNews #InspirationalSp",
+          "url": "https://www.instagram.com/reel/DhIBEIHJI38/"
+        },
+        {
+          "title": "Video | Ram Kadam Vs Amin Patel Rada | मुंढेंवरुन राम कदम-अमिन पटेल भिडले, विधिमंडळाच्या आवारातच राडा",
+          "url": "https://marathi.ndtv.com/videos/ram-kadam-and-amin-patel-clash-outside-assembly-premises-leading-to-altercation-1208909"
         }
       ]
     }
