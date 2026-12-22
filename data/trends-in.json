@@ -2,11 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T09:19:26.193259+00:00",
+  "fetched_at": "2026-12-22T10:20:14.450081+00:00",
   "trends": [
     {
-      "title": "காந்திபுரம்",
+      "title": "മഴ",
       "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "സംസ്ഥാനത്ത് ചൂടിന് ആശ്വാസമായി മഴ എത്തുന്നു; നാളെ മുതൽ ഡിസംബർ 28 വരെ വിവിധ ജില്ലകളിൽ മഴയ്ക്ക് സാധ്യത",
+          "url": "https://malayalam.indianexpress.com/kerala-news/kerala-rain-forecast-december-2026-northeast-monsoon-deficit-el-nino-12936415"
+        },
+        {
+          "title": "തുലാവർഷവും പിണങ്ങി, ഇനി നേരിയ മഴമാത്രം",
+          "url": "https://www.keralakaumudi.com/kerala/special/rain-1839773"
+        },
+        {
+          "title": "ആശ്വാസവാര്‍ത്ത! ക്രിസ്മസിന് പിന്നാലെ കേരളത്തില്‍ വീണ്ടും മഴയെത്തുന്നു; ആ മൂന്ന് ദിവസങ്ങളില്‍ ജാഗ്രത",
+          "url": "https://m.dailyhunt.in/news/india/malayalam/truevisionnews-epaper-truvsnm/aashvasavartha+krismasin+pinnale+keralathil+veendum+mazhayethunnu+aa+munn+dhivasangalil+jagratha-newsid-n737390410"
+        }
+      ]
+    },
+    {
+      "title": "பயிர்",
+      "traffic": "2000+",
+      "published_at": "Tue, 22 Dec 2026 01:50:00 -0800",
+      "news": [
+        {
+          "title": "தண்ணீர் தட்டுப்பாடு: சம்பா பயிர்கள் கருகியதால் மனமுடைந்த விவசாயி தற்கொலை!",
+          "url": "https://www.dinamani.com/all-editions/edition-trichy/tanjore/2026/Dec/22/farmer-dies-by-suicide-heartbroken-over-the-withering-of-his-samba-crops-due-to-water-scarcity"
+        },
+        {
+          "title": "’பயிர்களுடன் கருகும் விவசாயிகளின் உயிர்’: தவெக அரசுக்கு நயினார் நாகேந்திரன் கண்டனம்",
+          "url": "https://www.dailythanthi.com/news/tamilnadu/farmers-lives-withering-away-along-with-their-crops-nainar-nagendran-condemns-the-tvk-government"
+        },
+        {
+          "title": "“விவசாயி உயிரிழப்புக்கு யார் பொறுப்பு?” - தவெக அரசுக்கு வானதி ஸ்ரீநிவாசன் கண்டனம்!",
+          "url": "https://news7tamil.live/who-is-responsible-for-the-farmers-death-vanathi-srinivasan-condemns-the-tvk-government.html"
+        }
+      ]
+    },
+    {
+      "title": "నటుడు",
+      "traffic": "2000+",
+      "published_at": "Tue, 22 Dec 2026 01:40:00 -0800",
+      "news": [
+        {
+          "title": "సినీ నటుడు వెంకట కృష్ణారావు కన్నుమూత",
+          "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126232843"
+        },
+        {
+          "title": "Tollywood Actor: సినీ ఇండస్ట్రీలో తీవ్ర విషాదం.. సీనియర్ నటుడు మృతి",
+          "url": "https://telugu.news18.com/news/movies/tollywood-senior-actor-bollu-venkata-krishna-rao-passes-away-slb-3285927.html"
+        },
+        {
+          "title": "Kallu Krishnarao: టాలీవుడ్‌లో విషాదం.. సీనియర్‌ నటుడు కళ్లు కృష్ణారావు కన్నుమూత",
+          "url": "https://telugu.asianetnews.com/entertainment/senior-actor-kallu-krishna-rao-passed-away-articleshow-gc9p0bb"
+        }
+      ]
+    },
+    {
+      "title": "कुशाल मेंडिस",
+      "traffic": "2000+",
+      "published_at": "Tue, 22 Dec 2026 01:40:00 -0800",
+      "news": [
+        {
+          "title": "भारत और श्रीलंका के बीच आज राजकोट में पहला टी-20 मुकाबला",
+          "url": "https://newsonair.gov.in/hi/first-t20-match-between-india-and-sri-lanka-in-rajkot-today/"
+        },
+        {
+          "title": "अभिषेक शर्मा और ईशान किशन के बीच एक दूसरे से आगे निकलने की होड़, इस साल T20I में बनाए हैं सबसे ज्यादा रन",
+          "url": "https://www.indiatv.in/sports/cricket/abhishek-sharma-and-ishan-kishan-lead-the-run-charts-in-t20is-for-2026-race-outdo-2026-12-22-1260934"
+        },
+        {
+          "title": "श्रेयस अय्यर की अग्निपरीक्षा: कप्तान के लिए अहम होगी टी20 सीरीज, बराड़ करेंगे डेब्यू? देखें संभावित प्लेइंग-11",
+          "url": "https://www.amarujala.com/photo-gallery/cricket/india-vs-sri-lanka-1st-t20i-2026-playing-xi-dream11-prediction-captain-vice-captain-player-list-news-in-hindi-2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "నసీరుద్దీన్ షా",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 01:30:00 -0800",
+      "news": [
+        {
+          "title": "Dhurandhar: ఇంట్లో నుంచి గెంటేస్తాను.. ‘ధురంధర్‌’పై నటుడి షాకింగ్‌ కామెంట్స్‌..",
+          "url": "https://www.eenadu.net/telugu-news/movies/naseeruddin-shah-shocking-comments-on-dhurandhar/0210/126233212"
+        },
+        {
+          "title": "దురంధర్‌ బ్లాక్‌బస్టర్.. సీనియర్ నటుడి అక్కసు..!",
+          "url": "https://www.sakshi.com/telugu-news/movies/naseeruddin-shah-says-he-kick-guy-offering-film-dhurandhar-2994499"
+        },
+        {
+          "title": "అలాంటి కథతో నా దగ్గరికి వస్తే తన్ని తరిమేస్తా... ‘ధురంధర్’పై నసీరుద్దీన్ షా షాకింగ్ కామెంట్స్",
+          "url": "https://telugu.samayam.com/telugu-movies/bollywood/naseeruddin-shah-slams-dhurandhar-series-says-he-would-kick-out-anyone-offering-him-such-a-script/articleshow/136942913.cms"
+        }
+      ]
+    },
+    {
+      "title": "അറസ്റ്റ്",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 01:30:00 -0800",
+      "news": [
+        {
+          "title": "‘പാക്കിസ്ഥാനിലേക്ക് പോ’; ഊബർ ഡ്രൈവറെ മതപരമായി അധിക്ഷേപിച്ചയാള്‍ അറസ്റ്റില്‍",
+          "url": "https://www.manoramanews.com/kerala/latest/2026/12/22/kochi-uber-driver-religious-abuse-case-accused-gilbert-arrested.html"
+        },
+        {
+          "title": "ഊബര്‍ ഡ്രൈവറെ മതപരമായി അധിക്ഷേപിച്ചെന്ന കേസ്: പ്രതി ഗില്‍ബര്‍ട്ട് അറസ്റ്റില്‍",
+          "url": "https://www.deepika.com/kerala/police-case/uber-driver-issue/case-of-abuse-against-an-uber-driver-accused-gilbert-arrested-233247"
+        },
+        {
+          "title": "കൊച്ചിയിൽ ഊബർ ഡ്രൈവറെ മതപരമായി അധിക്ഷേപിച്ച കേസ്: പ്രതി ഗിൽബർട്ട് അറസ്റ്റിൽ;...",
+          "url": "https://timeskerala.com/kerala/kochi-uber-driver-religious-abuse-case-accused-gilbert-arrested-and-released-on-bail/"
+        }
+      ]
+    },
+    {
+      "title": "મોરબી",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 01:30:00 -0800",
+      "news": [
+        {
+          "title": "મોરબીના એસ.પી. રોડ સહિતના રહેણાક વિસ્તારોમાં પેપર મિલોના પ્રદૂષણથી રહીશો ત્રાહિમામ",
+          "url": "https://morbiupdate.com/2026/12/22/residents-in-residential-areas-of-morbi-including-s-p-road-are-suffering-immensely-due-to-pollution-from-paper-mills"
+        },
+        {
+          "title": "મોરબી : લીલાપર-રફાળેશ્વરની પેપર મિલોના પ્રદૂષણ સામે સ્થાનિકોનો આક્રોશ",
+          "url": "https://morbiupdate.com/2026/12/22/morbi-locals-outrage-over-pollution-from-lilapar-rafaleshwar-paper-mills"
+        },
+        {
+          "title": "22 ડિસેમ્બર: મોરબી યાર્ડમાં 723 ક્વિન્ટલ કપાસ, 580 ક્વિન્ટલ મગફળીની આવક, જાણો આજના બજાર ભાવ",
+          "url": "https://morbiupdate.com/2026/12/22/december-22-723-quintals-of-cotton-and-580-quintals-of-groundnuts-arrived-at-the-morbi-yard-check-today-s-market-prices"
+        }
+      ]
+    },
+    {
+      "title": "अजमेर",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 01:20:00 -0800",
+      "news": [
+        {
+          "title": "अजमेर कोर्ट में 2 गैंगस्टर्स की गोली मारकर हत्या, वकील के ड्रेस में आए थे हमलावर",
+          "url": "https://www.aajtak.in/rajasthan/story/ajmer-adj-5-court-firing-sanjay-meena-sanjay-meena-history-sheeter-died-lcly-strc-2728008-2026-12-22"
+        },
+        {
+          "title": "अजमेर कोर्ट में अपराधियों ने की अंधाधुंध फायरिंग, Court में घुसकर हिस्ट्रीशीटर सहित दो को भून डाला",
+          "url": "https://www.indiatv.in/rajasthan/firing-in-ajmer-court-well-dressed-as-lawyer-criminals-shot-history-sheeter-in-court-2026-12-22-1260959"
+        },
+        {
+          "title": "राजस्थान- अजमेर कोर्ट में गैंगवार, 2 की गोली मारकर हत्या: वकील गंभीर घायल, वकीलों ने आरोपी को पीटा; काले को...",
+          "url": "https://www.bhaskar.com/local/rajasthan/ajmer/news/ajmer-court-firing-incident-lawyers-clash-harkamp-140062788.html"
+        }
+      ]
+    },
+    {
+      "title": "pink line",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 01:10:00 -0800",
+      "news": [
+        {
+          "title": "Pune Metro Pink Line expansion to bring 4 new stations in Baner, Bhosalenagar, Shivajinagar by Feb-end as 50,000 commuters use corridor daily, with better connectivity expected for Hinjewadi IT hub and western city residents",
+          "url": "https://timesofindia.indiatimes.com/city/pune/pune-metro-pink-line-expansion-to-bring-4-new-stations-in-baner-bhosalenagar-shivajinagar-by-feb-end-as-50000-commuters-use-corridor-daily-with-better-connectivity-expected-for-hinjewadi-it-hub-and-western-city-residents/photostory/136893581.cms"
+        },
+        {
+          "title": "Pune Metro Lines Could Go Underground In Next 15 Years: CM Advisor",
+          "url": "https://punemirror.com/city/pune/pune-metro-lines-could-go-underground-in-next-15-years-cm-advisor/"
+        },
+        {
+          "title": "Pune Metro Pink Line: Four Remaining Stations to Open by February-End, No Additional Trains Planned",
+          "url": "https://metrorailnews.in/pune-metro-pink-line-4-remaining-station-open-feb/"
+        }
+      ]
+    },
+    {
+      "title": "காந்திபுரம்",
+      "traffic": "1000+",
       "published_at": "Tue, 22 Dec 2026 01:00:00 -0800",
       "news": [
         {
@@ -22,138 +193,6 @@
           "url": "https://www.vikatan.com/government-and-politics/minister-vigneswarans-initiative-breathes-new-life-into-the-vellalur-bus-stand-project"
         }
       ]
-    },
-    {
-      "title": "आजचा सोन्याचा भाव",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 01:00:00 -0800",
-      "news": []
-    },
-    {
-      "title": "harry potter hbo series",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 01:00:00 -0800",
-      "news": [
-        {
-          "title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
-          "url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377"
-        },
-        {
-          "title": "Harry Potter movies were classics. But new series can add depth to characters",
-          "url": "https://theprint.in/talk-point/harry-potter-movies-classics-series-depth-characters/3131750/"
-        },
-        {
-          "title": "‘Every character gets to anchor the story this time’, says makers of ‘Harry Potter’ series",
-          "url": "https://www.telegraphindia.com/entertainment/every-character-gets-to-anchor-the-story-this-time-says-makers-of-harry-potter-series/cid/2195197"
-        }
-      ]
-    },
-    {
-      "title": "బాక్సాఫీస్",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 00:30:00 -0800",
-      "news": [
-        {
-          "title": "MCA Collections: నాని 'ఎంసిఎ'కి 9 ఏళ్ళు.. టోటల్ బాక్సాఫీస్ కలెక్షన్స్ ఇవే",
-          "url": "https://telugu.filmyfocus.com/mca-movie-total-worldwide-boxoffice-collections"
-        },
-        {
-          "title": "Nee Chirunavvu | ‘కింగ్ 100’ నుంచి ‘నీ చిరునవ్వు’ ప్రోమో విడుదల.. డిసెంబర్ 23న ఫుల్ లిరికల్ సాంగ్!",
-          "url": "https://www.ntnews.com/cinema/nagarjunas-king-100-unveils-nee-chirunavvu-first-single-promo-full-song-on-december-23-2589633"
-        },
-        {
-          "title": "‘కింగ్’ వర్సెస్ ‘కింగ్100’: క్రిస్మస్ బరిలో షారుఖ్, నాగ్?",
-          "url": "https://www.ap7am.com/tn/891088/shah-rukh-khan-vs-nagarjuna-king-vs-king-100-christmas-release-and-postponement-rumors"
-        }
-      ]
-    },
-    {
-      "title": "kaaka",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 00:30:00 -0800",
-      "news": [
-        {
-          "title": "Buzz: Chiranjeevi’s Kaaka to have a crazy and fun-filled second half?",
-          "url": "https://www.123telugu.com/mnews/buzz-chiranjeevis-kaaka-to-have-a-crazy-and-fun-filled-second-half-avd.html"
-        },
-        {
-          "title": "Kaaka to spring X Mas surprise",
-          "url": "https://www.cinejosh.com/news/1/132079/kaaka-to-spring-x-mas-surprise.html"
-        },
-        {
-          "title": "Chiranjeevi and Faria Abdullah Complete Filming for Special Song \"Kaaka\"",
-          "url": "https://flipit.money/flips/chiranjeevi-and-faria-abdullah-complete-filming-for-special-song-kaaka"
-        }
-      ]
-    },
-    {
-      "title": "ವಂದೇ ಭಾರತ ಎಕ್ಸ್ಪ್ರೆಸ್",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 00:30:00 -0800",
-      "news": []
-    },
-    {
-      "title": "sensex nifty stock market",
-      "traffic": "5000+",
-      "published_at": "Tue, 22 Dec 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "Investors Lose Rs 8 Lakh Crore In 4 Hours. Why Are Stock Markets Crashing Today?",
-          "url": "https://www.ndtv.com/business-news/investors-lose-rs-7-lakh-crore-in-4-hours-why-are-stock-markets-crashing-today-12497960"
-        },
-        {
-          "title": "Stock Market Today Live, Dec 22: Sensex trades 500 points lower; Nifty down 1%",
-          "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-22nd-december-2026/article71842764.ece"
-        },
-        {
-          "title": "Stock markets fall in early trade; Sensex drops nearly 400 points",
-          "url": "https://www.thehindu.com/business/markets/stock-markets-oil-prices-december-22-2026-bse-nse/article71843848.ece"
-        }
-      ]
-    },
-    {
-      "title": "melbourne renegades vs sydney sixers match scorecard",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "REN:0/0 (0.0) | Live Cricket Score | SIX vs REN | bbl 2026/27 | Cricket Scoreboard",
-          "url": "https://sports.ndtv.com/cricket/six-vs-ren-scorecard-live-cricket-score-big-bash-league-2026-27-match-9-symr12222026272338"
-        },
-        {
-          "title": "BBL LIVE: Ageless Pom returns with Sixers out to bounce back against winless Renegades",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/big-bash-league-sydney-sixers-vs-melbourne-renegades-scg-live-scores-updates-selected-teams/351225eqx3761151bztngfvi4"
-        },
-        {
-          "title": "SIX vs REN Match 9 Prediction, Match Preview And Playing XIs",
-          "url": "https://www.cricketnmore.com/cricket-news/six-vs-ren-match-9-prediction-match-preview-and-playing-xis-210822"
-        }
-      ]
-    },
-    {
-      "title": "பரந்தூர் விமான நிலையம்",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "பரந்தூர் விமான நிலையத் திட்டம் ரத்து: மத்திய, மாநில அரசுகள் பதிலளிக்க ஐகோர்ட் உத்தரவு",
-          "url": "https://makkalkural.net/%E0%AE%AA%E0%AE%B0%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D-%E0%AE%B5%E0%AE%BF%E0%AE%AE%E0%AE%BE%E0%AE%A9-%E0%AE%A8%E0%AE%BF%E0%AE%B2%E0%AF%88%E0%AE%AF%E0%AE%A4%E0%AF%8D-%E0%AE%A4/"
-        },
-        {
-          "title": "CM விஜய் எடுத்த முடிவு.. அடுத்த காயை நகர்த்திய திமுக முடிவு என்ன ஆகுமோ.. எதிர்பார்ப்பில் தமிழகம்",
-          "url": "https://www.thanthitv.com/news/breaking/the-decision-taken-by-cm-vijayand-the-counter-move-made-by-the-dmkleave-tamil-nadu-waiting-in-anticipation-to-see-what-will-unfold-next"
-        },
-        {
-          "title": "விமான நிலைய திட்டம் ரத்துக்கு எதிராக செயல்பட வேண்டாம்: மு.க.ஸ்டாலினுக்கு பரந்தூர் இளைஞர்கள் கோரிக்கை",
-          "url": "https://www.dailythanthi.com/news/tamilnadu/do-not-act-against-the-airport-project-parandur-youth-urge-mk-stalin"
-        }
-      ]
-    },
-    {
-      "title": "सोनम वांगचुक",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 00:10:00 -0800",
-      "news": []
     }
   ]
 }
