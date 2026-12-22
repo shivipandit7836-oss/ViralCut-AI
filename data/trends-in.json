@@ -2,195 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T00:55:41.248374+00:00",
+  "fetched_at": "2026-12-22T01:58:51.065840+00:00",
   "trends": [
     {
-      "title": "ಬಿಗ್ ಬಾಸ್ ಕನ್ನಡ",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 16:40:00 -0800",
-      "news": [
-        {
-          "title": "Bigg Boss-20 ವಿನ್ನರ್​ ಘೋಷಣೆ: ಸೆಲೆಬ್ರಿಟಿಗಳಿಂದಲೂ ಭುಗಿಲೆದ್ದ ಆಕ್ರೋಶ- ಮೊದ್ಲೇ ಫಿಕ್ಸ್ ಆದ್ರೆ ಷೋ ಯಾಕೆ ಎಂದ ಫ್ಯಾನ್ಸ್​",
-          "url": "https://kannada.asianetnews.com/entertainment/rapper-yung-dsa-became-bigg-boss-20-winner-fans-unhappy-with-qazi-touqeer-not-winning-suc/articleshow-qly3nct"
-        },
-        {
-          "title": "ಬಿಗ್ ಬಾಸ್‌ ಗೆದ್ದ ಯಂಗ್‌ ಡಿಎಸ್‌ಎ : ಹಿಂದಿ ಭಾಷೆಯ ಅತ್ಯಂತ ಕಿರಿಯ ವಯಸ್ಸಿನ ಬಿಗ್‌ ಬಾಸ್‌ ವಿನ್ನರ್ ಈತ",
-          "url": "https://vijaykarnataka.com/tv/bigg-boss-kannada/hindi-bigg-boss-season-20-won-yung-dsa/articleshow/136911296.cms"
-        },
-        {
-          "title": "ಹಿಂದಿ ಬಿಗ್‌ಬಾಸ್ ಸೀಸನ್ 20ರ ಟ್ರೋಫಿ ಗೆದ್ದ ರ‍್ಯಾಪರ್ ಸಿಂಗರ್ ಯಂಗ್ ಡಿಎಸ್‌ಎ",
-          "url": "https://www.prajavani.net/entertainment/tv/bigg-boss-hindi-season-twenty-winner-young-dsa-4478477"
-        }
-      ]
-    },
-    {
-      "title": "பிபிசி",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 16:40:00 -0800",
-      "news": [
-        {
-          "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
-          "url": "https://www.bbc.com/news/articles/crjee28d0pn8o"
-        },
-        {
-          "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
-        },
-        {
-          "title": "3 Are Injured on a Ride at Scottish Winter Carnival",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html"
-        }
-      ]
-    },
-    {
-      "title": "வசந்தம் கார்த்திகேயன்",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "திமுக எம்எல்ஏ வசந்தம் கார்த்திகேயன் ஜன.,4ல் சரணடைய உத்தரவு",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/dmk-mla-vasantham-karthikeyan-ordered-to-surrender-jan-4/4409423"
-        },
-        {
-          "title": "\"நீதிமன்ற உத்தரவுப்படி ரிஷிவந்தியம் திமுக எம்எல்ஏ வசந்தம் கார்த்திகேயன் சமூக சேவை\"..",
-          "url": "https://www.polimernews.com/politicsnews/dmk-mla-vasantham-karthikeyan-provides-service-at-a-hospital-12927611"
-        },
-        {
-          "title": "முதல்வர் குறித்து அவதூறு! மன்னிப்பு கோரும் பிரமாணப் பத்திரத்துடன் ஆஜராக திமுக எம்.எல்.ஏவுக்கு உத்தரவு!",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/15/defamatory-remarks-against-the-chief-minister-dmk-mla-ordered-to-appear-with-an-seeking-an-apology"
-        }
-      ]
-    },
-    {
-      "title": "मयंक अग्रवाल",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "IPL से अभी OUT नहीं हुए मयंक-करुण-उमरान, BCCI ने खोला दूसरा दरवाजा",
-          "url": "https://www.aajtak.in/sports/cricket/story/ipl-2027-bcci-rapp-1188-players-mayank-agarwal-karun-nair-bmsp-dskc-2727557-2026-12-21"
-        },
-        {
-          "title": "ऑक्शन में Unsold रहे खिलाड़ियों के पास भी IPL 2027 खेलने का मौका, BCCI ने जारी की लिस्ट",
-          "url": "https://www.abplive.com/sports/cricket/players-who-remained-unsold-in-the-auction-still-have-a-chance-to-play-in-ipl-2027-bcci-releases-list-3230062"
-        },
-        {
-          "title": "आर्यवीर सहवाग के लिए आईपीएल 2027 में खेलने का एक मौका और, रिप्लेसमेंट प्लेयर के लिस्ट में आया नाम",
-          "url": "https://hindi.news18.com/cricket/aaryavir-sehwag-another-opportunity-to-play-in-ipl-2027-his-name-appears-on-bcci-rapp-list-11074624.html"
-        }
-      ]
-    },
-    {
-      "title": "അരി",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "വിലക്കയറ്റം നേരിടാൻ പ്രത്യേക അരി വരുന്നു, വിതരണം അന്ന ഭദ്രത പദ്ധതി എന്ന പേരിൽ, 25000 മെട്രിക് ടൺ അരി കേന്ദ്രം നൽകിയേക്കും",
-          "url": "https://www.asianetnews.com/kerala-news/centre-may-provide-25000-metric-tonnes-of-rice-for-distribution-under-a-scheme-named-anna-bhadratha-articleshow-gm7r8o9"
-        },
-        {
-          "title": "അരിവില 'സെഞ്ചുറി'യിലേക്ക്‌; 3 മാസത്തിനിടെ 19 രൂപ കൂടി, വിപണിയില്‍ വില തോന്നുംപടി, പൂഴ്‌ത്തിവയ്‌പ്പും വ്യാപകം",
-          "url": "https://www.mangalam.com/news/detail/888576-rice-price-nears-the-century-mark-up-by-19-in-3-months.html"
-        },
-        {
-          "title": "അരിവില വെരി വെരി ഹൈ! മാസങ്ങൾക്കുള്ളിൽ കൂടിയത് 20 രൂപ; സർക്കാർ ഇടപെടണമെന്നു ഗ്രോസറി ഹോൾസെയിൽ അസോസിയേഷൻ",
-          "url": "https://www.manoramaonline.com/district-news/ernakulam/2026/12/18/kerala-rice-price-hike.html"
-        }
-      ]
-    },
-    {
-      "title": "आज तक",
+      "title": "पाकिस्तान सुपर लीग",
       "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 16:20:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "गुरुग्राम बिल्डिंग आग के तीन रौंगटे खड़े करने वाले Video, कबूतर जाली से बची 12 साल के समद की जान, घबराई मां की 16वीं मंजिल से गिरकर मौत",
-          "url": "https://www.aajtak.in/india/haryana/story/gurugram-ild-grand-society-fire-woman-dies-videos-ntc-vhrw-dskc-2727726-2026-12-22"
+          "title": "PSL: मिचेल मार्श पर 77 करोड़ न्योछावर, मियांदाद भड़के- पाकिस्तानी क्रिकेटरों की कोई पूछ नहीं",
+          "url": "https://www.aajtak.in/sports/cricket/story/javed-miandad-slams-pcb-over-mitchell-marsh-77-crore-psl-deal-bmsp-dskc-2727526-2026-12-21"
         },
         {
-          "title": "Gurugram News: हादसे की चिंगारी से खुली सिस्टम की नींद",
-          "url": "https://www.amarujala.com/delhi-ncr/gurgaon/the-spark-from-the-accident-jolted-the-system-awake-gurgaon-news-c-24-1-fbd1020-111089-2026-12-21"
+          "title": "वेतन असमानता पर पाकिस्तान के सीनियर खिलाड़ियों के मन में वाजिब सवाल उठ सकते हैं: पेन",
+          "url": "https://hindi.theprint.in/sports/senior-pakistani-players-may-have-legitimate-questions-about-pay-disparity-paine/1097408/"
         },
         {
-          "title": "गुरुग्राम में ILD सोसायटी अग्निकांड की जांच करेगी 4 सदस्यीय कमेटी, CM सैनी के निर्देश पर हुआ गठन",
-          "url": "https://www.jagran.com/haryana/gurgaon-gurugram-ild-society-fire-4member-committee-formed-for-probe-40476771.html"
+          "title": "क्या इरफान पठान ने की पाकिस्तानी लीग की तारीफ?: पूर्व ऑलराउंडर ने खुद बताई सच्चाई, आईपीएल की आलोचना पर बोले",
+          "url": "https://www.amarujala.com/cricket/cricket-news/irfan-pathan-calls-out-fake-ai-video-praising-psl-and-criticising-ipl-2026-12-21"
         }
       ]
     },
     {
-      "title": "prajavani paper",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "ಕನ್ನಡ ಬಾವುಟಕ್ಕೆ ಎರಡೇ ಬಣ್ಣವಲ್ಲ, ಕೆಚ್ಚೆದೆಯಿಂದ ಹಾರಿಸಲು ಬಂತು ಗಂಡಭೇರುಂಡ, ಸಿಂಹಸಹಿತ ಧ್ವಜ",
-          "url": "https://kannada.asianetnews.com/karnataka-districts/cm-dk-shivakumar-unveils-new-kannada-flag-during-karnataka-assembly-special-session/articleshow-ylvwsl4"
-        },
-        {
-          "title": "ನಾಡಧ್ವಜಕ್ಕೆ ಅಧಿಕೃತ ಮಾನ್ಯತೆ: 'ಕರ್ನಾಟಕದ ಅಸ್ಮಿತೆ, ಸಾಂಸ್ಕೃತಿಕ ಚಿಹ್ನೆ ಸಂರಕ್ಷಣಾ ಮಸೂದೆ' ವಿಧಾನಸಭೆಯಲ್ಲಿ ಅಂಗೀಕಾರ",
-          "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/21/assembly-unanimously-passes-bills-protecting-karnatakas-flag-anthem-emblem-and-cultural-symbols"
-        },
-        {
-          "title": "BY Vijayendra : ಸಿಎಂ, ಕಾಂಗ್ರೆಸ್ಸಿಗೆ ಮಹಿಳಾ ಮೀಸಲಾತಿ ಬಗ್ಗೆ ಮಾತನಾಡುವ ನೈತಿಕತೆ ಇಲ್ಲ: ವಿಜಯೇಂದ್ರ",
-          "url": "https://kannada.timesnownews.com/news/cm-and-congress-lack-the-moral-standing-to-speak-about-womens-reservation-sonia-gandhi-is-not-a-rajamathe-says-vijayendra-article-156706661"
-        }
-      ]
-    },
-    {
-      "title": "प्रधानमंत्री",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "प्रधानमंत्री मोदी आज वाराणसी में, महिलाओं को देंगे 10 हजार रुपए की पहली किस्त; 2,500 छात्राओं को मिलेगी स्कूटी",
-          "url": "https://ddnews.gov.in/prime-minister-modi-is-in-varanasi-today-to-disburse-the-first-installment-of-rs-10000-to-women-2500-female-students-will-receive-scooters/"
-        },
-        {
-          "title": "PM मोदी का वाराणसी दौरा कल... 2500 छात्राओं को देंगे स्कूटी, महिलाओं के खाते में भेजेंगे 10 हजार रुपये",
-          "url": "https://www.aajtak.in/india/news/story/pm-narendra-modi-varanasi-visit-women-students-scooters-benefits-ntc-mnrd-smsr-2727500-2026-12-21"
-        },
-        {
-          "title": "CM Kamal Yojana Status: कल जारी होगी पहली किस्त, ऐसे चेक करें अपने आवेदन का स्टेटस; ये रहा सबसे आसान तरीका",
-          "url": "https://www.jagran.com/business/biz-up-cm-kamal-jojana-application-status-check-know-step-by-step-process-40476645.html"
-        }
-      ]
-    },
-    {
-      "title": "ശ്രേയസ് അയ്യര്",
+      "title": "ശ്രദ്ധ കപൂര്",
       "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 15:50:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
+      "news": []
+    },
+    {
+      "title": "কুণাল ঘোষ",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "'എന്നെ ഏകദിന ടീമിൽ നിന്ന് ഒഴിവാക്കിയിട്ടില്ല, നിങ്ങൾ നന്നായി പഠിച്ചിട്ട് വരൂ'; മാധ്യമപ്രവർത്തകരോട് ശ്രേയസ് | ശ്രേയസ് അയ്യർ മാധ്യമപ്രവർത്തകന്റെ ചോദ്യത്തിന് നൽകിയ മറുപടി വൈറലാകുന്നു | Shrey",
-          "url": "https://www.mathrubhumi.com/sports/cricket/shreyas-iyer-reacts-to-t20i-vs-odi-question-sri-lanka-series-tla47bv7"
+          "title": "সংসদে কেন্দ্রীয় মন্ত্রীদের ঘরের বাইরে কুণাল! ঋতব্রতের দাবি শুনে বললেন, ‘বঙ্গ ভবনের গ্যারাজে তো দাঁড়াতে যাইনি’",
+          "url": "https://www.anandabazar.com/west-bengal/kunal-ghosh-went-to-parliament-ritabrata-banerjee-slams-dgtl/cid/1734601"
         },
         {
-          "title": "രാജ്‌കോട്ട് ടി20: ഇന്ത്യയുടെ പ്ലേയിംഗ് ഇലവനിൽ ഇഷാൻ കിഷൻ വരുമോ? ആശയക്കുഴപ്പത്തിലാക്കി ടീം കോമ്പിനേഷൻ",
-          "url": "https://malayalam.mykhel.com/cricket/india-vs-sri-lanka-rajkot-t20-probable-playing-xi-ishan-kishan-role-team-combination-dilemma-011-117475.html"
+          "title": "‘ঠিকঠাক গরম জামা না পরে ঘুরে বেড়াবে না’, দিল্লির ঠান্ডায় ‘দিদি’র স্নেহের ‘ওমে’ই বেঁধে রইলেন কুণাল",
+          "url": "https://www.thewall.in/west-bengal/mamata-banerjees-call-quashes-kunal-ghosh-defection-buzz/tid/212456"
         },
         {
-          "title": "ടി20യിൽ ഇന്ത്യയുടെ അടുത്ത പരീക്ഷണം; വിദേശ പിച്ചുകൾക്കായി ബാറ്റിങ് ശൈലി മാറ്റുമോ?",
-          "url": "https://malayalam.indianexpress.com/sports/india-t20-team-challenges-2028-world-cup-la-olympics-12933138"
+          "title": "হঠাৎ দিল্লিতে কুণাল, শমীক-বাবুলের সঙ্গে সাক্ষাতের মাঝে কল্যাণের সঙ্গে ঘুরলেন সংসদও",
+          "url": "https://bartamanpatrika.com/news/kunal-made-a-surprise-appearance-in-delhi-amidst-meetings-with-samik-and-babul-he-also-toured-the-parliament-complex-with-kalyan"
         }
       ]
     },
     {
-      "title": "श्रेयस अय्यर",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 15:40:00 -0800",
+      "title": "ক্রিকেট",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "'सिर्फ वैभव नहीं, 11 लोग खेल रहे हैं!' सूर्यवंशी के हाइप पर भड़के श्रेयस अय्यर, राजकोट में डेब्यू होगा या नहीं?",
-          "url": "https://www.aajtak.in/sports/cricket/story/shreyas-iyer-gets-prickly-over-sooryavanshi-hype-not-just-him-there-are-11-players-aksp-dskc-2727667-2026-12-21"
+          "title": "‘হোমওয়ার্ক করে আসেননি!’ সাংবাদিক বৈঠকে এসে হঠাৎ মেজাজ হারালেন টি-টোয়েন্টি অধিনায়ক শ্রেয়স",
+          "url": "https://www.anandabazar.com/sports/cricket/t20i-captain-shreyas-iyer-hit-back-at-a-reporter-after-being-asked-whether-the-upcoming-series-was-crucial-for-him-dgtl/cid/1734612"
         },
         {
-          "title": "वनडे से बाहर होने के सवाल पर भड़के श्रेयस अय्यर, बोले- मुझे ड्रॉप नहीं किया गया, वैभव को लेकर भी दिया बयान",
-          "url": "https://www.indiatv.in/sports/cricket/shreyas-iyer-tells-reporter-to-do-homework-before-sri-lanka-series-said-i-have-not-been-dropped-from-odis-2026-12-21-1260875"
+          "title": "IND vs SL 1st T20: ওপেনিংয়ে চমক! একাদশে বড় বদল, প্রথম টি-২০ ম্যাচে কেমন হবে ভারতীয় দল? তৈরি মাস্টারপ্ল্যান",
+          "url": "https://bengali.news18.com/photogallery/sports/ind-vs-sl-1st-t20-match-preview-vaibhav-sooryavanshi-abhishek-sharma-open-mohammed-siraj-in-prince-yadav-out-india-s-likely-playing-xi-in-india-vs-sri-lanka-1st-t20-sup-3004898.html"
         },
         {
-          "title": "वैभव सूर्यवंशी की हाइप से जुड़े सवाल पर भड़के श्रेयस अय्यर! कहा, सिर्फ वो नहीं, 11",
-          "url": "https://www.abplive.com/sports/cricket/shreyas-iyer-on-vaibhav-sooryavanshi-hype-ahead-ind-vs-sl-1st-t20-3230154"
+          "title": "ভাৰত বনাম শ্ৰীলংকা টি-২০ শৃংখলা: বৈভৱ সূৰ্যবংশীৰ সমুখত তিনিটাকৈ অভিলেখ ৰচনাৰ সুযোগ",
+          "url": "https://www.etvbharat.com/as/sports/ind-vs-sl-1st-t20i-how-can-vaibhav-sooryavanshi-break-three-records-with-inclusion-in-playing-xi-ass26122105618"
+        }
+      ]
+    },
+    {
+      "title": "రుణగ్రహీత",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "Minister Nirmala sitharaman: ఆభరణాల వేలానికి హడావుడి వద్దు",
+          "url": "https://www.eenadu.net/telugu-news/business/minister-nirmala-sitharaman-says-to-banks-on-bad-gold-loans-donot-rush-to-auction-give-customers-ti/0199/126232963"
+        },
+        {
+          "title": "Gold Loan Alert: గోల్డ్ లోన్ కస్టమర్లకు గుడ్ న్యూస్.. బ్యాంకులకు నిర్మలా సీతారామన్ కీలక ఆదేశాలు!",
+          "url": "https://ntvtelugu.com/business-news/gold-loan-alert-nirmala-sitharaman-urges-banks-to-delay-jewellery-auctions-1047140.html"
+        },
+        {
+          "title": "Nirmala Sitharaman: గోల్డ్ లోన్ తీసుకున్న వారికి గుడ్ న్యూస్.. బ్యాంకులకు ఆదేశాలు",
+          "url": "https://www.sakshi.com/video/business/nirmala-sitharaman-asks-banks-give-borrowers-more-time-auction-2993783"
+        }
+      ]
+    },
+    {
+      "title": "ప్రభాస్",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "YELLAMMA: దేవిశ్రీ ప్రసాద్‌ ‘ఎల్లమ్మ’.. తొలి పాట రిలీజ్‌ చేసిన ప్రభాస్‌",
+          "url": "https://www.eenadu.net/videos/playvideo/the-soul-of-yellamma-lyrical-song/2/83284"
+        },
+        {
+          "title": "Soul Of Yellamma: రాక్‌స్టార్ కోసం రెబల్ స్టార్.. ‘ఎల్లమ్మ’ ఫస్ట్ సాంగ్ రిలీజ్ చేసిన ప్రభాస్",
+          "url": "https://telugu.samayam.com/telugu-movies/cinema-news/prabhas-for-devi-sri-prasad-yellamma-movie-first-single-the-soul-of-yellamma-song/articleshow/136927941.cms"
+        },
+        {
+          "title": "Yellamma Movie: 'ఎల్లమ్మ' మూవీ ఫస్ట్ సింగిల్ రిలీజ్.. వింటుంటే గూస్‌బంప్స్ వస్తున్నాయి..!",
+          "url": "https://telugu.news18.com/news/movies/yellamma-movie-first-single-out-now-bh-3285903.html"
+        }
+      ]
+    },
+    {
+      "title": "సీనియర్",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "హెల్త్ ఇన్సూరెన్స్‌ కంపెనీలకు పండగే పండగ.. నాలుగేళ్లలో 85 శాతం పెరిగిన ప్రీమియం వసూళ్లు !",
+          "url": "https://www.v6velugu.com/health-insurance-premiums-doubled-over-the-past-four-years"
+        },
+        {
+          "title": "VHT 2026-27: ఓపెనర్‌ సెంచరీ.. గెలిపించిన అన్వయ్, చిత్తుగా ఓడిన కేరళ",
+          "url": "https://www.sakshi.com/telugu-news/sports/nikin-jose-century-anvay-shines-karnataka-beat-keralam-6-wkts-vht-2026-27"
+        },
+        {
+          "title": "సీనియర్ క్రికెట్‌లోకి అన్వయ్ ద్రవిడ్ ఎంట్రీ.. విజయ్ హజారే ట్రోఫీతో అరంగేట్రం",
+          "url": "https://www.ap7am.com/tn/891009/anvay-dravid-makes-senior-cricket-debut-in-vijay-hazare-trophy"
+        }
+      ]
+    },
+    {
+      "title": "ज्योतिष",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "अंक ज्योतिष: जानिए 1 से 9 मूलांक वालों के लिए कैसा रहेगा आज का दिन",
+          "url": "https://www.aajtak.in/short-videos/video/numerology-daily-horoscope-predictions-for-numbers-1-to-9-ytvd-2727030-2026-12-21"
+        },
+        {
+          "title": "Aaj Ka Ank Rashifal 22 December 2026: मूलांक 1 वालों ऑफिस में दिखेगा जलवा, पढ़ें किसका शुरू होगा गोल्डन टाइम?",
+          "url": "https://www.jagran.com/astrology/numerology-url-aaj-ka-ank-rashifal-22-december-2026-mulank-1-to-9-daily-numerology-horoscope-40476195.html"
+        },
+        {
+          "title": "बर्थ डेट से जानिए आपके लिए कैसा रहेगा मंगलवार: अंक 4, 6 और 8 वाले लोगों को मिल सकता है धन लाभ, अंक 3 और 5 व...",
+          "url": "https://www.bhaskar.com/g/jeevan-mantra/dharm/news/22-december-2026-rashifal-ank-jyotish-tuesday-horoscope-numerology-in-hindi-140053682.html"
+        }
+      ]
+    },
+    {
+      "title": "दुर्घटना",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "संगम विहार एक्सीडेंट: जन्मदिन मनाने आई थी मोनिका, DTC बस हादसे में गंवाई जान; दो बच्चों के सिर से उठा मां का साया",
+          "url": "https://www.aajtak.in/india/delhi/story/dtc-bus-devi-accident-sangam-vihar-video-monika-dead-ntc-vhrw-rpti-2727731-2026-12-22"
+        },
+        {
+          "title": "प्रधानमंत्री ने दिल्ली के संगम विहार में हुई जनहानि पर शोक व्यक्त किया",
+          "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-sangam-vihar-delhi"
+        },
+        {
+          "title": "टारगेट पूरा करने के दबाव में बेलगाम हुईं DTC बसें? संगम विहार हादसे में पुलिस को रेसिंग का शक; CCTV की जांच जारी",
+          "url": "https://www.jagran.com/delhi/new-delhi-city-delhi-sangam-vihar-dtc-bus-accident-racing-angle-driver-target-pressure-40476873.html"
+        }
+      ]
+    },
+    {
+      "title": "రాశి",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "గ్రహం - అనుగ్రహం | రాశిఫలం - 22/12/2026 |",
+          "url": "https://www.eenadu.net/breaking-news/426014753"
+        },
+        {
+          "title": "రాశిఫలాలు 22 డిసెంబర్ 2026: సర్వార్ద సిద్ధి యోగం ప్రభావంతో సింహం సహా ఈ 5 రాశులకు ఆర్థిక, కెరీర్ పరంగా ప్రయోజనాలు!",
+          "url": "https://telugu.samayam.com/astrology/daily-astrology/today-horoscope-22-december-2026-telugu-rasi-phalalu-sarvartha-siddhi-yoga-may-bring-financial-benefits-to-these-zodiac-signs/articleshow/136926850.cms"
+        },
+        {
+          "title": "సోమవారం దినఫలాలు.. మేషం నుంచి మీనం వరకు 12 రాశుల వారి అదృష్టం ఎలా ఉందంటే!",
+          "url": "https://tv9telugu.com/astrology/daily-horoscope-december-21-2026-monday-horoscope-predictions-for-all-12-zodiac-signs-neti-rasi-phalalu-1984756.html"
         }
       ]
     }
