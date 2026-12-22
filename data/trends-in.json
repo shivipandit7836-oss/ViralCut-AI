@@ -2,169 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T13:36:03.714353+00:00",
+  "fetched_at": "2026-12-22T14:47:54.794396+00:00",
   "trends": [
     {
-      "title": "खेल",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 05:20:00 -0800",
-      "news": []
-    },
-    {
-      "title": "वरुण चक्रवर्ती",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 05:20:00 -0800",
+      "title": "janith liyanage",
+      "traffic": "10000+",
+      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "बल्लेबाजों की खैर नहीं! अब और खूंखार हो जाएंगे वरुण चक्रवर्ती, नए 'हथियार' कर रहे तैयार",
-          "url": "https://hindi.news18.com/cricket/team-india-mystery-spinner-varun-chakravarthy-will-return-with-some-new-threats-for-batsman-experimenting-15-new-bowling-variations-11074980.html"
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/151635/player/13694/bowling?inningsId=2"
         },
         {
-          "title": "IND vs SL 1st T20I Live: भारत और श्रीलंका के बीच टी20 मुकाबला आज, वैभव सूर्यवंशी पर निगाहें, थोड़ी देर में ट",
-          "url": "https://www.indiatv.in/sports/cricket/ind-vs-sl-1st-t20i-live-score-and-updates-niranjan-shah-stadium-rajkot-vaibhav-sooryavanshi-shreyas-iyer-1261016"
+          "title": "Watch: Virat Kohli falls for 11 as Dilshan Madushanka strikes in IND vs SL 2nd ODI",
+          "url": "https://www.cricketwinner.com/cricket-news/virat-kohli-out-11-dilshan-madushanka-ind-vs-sl-2nd-odi/"
         },
         {
-          "title": "IND vs SL T20: श्रीलंका के खिलाफ इतिहास रचने उतरेंगे अभिषेक शर्मा, रोहित और सूर्या के 4 बड़े रिकॉर्ड निशाने पर",
-          "url": "https://navbharatlive.com/sports/cricket/ind-vs-sl-t20-series-abhishek-sharma-can-break-4-big-records-rohit-sharma-suryakumar-yadav-rdu99"
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/151624/player/1413/batting"
         }
       ]
     },
     {
-      "title": "star sports",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "HARRY SKELTON DEBRIEF: Ascot Reflections & Boxing Day Targets – Football & Racing News",
-          "url": "https://www.starsportsbet.co.uk/harry-skelton-debrief-ascot-reflections-boxing-day-targets/"
-        },
-        {
-          "title": "Chelsea 0-2 Aston Villa: Premier League – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates"
-        },
-        {
-          "title": "Xabi Alonso on Joao Pedro's return and why Cole Palmer doesn't start | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedros-return-and-why-cole-palmer-doesnt-start"
-        }
-      ]
-    },
-    {
-      "title": "sri lanka vs india",
-      "traffic": "500000+",
-      "published_at": "Tue, 22 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "Cricbuzz Live: India vs Sri Lanka, 1st T20I | Pre-match show",
-          "url": "https://m.cricbuzz.com/cricket-videos/225749/cricbuzz-live-india-vs-sri-lanka-1st-t20i-pre-match-show"
-        },
-        {
-          "title": "Ind vs SL 1st T20I LIVE - Can Sri Lanka challenge favourites India in Rajkot?",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/live-match-blog"
-        },
-        {
-          "title": "India vs Sri Lanka Live Score, 1st T20I: Vaibhav Sooryavanshi, Shreyas Iyer in focus as India take on Sri Lanka",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-1st-t20i-2026-match-today-scorecard-vaibhav-sooryavanshi-saurashtra-cricket-stadium-streaming-cricket-news/liveblog/136949248.cms"
-        }
-      ]
-    },
-    {
-      "title": "श्रीलंका क्रिकेट टीम बनाम भारतीय क्रिकेट टीम के मैच का स्कोरकार्ड",
-      "traffic": "20000+",
-      "published_at": "Tue, 22 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "भारत और श्रीलंका के बीच आज राजकोट में पहला टी-20 मुकाबला",
-          "url": "https://newsonair.gov.in/hi/first-t20-match-between-india-and-sri-lanka-in-rajkot-today/"
-        },
-        {
-          "title": "अभिषेक शर्मा और ईशान किशन के बीच एक दूसरे से आगे निकलने की होड़, इस साल T20I में बनाए हैं सबसे ज्यादा रन",
-          "url": "https://www.indiatv.in/sports/cricket/abhishek-sharma-and-ishan-kishan-lead-the-run-charts-in-t20is-for-2026-race-outdo-2026-12-22-1260934"
-        },
-        {
-          "title": "वैभव सूर्यवंशी रचेंगे इतिहास, श्रीलंका के खिलाफ उतरते ही टूटेगा बड़ा रिकॉर्ड",
-          "url": "https://www.aajtak.in/sports/cricket/story/vaibhav-sooryavanshi-youngest-indian-to-play-international-cricket-bmsp-dskc-2727882-2026-12-22"
-        }
-      ]
-    },
-    {
-      "title": "goa vs mohun bagan",
+      "title": "uidai my aadhaar",
       "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "FC Goa Look to exploit Mohun Bagan SG’s stuttering form",
-          "url": "https://www.indiansuperleague.com/news/fc-goa-look-to-exploit-mohun-bagan-sgs-stuttering-form"
+          "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals to maintain accuracy of database",
+          "url": "https://newsonair.gov.in/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-individuals/"
         },
         {
-          "title": "Goa vs Mohun Bagan: Indian Super League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cw05332pzy3gt"
+          "title": "Aadhaar of dead deactivated: 3 crore switched off, but the pace has slowed",
+          "url": "https://www.newsdrum.in/national/aadhaar-deceased-deactivated-3-crore-clean-up-slowed-12926978"
         },
         {
-          "title": "FC Goa seek defensive solidity against struggling Mohun Bagan",
-          "url": "https://timesofindia.indiatimes.com/city/goa/fc-goa-seek-defensive-solidity-against-struggling-mohun-bagan/articleshow/136932342.cms"
+          "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased people",
+          "url": "https://currentaffairs.decodecivils.com/current-affairs/2026-12-20/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-people-ngj9FtJb1SkAbQethekphXvz/"
         }
       ]
     },
     {
-      "title": "શ્રીલંકા રાષ્ટ્રીય ક્રિકેટ ટીમ વિ. ભારતીય રાષ્ટ્રીય ક્રિકેટ ટીમ મેચનું સ્કોરકાર્ડ",
+      "title": "சீமான்",
       "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "ind vs sl 1st t20 rajkot pitch report weather update",
-          "url": "https://sandesh.com/cricket/news/ind-vs-sl-1st-t20-rajkot-pitch-report-weather-update"
+          "title": "தண்ணீர் இன்றி கருகும் பயிர்கள் : மேலும் ஒரு விவசாயி எடுத்த விபரீத முடிவு!",
+          "url": "https://www.nakkheeran.in/24-by-7-news/crops-withering-due-to-lack-of-water-farmer-takes-a-drastic-step-12936938"
         },
         {
-          "title": "વૈભવ સૂર્યવંશીએ રાજકોટમાં રચ્યો ઈતિહાસ, 15 વર્ષની ઉંમરે ભાર…",
-          "url": "https://www.gujaratsamachar.com/news/sports/vaibhav-suryavanshi-created-history-in-rajkot-became-the-youngest-player-to-play-an-international-match-on-indian-soil-at-the-age-of-15-67388021336"
+          "title": "இவர்கள் எப்படி தமிழக விவசாயிகளைக் காப்பாற்றுவார்கள்? ஸ்டாலின் கேள்வி",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/how-will-they-save-the-farmers-of-tamil-nadu-stalin-asked/4410247"
         },
         {
-          "title": "Video: રાજકોટમાં ક્રિકેટનો જશ્ન, ભારત-શ્રીલંકાની મહાટક્કર, સુરક્ષા માટે પોલીસ સજ્જ",
-          "url": "https://www.gstv.in/news/sports/special-security-arrangement-in-rajkot-before-the-big-cricket-match-village-sp-gave-information"
+          "title": "தண்ணீர் தட்டுப்பாடு: சம்பா பயிர்கள் கருகியதால் மனமுடைந்த விவசாயி தற்கொலை!",
+          "url": "https://www.dinamani.com/all-editions/edition-trichy/tanjore/2026/Dec/22/farmer-dies-by-suicide-heartbroken-over-the-withering-of-his-samba-crops-due-to-water-scarcity"
         }
       ]
     },
     {
-      "title": "இலங்கை தேசிய கிரிக்கெட் அணி - இந்தியா தேசிய கிரிக்கெட் அணி போட்டியின் ஸ்கோர்கார்டு",
-      "traffic": "5000+",
-      "published_at": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "title": "বাংলাদেশ সরকার",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "இன்று முதல் டி20 போட்டியில் இந்தியா-இலங்கை மோதல்.. சொந்தமண்ணில் முதல்முறையாக களமிறங்கும் சூர்யவன்ஷி!",
-          "url": "https://www.puthiyathalaimurai.com/sports/cricket/india-and-sri-lanka-to-clash-in-the-first-t20-match-today-sooryavanshi-to-make-his-debut-on-home-soil"
+          "title": "বিজিবির সেনা কর্মকর্তাদের বিশেষ ম্যাজিস্ট্রেসি ক্ষমতা দেওয়া কী বার্তা দিচ্ছে",
+          "url": "https://www.bbc.com/bengali/articles/c6pvvy3049m7o"
         },
         {
-          "title": "தொடரை வெல்லுமா; டி20 கிரிக்கெட் தொடரின் முதல் போட்டியில் இன்று இந்தியா-இலங்கை மோதல்",
-          "url": "https://www.dinamalar.com/news/india-tamil-news/will-india-win-the-series-india-vs-sri-lanka-in-the-first-match-of-the-t20-cricket-series-today/4410233"
+          "title": "Bangladesh News : শেখ হাসিনার প্রত্যাবর্তন-জল্পনা, আধা-সামরিক বাহিনীকে বড় ক্ষমতা দিল বাংলাদেশ",
+          "url": "https://bengali.abplive.com/news/bangladesh-tarique-rahman-led-government-granted-magistracy-powers-to-paramilitary-forces-amid-sheikh-hasina-s-return-buzz-1202763"
         },
         {
-          "title": "இலங்கையுடன் அடுத்த மோதலில் இந்தியா: இன்று முதல் டி20",
-          "url": "https://www.dinamani.com/sports/cricket/2026/Dec/21/the-first-match-of-the-t20-cricket-series-between-india-and-sri-lanka-takes-place-today-in-rajkot"
+          "title": "হাসিনার শক্ত ঘাঁটিতে অস্থিরতা, পরিস্থিতি নিয়ন্ত্রণে সেনাকে বিশাল ক্ষমতা দিল তারেক সরকার, বিজিবি-র আধিকারিকরাই এবার বাংলাদেশে ম্যাজিস্ট্রেটের দায়িত্বে",
+          "url": "https://www.aajkaal.in/international/tarique-rahman-govt-grants-sweeping-powers-to-the-military-to-curb-lawlessness-bgb-officers-to-now-serve-as-magistrates-in-bangladesh-525018"
         }
       ]
     },
     {
-      "title": "இலங்கை - இந்தியா",
+      "title": "ஜீவா",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 05:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "বিচারক",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "নতুন বেতনকাঠামোয় দ্বিগুণ বেতন পাবেন বিচারকরা, কার্যকর ১ জুলাই থেকে",
-          "url": "https://thedailycampus.com/government/288388"
+          "title": "‘உன்னாலே உன்னாலே’ வினய்யா இது? ஆளே மாறிட்டாரே… முதல் பட வாய்ப்பு கொடுத்த ஜீவா பற்றி மனம் திறந்த நடிகர்!",
+          "url": "https://tamil.oneindia.com/entertainment/unnale-unnale-vinay-he-looks-completely-different-the-actor-opens-up-about-jeeva-opportunity-855189.html"
         },
         {
-          "title": "বিচারকদের নতুন বেতনকাঠামা, পেনশনেও বড় সুবিধা",
-          "url": "https://www.ittefaq.com.bd/827622/%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AC%E0%A7%87%E0%A6%A4%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%BE%E0%A6%AE%E0%A6%BE-%E0%A6%AA%E0%A7%87%E0%A6%A8%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%93-%E0%A6%AC%E0%A7%9C-%E0%A6%B8%E0%A7%81%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE"
+          "title": "சினிமாவுக்கு வரும் எண்ணமே இல்ல.. கார்ப்பரேட் வேலையில் இருந்த வினய் ஹீரோவான கதை!",
+          "url": "https://tamil.filmibeat.com/interview/actor-vinay-talks-about-becoming-a-hero-in-unnale-unnale-movie-in-an-interview-188751.html"
         },
         {
-          "title": "২ হাজার ৩০০ বিচারকের বেতন বাড়ছে, গেজেট প্রকাশ",
-          "url": "https://dhakamail.com/national/350447"
+          "title": "பூ உறங்க... தகப்பன் பட பாடல் வெளியீடு!",
+          "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/21/poo-uranga-song-from-the-film-thagappan-released-jiiva"
+        }
+      ]
+    },
+    {
+      "title": "स्टॉक",
+      "traffic": "2000+",
+      "published_at": "Tue, 22 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "महंगे कच्चे तेल से टूटे पेंट, टायर और एविएशन शेयर, Oil India से Asian Paints तक भारी दबाव",
+          "url": "https://www.tv9hindi.com/business/asian-paints-indigo-tyre-paint-aviation-stocks-fall-as-brent-crude-oil-holds-above-90-dollars-4000272.html"
+        },
+        {
+          "title": "Lower Circuit Stocks: आज शेयर बाजार में एक साथ 6 शेयरों में क्यों लगा 20% का लोअर सर्किट?",
+          "url": "https://hindi.moneycontrol.com/news/markets/lower-circuit-stocks-today-six-stocks-hit-lower-circuit-after-falling-20-percent-2490912.html"
+        },
+        {
+          "title": "2027 के लिए Life Science Tools और Diagnostics के 6 शीर्ष स्टॉक: Bank of America",
+          "url": "https://hi.investing.com/news/stock-market-news/article-796702"
+        }
+      ]
+    },
+    {
+      "title": "mahindra beacon car",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Production Mahindra BE.07 Named Beacon; 7-Seat EV To Debut On January 11",
+          "url": "https://www.carandbike.com/news/production-mahindra-be07-named-beacon-7seat-ev-to-debut-on-january-11-4655314"
+        },
+        {
+          "title": "Mahindra's 2027 Product Launches: Beacon SUV & More",
+          "url": "https://thecsrjournal.in/mahindra-plans-major-product-launches-for-2027-including-beacon-electric-suv-scorpio-lifestyler-pickup-and-vision-s-suv"
+        },
+        {
+          "title": "Mahindra Announces Big Launch In February: Vision S Loading",
+          "url": "https://www.cartoq.com/car-news/mahindra-vision-s-launch-february-2027/"
+        }
+      ]
+    },
+    {
+      "title": "श्रीनगर - लेह हाईवे",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "कश्मीर में हिमस्खलन का कहर, LoC के पास एक जवान शहीद, दूसरा गंभीर रूप से घायल, सोनमर्ग में भी बर्फीले तूफान",
+          "url": "https://www.indiatv.in/jammu-and-kashmir/avalanche-in-kashmir-soldier-martyred-near-loc-another-critically-injured-sonamarg-snowstorm-2026-12-22-1260965"
+        },
+        {
+          "title": "बीते 24 घंटों में आए 3 बर्फीले तूफान, राहत की बात यह कि कोई जनहानि नहीं हुई",
+          "url": "https://www.aajtak.in/short-videos/video/three-avalanches-hit-in-24-hours-no-casualties-reported-so-far-ytvd-2728295-2026-12-22"
+        },
+        {
+          "title": "अमेरिका में बर्फीले तूफान से 548 फ्लाइट्स कैंसिल: अनंतनाग में बर्फ के बीच दौड़ी वंदे भारत; दुनियाभर में बर्...",
+          "url": "https://www.bhaskar.com/g/international/news/vande-bharat-train-anantnag-snowfall-kashmir-us-storm-flights-update-140062765.html"
+        }
+      ]
+    },
+    {
+      "title": "गीत",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 05:50:00 -0800",
+      "news": [
+        {
+          "title": "Arvind Akela Kallu Bhojpuri Song: अरविंद अकेला कल्लू और सपना चौहान के भोजपुरी सॉन्ग 'बंदूक' ने उड़ाया गर्दा, शिल्पी राज की आवाज की धूम",
+          "url": "https://ndtv.in/bhojpuri-cinema/arvind-akela-kallu-sapna-chauhan-bhojpuri-song-bandook-video-viral-shilpi-raj-voice-kallu-south-hero-look-won-hearts-12498613"
+        },
+        {
+          "title": "कर्नाटक में राज्य का अलग झंडा रखने का विधेयक पारित, राष्ट्रीय ध्वज से नीचे फहराया जाएगा",
+          "url": "https://www.bbc.com/hindi/articles/c64ggx4emg50o"
+        },
+        {
+          "title": "कर्नाटक विधानसभा ने राजकीय ध्वज, प्रतीक चिह्न और गीत को दी कानूनी मान्यता | Tap to know more | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%95%E0%A4%B0-%E0%A4%A8-%E0%A4%9F%E0%A4%95-%E0%A4%B5-%E0%A4%A7-%E0%A4%A8%E0%A4%B8%E0%A4%AD--%E0%A4%A8--%E0%A4%B0-%E0%A4%9C%E0%A4%95-%E0%A4%AF-%E0%A4%AA-%E0%A4%B0%E0%A4%A4-%E0%A4%95---%E0%A4%95--%E0%A4%95-%E0%A4%A8-%E0%A4%A8--%E0%A4%AE-%E0%A4%A8-%E0%A4%AF%E0%A4%A4--%E0%A4%A6--1797870469916"
+        }
+      ]
+    },
+    {
+      "title": "motilal oswal buy stock picks",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 05:50:00 -0800",
+      "news": [
+        {
+          "title": "HDFC Securities initiates coverage on Coforge with Buy rating. Check target price, upside potential",
+          "url": "https://m.economictimes.com/markets/stocks/news/hdfc-securities-initiates-coverage-on-coforge-with-buy-rating-check-target-price-upside-potential/articleshow/136808934.cms"
+        },
+        {
+          "title": "High dividend IT stock: HDFC Securities sees 17% return, calls it India's highest-quality IT growth engine - Do you own?",
+          "url": "https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html"
+        },
+        {
+          "title": "25% Upside In Coforge Shares? Motilal Oswal Bets On AI Boom, Says $5 Billion Revenue Target Is Ahead Of Plan",
+          "url": "https://www.ndtvprofit.com/markets/25-percent-upside-in-coforge-shares-motilal-oswal-bets-on-ai-boom-says-5-billion-revenue-target-is-ahead-of-plan-it-stocks-today-bse-nse-sensex-today-12498276"
         }
       ]
     }
