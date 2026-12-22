@@ -2,11 +2,87 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T17:41:23.885393+00:00",
+  "fetched_at": "2026-12-22T18:46:26.760564+00:00",
   "trends": [
     {
-      "title": "pyaar ka pressure cooker",
+      "title": "freida pinto",
       "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 10:30:00 -0800",
+      "news": [
+        {
+          "title": "‘Unaccustomed Earth’ series review: Freida Pinto and Siddharth fail to generate heat",
+          "url": "https://www.thehindu.com/entertainment/movies/unaccustomed-earth-series-review-freida-pinto-siddharth-jhumpa-lahiri-netflix-adaptation/article71840993.ece"
+        },
+        {
+          "title": "Netflix’s New 8-Part #1 Bestselling Book Adaptation With Strong RT Score Is Instantly A Global Streaming Hit",
+          "url": "https://screenrant.com/unaccustomed-earth-netflix-streaming-success-december-2026/"
+        },
+        {
+          "title": "Unaccustomed Earth Ending Explained: Where Do Parul and Amit Go from Here?",
+          "url": "https://www.netflix.com/tudum/articles/unaccustomed-earth-ending-explained"
+        }
+      ]
+    },
+    {
+      "title": "sukesh chandrasekhar",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 -0800",
+      "news": [
+        {
+          "title": "Nora Fatehi to record statement virtually from Dubai Consulate in Rs 200-crore extortion case",
+          "url": "https://www.aninews.in/news/national/general-news/nora-fatehi-to-record-statement-virtually-from-dubai-consulate-in-rs-200-crore-extortion-case20261221214224/"
+        },
+        {
+          "title": "Court allows Nora Fatehi to testify virtually in Sukesh case",
+          "url": "https://www.rediff.com/news/commentary/2026/dec/21/court-allows-nora-fatehi-to-testify-virtually-in-sukesh-case/c0dddb2dc42bf35aaedac9b33804bd1c"
+        },
+        {
+          "title": "'Technology has made boundaries non-relevant': Delhi court lets actor Nora Fatehi testify virtually from Dubai",
+          "url": "https://www.ptinews.com/story/entertainment/technology-has-made-boundaries-non-relevant-delhi-court-lets-actor-nora-fatehi-testify-virtually-from-dubai/4380677"
+        }
+      ]
+    },
+    {
+      "title": "supercoppa italiana",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 -0800",
+      "news": [
+        {
+          "title": "Più soldi a chi vince, è cambiato tutto: Inter e Lazio, quanto paga portarsi a casa la Supercoppa",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/22-12-2026/supercoppa-italiana-quanto-vale-vincerla-il-montepremi-e-le-cifre-in-palio.shtml"
+        },
+        {
+          "title": "Lazio, Zaccagni: \"Siamo tranquilli. Ci tappiamo le orecchie, come dopo il Mantova\"",
+          "url": "https://www.tuttomercatoweb.com/serie-a/lazio-zaccagni-siamo-tranquilli-tappiamo-orecchie-mantova-2306396"
+        },
+        {
+          "title": "L’albo d’oro della Supercoppa Italiana: l’Inter può agganciare la Juventus in vetta",
+          "url": "https://www.fanpage.it/sport/calcio/lalbo-doro-della-supercoppa-italiana-linter-puo-agganciare-la-juventus-in-vetta/"
+        }
+      ]
+    },
+    {
+      "title": "सोना चांदी",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 -0800",
+      "news": [
+        {
+          "title": "Gold-Silver More Crash: और कितना टूटेगी चांदी? आज खुलते ही बड़ी गिरावट... सोना भी हुआ सस्ता",
+          "url": "https://www.aajtak.in/business/utility/photo/silver-price-more-crash-from-high-on-22nd-december-10-gram-24-karat-gold-rate-also-plunges-check-update-tutc-2727927-2026-12-22"
+        },
+        {
+          "title": "आज फिर सस्ता हुआ सोना, कीमतों में आई गिरावट- चेक करें सर्राफा बाजार की ताजा कीमतें",
+          "url": "https://www.indiatv.in/paisa/business/gold-gets-cheaper-again-today-prices-see-a-decline-check-the-latest-rates-in-the-bullion-market-2026-12-21-1260880"
+        },
+        {
+          "title": "भारत के प्रमुख शहरों में आज सोने की कीमतों की सूची आई सामने | हैदराबाद में 22 कैरेट सोने की कीमत ₹12,703/ग्राम है | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%95--%E0%A4%AA-%E0%A4%B0%E0%A4%AE-%E0%A4%96-%E0%A4%B6%E0%A4%B9%E0%A4%B0---%E0%A4%AE---%E0%A4%86%E0%A4%9C-%E0%A4%B8-%E0%A4%A8--%E0%A4%95--%E0%A4%95-%E0%A4%AE%E0%A4%A4---%E0%A4%95--%E0%A4%B8-%E0%A4%9A--%E0%A4%86%E0%A4%88-%E0%A4%B8-%E0%A4%AE%E0%A4%A8--1797910285758"
+        }
+      ]
+    },
+    {
+      "title": "pyaar ka pressure cooker",
+      "traffic": "500+",
       "published_at": "Tue, 22 Dec 2026 09:10:00 -0800",
       "news": [
         {
@@ -14,12 +90,12 @@
           "url": "https://www.indiaforums.com/article/farrhana-bhatt-to-make-a-special-appearance-on-pyaar-ka-pressure-cooker-with-karanveer-mehra_237434"
         },
         {
-          "title": "‘Pyaar Ka Pressure Cooker’: JioHotstar, COLORS host couples’ event with Karan Veer Mehra",
-          "url": "https://mediabrief.com/pyaar-ka-pressure-cooker-jiohotstar-colors-host-couples-event-with-karan-veer-mehra/"
+          "title": "Shilpa Shetty On Marriage After 17 Years With Raj Kundra: 'You Have To Keep Working On It'",
+          "url": "https://www.ndtv.com/lifestyle/shilpa-shetty-on-marriage-after-17-years-with-raj-kundra-you-have-to-keep-working-on-it-12490503"
         },
         {
-          "title": "After 'BB 20', Shilpa Shetty Brings 'Pyaar Ka Pressure Cooker', All About The Show And Its Couples",
-          "url": "https://www.bollywoodshaadis.com/articles/pyaar-ka-pressure-cooker-about-the-show-and-the-contestants-87880"
+          "title": "Bollywood Roundup: Shilpa Shetty, Priyanka Chopra, Nimrat Kaur, and more…",
+          "url": "https://indianewengland.com/bollywood-roundup-shilpa-shetty-priyanka-chopra-nimrat-kaur-and-more/"
         }
       ]
     },
@@ -43,27 +119,8 @@
       ]
     },
     {
-      "title": "सोना चांदी भाव",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "Gold-Silver More Crash: और कितना टूटेगी चांदी? आज खुलते ही बड़ी गिरावट... सोना भी हुआ सस्ता",
-          "url": "https://www.aajtak.in/business/utility/photo/silver-price-more-crash-from-high-on-22nd-december-10-gram-24-karat-gold-rate-also-plunges-check-update-tutc-2727927-2026-12-22"
-        },
-        {
-          "title": "आज फिर सस्ता हुआ सोना, कीमतों में आई गिरावट- चेक करें सर्राफा बाजार की ताजा कीमतें",
-          "url": "https://www.indiatv.in/paisa/business/gold-gets-cheaper-again-today-prices-see-a-decline-check-the-latest-rates-in-the-bullion-market-2026-12-21-1260880"
-        },
-        {
-          "title": "भारत के प्रमुख शहरों में आज सोने की कीमतों की सूची आई सामने | हैदराबाद में 22 कैरेट सोने की कीमत ₹12,703/ग्राम है | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%95--%E0%A4%AA-%E0%A4%B0%E0%A4%AE-%E0%A4%96-%E0%A4%B6%E0%A4%B9%E0%A4%B0---%E0%A4%AE---%E0%A4%86%E0%A4%9C-%E0%A4%B8-%E0%A4%A8--%E0%A4%95--%E0%A4%95-%E0%A4%AE%E0%A4%A4---%E0%A4%95--%E0%A4%B8-%E0%A4%9A--%E0%A4%86%E0%A4%88-%E0%A4%B8-%E0%A4%AE%E0%A4%A8--1797910285758"
-        }
-      ]
-    },
-    {
       "title": "bigg boss double trouble winner",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Tue, 22 Dec 2026 08:40:00 -0800",
       "news": [
         {
@@ -100,27 +157,8 @@
       ]
     },
     {
-      "title": "mc stan bigg boss winner",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 08:30:00 -0800",
-      "news": [
-        {
-          "title": "MC Stan Deletes Bigg Boss 16 Posts",
-          "url": "https://www.missmalini.com/tags/mc-stan-deletes-bigg-boss-16-posts"
-        },
-        {
-          "title": "Did Salman Khan's 'MC Stan Ki Waat Laga Di' Remark To Yung DSA Upset The Rapper? BB 16 Winner Deletes Posts",
-          "url": "https://www.news18.com/movies/television/did-salman-khans-mc-stan-ki-waat-laga-di-remark-to-yung-dsa-upset-the-rapper-bb-16-winner-deletes-posts-10477699.html"
-        },
-        {
-          "title": "Cut, copy, paste: Bigg Boss 20 winner Yung DSA sports an outfit similar to Bigg Boss 16 winner MC Stan's",
-          "url": "https://www.ibtimes.co.in/mc-stan-deletes-instagram-posts-salman-khan-fans-notice-bigg-boss-20-winner-yung-dsa-copying-his-909320"
-        }
-      ]
-    },
-    {
       "title": "mufg ipo allotment status",
-      "traffic": "2000+",
+      "traffic": "20000+",
       "published_at": "Tue, 22 Dec 2026 08:30:00 -0800",
       "news": [
         {
@@ -138,59 +176,21 @@
       ]
     },
     {
-      "title": "green card",
-      "traffic": "200+",
+      "title": "mc stan bigg boss winner",
+      "traffic": "5000+",
       "published_at": "Tue, 22 Dec 2026 08:30:00 -0800",
       "news": [
         {
-          "title": "Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states"
+          "title": "MC Stan Deletes Bigg Boss 16 Posts",
+          "url": "https://www.missmalini.com/tags/mc-stan-deletes-bigg-boss-16-posts"
         },
         {
-          "title": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
-          "url": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html"
+          "title": "Did Salman Khan's 'MC Stan Ki Waat Laga Di' Remark To Yung DSA Upset The Rapper? BB 16 Winner Deletes Posts",
+          "url": "https://www.news18.com/movies/television/did-salman-khans-mc-stan-ki-waat-laga-di-remark-to-yung-dsa-upset-the-rapper-bb-16-winner-deletes-posts-10477699.html"
         },
         {
-          "title": "No Conceivable Legal Basis: White House Targeting of Somali Refugees",
-          "url": "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/"
-        }
-      ]
-    },
-    {
-      "title": "northern lights",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "Will we ever be able to accurately predict the northern lights?",
-          "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights"
-        },
-        {
-          "title": "G1 Watch for 20-21 December UTC-Days",
-          "url": "http://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days"
-        },
-        {
-          "title": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to s",
-          "url": "https://m.economictimes.com/news/international/world-news/northern-lights-forecast-want-to-spot-the-aurora-across-the-us-find-out-where-to-look-when-to-step-outside-how-to-improve-your-chances/articleshow/136921216.cms"
-        }
-      ]
-    },
-    {
-      "title": "india women's national cricket team vs south africa women's national cricket team",
-      "traffic": "200000+",
-      "published_at": "Tue, 22 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "Ball by Ball Commentary & Live Score - SA-W vs IND-W, 3rd ODI",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-odi-1543895/ball-by-ball-commentary"
-        },
-        {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/169761/player/1448809/batting?inningsId=1"
-        },
-        {
-          "title": "Shafali Verma and Richa Ghosh Sum Up Commanding Cape Town Win",
-          "url": "https://www.bcci.tv/videos/s-shafali-verma-and-richa-ghosh-sum-up-commanding-cape-town-win-q1kc7o"
+          "title": "MC Stan Throws Bigg Boss 16 Trophy Into Toilet, Deletes His Reality Show Photos From Instagram",
+          "url": "https://www.bollywoodbubble.com/tv/bigg-boss/mc-stan-throws-bigg-boss-16-trophy-into-toilet-deletes-his-reality-show-photos-from-instagram/"
         }
       ]
     }
