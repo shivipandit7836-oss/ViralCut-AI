@@ -2,195 +2,187 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T14:47:54.794396+00:00",
+  "fetched_at": "2026-12-22T15:45:21.482270+00:00",
   "trends": [
     {
-      "title": "janith liyanage",
+      "title": "ప్రగతి",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "ఆ వాన పాట వల్లే హీరోయిన్‌గా సినిమాలు చేయడం మానేశా.. కారణం చెప్పిన టాలీవుడ్ నటి ప్రగతి..",
+          "url": "https://tv9telugu.com/entertainment/actress-pragathi-reveals-why-she-left-heroine-roles-in-movies-1985652.html"
+        }
+      ]
+    },
+    {
+      "title": "t20 world cup",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 07:30:00 -0800",
+      "news": [
+        {
+          "title": "Pakistan shine in white-ball format in 2026 despite T20 World Cup debacle",
+          "url": "https://www.samaa.tv/2087362736-pakistan-shine-in-white-ball-format-in-2026-despite-t20-world-cup-debacle-pakistan-news"
+        },
+        {
+          "title": "Gavaskar recalls Virat Kohli’s incredible MCG knock and his most animated celebration",
+          "url": "https://www.ap7am.com/en/141931/gavaskar-recalls-virat-kohlis-incredible-mcg-knock-and-his-most-animated-celebration"
+        },
+        {
+          "title": "'No Cardio Needed': Gavaskar on Virat Kohli's MCG Magic Against Pakistan",
+          "url": "https://www.rediff.com/cricket/report/no-cardio-needed-sunil-gavaskar-recalls-virat-kohlis-mcg-magic-against-pakistan-in-t20-world-cup-2022/20261222.htm"
+        }
+      ]
+    },
+    {
+      "title": "live cricket match today",
+      "traffic": "2000+",
+      "published_at": "Tue, 22 Dec 2026 07:20:00 -0800",
+      "news": [
+        {
+          "title": "THAI vs PHI, 2nd T20I, Philippines tour of Thailand, 2026 - Commentary",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/185805/thai-vs-phi-2nd-t20i-philippines-tour-of-thailand-2026"
+        },
+        {
+          "title": "Full Scorecard of Thailand vs Philippines 1st T20I 2026 - Score Report | ESPN.com",
+          "url": "https://www.espn.com/cricket/series/24937/scorecard/1567472/thailand-vs-philippines-1st-t20i-24937"
+        },
+        {
+          "title": "Cricket match player highlights | THAI vs PHI, Final, Thailand T20I Tri-Series, 2026",
+          "url": "https://www.cricbuzz.com/player-match-highlights/185804/2/2237/bowling"
+        }
+      ]
+    },
+    {
+      "title": "mohun bagan",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 07:20:00 -0800",
+      "news": [
+        {
+          "title": "গোয়ার বিরুদ্ধে প্রথম একাদশে হয়তো মিগুয়েল",
+          "url": "https://www.anandabazar.com/sports/football/miguel-figueira-is-strongly-positioned-to-start-for-mohun-bagan-against-fc-goa-on-tuesday-in-isl-clash-prnt/cid/1734453"
+        },
+        {
+          "title": "আজ গোয়ার বিরুদ্ধে দলে থাকতে পারেন আপুইয়া, জয়ে ফিরতে পরীক্ষা-নিরীক্ষার পথে মোহনবাগান কোচ",
+          "url": "https://www.sangbadpratidin.in/sports/football/isl-2026-27-mohun-bagan-to-face-fc-goa-today/pid/1485350/"
+        },
+        {
+          "title": "গোয়ায় তিন পয়েন্ট নিয়ে বড়দিনের ছুটিতে যেতে মরিয়া প্য়ানোস",
+          "url": "https://www.etvbharat.com/bn/sports/mohun-bagan-sg-to-face-fc-goa-in-isl-before-christmas-wbs26122104364"
+        }
+      ]
+    },
+    {
+      "title": "harmanpreet kaur",
+      "traffic": "5000+",
+      "published_at": "Tue, 22 Dec 2026 07:10:00 -0800",
+      "news": [
+        {
+          "title": "Mandhana becomes top-ranked ODI batter, Matthews leads allrounders' rankings",
+          "url": "https://www.cricinfo.com/story/icc-rankings-smriti-mandhana-hayley-matthews-phoebe-litchfield-ellyse-perry-harmanpreet-kaur-rise-1567986"
+        },
+        {
+          "title": "Smriti Mandhana shoots to top of ICC Women’s ODI batting rankings",
+          "url": "https://sportstar.thehindu.com/cricket/womens-cricket/latest-icc-womens-rankings-smriti-mandhana-harmanpreet-kaur/article71844368.ece"
+        },
+        {
+          "title": "ICC Women's ODI Rankings: Smriti Mandhana Gets a Major Boost, Check What's Changed",
+          "url": "https://www.jagranjosh.com/general-knowledge/icc-womens-odi-rankings-smriti-mandhana-1820015137-1"
+        }
+      ]
+    },
+    {
+      "title": "juhi bhatt",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 07:10:00 -0800",
+      "news": [
+        {
+          "title": "'She Said Yes!': Ranveer Allahbadia Announces Engagement To Juhi Bhatt, See 1st Pics From Dreamy Finland Proposal",
+          "url": "https://www.ndtv.com/entertainment/she-said-yes-ranveer-allahbadia-announces-engagement-to-juhi-bhatt-see-1st-pics-from-dreamy-finland-proposal-12500258"
+        },
+        {
+          "title": "Ranveer Allahbadia proposes to girlfriend Juhi Bhatt: ‘She said yes’ | Trending",
+          "url": "https://www.hindustantimes.com/trending/ranveer-allahbadia-proposes-to-girlfriend-juhi-bhatt-she-said-yes-101797951036662.html"
+        },
+        {
+          "title": "Allahbadia gets engaged to actor Bhatt under Finland's northern lights",
+          "url": "https://www.newsbytesapp.com/news/entertainment/allahbadia-gets-engaged-to-actor-bhatt-under-finlands-northern-lights/tldr"
+        }
+      ]
+    },
+    {
+      "title": "vaibhav suryavanshi",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 07:10:00 -0800",
+      "news": [
+        {
+          "title": "Cricbuzz Live: India opt to bowl | Sooryavanshi in the XI! | IND vs SL, 1st T20I",
+          "url": "https://m.cricbuzz.com/cricket-videos/225749/cricbuzz-live-india-opt-to-bowl-sooryavanshi-in-the-xi-ind-vs-sl-1st-t20i"
+        },
+        {
+          "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-1st-t20i-vaibhav-sooryavanshi-makes-home-t20i-debut-as-india-bowl-first-1568047"
+        },
+        {
+          "title": "'Jealous Of Sooryavanshi?' Iyer Faces Backlash",
+          "url": "https://www.rediff.com/cricket/report/jealous-of-sooryavanshi-iyer-faces-backlash/20261222.htm"
+        }
+      ]
+    },
+    {
+      "title": "dasun shanaka",
       "traffic": "10000+",
-      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 07:00:00 -0800",
       "news": [
         {
           "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/151635/player/13694/bowling?inningsId=2"
+          "url": "https://www.cricbuzz.com/player-match-performance/match/151635/player/8422/batting?inningsId=1"
         },
         {
-          "title": "Watch: Virat Kohli falls for 11 as Dilshan Madushanka strikes in IND vs SL 2nd ODI",
-          "url": "https://www.cricketwinner.com/cricket-news/virat-kohli-out-11-dilshan-madushanka-ind-vs-sl-2nd-odi/"
+          "title": "Shanaka's consistency finally matches his talent",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-3rd-odi-dasun-shanaka-s-consistency-finally-matches-his-talent-1567730"
         },
         {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/151624/player/1413/batting"
+          "title": "273*(259): The best of Shubman Gill-Virat Kohli's record stand in the chase",
+          "url": "https://www.bcci.tv/videos/s-273259-the-best-of-shubman-gill-virat-kohlis-record-stand-in-the-chase-5gtlr7"
         }
       ]
     },
     {
-      "title": "uidai my aadhaar",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
-      "news": [
-        {
-          "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals to maintain accuracy of database",
-          "url": "https://newsonair.gov.in/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-individuals/"
-        },
-        {
-          "title": "Aadhaar of dead deactivated: 3 crore switched off, but the pace has slowed",
-          "url": "https://www.newsdrum.in/national/aadhaar-deceased-deactivated-3-crore-clean-up-slowed-12926978"
-        },
-        {
-          "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased people",
-          "url": "https://currentaffairs.decodecivils.com/current-affairs/2026-12-20/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-people-ngj9FtJb1SkAbQethekphXvz/"
-        }
-      ]
-    },
-    {
-      "title": "சீமான்",
+      "title": "শ্রীলঙ্কা জাতীয় ক্রিকেট দল বনাম ভারত জাতীয় ক্রিকেট দল",
       "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 07:00:00 -0800",
       "news": [
         {
-          "title": "தண்ணீர் இன்றி கருகும் பயிர்கள் : மேலும் ஒரு விவசாயி எடுத்த விபரீத முடிவு!",
-          "url": "https://www.nakkheeran.in/24-by-7-news/crops-withering-due-to-lack-of-water-farmer-takes-a-drastic-step-12936938"
+          "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-1st-t20i-vaibhav-sooryavanshi-makes-home-t20i-debut-as-india-bowl-first-1568047"
         },
         {
-          "title": "இவர்கள் எப்படி தமிழக விவசாயிகளைக் காப்பாற்றுவார்கள்? ஸ்டாலின் கேள்வி",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/how-will-they-save-the-farmers-of-tamil-nadu-stalin-asked/4410247"
+          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international"
         },
         {
-          "title": "தண்ணீர் தட்டுப்பாடு: சம்பா பயிர்கள் கருகியதால் மனமுடைந்த விவசாயி தற்கொலை!",
-          "url": "https://www.dinamani.com/all-editions/edition-trichy/tanjore/2026/Dec/22/farmer-dies-by-suicide-heartbroken-over-the-withering-of-his-samba-crops-due-to-water-scarcity"
+          "title": "Not just Vaibhav; there are 11 players in Team India: Shreyas Iyer",
+          "url": "http://www.cricbuzz.com/cricket-videos/225694/not-just-vaibhav-there-are-11-players-in-team-india-shreyas-iyer"
         }
       ]
     },
     {
-      "title": "বাংলাদেশ সরকার",
+      "title": "new domestic lpg connections resumed",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 07:00:00 -0800",
       "news": [
         {
-          "title": "বিজিবির সেনা কর্মকর্তাদের বিশেষ ম্যাজিস্ট্রেসি ক্ষমতা দেওয়া কী বার্তা দিচ্ছে",
-          "url": "https://www.bbc.com/bengali/articles/c6pvvy3049m7o"
+          "title": "New LPG connections resume with 10-kg cylinders, but they will cost more",
+          "url": "https://www.business-standard.com/economy/news/new-lpg-connections-resume-10-kg-cylinders-they-cost-more-126122200565_1.html"
         },
         {
-          "title": "Bangladesh News : শেখ হাসিনার প্রত্যাবর্তন-জল্পনা, আধা-সামরিক বাহিনীকে বড় ক্ষমতা দিল বাংলাদেশ",
-          "url": "https://bengali.abplive.com/news/bangladesh-tarique-rahman-led-government-granted-magistracy-powers-to-paramilitary-forces-amid-sheikh-hasina-s-return-buzz-1202763"
+          "title": "New LPG Connections Resume With 10-Kg Cylinders, But Refills Will Cost More",
+          "url": "https://english.gujaratsamachar.com/news/national/new-lpg-connections-resume-with-10-kg-cylinders-but-refills-will-cost-more-80068197932"
         },
         {
-          "title": "হাসিনার শক্ত ঘাঁটিতে অস্থিরতা, পরিস্থিতি নিয়ন্ত্রণে সেনাকে বিশাল ক্ষমতা দিল তারেক সরকার, বিজিবি-র আধিকারিকরাই এবার বাংলাদেশে ম্যাজিস্ট্রেটের দায়িত্বে",
-          "url": "https://www.aajkaal.in/international/tarique-rahman-govt-grants-sweeping-powers-to-the-military-to-curb-lawlessness-bgb-officers-to-now-serve-as-magistrates-in-bangladesh-525018"
-        }
-      ]
-    },
-    {
-      "title": "ஜீவா",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 06:20:00 -0800",
-      "news": [
-        {
-          "title": "‘உன்னாலே உன்னாலே’ வினய்யா இது? ஆளே மாறிட்டாரே… முதல் பட வாய்ப்பு கொடுத்த ஜீவா பற்றி மனம் திறந்த நடிகர்!",
-          "url": "https://tamil.oneindia.com/entertainment/unnale-unnale-vinay-he-looks-completely-different-the-actor-opens-up-about-jeeva-opportunity-855189.html"
-        },
-        {
-          "title": "சினிமாவுக்கு வரும் எண்ணமே இல்ல.. கார்ப்பரேட் வேலையில் இருந்த வினய் ஹீரோவான கதை!",
-          "url": "https://tamil.filmibeat.com/interview/actor-vinay-talks-about-becoming-a-hero-in-unnale-unnale-movie-in-an-interview-188751.html"
-        },
-        {
-          "title": "பூ உறங்க... தகப்பன் பட பாடல் வெளியீடு!",
-          "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/21/poo-uranga-song-from-the-film-thagappan-released-jiiva"
-        }
-      ]
-    },
-    {
-      "title": "स्टॉक",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "महंगे कच्चे तेल से टूटे पेंट, टायर और एविएशन शेयर, Oil India से Asian Paints तक भारी दबाव",
-          "url": "https://www.tv9hindi.com/business/asian-paints-indigo-tyre-paint-aviation-stocks-fall-as-brent-crude-oil-holds-above-90-dollars-4000272.html"
-        },
-        {
-          "title": "Lower Circuit Stocks: आज शेयर बाजार में एक साथ 6 शेयरों में क्यों लगा 20% का लोअर सर्किट?",
-          "url": "https://hindi.moneycontrol.com/news/markets/lower-circuit-stocks-today-six-stocks-hit-lower-circuit-after-falling-20-percent-2490912.html"
-        },
-        {
-          "title": "2027 के लिए Life Science Tools और Diagnostics के 6 शीर्ष स्टॉक: Bank of America",
-          "url": "https://hi.investing.com/news/stock-market-news/article-796702"
-        }
-      ]
-    },
-    {
-      "title": "mahindra beacon car",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "Production Mahindra BE.07 Named Beacon; 7-Seat EV To Debut On January 11",
-          "url": "https://www.carandbike.com/news/production-mahindra-be07-named-beacon-7seat-ev-to-debut-on-january-11-4655314"
-        },
-        {
-          "title": "Mahindra's 2027 Product Launches: Beacon SUV & More",
-          "url": "https://thecsrjournal.in/mahindra-plans-major-product-launches-for-2027-including-beacon-electric-suv-scorpio-lifestyler-pickup-and-vision-s-suv"
-        },
-        {
-          "title": "Mahindra Announces Big Launch In February: Vision S Loading",
-          "url": "https://www.cartoq.com/car-news/mahindra-vision-s-launch-february-2027/"
-        }
-      ]
-    },
-    {
-      "title": "श्रीनगर - लेह हाईवे",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "कश्मीर में हिमस्खलन का कहर, LoC के पास एक जवान शहीद, दूसरा गंभीर रूप से घायल, सोनमर्ग में भी बर्फीले तूफान",
-          "url": "https://www.indiatv.in/jammu-and-kashmir/avalanche-in-kashmir-soldier-martyred-near-loc-another-critically-injured-sonamarg-snowstorm-2026-12-22-1260965"
-        },
-        {
-          "title": "बीते 24 घंटों में आए 3 बर्फीले तूफान, राहत की बात यह कि कोई जनहानि नहीं हुई",
-          "url": "https://www.aajtak.in/short-videos/video/three-avalanches-hit-in-24-hours-no-casualties-reported-so-far-ytvd-2728295-2026-12-22"
-        },
-        {
-          "title": "अमेरिका में बर्फीले तूफान से 548 फ्लाइट्स कैंसिल: अनंतनाग में बर्फ के बीच दौड़ी वंदे भारत; दुनियाभर में बर्...",
-          "url": "https://www.bhaskar.com/g/international/news/vande-bharat-train-anantnag-snowfall-kashmir-us-storm-flights-update-140062765.html"
-        }
-      ]
-    },
-    {
-      "title": "गीत",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 05:50:00 -0800",
-      "news": [
-        {
-          "title": "Arvind Akela Kallu Bhojpuri Song: अरविंद अकेला कल्लू और सपना चौहान के भोजपुरी सॉन्ग 'बंदूक' ने उड़ाया गर्दा, शिल्पी राज की आवाज की धूम",
-          "url": "https://ndtv.in/bhojpuri-cinema/arvind-akela-kallu-sapna-chauhan-bhojpuri-song-bandook-video-viral-shilpi-raj-voice-kallu-south-hero-look-won-hearts-12498613"
-        },
-        {
-          "title": "कर्नाटक में राज्य का अलग झंडा रखने का विधेयक पारित, राष्ट्रीय ध्वज से नीचे फहराया जाएगा",
-          "url": "https://www.bbc.com/hindi/articles/c64ggx4emg50o"
-        },
-        {
-          "title": "कर्नाटक विधानसभा ने राजकीय ध्वज, प्रतीक चिह्न और गीत को दी कानूनी मान्यता | Tap to know more | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%95%E0%A4%B0-%E0%A4%A8-%E0%A4%9F%E0%A4%95-%E0%A4%B5-%E0%A4%A7-%E0%A4%A8%E0%A4%B8%E0%A4%AD--%E0%A4%A8--%E0%A4%B0-%E0%A4%9C%E0%A4%95-%E0%A4%AF-%E0%A4%AA-%E0%A4%B0%E0%A4%A4-%E0%A4%95---%E0%A4%95--%E0%A4%95-%E0%A4%A8-%E0%A4%A8--%E0%A4%AE-%E0%A4%A8-%E0%A4%AF%E0%A4%A4--%E0%A4%A6--1797870469916"
-        }
-      ]
-    },
-    {
-      "title": "motilal oswal buy stock picks",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 05:50:00 -0800",
-      "news": [
-        {
-          "title": "HDFC Securities initiates coverage on Coforge with Buy rating. Check target price, upside potential",
-          "url": "https://m.economictimes.com/markets/stocks/news/hdfc-securities-initiates-coverage-on-coforge-with-buy-rating-check-target-price-upside-potential/articleshow/136808934.cms"
-        },
-        {
-          "title": "High dividend IT stock: HDFC Securities sees 17% return, calls it India's highest-quality IT growth engine - Do you own?",
-          "url": "https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html"
-        },
-        {
-          "title": "25% Upside In Coforge Shares? Motilal Oswal Bets On AI Boom, Says $5 Billion Revenue Target Is Ahead Of Plan",
-          "url": "https://www.ndtvprofit.com/markets/25-percent-upside-in-coforge-shares-motilal-oswal-bets-on-ai-boom-says-5-billion-revenue-target-is-ahead-of-plan-it-stocks-today-bse-nse-sensex-today-12498276"
+          "title": "10-kg LPG refill gets ₹500 price cut under deposit scheme",
+          "url": "https://www.thehindu.com/business/Industry/10-kg-lpg-refill-gets-500-price-cut-under-deposit-scheme/article71813648.ece"
         }
       ]
     }
