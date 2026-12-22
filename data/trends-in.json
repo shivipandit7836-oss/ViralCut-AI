@@ -2,27 +2,8 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T20:40:45.462526+00:00",
+  "fetched_at": "2026-12-22T21:33:36.301748+00:00",
   "trends": [
-    {
-      "title": "fabrizio romano",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "Liverpool accelerate huge £59m January transfer as FSG green light double sale",
-          "url": "https://www.teamtalk.com/liverpool/lamine-camara-latest-deal-on-fsg-green-light-double-sale"
-        },
-        {
-          "title": "Monaco 'ready to sell' Lamine Camara to Liverpool now",
-          "url": "https://www.liverpoolfc.com/news/monaco-ready-to-sell-lamine-camara-to-liverpool-now"
-        },
-        {
-          "title": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for £59m arrival",
-          "url": "https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival"
-        }
-      ]
-    },
     {
       "title": "meta ai",
       "traffic": "200+",
@@ -39,6 +20,25 @@
         {
           "title": "Meta AI agents can now coordinate plans through Muse Network",
           "url": "https://yourstory.com/ai-story/meta-ai-agents-coordinate-plans-muse-network"
+        }
+      ]
+    },
+    {
+      "title": "fabrizio romano",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Report: Nico O'Reilly set to sign new Manchester City deal",
+          "url": "https://www.espn.com/soccer/story/_/id/50860513/nico-oreilly-sign-new-manchester-city-deal-report"
+        },
+        {
+          "title": "Man City agree deal with ‘top talent’ to stun Chelsea – Fabrizio Romano",
+          "url": "https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea"
+        },
+        {
+          "title": "Nico O’Reilly agrees to extend Man City deal despite looming punishment",
+          "url": "https://www.thetimes.com/sport/football/article/nico-oreilly-manchester-city-contract-extension-guilty-charges-vs9mzc6r7"
         }
       ]
     },
@@ -63,7 +63,7 @@
     },
     {
       "title": "ಕ್ರಿಸ್ಮಸ್",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Tue, 22 Dec 2026 12:00:00 -0800",
       "news": [
         {
@@ -82,7 +82,7 @@
     },
     {
       "title": "క్రిస్మస్",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Tue, 22 Dec 2026 11:50:00 -0800",
       "news": [
         {
@@ -138,21 +138,21 @@
       ]
     },
     {
-      "title": "dawood ibrahim karachi",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 11:30:00 -0800",
+      "title": "kanye west",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "दाऊद इब्राहिम कराचीत जिवंत, पण हालचालींवर मर्यादा; नातेवाइकांचा मोठा दावा",
-          "url": "https://www.loksatta.com/desh-videsh/dawood-ibrahim-alive-karachi-pakistan-report-update-sgk-96-6335840/"
+          "title": "North West, 13, Wears All-White Outfit and Signature Blue Braids Following Dad Kanye West’s Apparent Vow Renewal",
+          "url": "https://people.com/north-west-13-wears-white-outfit-signature-blue-braids-kanye-wests-apparent-vow-renewal-12404704"
         },
         {
-          "title": "Dawood Ibrahim : दाऊद इब्राहिम जिवंतच ,विषप्रयोगाच्या चर्चांना पूर्णविराम",
-          "url": "https://www.esakal.com/desh/dawood-ibrahim-alive-karachi-relatives-deny-poisoning-rumours-vss03"
+          "title": "Ye & Bianca Censori Host Star-Studded Vow Renewal Ceremony With Travis Scott, Don Toliver, 2 Chainz & More in Attendance",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/ye-bianca-censori-host-star-192614171.html"
         },
         {
-          "title": "Dawood Ibrahim News: पाकिस्तानात दाऊद इब्राहिमला कार बॉम्बची भीती; कराचीतील घराबाहेर खास बॅरिकेड्स, सुरक्षा...",
-          "url": "https://www.lokmat.com/international/dawood-ibrahim-news-dawood-ibrahim-fears-car-bomb-in-pakistan-special-barricades-outside-his-house-in-karachi-photos-of-increased-security-revealed-a941/"
+          "title": "Kanye West and Bianca Censori renew vows 4 years after wedding",
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/21/kanye-west-bianca-censori-renew-vows/93336686007/"
         }
       ]
     },
@@ -176,21 +176,21 @@
       ]
     },
     {
-      "title": "inter vs lazio",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 11:20:00 -0800",
+      "title": "dawood ibrahim karachi",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Lazio director mocks league leadership ahead of Super Cup: 'We're tenants and hope they don't evict us!'",
-          "url": "https://www.goal.com/en-in/news/lazio-director-mocks-league-leadership-ahead-of-super-cup-we-re-tenants-and-hope-they-don-t-evict-us/blt2a1535731e59e7d8"
+          "title": "दाऊद इब्राहिम कराचीत जिवंत, पण हालचालींवर मर्यादा; नातेवाइकांचा मोठा दावा",
+          "url": "https://www.loksatta.com/desh-videsh/dawood-ibrahim-alive-karachi-pakistan-report-update-sgk-96-6335840/"
         },
         {
-          "title": "Internazionale vs Lazio - Prediction, where to watch, kick-off time and line-ups 22-12-2026",
-          "url": "https://onefootball.com/en/betting/predictions/internazionale-vs-lazio-22-12-2026"
+          "title": "Dawood Ibrahim : दाऊद इब्राहिम जिवंतच ,विषप्रयोगाच्या चर्चांना पूर्णविराम",
+          "url": "https://www.esakal.com/desh/dawood-ibrahim-alive-karachi-relatives-deny-poisoning-rumours-vss03"
         },
         {
-          "title": "Inter boss Chivu calls for courage in Supercoppa showdown with Lazio",
-          "url": "https://www.fotmob.com/news/1wbyvs0umufxh1d19ej6ob8bbc-inter-boss-chivu-calls-courage-supercoppa-showdown-lazio"
+          "title": "Dawood Ibrahim News: पाकिस्तानात दाऊद इब्राहिमला कार बॉम्बची भीती; कराचीतील घराबाहेर खास बॅरिकेड्स, सुरक्षा...",
+          "url": "https://www.lokmat.com/international/dawood-ibrahim-news-dawood-ibrahim-fears-car-bomb-in-pakistan-special-barricades-outside-his-house-in-karachi-photos-of-increased-security-revealed-a941/"
         }
       ]
     }
