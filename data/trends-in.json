@@ -2,182 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T01:58:51.065840+00:00",
+  "fetched_at": "2026-12-22T02:53:46.310647+00:00",
   "trends": [
     {
-      "title": "पाकिस्तान सुपर लीग",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
+      "title": "சிம்ரன்",
+      "traffic": "500+",
+      "published_at": "Mon, 21 Dec 2026 18:40:00 -0800",
       "news": [
         {
-          "title": "PSL: मिचेल मार्श पर 77 करोड़ न्योछावर, मियांदाद भड़के- पाकिस्तानी क्रिकेटरों की कोई पूछ नहीं",
-          "url": "https://www.aajtak.in/sports/cricket/story/javed-miandad-slams-pcb-over-mitchell-marsh-77-crore-psl-deal-bmsp-dskc-2727526-2026-12-21"
+          "title": "ரஜினி வெளியிட்ட ‘கமல் ஸ்ரீதேவி’ அறிமுக வீடியோ!",
+          "url": "https://www.nakkheeran.in/cinema/kamal-sridevi-introduction-video-released-12933953"
         },
         {
-          "title": "वेतन असमानता पर पाकिस्तान के सीनियर खिलाड़ियों के मन में वाजिब सवाल उठ सकते हैं: पेन",
-          "url": "https://hindi.theprint.in/sports/senior-pakistani-players-may-have-legitimate-questions-about-pay-disparity-paine/1097408/"
+          "title": "கமல் ஸ்ரீதேவி படத்தின் க்ளிம்ஸ் வெளியீடு!",
+          "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/21/glimpse-of-the-kamal-sridevi-film-released"
         },
         {
-          "title": "क्या इरफान पठान ने की पाकिस्तानी लीग की तारीफ?: पूर्व ऑलराउंडर ने खुद बताई सच्चाई, आईपीएल की आलोचना पर बोले",
-          "url": "https://www.amarujala.com/cricket/cricket-news/irfan-pathan-calls-out-fake-ai-video-praising-psl-and-criticising-ipl-2026-12-21"
+          "title": "‘கமல் ஸ்ரீதேவி’ திரைப்படத்தின் கிளிம்ப்ஸ் வீடியோ வெளியீடு!",
+          "url": "https://www.maalaimalar.com/cinema/cinemanews/glimpse-video-of-the-kamal-sridevi-film-released"
         }
       ]
     },
     {
-      "title": "ശ്രദ്ധ കപൂര്",
+      "title": "श्रीधर वेम्बु",
       "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
-      "news": []
-    },
-    {
-      "title": "কুণাল ঘোষ",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 18:40:00 -0800",
       "news": [
         {
-          "title": "সংসদে কেন্দ্রীয় মন্ত্রীদের ঘরের বাইরে কুণাল! ঋতব্রতের দাবি শুনে বললেন, ‘বঙ্গ ভবনের গ্যারাজে তো দাঁড়াতে যাইনি’",
-          "url": "https://www.anandabazar.com/west-bengal/kunal-ghosh-went-to-parliament-ritabrata-banerjee-slams-dgtl/cid/1734601"
+          "title": "Zoho को-फाउंडर श्रीधर वेम्बू को तलाक केस में US कोर्ट से झटका, जमा करना होगा 15,709 करोड़ रुपये का बॉन्ड",
+          "url": "https://www.aajtak.in/world/story/shridhar-vembu-divorce-case-us-court-upholds-15000-crore-bond-pramila-srinivasan-ntc-vhrw-dskc-2727737-2026-12-22"
         },
         {
-          "title": "‘ঠিকঠাক গরম জামা না পরে ঘুরে বেড়াবে না’, দিল্লির ঠান্ডায় ‘দিদি’র স্নেহের ‘ওমে’ই বেঁধে রইলেন কুণাল",
-          "url": "https://www.thewall.in/west-bengal/mamata-banerjees-call-quashes-kunal-ghosh-defection-buzz/tid/212456"
+          "title": "अमेरिकी अदालत से श्रीधर वेम्बु को बड़ा झटका: तलाक के केस में 1.7 अरब डॉलर का बॉन्ड बरकरार, संपत्तियों पर नियुक्त रहेगा रिसीवर",
+          "url": "https://www.vibesofindia.com/hi/us-court-upholds-1-7-billion-bond-sridhar-vembu-zoho-divorce-case/"
         },
         {
-          "title": "হঠাৎ দিল্লিতে কুণাল, শমীক-বাবুলের সঙ্গে সাক্ষাতের মাঝে কল্যাণের সঙ্গে ঘুরলেন সংসদও",
-          "url": "https://bartamanpatrika.com/news/kunal-made-a-surprise-appearance-in-delhi-amidst-meetings-with-samik-and-babul-he-also-toured-the-parliament-complex-with-kalyan"
+          "title": "Zoho के श्रीधर वेम्बु को US कोर्ट से झटका, तलाक विवाद में देनी होगी गारंटी 1.7 अरब डॉलर की मनी",
+          "url": "https://hindi.news18.com/news/business/latest-zoho-co-founder-sridhar-vembu-divorce-case-us-court-upholds-1-7-billion-bond-order-11074768.html"
         }
       ]
     },
     {
-      "title": "ক্রিকেট",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "‘হোমওয়ার্ক করে আসেননি!’ সাংবাদিক বৈঠকে এসে হঠাৎ মেজাজ হারালেন টি-টোয়েন্টি অধিনায়ক শ্রেয়স",
-          "url": "https://www.anandabazar.com/sports/cricket/t20i-captain-shreyas-iyer-hit-back-at-a-reporter-after-being-asked-whether-the-upcoming-series-was-crucial-for-him-dgtl/cid/1734612"
-        },
-        {
-          "title": "IND vs SL 1st T20: ওপেনিংয়ে চমক! একাদশে বড় বদল, প্রথম টি-২০ ম্যাচে কেমন হবে ভারতীয় দল? তৈরি মাস্টারপ্ল্যান",
-          "url": "https://bengali.news18.com/photogallery/sports/ind-vs-sl-1st-t20-match-preview-vaibhav-sooryavanshi-abhishek-sharma-open-mohammed-siraj-in-prince-yadav-out-india-s-likely-playing-xi-in-india-vs-sri-lanka-1st-t20-sup-3004898.html"
-        },
-        {
-          "title": "ভাৰত বনাম শ্ৰীলংকা টি-২০ শৃংখলা: বৈভৱ সূৰ্যবংশীৰ সমুখত তিনিটাকৈ অভিলেখ ৰচনাৰ সুযোগ",
-          "url": "https://www.etvbharat.com/as/sports/ind-vs-sl-1st-t20i-how-can-vaibhav-sooryavanshi-break-three-records-with-inclusion-in-playing-xi-ass26122105618"
-        }
-      ]
-    },
-    {
-      "title": "రుణగ్రహీత",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "Minister Nirmala sitharaman: ఆభరణాల వేలానికి హడావుడి వద్దు",
-          "url": "https://www.eenadu.net/telugu-news/business/minister-nirmala-sitharaman-says-to-banks-on-bad-gold-loans-donot-rush-to-auction-give-customers-ti/0199/126232963"
-        },
-        {
-          "title": "Gold Loan Alert: గోల్డ్ లోన్ కస్టమర్లకు గుడ్ న్యూస్.. బ్యాంకులకు నిర్మలా సీతారామన్ కీలక ఆదేశాలు!",
-          "url": "https://ntvtelugu.com/business-news/gold-loan-alert-nirmala-sitharaman-urges-banks-to-delay-jewellery-auctions-1047140.html"
-        },
-        {
-          "title": "Nirmala Sitharaman: గోల్డ్ లోన్ తీసుకున్న వారికి గుడ్ న్యూస్.. బ్యాంకులకు ఆదేశాలు",
-          "url": "https://www.sakshi.com/video/business/nirmala-sitharaman-asks-banks-give-borrowers-more-time-auction-2993783"
-        }
-      ]
-    },
-    {
-      "title": "ప్రభాస్",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "YELLAMMA: దేవిశ్రీ ప్రసాద్‌ ‘ఎల్లమ్మ’.. తొలి పాట రిలీజ్‌ చేసిన ప్రభాస్‌",
-          "url": "https://www.eenadu.net/videos/playvideo/the-soul-of-yellamma-lyrical-song/2/83284"
-        },
-        {
-          "title": "Soul Of Yellamma: రాక్‌స్టార్ కోసం రెబల్ స్టార్.. ‘ఎల్లమ్మ’ ఫస్ట్ సాంగ్ రిలీజ్ చేసిన ప్రభాస్",
-          "url": "https://telugu.samayam.com/telugu-movies/cinema-news/prabhas-for-devi-sri-prasad-yellamma-movie-first-single-the-soul-of-yellamma-song/articleshow/136927941.cms"
-        },
-        {
-          "title": "Yellamma Movie: 'ఎల్లమ్మ' మూవీ ఫస్ట్ సింగిల్ రిలీజ్.. వింటుంటే గూస్‌బంప్స్ వస్తున్నాయి..!",
-          "url": "https://telugu.news18.com/news/movies/yellamma-movie-first-single-out-now-bh-3285903.html"
-        }
-      ]
-    },
-    {
-      "title": "సీనియర్",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "హెల్త్ ఇన్సూరెన్స్‌ కంపెనీలకు పండగే పండగ.. నాలుగేళ్లలో 85 శాతం పెరిగిన ప్రీమియం వసూళ్లు !",
-          "url": "https://www.v6velugu.com/health-insurance-premiums-doubled-over-the-past-four-years"
-        },
-        {
-          "title": "VHT 2026-27: ఓపెనర్‌ సెంచరీ.. గెలిపించిన అన్వయ్, చిత్తుగా ఓడిన కేరళ",
-          "url": "https://www.sakshi.com/telugu-news/sports/nikin-jose-century-anvay-shines-karnataka-beat-keralam-6-wkts-vht-2026-27"
-        },
-        {
-          "title": "సీనియర్ క్రికెట్‌లోకి అన్వయ్ ద్రవిడ్ ఎంట్రీ.. విజయ్ హజారే ట్రోఫీతో అరంగేట్రం",
-          "url": "https://www.ap7am.com/tn/891009/anvay-dravid-makes-senior-cricket-debut-in-vijay-hazare-trophy"
-        }
-      ]
-    },
-    {
-      "title": "ज्योतिष",
-      "traffic": "2000+",
-      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "अंक ज्योतिष: जानिए 1 से 9 मूलांक वालों के लिए कैसा रहेगा आज का दिन",
-          "url": "https://www.aajtak.in/short-videos/video/numerology-daily-horoscope-predictions-for-numbers-1-to-9-ytvd-2727030-2026-12-21"
-        },
-        {
-          "title": "Aaj Ka Ank Rashifal 22 December 2026: मूलांक 1 वालों ऑफिस में दिखेगा जलवा, पढ़ें किसका शुरू होगा गोल्डन टाइम?",
-          "url": "https://www.jagran.com/astrology/numerology-url-aaj-ka-ank-rashifal-22-december-2026-mulank-1-to-9-daily-numerology-horoscope-40476195.html"
-        },
-        {
-          "title": "बर्थ डेट से जानिए आपके लिए कैसा रहेगा मंगलवार: अंक 4, 6 और 8 वाले लोगों को मिल सकता है धन लाभ, अंक 3 और 5 व...",
-          "url": "https://www.bhaskar.com/g/jeevan-mantra/dharm/news/22-december-2026-rashifal-ank-jyotish-tuesday-horoscope-numerology-in-hindi-140053682.html"
-        }
-      ]
-    },
-    {
-      "title": "दुर्घटना",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "संगम विहार एक्सीडेंट: जन्मदिन मनाने आई थी मोनिका, DTC बस हादसे में गंवाई जान; दो बच्चों के सिर से उठा मां का साया",
-          "url": "https://www.aajtak.in/india/delhi/story/dtc-bus-devi-accident-sangam-vihar-video-monika-dead-ntc-vhrw-rpti-2727731-2026-12-22"
-        },
-        {
-          "title": "प्रधानमंत्री ने दिल्ली के संगम विहार में हुई जनहानि पर शोक व्यक्त किया",
-          "url": "https://www.narendramodi.in/hi/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-sangam-vihar-delhi"
-        },
-        {
-          "title": "टारगेट पूरा करने के दबाव में बेलगाम हुईं DTC बसें? संगम विहार हादसे में पुलिस को रेसिंग का शक; CCTV की जांच जारी",
-          "url": "https://www.jagran.com/delhi/new-delhi-city-delhi-sangam-vihar-dtc-bus-accident-racing-angle-driver-target-pressure-40476873.html"
-        }
-      ]
-    },
-    {
-      "title": "రాశి",
+      "title": "iran",
       "traffic": "1000+",
-      "published_at": "Mon, 21 Dec 2026 17:20:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 18:40:00 -0800",
       "news": [
         {
-          "title": "గ్రహం - అనుగ్రహం | రాశిఫలం - 22/12/2026 |",
-          "url": "https://www.eenadu.net/breaking-news/426014753"
+          "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
         },
         {
-          "title": "రాశిఫలాలు 22 డిసెంబర్ 2026: సర్వార్ద సిద్ధి యోగం ప్రభావంతో సింహం సహా ఈ 5 రాశులకు ఆర్థిక, కెరీర్ పరంగా ప్రయోజనాలు!",
-          "url": "https://telugu.samayam.com/astrology/daily-astrology/today-horoscope-22-december-2026-telugu-rasi-phalalu-sarvartha-siddhi-yoga-may-bring-financial-benefits-to-these-zodiac-signs/articleshow/136926850.cms"
+          "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-missile-strike-on-us-linked-patriot-defence-system-at-kuwait-air-base/articleshow/136936372.cms"
         },
         {
-          "title": "సోమవారం దినఫలాలు.. మేషం నుంచి మీనం వరకు 12 రాశుల వారి అదృష్టం ఎలా ఉందంటే!",
-          "url": "https://tv9telugu.com/astrology/daily-horoscope-december-21-2026-monday-horoscope-predictions-for-all-12-zodiac-signs-neti-rasi-phalalu-1984756.html"
+          "title": "Iran Claims Drone Attack On Air Base In Kuwait Used By US Military",
+          "url": "https://www.ndtv.com/world-news/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-military-12496793"
+        }
+      ]
+    },
+    {
+      "title": "lakers vs pacers",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "Indiana Pacers vs LA Lakers Prediction, Picks & Odds | NBA Monday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-la-lakers-prediction-odds-6020009/"
+        },
+        {
+          "title": "Philadelphia 76ers at Los Angeles Lakers",
+          "url": "https://www.westsidecurrent.com/local-events/?_evDiscoveryPath=/event/1562311s-philadelphia-76ers-at-los-angeles-lakers"
+        },
+        {
+          "title": "Polymarket Promo Code: Get a $25 Bonus on Indiana Pacers at Los Angeles Lakers",
+          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261221-polymarket-promo-code-get-a-$25-bonus-on-indiana-pacers-at-los-angeles-lakers"
+        }
+      ]
+    },
+    {
+      "title": "today special",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "Karnataka gives statutory recognition to official State flag and emblem",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gives-statutory-recognition-to-official-state-flag-and-emblem/article71841004.ece"
+        },
+        {
+          "title": "Vijayendra accuses Cong of ‘double standards’ on women’s quota",
+          "url": "https://theprint.in/india/vijayendra-accuses-cong-of-double-standards-on-womens-quota/3132422/"
+        },
+        {
+          "title": "‘Kannada our master, other languages are guests’: Shivakumar",
+          "url": "https://www.ap7am.com/en/141927/kannada-our-master-other-languages-are-guests-shivakumar"
+        }
+      ]
+    },
+    {
+      "title": "cavaliers vs knicks",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "Cleveland Cavaliers v New York Knicks Prediction, Tips and Bet Builder",
+          "url": "https://news.bet365.com/en-gb/article/nba-cleveland-cavaliers-new-york-knicks-prediction-and-tips/2026122116262321968"
+        },
+        {
+          "title": "Knicks Cavaliers Basketball",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/knicks-cavaliers-basketball/image_737fc7f4-29c6-5fb2-8b5a-2050646ce266.html"
+        },
+        {
+          "title": "Cleveland Cavaliers vs. New York Knicks - 1st Half Highlights",
+          "url": "https://www.nba.com/watch/video/cleveland-cavaliers-vs-new-york-knicks-1st-half-highlights-5?plsrc=nba&collection=james-harden"
+        }
+      ]
+    },
+    {
+      "title": "টেস্ট ক্রিকেট",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "নাটকীয় টেস্টে শেষবেলায় অস্ট্রেলিয়াকে হারিয়ে দিল নিউ জ়িল্যান্ড! আরও চাপে পড়ে গেল ভারত",
+          "url": "https://www.anandabazar.com/sports/cricket/india-in-more-trouble-in-wtc-as-new-zealand-beats-australia-in-2nd-test-dgtl/cid/1734517"
+        },
+        {
+          "title": "১৫ বছর বাদে অস্ট্রেলিয়ায় টেস্ট জিতল নিউজিল্যান্ড! এতে ভারতের কতটা লাভ?",
+          "url": "https://www.thewall.in/cricket/new-zealand-beat-australia-adelaide-test-india-wtc-final-hopes/tid/212413"
+        },
+        {
+          "title": "কে খেলোয়াড়, কে দর্শক বোঝা দায়! ১৫ বছর পর অজিভূমে টেস্ট জিতে রাচিন রবীন্দ্ররা কীভাবে উদযাপন করলেন জানেন?",
+          "url": "https://www.aajkaal.in/sports/wild-scenes-in-adelaide-as-new-zealand-players-jump-into-stands-after-historic-win-524972"
+        }
+      ]
+    },
+    {
+      "title": "weather jammu",
+      "traffic": "2000+",
+      "published_at": "Mon, 21 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "Licensable video: Snow, freezing temperatures mark start of Indian Kashmir's harshest winter period",
+          "url": "https://www.reutersconnect.com/item/snow-freezing-temperatures-mark-start-of-indian-kashmirs-harshest-winter-period/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzMwMTc4MDAx"
+        },
+        {
+          "title": "Govt activates 24-hour emergency operations centres across J&K ahead of rain, snowfall",
+          "url": "https://kimskashmir.com/govt-activates-24-hour-emergency-operations-centres-across-jk-ahead-of-rain-snowfall/"
+        },
+        {
+          "title": "40 days of harsh cold: Kashmir prepares for Chilla-i-Kalan amid fresh rain, snow forecast",
+          "url": "https://ddnews.gov.in/en/40-days-of-harsh-cold-kashmir-prepares-for-chilla-i-kalan-amid-fresh-rain-snow-forecast/"
+        }
+      ]
+    },
+    {
+      "title": "judge",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "US court orders release of woman detained by ICE in chaotic Seattle airport arrest",
+          "url": "https://timesofindia.indiatimes.com/world/us/us-court-orders-release-of-woman-detained-by-ice-in-chaotic-seattle-airport-arrest/articleshow/136936621.cms"
+        },
+        {
+          "title": "In Sea-Tac ICE arrest, judge allows release of father, not daughter",
+          "url": "https://www.seattletimes.com/seattle-news/in-sea-tac-ice-arrest-judge-allows-release-of-father-not-daughter/"
+        },
+        {
+          "title": "Federal judge orders woman arrested on the jet bridge at Seattle’s airport be released from immigration detention",
+          "url": "https://www.thealabamanewswire.com/news/national/federal-judge-orders-woman-arrested-on-the-jet-bridge-at-seattle-s-airport-be-released/article_e0a7532a-b880-52b2-889d-f581f014c5f9.html"
+        }
+      ]
+    },
+    {
+      "title": "एअर इंडिया",
+      "traffic": "100+",
+      "published_at": "Mon, 21 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "दिल्ली एयरपोर्ट से 2.5 करोड़ के विमान पुर्जे चोरी, एअर इंडिया की शिकायत पर FIR दर्ज",
+          "url": "https://www.aajtak.in/india/delhi/story/delhi-igi-airport-air-india-aircraft-parts-theft-files-complaint-fir-ntc-drmt-rpti-2726058-2026-12-19"
+        },
+        {
+          "title": "WhatsApp पर ऑर्डर, कैटलॉग में पुर्जों की लिस्ट: एयर इंडिया के वेयरहाउस में 1 साल तक कैसे होती रही चोरी",
+          "url": "https://hindi.theprint.in/india/how-theft-continued-for-a-year-at-air-indias-warehouse/1098076/"
+        },
+        {
+          "title": "2.50 करोड़ के कलपुर्जे, फर्जी पिक स्लिप और बाहरी डीलर... एअर इंडिया घोटाले में 15 नाम; दो कंपनियां भी शामिल",
+          "url": "https://www.jagran.com/delhi/new-delhi-city-air-india-parts-theft-25-cr-spares-stolen-15-accused-40475873.html"
         }
       ]
     }
