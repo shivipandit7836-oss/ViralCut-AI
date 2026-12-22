@@ -2,191 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-22T05:47:23.575643+00:00",
+  "fetched_at": "2026-12-22T06:57:52.479574+00:00",
   "trends": [
     {
-      "title": "महाराष्ट्र",
+      "title": "ശബരിമല",
       "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 21:30:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 22:40:00 -0800",
       "news": [
         {
-          "title": "Bank of Maharashtra Cyber Attack: बैंक के सिस्टम में कैसे लगी सेंध? 1,113 ट्रांजैक्शन में उड़ाए ₹92 करोड़",
-          "url": "https://www.aajtak.in/technology/tech-news/story/bank-of-maharashtra-cyber-attack-92-crore-fraud-explained-ttecm-dskc-2727408-2026-12-21"
+          "title": "'ഭക്തർ വരണ്ട എന്നാണെങ്കിൽ ദേവസ്വം ബോർഡ് നേരത്തെ പറയണം'; ദേവസ്വം ബോർഡിനെതിരെ രൂക്ഷവിമർശനവുമായി പന്തളം കൊട്ടാരം",
+          "url": "https://www.asianetnews.com/kerala-news/pandalam-palace-criticizes-devaswom-board-regarding-the-mandalakalam-season-articleshow-18ddlzp"
         },
         {
-          "title": "साइबर हमले की खबर से टूटा यह PSU Bank स्टॉक! बाज़ार खुलते ही 4% से ज़्यादा गिरा | Tap to know more | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%B8-%E0%A4%87%E0%A4%AC%E0%A4%B0-%E0%A4%B9%E0%A4%AE%E0%A4%B2--%E0%A4%95--%E0%A4%96%E0%A4%AC%E0%A4%B0-%E0%A4%B8--bank-of-maharashtra-4--%E0%A4%9F-%E0%A4%9F--1797830895672"
+          "title": "ശബരിമല തിരക്ക് നിയന്ത്രിക്കാൻ കൂടുതൽ നടപടികൾ; 100 കെഎസ്ആർടിസി ബസുകളും 300 സിവിൽ ഡിഫൻസ് വോളണ്ടിയേഴ്സും",
+          "url": "https://malayalam.samayam.com/latest-news/kerala-news/additional-measures-to-manage-the-rush-at-sabarimala-100-ksrtc-buses-and-300-civil-defence-volunteers/articleshow/136936909.cms"
         },
         {
-          "title": "बैंक से 92 करोड़ रुपये की साइबर धोखाधड़ी मामला: नौ करोड़ रुपये का पता लगाकर खातों से लेन-देन रोका",
-          "url": "https://www.msn.com/hi-in/money/other/%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%95-%E0%A4%B8%E0%A5%87-92-%E0%A4%95%E0%A4%B0-%E0%A4%A1%E0%A4%BC-%E0%A4%B0%E0%A5%81%E0%A4%AA%E0%A4%AF%E0%A5%87-%E0%A4%95-%E0%A4%B8-%E0%A4%87%E0%A4%AC%E0%A4%B0-%E0%A4%A7-%E0%A4%96-%E0%A4%A7%E0%A4%A1%E0%A4%BC-%E0%A4%AE-%E0%A4%AE%E0%A4%B2-%E0%A4%A8-%E0%A4%95%E0%A4%B0-%E0%A4%A1%E0%A4%BC-%E0%A4%B0%E0%A5%81%E0%A4%AA%E0%A4%AF%E0%A5%87-%E0%A4%95-%E0%A4%AA%E0%A4%A4-%E0%A4%B2%E0%A4%97-%E0%A4%95%E0%A4%B0-%E0%A4%96-%E0%A4%A4-%E0%A4%82-%E0%A4%B8%E0%A5%87-%E0%A4%B2%E0%A5%87%E0%A4%A8-%E0%A4%A6%E0%A5%87%E0%A4%A8-%E0%A4%B0-%E0%A4%95/ar-AA2jZqF9?ocid=finance-verthp-feeds"
+          "title": "തീര്‍ഥാടകരുടെ സങ്കടങ്ങള്‍ക്ക് ആരാണുത്തരവാദി?; ചെയ്യാനുള്ളത് ചെയ്തിട്ടോ രാഷ്ട്രീയമെന്ന വാദം?",
+          "url": "https://www.manoramanews.com/daily-programs/counterpoint/2026/12/20/counter-point-on-sabarimala-pilgrimage-crowd-trouble.html"
         }
       ]
     },
     {
-      "title": "santa",
-      "traffic": "100+",
-      "published_at": "Mon, 21 Dec 2026 21:30:00 -0800",
-      "news": [
-        {
-          "title": "PETA urges NORAD to ‘retire the reindeer’ for Santa tracker",
-          "url": "https://thehill.com/homenews/administration/6294189-peta-norad-santa-sleigh-criticism/"
-        },
-        {
-          "title": "PETA asks NORAD to give Santa's sleigh an electric upgrade and retire Rudolph",
-          "url": "https://www.nbcconnecticut.com/holidays/peta-norad-to-santa-sleigh-electric-upgrade-retire-rudolph/3807333/"
-        },
-        {
-          "title": "Release Rudolph! PETA Asks NORAD to Give Santa’s Sleigh an Electric Upgrade",
-          "url": "https://www.peta.org/media/news-releases/release-rudolph-peta-asks-norad-to-give-santas-sleigh-an-electric-upgrade/"
-        }
-      ]
-    },
-    {
-      "title": "മീര ജാസ്മിന്",
+      "title": "ஹெராயின்",
       "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 21:20:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 22:30:00 -0800",
       "news": [
         {
-          "title": "കാലമിത്ര കഴിഞ്ഞിട്ടും ‘അതിമനോഹരി’; മീര ജാസ്മിൻ എന്ന നായിക വ്യത്യസ്തയാകുന്നത്",
-          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/21/25-years-of-meera-jasmine-cinema-journey.html"
+          "title": "இலங்கைக்கு கடத்தவிருந்த ரூ. 18 கோடி போதைப்பொருள் பறிமுதல்: 3 போ் கைது",
+          "url": "https://www.dinamani.com/all-editions/edition-madurai/ramanathapuram/2026/Dec/20/%E0%AE%87%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81-%E0%AE%95%E0%AE%9F%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%B5%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4-%E0%AE%B0%E0%AF%82-18-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AE%BF-%E0%AE%AA%E0%AF%8B%E0%AE%A4%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B3%E0%AF%8D-%E0%AE%AA%E0%AE%B1%E0%AE%BF%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D-3-%E0%AE%AA%E0%AF%87%E0%AE%BE%E0%AF%8D-%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%81"
         },
         {
-          "title": "മാട്രിമോണിയിൽ കണ്ടുപിടിച്ച വരന്‍, കല്യാണ ശേഷം ദുബായിലേക്ക്; മീര ജാസ്മിന്റെ വിവാഹ ജീവിതത്തില്‍ എന്താണ് സംഭവിച്ചത്?",
-          "url": "https://malayalam.samayam.com/malayalam-cinema/celebrity-news/what-happened-in-meera-jasmines-personal-life/articleshow/136919229.cms"
+          "title": "Drugs | Ramanathapuram | கைமாற தயாராக இருந்த போதை பொருட்கள்-அப்படியே தூக்கிய போலீசார்",
+          "url": "https://www.thanthitv.com/news/tamilnadu/drugs-ready-for-exchangeseized-on-the-spot-by-police"
         },
         {
-          "title": "അദ്ദേഹത്തോടൊപ്പം ഞാൻ അഭിനയിച്ചത് ഭയത്തോടെയായിരുന്നു: മീര ജാസ്മിൻ",
-          "url": "https://chandrikadaily.com/meera-jasmine-share-the-acting-experience-with-mammotty.html"
+          "title": "கடலோரப் பகுதியில் சிக்கிய 18 கிலோ போதைப்பொருள் - இலங்கைக்கு கடத்த முயன்ற மூன்று பேர் கைது!",
+          "url": "https://www.vikatan.com/crime/18-kilograms-of-narcotics-seized-along-the-coast-near-mandapam-three-individuals-arrested-for-attempting-to-smuggle-them-to-sri-lanka"
         }
       ]
     },
     {
-      "title": "दुष्काळ",
+      "title": "मध्य प्रदेश सरकार",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 22:30:00 -0800",
+      "news": []
+    },
+    {
+      "title": "चोलापुर",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 22:10:00 -0800",
+      "news": [
+        {
+          "title": "दिहाड़ी मजदूर पिता का समर्पण और दुनिया का सलाम: वाराणसी के चोलापुर की कहानी 'द लांसेट' के कवर पर चमकी",
+          "url": "https://www.aajtak.in/uttar-pradesh/story/kangaroo-parent-varanasi-cholapur-the-lancet-cover-page-daily-wage-laborer-father-lclam-strc-2727585-2026-12-22"
+        },
+        {
+          "title": "कंगारू मदर केयर: कम वजन की नवजात को पिता ने दिया सहारा, मां नहीं कर सकी देखभाल; चोलापुर सीएचसी की कहानी",
+          "url": "https://www.amarujala.com/uttar-pradesh/varanasi/kangaroo-mother-care-father-provides-support-low-birth-weight-newborn-mother-unable-provide-care-2026-12-20"
+        },
+        {
+          "title": "बेटी के लिए पिता बना मां की ममता का सहारा, 45 दिन तक सीने से लगाए रखा, अब पूरी दुनिया कर रही सलाम",
+          "url": "https://hindi.news18.com/news/uttar-pradesh/varanasi-father-save-daughter-life-using-kangaroo-mother-care-technique-the-lancet-magazine-features-cover-page-local18-11070120.html"
+        }
+      ]
+    },
+    {
+      "title": "out",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 22:10:00 -0800",
+      "news": [
+        {
+          "title": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+          "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured"
+        },
+        {
+          "title": "Report: Mason Rudolph has \"extensive\" hamstring injury, could miss rest of regular season",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season"
+        },
+        {
+          "title": "Howard's strengths, running the cloud, next play mentality",
+          "url": "https://www.steelers.com/news/howard-s-strengths-running-the-cloud-next-play-mentality"
+        }
+      ]
+    },
+    {
+      "title": "ব্রাত্য বসু",
       "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 21:10:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "Maharashtra Inflation | महागाई आणि दुष्काळावर सुप्रिया सुळेंचा केंद्र सरकारला सवाल",
-          "url": "https://agrowon.esakal.com/video/maharashtra-inflation-drought-farmer-relief-package-sugar-prices"
+          "title": "Btatya Basu | আপ্তসহায়ককে খুনের হুমকির অভিযোগ! কাঠগড়ায় ব্রাত্য বসু\n #shorts  #zee24ghanta #bratyabasu #trinamoolleader #latestnews",
+          "url": "https://www.facebook.com/Zee24Ghanta/videos/btatya-basu-%E0%A6%86%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%B8%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%95%E0%A6%95%E0%A7%87-%E0%A6%96%E0%A7%81%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A7%81%E0%A6%AE%E0%A6%95%E0%A6%BF%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%97%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%B8%E0%A7%81-shorts-zee24gha/1883403402984757/"
         },
         {
-          "title": "ठाकरेंचं कौतुक, CM फडणवीसांच्या कारभारावर नाराजी; २ हजार रुपयांच्या मदतीवर शेतकरी संतापले",
-          "url": "https://maharashtratimes.com/maharashtra/jalna/farmers-criticise-fadnavis-government-over-rs-two-thousand-aid/videoshow/136921064.cms"
+          "title": "ব্রাত্যের বিরুদ্ধে মুখ খুলেই বিপাকে প্রাক্তন আপ্তসহায়ক, প্রাণসংশয়ের অভিযোগ নিয়ে পুলিশ ও আদালতের দ্বারস্থ",
+          "url": "https://uttarbangasambad.com/bratya-basu-ex-pa-prithwish-rana-alleges-murder-conspiracy-seeks-security/"
+        },
+        {
+          "title": "Bratya Basu: সাক্ষ্য দেওয়ার পর থেকেই খুনের ছক? ব্রাত্য বসুর বিরুদ্ধে বিস্ফোরক অভিযোগ প্রাক্তন আপ্ত সহায়কের!",
+          "url": "https://bengali.indianexpress.com/west-bengal/bratya-basu-former-aide-prithwish-rana-threat-allegations-12935832"
         }
       ]
     },
     {
-      "title": "türkiye",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "Türkiye'nin deprem haritası yenilendi! En güvenli 6 şehir belli oldu",
-          "url": "https://www.haber7.com/foto-galeri/99645-turkiyenin-deprem-haritasi-yenilendi-en-guvenli-6-sehir-belli-oldu"
-        },
-        {
-          "title": "13 Yıl Sonra Fay Haritası Yenilendi! Burdur ve İlçelerini İlgilendiren Kritik Tespitler",
-          "url": "https://www.burduryenigun.com/13-yil-sonra-fay-haritasi-yenilendi-burdur-ve-ilcelerini-ilgilendiren-kritik-tespitler"
-        },
-        {
-          "title": "Türkiye'de diri fay sayısı 700'e çıktı! Alanya ve Antalya için fay sorgulama ekranı açıldı",
-          "url": "https://www.alanyapostasi.com.tr/turkiyede-diri-fay-sayisi-700e-cikti-alanya-ve-antalya-icin-fay-sorgulama-ekrani-acildi"
-        }
-      ]
-    },
-    {
-      "title": "విజయవాడ",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 21:00:00 -0800",
-      "news": [
-        {
-          "title": "టిడిపి కార్యాలయంలో సెమీ క్రిస్మస్‌ వేడుకలు",
-          "url": "https://prajasakti.com/te-IN/ap-news/amaravati/semi-christmas-celebrations-at-the-tdp-office"
-        },
-        {
-          "title": "ప్రయాణికులకు అప్డేట్ - విశాఖ, విజయవాడ మీదుగా వన్ వే స్పెషల్ ట్రైన్! | Hindustan Times Telugu",
-          "url": "https://www.hindustantimes.com/telugu/andhra-pradesh/indian-railways-is-operating-a-special-one-way-train-from-dibrugarh-to-sss-hubballi-via-visakha-and-vijayawada-261797874217812.html"
-        },
-        {
-          "title": "Chandrababu Naidu: తెలుగు రాష్ట్రాల్లో ఏపీ సీఎం చంద్రబాబు పర్యటన.. హైదరాబాద్‌ నుంచి విజయవాడ వరకు.. పూర్తి షెడ్యూల్ ఇదే!",
-          "url": "https://www.10tv.in/telugu-news/andhra-pradesh/ap-cm-chandrababu-naidu-ap-and-telangana-tour-schedule-sn-1172417.html"
-        }
-      ]
-    },
-    {
-      "title": "आज़म खान",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 21:00:00 -0800",
-      "news": [
-        {
-          "title": "ओवैसी पर जमकर बरसे आजम खान- वो बैंक चलाकर 17 फीसदी ब्याज लेते हैं, यहां मुसलमानों की पीठ में छुरा नहीं घोंपने देंगे",
-          "url": "https://www.aajtak.in/elections/assembly-chunav/story/azam-khan-attacks-aimim-asaduddin-owaisi-darussalam-bank-up-election-ntc-vhrw-dskc-2726884-2026-12-21"
-        },
-        {
-          "title": "AIMIM प्रदेश अध्यक्ष ने आजम खान पर बोला तीखा हमला | Tap to know more | Inshorts",
-          "url": "https://inshorts.com/hi/news/aimim-%E0%A4%AA-%E0%A4%B0%E0%A4%A6-%E0%A4%B6-%E0%A4%85%E0%A4%A7-%E0%A4%AF%E0%A4%95-%E0%A4%B7-%E0%A4%A8--%E0%A4%86%E0%A4%9C%E0%A4%AE-%E0%A4%96-%E0%A4%A8-%E0%A4%AA%E0%A4%B0-%E0%A4%AC-%E0%A4%B2--%E0%A4%A4-%E0%A4%96--%E0%A4%B9%E0%A4%AE%E0%A4%B2--1797851802177"
-        },
-        {
-          "title": "आजम खान बोले- 'एक कमी अखिलेश यादव में पूरी नहीं हुई, वो है...', आखिर क्यों कहा कभी-कभी गुस्सा करने की भी जर",
-          "url": "https://www.indiatv.in/uttar-pradesh/samajwadi-party-leader-azam-khan-says-akhilesh-yadav-needs-to-be-a-bit-toughe-2026-12-19-1260521"
-        }
-      ]
-    },
-    {
-      "title": "8th pay commission fiscal impact",
-      "traffic": "200+",
-      "published_at": "Mon, 21 Dec 2026 21:00:00 -0800",
-      "news": [
-        {
-          "title": "8th Pay Commission: Why Railway Pensioners Want Pre-2026 Retirees Included In Terms Of Reference",
-          "url": "https://www.ndtvprofit.com/business/8th-pay-commission-why-railway-pensioners-want-pre-2026-retirees-included-in-terms-of-reference-12497443"
-        },
-        {
-          "title": "‘MLAs, MPs get rising pensions, why not us?’: Dhubri retirees demand 8th pay commission benefits",
-          "url": "https://www.indiatodayne.in/assam/story/mlas-mps-get-rising-pensions-why-not-us-dhubri-retirees-demand-8th-pay-commission-benefits-1489024-2026-12-17"
-        },
-        {
-          "title": "Pensioners demand parity under 8th CPC, observe National Pensioners’ Day with black armbands",
-          "url": "https://www.dailyexcelsior.com/pensioners-demand-parity-under-8th-cpc-observe-national-pensioners-day-with-black-armbands/"
-        }
-      ]
-    },
-    {
-      "title": "पिता",
+      "title": "cat result 2026",
       "traffic": "1000+",
-      "published_at": "Mon, 21 Dec 2026 20:50:00 -0800",
+      "published_at": "Mon, 21 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "कर्ज लेकर पिता ने की थी शादी की तैयारी, बेटी ने प्रेमी के लिए घर छोड़ा तो जीते-जी किया अंतिम संस्कार",
-          "url": "https://www.aajtak.in/india/news/story/madhepura-bihar-father-symbolic-funeral-daughter-love-marriage-lcldm-smsr-2727612-2026-12-21"
+          "title": "CAT Result 2026 LIVE: Expected Result Date Updates & Previous Trends",
+          "url": "https://www.shiksha.com/news/mba-cat-result-2026-live-updates-blogId-249642"
         },
         {
-          "title": "लव मैरिज से नाराज पिता ने जिंदा बेटी की सजा दी अर्थी, बैंड-बाजे के साथ निकाली शवयात्रा, फिर पुतले को दी मुख",
-          "url": "https://www.indiatv.in/bihar/madhepura-bihar-angered-by-daughter-love-marriage-father-performed-a-symbolic-funeral-2026-12-21-1260809"
+          "title": "CAT 2026 Result Date LIVE: MBA entrance test scorecard shortly; management cut-offs, score vs percentile",
+          "url": "https://news.careers360.com/cat-2026-result-out-live-news-iimcat-ac-in-results-scorecard-date-time-login-link-toppers-mba-colleges-cutoff-percentile-updates"
         },
         {
-          "title": "मधेपुरा-लव मैरिज से नाराज पिता ने बेटी का किया दाह-संस्कार: पारिवारिक रिश्ता भी खत्म किया, 11 दिसंबर को घर ...",
-          "url": "https://www.bhaskar.com/local/bihar/madhepura/news/madhepura-love-marriage-father-symbolic-funeral-court-case-140047024.html"
+          "title": "CAT 2026 result out today? Where to check scorecards, download link, login steps & what happens next for M",
+          "url": "https://m.economictimes.com/news/new-updates/cat-2026-result-out-today-where-to-check-scorecards-download-link-login-steps-what-happens-next-for-mba-aspirants/articleshow/136939411.cms"
         }
       ]
     },
     {
-      "title": "ఇల్లు ఇల్లాలు పిల్లలు",
-      "traffic": "500+",
-      "published_at": "Mon, 21 Dec 2026 20:50:00 -0800",
+      "title": "नसीरुद्दीन शाह",
+      "traffic": "1000+",
+      "published_at": "Mon, 21 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "Illu Illalu Pillalu Today డిసెంబర్ 22 ఎపిసోడ్: అంజలిని కోర్టు దగ్గరకి ఈడ్చికొచ్చిన భాగ్యం.. ‘ మా మధ్య అక్రమ సంబంధం లేదూ.. అంతా సక్రమమే’",
-          "url": "https://telugu.samayam.com/tv/news/bhagyam-confronts-ramaraju-about-the-love-affair-between-chandu-and-anjali-in-illu-illalu-pillalu-2026-december-22-episode-preview/articleshow/136937154.cms"
+          "title": "Naseeruddin Shah on Dhurandhar: 'धुरंधर ऑफर करने आए तो घर से निकाल दूंगा', बोले नसीरुद्दीन शाह, खुद को बताया 'दिमागी नक्सल'",
+          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naseeruddin-shah-on-dhurandhar-offer-called-himself-dimagi-naxal-jane-bhi-do-yaaro-mahabharat-scene-tmovj-dskc-2727705-2026-12-22"
         },
         {
-          "title": "Illu Illalu Pillalu: కోర్ట్ రూమ్ డ్రామా.. వల్లి వర్సెస్ చందు!",
-          "url": "https://www.teluguone.com/tmdb/tvnews/illu-illalu-pillalu-tl-239932c51.html"
+          "title": "'धुरंधर ऑफर करने वालों को लात...', Naseeruddin Shah के वायरल वीडियो ने मचाई सनसनी, खुद को बुलाया एंटी-नेशनल",
+          "url": "https://www.jagran.com/entertainment/bollywood-naseeruddin-shah-refuses-films-like-dhurandhar-films-says-he-would-kick-the-guy-offering-film-to-him-40477106.html"
         },
         {
-          "title": "విడాకుల కోర్టులో వల్లి కన్నీటి పర్యంతం:విశ్వను నిలదీసిన పెద్దలు",
-          "url": "https://www.prime9news.com/latest-news/divorce-court-drama-and-family-conflict"
+          "title": "'धुरंधर' जैसी फिल्म का ऑफर देने वाले को लात मारकर घर से निकाल दूंगा: नसीरुद्दीन शाह | 'आपको सही चुनाव करने चाहिए' | Inshorts",
+          "url": "https://inshorts.com/hi/news/-%E0%A4%A7-%E0%A4%B0-%E0%A4%A7%E0%A4%B0--%E0%A4%9C-%E0%A4%B8--%E0%A4%AB-%E0%A4%B2-%E0%A4%AE-%E0%A4%95--%E0%A4%91%E0%A4%AB%E0%A4%B0-%E0%A4%A6-%E0%A4%A8--%E0%A4%B5-%E0%A4%B2--%E0%A4%95--%E0%A4%B2-%E0%A4%A4-%E0%A4%AE-%E0%A4%B0%E0%A4%95%E0%A4%B0-%E0%A4%98%E0%A4%B0-%E0%A4%B8--%E0%A4%A8-%E0%A4%95-%E0%A4%B2-%E0%A4%A6--%E0%A4%97---%E0%A4%A8%E0%A4%B8-%E0%A4%B0-%E0%A4%A6-%E0%A4%A6-%E0%A4%A8-%E0%A4%B6-%E0%A4%B9-1797915551546"
+        }
+      ]
+    },
+    {
+      "title": "idbi bank",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 22:00:00 -0800",
+      "news": [
+        {
+          "title": "PSU disinvestment hits 8-year high at Rs 60,262 crore; IDBI Bank sale emerges marquee deal",
+          "url": "https://bfsi.economictimes.indiatimes.com/articles/psu-disinvestment-hits-8-year-high-at-rs-60262-crore-idbi-bank-sale-emerges-marquee-deal/136891367"
+        },
+        {
+          "title": "Govt raises Rs 66,629 crore through disinvestment, asset monetisation in FY27",
+          "url": "https://www.dailyexcelsior.com/govt-raises-rs-66629-crore-through-disinvestment-asset-monetisation-in-fy27/"
+        },
+        {
+          "title": "PSU divestment touches eight-year high at Rs 60,262 crore",
+          "url": "https://www.rediff.com/business/report/psu-divestment-hits-8-year-high-at-rs-60262-crore-with-idbi-bank-deal/20261220.htm"
+        }
+      ]
+    },
+    {
+      "title": "australian cricket team",
+      "traffic": "200+",
+      "published_at": "Mon, 21 Dec 2026 22:00:00 -0800",
+      "news": [
+        {
+          "title": "Injury-hit Australia include Murphy for MCG Test; Cummins 'should be good to go'",
+          "url": "https://www.cricbuzz.com/cricket-news/141402/injury-hit-australia-include-murphy-for-mcg-test-cummins-should-be-good-to-go"
+        },
+        {
+          "title": "AUS vs NZ third Test: Australia scrambles for reinforcements as Mitchell Starc joins injury list",
+          "url": "https://www.thehindu.com/sport/cricket/aus-vs-nz-third-test-australia-scrambles-for-reinforcements-as-mitchell-starc-joins-injury-list/article71844001.ece"
+        },
+        {
+          "title": "Murphy, Konstas back in Test frame as injuries mar India plans",
+          "url": "https://www.cricket.com.au/news/4627155"
         }
       ]
     }
