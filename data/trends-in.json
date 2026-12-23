@@ -2,195 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T02:51:35.445284+00:00",
+  "fetched_at": "2026-12-23T03:48:28.638148+00:00",
   "trends": [
     {
-      "title": "সংবাদ",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
-      "news": [
-        {
-          "title": "কৃত্রিম বুদ্ধিমত্তার জোয়ারে সাংবাদিকতার চ্যালেঞ্জ",
-          "url": "https://samakal.com/opinion/article/389740/%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AE-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%95%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9C"
-        },
-        {
-          "title": "এনইউএস-এ কর্মরত এক ভিয়েতনামী বিজ্ঞানী এআই ব্যবহারের ক্ষেত্রে 'অতিরিক্ত আত্মবিশ্বাসের ফাঁদ' সম্পর্কে সতর্ক করেছেন।",
-          "url": "https://www.vietnam.vn/bn/nha-khoa-hoc-viet-lam-viec-tai-nus-canh-bao-cai-bay-tu-tin-khi-dung-ai"
-        },
-        {
-          "title": "মিথেন নিঃসরণ শনাক্তে বাংলাদেশকে ৪৮ কোটি ইয়েন অনুদান দেবে জাইকা",
-          "url": "https://www.ajkerpatrika.com/national/ajpfq1q9uccfj"
-        }
-      ]
-    },
-    {
-      "title": "വിഷ്ണു വിശാല്",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
-      "news": [
-        {
-          "title": "പെണ്‍കുട്ടികളുടെ പെര്‍സ്‌പെക്ടീവില്‍ പ്രണയം പറയുന്ന സിനിമ ചെയ്യണമെന്നാഗ്രഹമുണ്ട്: മമിത ബൈജു",
-          "url": "https://www.doolnews.com/mamitha-baiju-talks-about-her-wish-to-do-a-film-which-talks-about-the-story-with-female-perspective-64-159.html"
-        },
-        {
-          "title": "‘കരയുമ്പോൾ ഭംഗിയായിരിക്കേണ്ടതില്ല’; തുടക്കകാലത്തെ ഉപദേശം തള്ളിക്കളഞ്ഞതിനെക്കുറിച്ച് മമിത ബൈജു | Mamitha Baiju Rejects Early Career Advice",
-          "url": "https://timeskerala.com/entertainment/mamitha-baiju-rejects-early-career-advice/"
-        },
-        {
-          "title": "എന്തു ഭംഗിയാണ്, ഓരോ ഷോട്ടിലും മമിത മാജിക്!; ശ്രദ്ധിക്കപ്പെട്ട് ‘ഇരണ്ടു വാനം’ ട്രെയിലർ",
-          "url": "https://www.vanitha.in/celluloid/movies/2026/12/18/irandu-vaanam-trailer-mamitha-baiju-vishnu-vishal-romantic-fantasy-movie.html"
-        }
-      ]
-    },
-    {
-      "title": "குடிநீர்",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
-      "news": [
-        {
-          "title": "சென்னையில் 2 மாதங்களுக்கான நீர் மட்டுமே இருப்பு: மேயர் பிரியா",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/22/only-2-months-worth-of-water-remains-in-chennai-mayor-priya"
-        },
-        {
-          "title": "வடகிழக்கு பருவமழை போதிய அளவு பெய்யாததால் சென்னைக்கு குடிநீர் வழங்கும் பூண்டி நீர்த்தேக்கம் தண்ணீரின்றி…",
-          "url": "https://www.dinamalar.com/photos/today-photos/503319"
-        },
-        {
-          "title": "Special Report | Chennai | Water | அடியோடு ஏமாற்றிய பருவமழை.. | சென்னை ஏரிகளின் தற்போதைய நிலை?",
-          "url": "https://www.thanthitv.com/special-report/monsoon-rains-that-failed-completely-what-is-the-current-status-of-chennais-lakes"
-        }
-      ]
-    },
-    {
-      "title": "रिचार्ज",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
-      "news": [
-        {
-          "title": "Jio का 10+5 ऑफर, 10 महीने के रिचार्ज पर 5 महीने फ्री, 13+ OTT ऐप्स का फायदा",
-          "url": "https://www.aajtak.in/technology/tech-news/story/jio-home-10-plus-5-offer-15-month-validity-ott-apps-prym-dskc-2728039-2026-12-22"
-        },
-        {
-          "title": "Jio ने पेश किया '10+5' ऑफर, 10 महीने के प्लान में 15 महीने की वैलिडिटी, 13 से ज्यादा फ्री OTT ऐप्स और भी बह",
-          "url": "https://www.indiatv.in/tech/tech-news/jio-home-10-plus-5-offer-at-rs-666-per-month-with-5-months-extra-validity-2026-12-21-1260861"
-        },
-        {
-          "title": "Airtel का 84 दिन वाला प्लान: डेली 2GB हाई-स्पीड डेटा, अनलिमिटेड कॉलिंग और कई एक्स्ट्रा बेनिफिट्स भी",
-          "url": "https://www.jagran.com/technology/tech-news-airtel-best-84-days-plan-with-daily-2gb-high-speed-5g-data-unlimited-calling-plus-adobe-express-premium-40477027.html"
-        }
-      ]
-    },
-    {
-      "title": "23",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
-      "news": [
-        {
-          "title": "Horoscope Today: December 23, 2026",
-          "url": "https://www.vogue.in/content/horoscope-today-december-23-2026"
-        },
-        {
-          "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 23, 2026",
-          "url": "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-23-december-2026/18099338"
-        },
-        {
-          "title": "Libra, Scorpio, Sagittarius horoscope today, December 23, 2026: Money matters, partnership talks and caree",
-          "url": "https://m.economictimes.com/astrology/horoscope/libra-scorpio-sagittarius-horoscope-today-december-23-2026-money-matters-partnership-talks-and-career-responsibilities-take-centre-stage/articleshow/136945337.cms"
-        }
-      ]
-    },
-    {
-      "title": "thailand vs uzbekistan",
+      "title": "ఇందిరమ్మ ఇళ్ల పథకం",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "THAI vs UZ, 1st T20I, Uzbekistan tour of Thailand, 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/185810/thai-vs-uz-1st-t20i-uzbekistan-tour-of-thailand-2026"
+          "title": "Khammam: అర్హులైన ప్రతి మహిళకు ఇందిరమ్మ ఇల్లు ఇస్తాం: మంత్రి పొంగులేటి",
+          "url": "https://www.eenadu.net/telugu-news/telangana/minister-ponguleti-visit-to-thirumalayapalem-in-khammam-district/1801/126231935"
         },
         {
-          "title": "December 18, 2026: Philippines vs Thailand Cricket Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/philippines-vs-thailand-dec-18-2026/"
+          "title": "సంక్షేమమే ప్రధాన లక్ష్యం",
+          "url": "https://www.sakshi.com/telugu-news/khammam/2993084"
         },
         {
-          "title": "December 14, 2026: Victorian Royals vs Melbourne Pirates Cricket Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/victorian-royals-vs-melbourne-pirates-dec-14-2026/"
+          "title": "మహిళలకు త్వరలో మరో శుభవార్త.. ఇందిరమ్మ ఇండ్ల ఫైనల్ బిల్లులపై మంత్రి పొంగులేటి కీలక ప్రకటన",
+          "url": "https://www.dishadaily.com/telangana/final-bills-for-indiramma-houses-to-be-settled-by-the-end-of-this-month-ponguleti-610018"
         }
       ]
     },
     {
-      "title": "goa",
+      "title": "పే కమిషన్",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "'We don't want to be Vietnam or Thailand': Goa tourism minister responds to criticism, addresses Uber's entry",
-          "url": "https://www.businesstoday.in/india/story/we-dont-want-to-be-vietnam-or-thailand-goa-tourism-minister-responds-to-criticism-addresses-ubers-entry-575098-2026-12-22"
+          "title": "8th Pay Commission: ఉద్యోగుల జీతాల హైక్‌పై బిగ్ అప్డేట్.. 69 లక్షల మంది పెన్షనర్లకు గుడ్ న్యూస్ వచ్చేనా?",
+          "url": "https://telugu.news18.com/photogallery/business/8th-pay-commission-pensioners-69-lakh-tor-amendment-demand-kb-ws-k-3285996.html"
         },
         {
-          "title": "Goa wants tourists. Is its taxi system driving them away?",
-          "url": "https://indianexpress.com/article/india/goa-taxi-controversy-tourism-decline-app-aggregators-pramod-sawant-11015394/"
+          "title": "8వ వేతన సంఘంతో జీతాలు 10-20% పెంపు",
+          "url": "https://www.ntnews.com/national/morgan-stanley-flags-potential-gdp-impact-from-8th-pay-commission-hike-2588421"
         },
         {
-          "title": "Goa tourism sees shift towards culinary, hinterland and experiential travel; operators report growth",
-          "url": "https://travel.economictimes.indiatimes.com/news/destination/states/goa-tourism-sees-shift-towards-culinary-hinterland-and-experiential-travel-operators-report-growth/136896067"
+          "title": "8th Pay Commission: ఉద్యోగులకు బ్యాడ్ న్యూస్? 8వ వేతన సంఘం ఇప్పట్లో లేనట్టేనా.. అసలు సంగతి ఇదే",
+          "url": "https://telugu.asianetnews.com/gallery/business/8th-pay-commission-salary-hike-delay-and-arrears-estimate-pension-income-under-pressure-5ecun04"
         }
       ]
     },
     {
-      "title": "ग्रेटर नोएडा",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "title": "நக்கீரன்",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "कोहरे ने थामी रफ्तार, दादरी बाईपास पर वाहनों की भिड़ंत से मचा कोहराम; सभी वाहन चालक और सवार सुरक्षित",
-          "url": "https://navbharatlive.com/uttar-pradesh/noida/dense-fog-triggers-multi-vehicle-collision-on-dadri-bypass-greater-noida-many-injured-ags10"
+          "title": "“உதயநிதி மனிதனாகக் கூட இருக்கத் தகுதியற்றவர்” - கொந்தளித்த அமைச்சர் ஆதவ் அர்ஜுனா!",
+          "url": "https://www.nakkheeran.in/24-by-7-news/adhav-arjuna-lashes-out-udhayanidhi-not-even-fit-to-be-considered-human-being-12938301"
         },
         {
-          "title": "कोहरे का कहर! ग्रेटर नोएडा के दादरी बाईपास पर एक के बाद एक भिड़ीं कई गाड़ियां... मची अफरा-तफरी",
-          "url": "https://www.aajtak.in/uttar-pradesh/story/greater-noida-dadri-bypass-fog-accident-multiple-vehicles-collide-many-injured-up-weather-news-latest-update-lcly-strc-2727839-2026-12-22"
+          "title": "நாவை அடக்காவிட்டால் மீண்டும் பாத்ரூமில் ஒளிய நேரிடும்!.. உதயநிதிக்கு தவெக வார்னிங்...",
+          "url": "https://tamil.webdunia.com/article/regional-tamil-news/tvk-it-wing-warning-udhyanidhi-stalin-controversy-talk-126122300002_1.html"
         },
         {
-          "title": "कोहरे में दादरी बाईपास पर कई वाहन टकराए: एक ट्रक और बस समेत 5-6 गाड़ियां क्षतिग्रस्त, कुछ लोगों को हल्की चो...",
-          "url": "https://www.bhaskar.com/local/uttar-pradesh/gautambudh-nagar/news/greater-noida-dadri-bypass-accident-bus-truck-collision-update-140061877.html"
+          "title": "சட்டமன்ற எதிர்க்கட்சித் தலைவர் மீது உரிமை மீறல் பிரச்சினையைக் கொண்டுவர வேண்டும் - அமைச்சர் ஆதவ் அர்ஜூனா!",
+          "url": "https://news7tamil.live/a-breach-of-privilege-issue-should-be-raised-against-the-leader-of-the-opposition-in-the-legislative-assembly-minister-adhav-arjuna.html"
         }
       ]
     },
     {
-      "title": "new year's day 2027",
+      "title": "sagar defence engineering",
       "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "Buffalo prepares to ring in 2027 with 39th annual New Year's Eve ball drop",
-          "url": "https://www.btpm.org/local/2026-12-22/buffalo-prepares-to-ring-in-2027-with-39th-annual-new-years-eve-ball-drop"
+          "title": "Sagar Defence Engineering IPO: one brain, one buyer",
+          "url": "https://www.valueresearchonline.com/stories/230562/sagar-defence-engineering-ipo-one-brain-one-buyer/"
         },
         {
-          "title": "Sean Ryan readies for first New Years Eve Ball Drop in Buffalo",
-          "url": "https://www.audacy.com/wben/news/local/sean-ryan-readies-for-first-new-years-eve-ball-drop-in-buffalo"
+          "title": "Sebi lens on fund managers' personal investments in Sagar Defence Engineering",
+          "url": "https://www.telegraphindia.com/business/sebi-examines-fund-managers-sagar-defence-investments-and-potential-conflicts-of-interest-prnt/cid/2195682"
         },
         {
-          "title": "How to get 57 days off work in 2027 by using just 22 days of annual leave",
-          "url": "https://www.ladbible.com/ladwallet/how-to-get-57-days-off-work-using-just-22-days-of-leave-holiday-464807-20261214"
+          "title": "Sagar Defence vs MTAR vs Data Patterns: Which defence stock leads on revenue, profit and growth ahead of Sagar Defence IPO?",
+          "url": "https://upstox.com/news/market-news/ipo/sagar-defence-vs-mtar-vs-data-patterns-which-defence-stock-leads-on-revenue-profit-and-growth-ahead-of-sagar-defence-ipo/article-205378/"
         }
       ]
     },
     {
-      "title": "सागर डिफेंस इंजीनियरिंग लिमिटेड",
-      "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "title": "ಪ್ರಜಾವಾಣಿ",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 19:20:00 -0800",
       "news": [
         {
-          "title": "सागर डिफेंस IPO : वाह रे IPO बाजार! प्रमोटरों की Exit, फंड मैनेजरों की मोटी कमाई और SEBI की खामोशी",
-          "url": "https://navbharatlive.com/business/sagar-defence-ipo-defence-story-or-exit-window-for-promoters-and-big-investors-kns18"
+          "title": "ತಾಯ್ನಾಡಿಗೆ ಮರಳಲಿರುವ ಶೇಖ್ ಹಸೀನಾ: ಮರಣದಂಡನೆ ಶಿಕ್ಷೆ ಎದುರಿಸುತ್ತಿರುವ ನಾಯಕ ಸೇರಿ ಅವಾಮಿ ಲೀಗ್ ನ 100 ಕ್ಕೂ ಹೆಚ್ಚು ನಾಯಕರ ಟಿಕೆಟ್ ಬುಕ್!",
+          "url": "https://www.kannadaprabha.com/world/2026/Dec/22/sheikh-hasinas-party-leaders-on-death-row-100-others-book-tickets-in-mass-homecoming-plan"
         },
         {
-          "title": "सागर डिफेंस इंजीनियरिंग के आईपीओ को पहले दिन 10 प्रतिशत अभिदान मिला",
-          "url": "https://bhasha.ptinews.com/home-detail/4384115"
+          "title": "ಪೆಟ್ರಾಪೋಲ್ ಗಡಿ ದಾಟಲು ಯತ್ನಿಸಿದ ಶೇಖ್ ಹಸೀನಾ; ಭದ್ರತಾ ಪಡೆಗಳಿಂದ ತಡೆ?",
+          "url": "https://www.varthabharati.in/international/sheikh-hasina-attempted-to-cross-the-petrapole-border-stopped-by-security-forces-2300820"
         },
         {
-          "title": "सागर डिफेंस में म्यूचुअल फंड प्रबंधकों के निवेश संबंधी आरोपों की जांच कर रहा है सेबी",
-          "url": "https://hindi.theprint.in/india/economy/sebi-is-investigating-allegations-related-to-investments-by-mutual-fund-managers-in-sagar-defence/1100639/"
+          "title": "ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳಲು ಮುಂದಾದ ಮಾಜಿ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ? ಪೆಟ್ರಾಪೋಲ್ ಗಡಿಯಲ್ಲೇ ತಡೆದ ಅಧಿಕಾರಿಗಳು",
+          "url": "https://karnataka.thefederal.com/category/national/sheikh-hasina-petrapole-border-entry-attempt-bangladesh-return-267105"
+        }
+      ]
+    },
+    {
+      "title": "మమితా బైజు",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "Mamitha Baiju: ఏడ్చినా... అందంగానే కనిపించాలా",
+          "url": "https://www.eenadu.net/telugu-news/movies/actress-mamitha-baiju-special-chit-chat/0299/126233509"
+        },
+        {
+          "title": "అలాంటి లవ్‌స్టోరీకోసం నిరీక్షణ",
+          "url": "https://www.ntnews.com/cinema/mamitha-baiju-expresses-interest-in-female-centric-love-stories-2590924"
+        },
+        {
+          "title": "మంచి కథతో టాలీవుడ్‌ను పలకరించాలని అనుకుంటున్నా: మమిత బైజు",
+          "url": "https://www.dishadaily.com/cinema/i-want-to-greet-tollywood-with-a-good-story-mamitha-baiju-609702"
+        }
+      ]
+    },
+    {
+      "title": "india vs zimbabwe",
+      "traffic": "2000+",
+      "published_at": "Tue, 22 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "Kishan in line to lead India in ODI series against Zimbabwe",
+          "url": "https://www.cricinfo.com/story/ind-vs-zim-ishan-kishan-in-line-to-lead-india-and-vaibhav-sooryavanshi-set-for-odi-call-up-1567978"
+        },
+        {
+          "title": "India’s squad for Zimbabwe ODI series is announced",
+          "url": "https://www.bcci.tv/news/article/indias-squad-for-zimbabwe-odi-series-is-announced"
+        },
+        {
+          "title": "India finalise core group of 20 players for 2027 ODI World Cup, says captain Shubman Gill",
+          "url": "https://www.telegraphindia.com/sports/india-finalise-core-group-of-20-players-for-2027-odi-world-cup-says-captain-shubman-gill-prnt/cid/2195339"
+        }
+      ]
+    },
+    {
+      "title": "जूही भट्ट",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "रणवीर अल्लाहबादिया ने गर्लफ्रेंड जूही को किया शादी के लिए प्रपोज, नॉर्दर्न लाइट्स के खूबसूरत नजारे के बीच प",
+          "url": "https://www.indiatv.in/entertainment/bollywood/ranveer-allahbadia-aka-beerbiceps-goes-down-on-one-knee-to-propose-to-girlfriend-juhi-bhatt-for-marriage-under-northern-lights-2026-12-22-1261059"
+        },
+        {
+          "title": "Ranveer Allahbadia Engaged: दुल्हा बनेगा करोड़पति यूट्यूबर, नॉर्दर्न लाइट्स के नीचे गर्लफ्रेंड को दिया ड्रीमी प्रपोजल, चूमा माथा",
+          "url": "https://www.aajtak.in/entertainment/television/photo/millionaire-youtuber-ranveer-allahbadia-engaged-girlfriend-actress-juhi-bhatt-podcaster-love-story-relationship-status-tmovj-2728406-2026-12-22"
+        },
+        {
+          "title": "Ranveer Allahabadia ने फिनलैंड में जूही भट्ट को किया प्रपोज, शेयर की सगाई की तस्वीरें",
+          "url": "https://www.jagran.com/entertainment/bollywood-ranveer-allahbadia-shares-engagement-photos-with-juhi-bhatt-from-finland-celebs-congratulate-couple-40477837.html"
+        }
+      ]
+    },
+    {
+      "title": "రైతు",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 19:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "గౌతమ్ గంభీర్",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 19:10:00 -0800",
+      "news": [
+        {
+          "title": "Gautam Gambhir: గంభీర్‌ నిద్రపోతుంటే చిత్రీకరించి.. ఇన్‌ఫ్లూయెన్సర్లకు షేర్‌ చేసిన క్లీనర్‌",
+          "url": "https://www.eenadu.net/telugu-news/sports/bcci-takes-swift-action-after-gambhir-sleeping-video-leaked/0401/126233906"
+        },
+        {
+          "title": "కుంభ క‌ర్ణుడిలా నిద్ర‌పోయిన గంభీర్.. సీక్రెట్ గా వీడియో తీసిన కోహ్లీ!",
+          "url": "https://www.bigtvlive.com/sports/gautam-gambhir-sleeping-in-the-team-bus-when-team-going-for-practice-session-over-ind-vs-sl.html"
+        },
+        {
+          "title": "టీమ్ బస్సులో గంభీర్ నిద్రపోతున్న వీడియో లీక్.. కండక్టర్‌పై బీసీసీఐ వేటు",
+          "url": "https://www.ap7am.com/tn/891171/gautam-gambhir-sleeping-video-leaked-on-team-bus-debate-on-privacy"
         }
       ]
     }
