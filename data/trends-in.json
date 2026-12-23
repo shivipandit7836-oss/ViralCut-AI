@@ -2,195 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T00:56:25.622093+00:00",
+  "fetched_at": "2026-12-23T01:58:26.818868+00:00",
   "trends": [
     {
-      "title": "பணம்",
+      "title": "कर्मचारी भविष्य निधि",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "news": [
+        {
+          "title": "EPFO New Update: अब UPI से निकाल सकेंगे PF का पैसा? जानें कितनी होगी एक बार की लिमिट",
+          "url": "https://navbharatlive.com/business/pfo-3-0-pf-withdrawal-via-upi-bhim-app-limit-launch-timeline-kns18"
+        },
+        {
+          "title": "EPFO New Rules 2026: ₹25000 वेज सीलिंग से 90% निकासी तक, PF के 9 बड़े बदलाव जो 2027 में बदल देंगे नियम",
+          "url": "https://www.jagran.com/business/personal-finance-epfo-new-rules-2026-9-big-pf-changes-for-employees-40477257.html"
+        },
+        {
+          "title": "EPF सब्सक्राइबर्स के अकाउंट कब तक मिलता है ब्याज? चेक करें रिटायरमेंट का नियम",
+          "url": "https://www.livehindustan.com/business/personal-finance/epfo-latest-updates-at-what-age-subscriber-gets-interest-rates-check-details-here-201797242199993.html"
+        }
+      ]
+    },
+    {
+      "title": "নির্মলা সীতারামন",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 16:40:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "பொதுத்துறை வங்கிப் பங்குகளில் தொடரும் சரிவு! பேங்க் ஆஃப் மகாராஷ்டிரா பங்குகள் 6.5% வீழ்ச்சி!!",
-          "url": "https://www.dinamani.com/trade/2026/Dec/21/psu-bank-stocks-tumble"
+          "title": "‘বন্ধকি গয়না নিলামের আগে ধার শোধের যুক্তিসঙ্গত সময় দিন’, নির্মলা- বচনে ‘স্বস্তি’তে স্বর্ণঋণের গ্রাহকেরা",
+          "url": "https://www.anandabazar.com/business/nirmala-sitharaman-urged-banks-to-give-gold-loan-borrowers-reasonable-time-before-auctioning-pledged-jewellery-dgtl/cid/1734573"
         },
         {
-          "title": "வங்கி OTP அமைப்பில் சைபர் தாக்குதல்: கிரிக்கெட் வாரியம் உள்ளிட்ட கணக்குகளிலிருந்து ரூ.92 கோடி மோசடி",
-          "url": "https://www.vikatan.com/crime/rs-925-crore-stolen-from-bank-of-maharashtra-cyberattack-on-otp-system"
+          "title": "Gold Loan: সোনা নিলামে তাড়াহুড়ো না করার বার্তা নির্মলা সীতারমণের, দিনের শেষে ধাক্কা খেল একাধিক শেয়ার",
+          "url": "https://bangla.asianetnews.com/business/finance-minister-nirmala-sitharaman-directs-lenders-not-to-rush-gold-auctions-manappuram-muthoot-shares-slump/articleshow-m57v94w"
         },
         {
-          "title": "RBI Rules | சைபர் மோசடியால் உங்கள் பணம் பறிபோனால்... யார் பொறுப்பு? - ரிசர்வ் வங்கி கொடுத்த அலெர்ட்!",
-          "url": "https://tamil.news18.com/photogallery/business/rbi-rules-if-you-lose-your-money-to-a-cyber-scam-who-is-responsible-an-alert-from-the-reserve-bank-mma-2280085.html"
+          "title": "হু-হু করে কমছে সোনার দাম, ব্যাঙ্কগুলি যেন ঋণগ্রহীতাদের সময় দেয়, পরামর্শ নির্মলার",
+          "url": "https://www.sangbadpratidin.in/india/give-borrowers-reasonable-time-nirmala-sitharaman-urges-amid-falling-gold-price/pid/1486251/"
         }
       ]
     },
     {
-      "title": "బంగారం",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "Gold Silver Prices: స్వల్పంగా తగ్గిన బంగారం, వెండి ధరలు",
-          "url": "https://www.eenadu.net/telugu-news/business/gold-and-silver-prices-today/0101/126233198"
-        },
-        {
-          "title": "బంగారం ధరలు భారీగా తగ్గాయి.. పసిడి రేటు ఈ రోజు ఎంత వరకు పడిందంటే.. డిసెంబర్ 22, మంగళవారం ధరలు ఇవే..",
-          "url": "https://telugu.goodreturns.in/news/gold-rates-big-drops-in-india-yellow-metal-price-today-on-december-22-check-24k-22k-and-18k-rates-061455.html"
-        },
-        {
-          "title": "అమెరికా వడ్డీ రేట్ల పెంపు వేళ బంగారానికి సవాళ్లు: చరిత్ర ఏం చెబుతోంది? | Hindustan Times Telugu",
-          "url": "https://www.hindustantimes.com/telugu/news/gold-prices-us-fed-rate-hikes-historical-cycles-261797930825978.html"
-        }
-      ]
-    },
-    {
-      "title": "ജാമ്യം",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "ചേരാനല്ലൂർ വാഹനാപകടക്കേസ്: 17കാരന്റെ ജാമ്യം റദ്ദാക്കണമെന്ന ഹർജി പരിഗണിക്കുന്നതിൽനിന്ന് ഡിവിഷൻ ബെഞ്ച് പിന്മാറി",
-          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/22/cheranalloor-crash-high-court-bench-recuses-bail-plea.html"
-        },
-        {
-          "title": "ചേരാനെല്ലൂർ വാഹനാപകടം: 17-കാരന്റെ ജാമ്യം റദ്ദാക്കണമെന്ന ഹർജിയിൽ നിന്ന് ഹൈക്കോടതി ഡിവിഷൻ ബെഞ്ച് പിന്മാറി",
-          "url": "https://www.manoramanews.com/kerala/latest/2026/12/22/cheranalloor-accident-case-kerala-hc-division-bench-recuses-from-plea-to-cancel-17-year-old-bail.html"
-        },
-        {
-          "title": "ചേരാനല്ലൂർ അപകടം; ജഡ്ജിയുടെ കാറിന്‍റെ ആർസി റദ്ദാക്കി",
-          "url": "https://www.deepika.com/kerala/cheranallooraccident/registration/cheranalloor-accident-judges-car-registration-cancelled-231961"
-        }
-      ]
-    },
-    {
-      "title": "बांग्लादेश महिला बनाम न्यूजीलैंड महिला",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "Playing XI - IND vs SL 1st T20I | Sri Lanka tour of India Squad",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-playing-xi"
-        },
-        {
-          "title": "Big Bash League 2026-27 LIVE: Melbourne Stars vs Brisbane Heat - cricket score & commentary",
-          "url": "https://www.bbc.com/sport/cricket/live/c6pqrvejwxnwt"
-        },
-        {
-          "title": "STA vs HEA Dream11 Prediction, Dream11 Playing XI, Today Match 8, Big Bash League 2026-27",
-          "url": "https://khelnow.com/cricket/sta-vs-hea-dream11-prediction-bbl-202612"
-        }
-      ]
-    },
-    {
-      "title": "डीज़ल",
+      "title": "അനന്യ പാണ്ഡെ",
       "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 16:30:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "बीपीसीएल तमिलनाडु के 3,306 करोड़ रुपये के जुर्माने को देंगी चुनौती",
-          "url": "https://hindi.theprint.in/india/economy/bpcl-to-challenge-tamil-nadus-rs-3306-crore-fine/1100514/"
+          "title": "‘അവളുടെ അച്ഛന്‍ ഷാറുഖ് ഖാനാണ്; ഉപദേശം നൽകേണ്ട കാര്യമില്ല, അക്ഷമയോടെ കാത്തിരിക്കുന്നു’",
+          "url": "https://www.manoramaonline.com/style/love-n-life/2026/12/17/ananya-panday-interview-about-suhana-friendship.html"
         },
         {
-          "title": "Bharat Petroleum Share Price: ₹3306 करोड़ के पांच नोटिस, सदमे में टूटा शेयर",
-          "url": "https://hindi.moneycontrol.com/news/markets/bharat-petroleum-share-price-share-price-falls-after-tamilnadu-tax-department-proposed-penalty-of-rupees-3306-crore-2490098.html"
+          "title": "അവളുടെ അച്ഛൻ ഷാറൂഖ് ഖാനാണ്, ഉപദേശം നൽകേണ്ട കാര്യമില്ല: അനന്യ പാണ്ഡേ",
+          "url": "https://www.keralakaumudi.com/cinema/news/ananya-panday-shah-rukh-khan-advice-1838269"
         },
         {
-          "title": "BPCL तमिलनाडु के 3,306 करोड़ रुपये के जुर्माने को देगी चुनौती",
-          "url": "https://www.hindi.awazthevoice.in/business-news/bpcl-to-contest-rs-crore-proposed-penalty-by-tamil-nadu-tax-department-says-entire-tax-deposited-106373.html"
+          "title": "'അവളുടെ അച്ഛന്‍ ഷാറുഖ് ഖാനാണ്, ഞാൻ ഉപദേശിക്കേണ്ട കാര്യമില്ല'",
+          "url": "https://www.manoramaonline.com/web-stories/life-style/2026/12/17/ananya-panday-interview-about-suhana-friendship-cinemahtml.html"
         }
       ]
     },
     {
-      "title": "హైదరాబాద్",
+      "title": "स्मृती मंधाना",
       "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "RTV Digital. . ఉప్పల్‌లో నవవధువు అదృశ్యం! మంగళసూత్రం వదిలేసి.. 3 పేజీల లెటర్ \n\n#Uppal #Hyderabad #newlymarriedcouple #woman  #MissingCase #TelanganaPolice #JubileeHills #LatestNews #RTV #letter",
-          "url": "https://www.facebook.com/RTVTeluguDigital/videos/%E0%B0%89%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B1%8B-%E0%B0%A8%E0%B0%B5%E0%B0%B5%E0%B0%A7%E0%B1%81%E0%B0%B5%E0%B1%81-%E0%B0%85%E0%B0%A6%E0%B1%83%E0%B0%B6%E0%B1%8D%E0%B0%AF%E0%B0%82-%E0%B0%AE%E0%B0%82%E0%B0%97%E0%B0%B3%E0%B0%B8%E0%B1%82%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%82-%E0%B0%B5%E0%B0%A6%E0%B0%BF%E0%B0%B2%E0%B1%87%E0%B0%B8%E0%B0%BF-3-%E0%B0%AA%E0%B1%87%E0%B0%9C%E0%B1%80%E0%B0%B2-%E0%B0%B2%E0%B1%86%E0%B0%9F%E0%B0%B0%E0%B1%8D-uppal-hyderabad-newlym/2397574894426329/"
-        },
-        {
-          "title": "పెళ్లైన నెల రోజులకే.. తాళిబొట్టు, మెట్టెలు వదిలేసి యువతి అదృశ్యం!",
-          "url": "https://telugu.getlokalapp.com/telangana-news/just-a-month-after-her-wedding-the-young-woman-disappeared-leaving-behind-her-wedding-ring-and-neckl-17561535"
-        },
-        {
-          "title": "పెళ్లయిన నెల రోజులకే తాళిబొట్టు, మెట్టెలు వదిలేసి వధువు అదృశ్యం..!",
-          "url": "https://manasakshi.in/just-a-month-after-the-wedding-the-bride-disappears-leaving-behind-her-thali-wedding-necklace-and-mettelu-toe-rings/"
-        }
-      ]
+      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "news": []
     },
     {
-      "title": "இருபது20",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "முதல் டி-20 கிரிக்கெட்: இந்தியா 5 விக்கெட் வித்தியாசத்தில் வெற்றி",
-          "url": "https://www.dinamalar.com/news/india-tamil-news/first-t20i-india-won-by-5-wickets/4410953"
-        },
-        {
-          "title": "இலங்கையுடன் அடுத்த மோதலில் இந்தியா: இன்று முதல் டி20",
-          "url": "https://www.dinamani.com/sports/cricket/2026/Dec/21/the-first-match-of-the-t20-cricket-series-between-india-and-sri-lanka-takes-place-today-in-rajkot"
-        },
-        {
-          "title": "முதல் டி20 போட்டி: இந்தியாவுக்கு 169 ரன்கள் இலக்கு நிர்ணயித்த இலங்கை",
-          "url": "https://www.dailythanthi.com/sports/cricket/india-vs-sri-lanka-first-t20-rajkot-169-target"
-        }
-      ]
-    },
-    {
-      "title": "അനാര്ക്കലി മരിക്കാര്",
+      "title": "गया",
       "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 16:20:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "ഞാൻ ഈ കുഞ്ഞി ഡ്രസ് ഇട്ടങ്ങ് ഇളകും, ഇനി ഇതിലും ഇറക്കം കുറയും: വായടപ്പിച്ച് അനാർക്കലി",
-          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/22/anarkali-marikar-outfit-controversy-reply.html"
+          "title": "गया: छह करोड़ की कैथलैब मशीन पांच महीने से अस्पताल में, अब तक शुरू नहीं हुई इलाज की सुविधा",
+          "url": "https://www.prabhatkhabar.com/state/bihar/gaya/gaya-magadh-medical-cath-lab-machine-not-operational"
         },
         {
-          "title": "‘ഞാൻ ഈ കുഞ്ഞി ഡ്രസ് ഒക്കെ ഇട്ടങ്ങ് ഇളകും, നിങ്ങളൊക്കെ ഇതെങ്ങനെ സഹിക്കും’: തകർപ്പന്‍ മറുപടിയുമായി അനാർക്കലി",
-          "url": "https://www.vanitha.in/celluloid/multiplex/2026/12/22/anarkali-marikar-about-negative-comments-news.html"
+          "title": "ऑस्ट्रेलिया से पिता का पिंडदान करने गया पहुंची बेटी, पितरों के मोक्ष के लिए गया में सैलाब",
+          "url": "https://www.aajtak.in/bihar/story/daughter-arrives-from-australia-in-gaya-to-perform-pind-daan-for-her-father-bihar-news-lcly-strc-2727062-2026-12-21"
         },
         {
-          "title": "എനർജി സേവ് ചെയ്ത് വെച്ചോളൂ; ഞാൻ ഈ കുഞ്ഞി ഡ്രസ് ഒക്കെ ഇട്ടങ്ങ് ഇളകും-ചുട്ടമറുപടിയുമായി അനാർക്കലി | Anarkali Marikar addresses dress controversy with humor",
-          "url": "https://www.mathrubhumi.com/lifestyle/features/anarkali-marikar-dress-controversy-response-gldvo6vj"
+          "title": "गया जी मिनी पितृपक्ष मेला: 5 लाख श्रद्धालुओं के आने की उम्मीद",
+          "url": "https://www.prabhatkhabar.com/state/bihar/gaya/watch-video-gaya-mini-pitru-paksha-mela-2026"
         }
       ]
     },
     {
-      "title": "శ్రేయాస్ అయ్యర్",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 16:10:00 -0800",
+      "title": "बोनस शेयर",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "India vs sri Lanka: అలవోకగా కొట్టేశారు..",
-          "url": "https://www.eenadu.net/telugu-news/sports/india-won-on-sri-lanka-in-1st-t20/0499/126233572"
+          "title": "Sudarshan Chemical Industries की शेयर बायबैक की तैयारी, फैसला 24 दिसंबर को; कीमत 3% उछली",
+          "url": "https://hindi.moneycontrol.com/news/markets/sudarshan-chemical-industries-share-buyback-board-meeting-on-december-24-stock-rises-upto-3-percent-2490712.html"
         },
         {
-          "title": "అభిషేక్, ఇషాన్, వైభవ్ తుఫాన్ బ్యాటింగ్.. 5 వికెట్ల తేడాతో శ్రీలంకపై భారత్ గెలుపు",
-          "url": "https://www.v6velugu.com/team-india-beat-sri-lanka-in-the-first-t20i"
+          "title": "बोनस शेयर की तैयारी में है कंपनी, इसी हफ्ते बोर्ड मीटिंग; 3 साल में 114% उछला स्टॉक",
+          "url": "https://www.livehindustan.com/business/share-market/sudarshan-chemical-board-meeting-this-week-bonus-share-on-agenda-check-201797907124976.html"
         },
         {
-          "title": "IND vs SL 1st T20I: టాస్ గెలిచిన భారత్.. అందరి చూపు బుడ్డోడిపైనే..!",
-          "url": "https://tv9telugu.com/sports/cricket-news/india-won-the-toss-and-opted-to-field-against-sri-lanka-in-1st-t20i-1985963.html"
+          "title": "Bonus Share News: 50% डिविडेंड के साथ ही फ्री में मिलेंगे शेयर, इस कंपनी में आने वाला है बोनस इश्यू",
+          "url": "https://navbharattimes.indiatimes.com/business/share-market/share-news/shukra-medtech-board-to-consider-bonus-issue-and-50-percent-dividend-on-23-december-2026/articleshow/136787723.cms"
         }
       ]
     },
     {
-      "title": "गन्ना",
+      "title": "డిసెంబర్ 23",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 16:00:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "Budaun News: गन्ना क्रय केंद्र पर छापा, तौल में कटौती का आरोप",
-          "url": "https://www.amarujala.com/uttar-pradesh/budaun/raid-on-sugarcane-procurement-center-allegations-of-short-weighing-badaun-news-c-123-1-bdn1037-180619-2026-12-23"
+          "title": "రాశిఫలాలు 23 డిసెంబర్ 2026: శుభ యోగం వేళ మేషం, కన్య సహా ఈ 5 రాశులకు గణేశుని అనుగ్రహం!",
+          "url": "https://telugu.samayam.com/astrology/daily-astrology/today-horoscope-23-december-2026-telugu-rasi-phalalu-shubha-yoga-may-bring-prosperity-and-lord-ganeshs-blessings-to-these-zodiac-signs/articleshow/136952878.cms"
         },
         {
-          "title": "गुलड़िया क्षेत्र के गन्ना क्रय केंद्रों पर एससीडीआई का छापा",
-          "url": "https://www.livehindustan.com/uttar-pradesh/badaun/badaun-sugarcane-purchase-centers-inspected-after-irregularity-allegations-201797884696723.html"
+          "title": "గ్రహం - అనుగ్రహం | రాశిఫలం - 23/12/2026 |",
+          "url": "https://www.eenadu.net/breaking-news/426014812"
         },
         {
-          "title": "डीसीओ की गाड़ी देखते ही तौल बाबू फरार: मोंगर प्रथम गन्ना केंद्र पर अवैध खरीद और घटतौली की शिकायतों पर छापा",
-          "url": "https://www.bhaskar.com/local/uttar-pradesh/badaun/kailee/news/mongar-sugarcane-center-raid-dco-weighing-scam-budaun-news-140014214.html"
+          "title": "Horoscope | 23-12-2026 బుధవారం.. మీ రాశి ఫలాలు",
+          "url": "https://www.ntnews.com/horoscope/horoscope-for-december-23rd-wednesday-2026-2590871"
+        }
+      ]
+    },
+    {
+      "title": "गौतम गंभीर",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "गंभीर का टीम बस में सोते हुए वीडियो बनाने वाला सफाईकर्मी नौकरी से निकाला गया | सफाईकर्मी ने फुटेज बेचा था या नहीं इसकी पुष्टि नहीं हुई है | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%97-%E0%A4%AD-%E0%A4%B0-%E0%A4%95--%E0%A4%9F-%E0%A4%AE-%E0%A4%AC%E0%A4%B8-%E0%A4%AE---%E0%A4%B8-%E0%A4%A4--%E0%A4%B9-%E0%A4%8F-%E0%A4%B5-%E0%A4%A1-%E0%A4%AF--%E0%A4%AC%E0%A4%A8-%E0%A4%A8--%E0%A4%B5-%E0%A4%B2--%E0%A4%B8%E0%A4%AB-%E0%A4%88%E0%A4%95%E0%A4%B0-%E0%A4%AE--%E0%A4%A8-%E0%A4%95%E0%A4%B0--%E0%A4%B8--%E0%A4%A8-%E0%A4%95-%E0%A4%B2--%E0%A4%97%E0%A4%AF--1797955611405"
+        },
+        {
+          "title": "गौतम गंभीर का चुपके से वीडियो बनाने वाले पर BCCI का एक्शन, नौकरी से निकाला गया",
+          "url": "https://www.abplive.com/sports/cricket/bcci-takes-action-fired-from-job-who-secretly-filmed-team-india-head-coach-gautam-gambhir-sleeping-in-bus-3230596"
+        },
+        {
+          "title": "बीसीसीआई का एक्शन: कोच गौतम गंभीर का चोरी-छिपे वीडियो बनाने पर कार्रवाई, बस कर्मचारी को ड्यूटी से हटाया",
+          "url": "https://www.amarujala.com/cricket/cricket-news/gautam-gambhir-video-bus-cleaner-removed-by-bcci-2026-12-22"
+        }
+      ]
+    },
+    {
+      "title": "పులి",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "పెద్దపులి సంచారంతో అప్రమత్తమైన అటవీ సమీప గ్రామాలు.. ప్రజలకు పోలీసుల హెచ్చరిక!",
+          "url": "https://www.dishadaily.com/telangana/nalgonda/tiger-spotted-in-neredugommu-mandal-police-issue-warning-to-the-public-610350"
+        },
+        {
+          "title": "Tiger Roaming | పట్నాపూర్ శివారులో పులి పాదముద్రలు..అప్రమత్తంగా ఉండాలని గ్రామస్థులకు హెచ్చరికలు",
+          "url": "https://www.ntnews.com/adilabad/tiger-footprints-on-the-outskirts-of-patnapur-villagers-warned-to-be-vigilant-2587361"
+        },
+        {
+          "title": "Leopard : కొమురంభీం జిల్లాలో పులి....భయాందోళనలో ప్రజలు",
+          "url": "https://www.telugupost.com/telangana/movement-tiger-komaram-bheem-district-causing-fear-1628066"
+        }
+      ]
+    },
+    {
+      "title": "ಸ್ಮೃತಿ ಮಂದಾನ",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ನೆಲದಲ್ಲೇ ನಾಯಕಿ ಲಾರಾ ವೊಲ್ವಾರ್ಟ್‌ಗೆ ಶಾಕ್! ಮತ್ತೆ ಐಸಿಸಿ ನಂ.1 ಏಕದಿನ ಬ್ಯಾಟರ್ ಆದ ಸ್ಮೃತಿ ಮಂಧನಾ",
+          "url": "https://kannada.asianetnews.com/cricket-sports/icc-womens-odi-rankings-smriti-mandhana-hayley-matthews-no1-kvn/articleshow-t3pxoxo"
+        },
+        {
+          "title": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ವಿರುದ್ಧ ಕ್ಲೀನ್ ಸ್ವೀಪ್‌ಗೆ ಸ್ಮೃತಿ ಪಡೆ ಸಜ್ಜು",
+          "url": "https://www.prajavani.net/sports/cricket/india-vs-south-africa-women-third-odi-preview-4479702"
+        },
+        {
+          "title": "ಮಹಿಳೆಯರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ರ‍್ಯಾಂಕಿಂಗ್‌: ಅಗ್ರ ಸ್ಥಾನಕ್ಕೆ ಮರಳಿದ ಸ್ಮೃತಿ ಮಂಧಾನ",
+          "url": "https://www.varthabharati.in/sports/womens-odi-batting-rankings-smriti-mandhana-returns-to-the-top-spot-2300776"
         }
       ]
     }
