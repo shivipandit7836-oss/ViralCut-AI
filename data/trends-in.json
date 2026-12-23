@@ -2,187 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T05:47:32.755087+00:00",
+  "fetched_at": "2026-12-23T06:57:27.403347+00:00",
   "trends": [
     {
-      "title": "विशाखा",
+      "title": "meteorite",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 21:30:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 22:30:00 -0800",
       "news": [
         {
-          "title": "Venus Transit 2026: बस 1 दिन बाद से जबरदस्त लाभ कमाएंगे 4 राशियों के लोग, गुरु के नक्षत्र में शुक्र का जाना बनाएगा मालामाल!",
-          "url": "https://www.aajtak.in/religion/news/story/venus-nakshatra-transit-2026-shukra-vishakha-nakshatra-4-lucky-zodiac-signs-lucky-rashi-tviss-dskc-2727661-2026-12-21"
+          "title": "Scientists Found Strange Spheres On the Ocean Floor. Their Chemistry Doesn’t Match Our Solar System.",
+          "url": "https://www.popularmechanics.com/science/a74738284/strange-spheres-on-the-ocean-floor/"
         },
         {
-          "title": "शुक्र गोचर 2027: नए साल के पहले दिन शुक्र का बड़ा राशि परिवर्तन, इन 3 राशियों के खुलेंगे तरक्की के रास्ते",
-          "url": "https://www.amarujala.com/photo-gallery/astrology/predictions/venus-transit-2027-shukra-gochar-lucky-zodiac-signs-tula-makar-kumbh-new-year-horoscope-2027-2026-12-22"
+          "title": "Samples Suggest that Meteorite IM1 was Part of an Interstellar Object",
+          "url": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object"
         },
         {
-          "title": "Shukra Gochar 2026: आज दोपहर 1:59 बजे नक्षत्र बदलेंगे शुक्र, नए साल से पहले इन 4 राशियों के प्यार",
-          "url": "https://www.abplive.com/lifestyle/religion/shukra-gochar-22-december-2026-vishakha-nakshatra-love-money-horoscope-3230273"
+          "title": "Discovery of Isotopic Evidence for Materials from Outside the Solar System at the Site of an Interstellar Meteor",
+          "url": "https://avi-loeb.medium.com/discovery-of-isotopic-evidence-for-materials-from-outside-the-solar-system-at-the-site-of-an-504218a890fc"
         }
       ]
     },
     {
-      "title": "ઝિમ્બાબ્વે રાષ્ટ્રીય ક્રિકેટ ટીમ",
+      "title": "christmas eve cold supermoon",
+      "traffic": "1000+",
+      "published_at": "Tue, 22 Dec 2026 22:30:00 -0800",
+      "news": [
+        {
+          "title": "Cold Moon 2026: How and when to see the Christmas Eve supermoon",
+          "url": "https://www.bbc.com/weather/articles/crly5zexykv0o"
+        },
+        {
+          "title": "Moon phase today: What the Moon will look like on December 23, 2026",
+          "url": "https://mashable.com/science/moon-phase-today-dec-23-2026"
+        },
+        {
+          "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
+          "url": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece"
+        }
+      ]
+    },
+    {
+      "title": "अवकाश",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "दुर्ग के 4 निकायों में कल मतदान, 744 केंद्रों पर 746 प्रत्याशियों की किस्मत दांव पर",
+          "url": "https://navbharatlive.com/chhattisgarh/durg/durg-urban-body-election-voting-744-centers-746-candidates-rkb06"
+        },
+        {
+          "title": "छत्तीसगढ़ के भिलाई समेत 17 निकायों में वोटिंग जारी, 5 बजे तक होगा मतदान",
+          "url": "https://www.jagran.com/chhattisgarh/bhilai-chhattisgarh-civic-polls-2026-voting-begins-in-17-urban-bodies-including-bhilai-will-continue-till-5-pm-40478140.html"
+        },
+        {
+          "title": "मतदान के दिन स्कूलों में छुट्टी, पर उलझन में शिक्षक",
+          "url": "https://www.bhaskar.com/local/chhattisgarh/raigarh/news/schools-are-closed-on-polling-day-but-teachers-are-confused-dbp-140069402.html"
+        }
+      ]
+    },
+    {
+      "title": "nayara petrol price",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 21:20:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 22:20:00 -0800",
       "news": [
         {
-          "title": "ઝિમ્બાબ્વે સામેની વન-ડે શ્રેણી માટે ટીમ ઈન્ડિયાની જાહેરાત, કેપ્ટનનું નામ ચોંકાવનારું, વિરાટ-રોહિતને પણ સ્થાન",
-          "url": "https://www.gujaratsamachar.com/news/sports/team-india-announced-for-odi-series-against-zimbabwe-captains-name-is-shocking-74368949335"
+          "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3",
+          "url": "https://www.thehindu.com/business/Industry/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847625.ece"
         },
         {
-          "title": "નવા વર્ષમાં રોહિત-વિરાટનું થશે દમદાર કમબેક, નોંધી લો સંપૂર્ણ શેડ્યૂલ!",
-          "url": "https://www.gstv.in/news/sports/rohit-virat-will-make-a-powerful-comeback-in-the-new-year-note-the-complete-schedule"
+          "title": "Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3",
+          "url": "https://m.economictimes.com/industry/energy/oil-gas/nayara-energy-cuts-petrol-price-by-rs-5-diesel-by-rs-3/articleshow/136967642.cms"
         },
         {
-          "title": "IND vs ZIM વનડે સિરીઝ માટે ટીમ ઈન્ડિયાની જાહેરાત: શ્રેયસ અય્યર કેપ્ટન, રોહિત-કોહલીનું કમબેક",
-          "url": "https://gujaratpost.in/news/team-india-announced-for-ind-vs-zim-odi-series-shreyas-iyer-captain-rohit-kohli-comeback"
+          "title": "Fuel Gets Cheaper: Nayara Cuts Petrol Prices By 5, Reduces Diesel By Rs 3",
+          "url": "https://www.ndtvprofit.com/economy/fuel-gets-cheaper-nayara-cuts-petrol-prices-by-5-reduces-diesel-by-rs-3-12501878"
         }
       ]
     },
     {
-      "title": "అభిషేక్ శర్మ",
+      "title": "सुचित्रा बांदेकर",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 21:20:00 -0800",
-      "news": [
-        {
-          "title": "Abhishek - Vaibhav: వైభవ్‌ ఆటను ఆస్వాదిస్తా.. పోటీ కాదు పెద్దన్నలా పక్కనుంటా: అభిషేక్ శర్మ",
-          "url": "https://www.eenadu.net/telugu-news/sports/big-brother-abhishek-says-no-competition-with-vaibhav/0401/126233908"
-        },
-        {
-          "title": "IND vs SL: వైభవ్‌తో నాకు పోటీ లేదు.. అతడికి నేనో.....! మనసులో మాట బయట పెట్టిన అభిషేక్ శర్మ",
-          "url": "https://telugu.news18.com/photogallery/sports/ind-vs-sl-1st-t20-abhishek-sharma-praises-vaibhav-sooryavanshi-opens-up-on-missing-yuvraj-singh-s-6-sixes-record-sjn-3286465.html"
-        },
-        {
-          "title": "Abhishek Sharma: జస్ట్ మిస్.. ఆరు బాల్స్‌లో ఆరు సిక్స్‌లపై అభిషేక్ ఆసక్తికర వ్యాఖ్యలు..",
-          "url": "https://ntvtelugu.com/news/india-vs-sri-lanka-1st-t20i-abhishek-sharma-reaction-1047701.html"
-        }
-      ]
+      "published_at": "Tue, 22 Dec 2026 22:20:00 -0800",
+      "news": []
     },
     {
-      "title": "christmas eve",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 21:20:00 -0800",
-      "news": [
-        {
-          "title": "The Biggest Supermoon of 2026 Is Coming Just Before Christmas",
-          "url": "https://www.nationalgeographic.com/science/article/december-2026-supermoon"
-        },
-        {
-          "title": "Cold supermoon to light up Charlotte skies ahead of Christmas",
-          "url": "https://www.yahoo.com/news/weather-news/articles/cold-supermoon-light-charlotte-skies-033020282.html"
-        },
-        {
-          "title": "Full Moon December 2026: When to see the supermoon, what it's called",
-          "url": "https://mashable.com/science/december-full-moon-2026-cold-moon-supermoon"
-        }
-      ]
-    },
-    {
-      "title": "uzbekistan vs thailand",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 21:10:00 -0800",
-      "news": [
-        {
-          "title": "THAI vs UZ, 1st T20I, Uzbekistan tour of Thailand, 2026 - Commentary",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/185810/thai-vs-uz-1st-t20i-uzbekistan-tour-of-thailand-2026"
-        }
-      ]
-    },
-    {
-      "title": "జింబాబ్వే జాతీయ క్రికెట్ జట్టు",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 21:00:00 -0800",
-      "news": [
-        {
-          "title": "Rohit Sharma: జింబాబ్వేతో వన్డే సిరీస్‌.. రోహిత్‌ను కెప్టెన్‌ చేస్తే..",
-          "url": "https://www.eenadu.net/telugu-news/sports/bcci-reportedly-rejects-rohit-sharma-captaincy-comeback-plan/0499/126233541"
-        },
-        {
-          "title": "జింబాబ్వే వన్డే సిరీస్‌కు టీమిండియా జట్టు ప్రకటన..",
-          "url": "https://www.andhrajyothy.com/2026/sports/cricket-news/india-announce-strong-squad-for-zimbabwe-odi-series-smr-1588465.html"
-        },
-        {
-          "title": "IND vs ZIM: వన్డే జట్టు కెప్టెన్‌గా శ్రేయస్.. పాపం వైభవ్‌కు దక్కని చోటు.. జింబాబ్వే సిరీస్‌కు టీమిండియా స్క్వాడ్ ఇదే..",
-          "url": "https://ntvtelugu.com/news/shreyas-iyer-named-india-captain-zimbabwe-odi-series-ishan-kishan-vice-captain-1047803.html"
-        }
-      ]
-    },
-    {
-      "title": "nz cricket team",
+      "title": "అమ్రేలి",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 21:00:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 22:20:00 -0800",
       "news": [
         {
-          "title": "Australia v New Zealand: Pat Cummins and Alex Carey dig in for first Test draw in Perth",
-          "url": "https://www.bbc.com/sport/cricket/articles/cqdr1vr5eyk3o"
+          "title": "ముందు మహిళలు, వెనుక ఆడ సింహం.. ఒక్క చూపుతో దృశ్యం తలకిందులు!",
+          "url": "https://tv9telugu.com/trending/lioness-spotted-near-pilgrimage-route-in-junagadh-forest-officials-alert-1984828.html"
         },
         {
-          "title": "As it happened: Test drawn after Aussie bats block out day five",
-          "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-corey-rocchiccioli-pat-cummins-tom-latham"
+          "title": "హైవేపై సింహాల సందడి.. వీడియో వైరల్",
+          "url": "https://telugu.getlokalapp.com/telangana-news/lions-roar-on-the-highway-video-goes-viral-17539441"
         },
         {
-          "title": "A Test match that never seemed destined for a photo finish",
-          "url": "https://m.cricbuzz.com/cricket-news/141264/a-test-match-that-never-seemed-destined-for-a-photo-finish"
+          "title": "జునాగఢ్‌లో సింహాల దృశ్యాలు.. భక్తుల్లో భయాన్ని కలిగిస్తున్నాయి",
+          "url": "https://prime9news.com/trending-news/lion-sightings-in-junagadh"
         }
       ]
     },
     {
-      "title": "ज़िम्बाब्वे क्रिकेट टीम",
-      "traffic": "5000+",
-      "published_at": "Tue, 22 Dec 2026 20:50:00 -0800",
+      "title": "haiwaan",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "ज़िम्बाब्वे के ख़िलाफ़ वनडे सिरीज़ के लिए भारतीय टीम का एलान, गिल की जगह ये खिलाड़ी कप्तान",
-          "url": "https://www.bbc.com/hindi/live/crwyy9xngx4yt"
+          "title": "Haiwaan OTT release date: When and where to watch Akshay Kumar and Saif Ali Khan's film online",
+          "url": "https://m.economictimes.com/entertainment/ott/haiwaan-ott-release-date-when-and-where-to-watch-akshay-kumar-and-saif-ali-khans-film-online/articleshow/136914174.cms"
         },
         {
-          "title": "IND vs ZIM सीरीज के लिए टीम इंडिया का ऐलान, कौन बना कप्तान? रोहित और कोहली को भी मिली जगह",
-          "url": "https://www.indiatv.in/sports/cricket/india-vs-zimbabwe-odi-series-team-india-announced-shreyas-iyer-captain-rohit-and-kohli-also-included-2026-12-23-1261109"
+          "title": "‘Haiwaan’: ‘Oppam’ for the masses",
+          "url": "https://www.tribuneindia.com/news/movie-review/haiwaan-oppam-for-the-masses/"
         },
         {
-          "title": "IND vs ZIM: जिम्बाब्वे के खिलाफ वनडे सीरीज में ईशान किशन बन सकते हैं कप्तान, जानें किसे मिलेगी उपकप्तानी",
-          "url": "https://navbharatlive.com/sports/cricket/ishan-kishan-likely-to-be-india-odi-captain-against-zimbabwe-tilak-varma-vice-captain-rdu99"
+          "title": "Kumar and Khan's thriller 'Haiwaan' arrives on Sony LIV",
+          "url": "https://www.newsbytesapp.com/news/entertainment/kumar-and-khans-thriller-haiwaan-arrives-on-sony-liv/tldr"
         }
       ]
     },
     {
-      "title": "india gold prices december 23",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 20:50:00 -0800",
+      "title": "ভারতীয় রেল",
+      "traffic": "500+",
+      "published_at": "Tue, 22 Dec 2026 22:00:00 -0800",
       "news": [
         {
-          "title": "Gold Rate Today December 22: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
-          "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-22-2026/article71844266.ece"
+          "title": "এবার ট্রেনে পাথর ছুড়লে বা কম্বল চুরিতে মোটা জরিমানা, হবে জেলও! আর কোন কড়াকড়ি রেলের?",
+          "url": "https://www.sangbadpratidin.in/india/indian-railways-may-fine-you-2000-rupees-for-taking-a-blanket-home/pid/1485454/"
         },
         {
-          "title": "Gold, silver prices today, 23 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-          "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-23-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944529878.html"
+          "title": "Indian Railway : দূরপাল্লার ট্রেনে বড় বদল! প্রতি ঘণ্টায় পরিষ্কার হবে শৌচালয়, চাদর-কম্বল নিয়েও নতুন নিয়ম",
+          "url": "https://banglahunt.com/indian-railway-set-for-major-changes-in-long-distance-train-travel-sp/"
         },
         {
-          "title": "Gold gets cheaper for the third day | Gold has fallen nearly ₹1,500 so far this month | Inshorts",
-          "url": "https://inshorts.com/en/news/gold-gets-cheaper-for-the-third-day-1797956782355"
+          "title": "রেল আইন সংশোধনের প্রস্তাব: কম্বল চুরি থেকে অতিরিক্ত বিদ্যুৎ ব্যবহারে হতে পারে মোটা জরিমানা",
+          "url": "https://uttarbangasambad.com/indian-railways-amends-railway-act-stricter-penalties/"
         }
       ]
     },
     {
-      "title": "പെട്രോള്",
-      "traffic": "1000+",
-      "published_at": "Tue, 22 Dec 2026 20:50:00 -0800",
+      "title": "રાશિ",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 21:50:00 -0800",
       "news": [
         {
-          "title": "പെട്രോൾ വില 5 രൂപയും ഡീസൽ വില 3 രൂപയും കുറച്ച് നയാര എനർജി | പെട്രോള്‍ വില 5 രൂപയും ഡീസല്‍ വില 3 രൂപയും കുറച്ച് നയാര എനര്‍ജി",
-          "url": "https://www.mathrubhumi.com/news/india/nayara-energy-cuts-petrol-diesel-prices-hbk5ihh8"
+          "title": "બુધવારનું રાશિફળ: વર્ષની છેલ્લી પૂનમે ધન રાશિને ભાગ્યનો સાથ મળશે, મકર રાશિને રોકાણ અને શેરબજારમાં લાભના સંકેત",
+          "url": "https://www.divyabhaskar.co.in/dharm-darshan/news/daily-horoscope-23-december-2026-astrology-prediction-dhanu-makar-140067201.html"
         },
         {
-          "title": "പെട്രോൾ, ഡീസൽ വില കുറച്ച് നയാര എനർജി; വാഹനയുടമകൾക്ക് ആശ്വാസം! | Fuel Price Relief, Nayara Energy cuts Petrol Price by Rs 5, Diesel by Rs 3 across 7200 outlets",
-          "url": "https://www.malayalamtv9.com/business/fuel-price-relief-nayara-energy-cuts-petrol-price-by-rs-5-diesel-by-rs-3-across-7200-outlets-2259222.html"
+          "title": "આજનું રાશિભવિષ્ય: જાણો 23 ડિસેમ્બર 2026નું દૈનિક રાશિફળ",
+          "url": "https://www.vtvgujarati.com/news-details/aaj-nu-rashifal-23-december-2026-daily-horoscope"
         },
         {
-          "title": "പെട്രോൾ- ഡീസൽ വില കുറച്ച് നയാര",
-          "url": "https://thekarmanews.com/nayara-reduces-petrol-and-diesel-prices-2/"
+          "title": "આજનું રાશિફળ (23-12-2026): બુધવારે આ 3 રાશિઓ પર થશે ધનવર્ષા, જાણો કોનું ચમકશે ભાગ્ય અને કોને મળશે ગુડ ન્યૂઝ...",
+          "url": "https://bombaysamachar.com/news/todays-horoscope-23-12-26"
+        }
+      ]
+    },
+    {
+      "title": "ಭಾರತ ಕ್ರಿಕೆಟ್ ನಿಯಂತ್ರಣ ಮಂಡಳಿ",
+      "traffic": "200+",
+      "published_at": "Tue, 22 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "ಐಪಿಎಲ್ 2027ರಲ್ಲಿ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ಪಂದ್ಯ ವೀಕ್ಷಿಸುವ ಫ್ಯಾನ್ಸ್‌ಗೆ ಭರ್ಜರಿ ಕೊಡುಗೆ, ಬಿಸಿಸಿಐ ಘೋಷಣೆ",
+          "url": "https://kannada.asianetnews.com/cricket-sports/good-news-for-ipl-fans-bcci-announces-special-benefits-for-stadium-spectators/articleshow-dpucxz6"
+        },
+        {
+          "title": "ಮಾರ್ಚ್ 27 ರಂದು IPL 2027 ಆರಂಭ; ಮೇ 30 ರಂದು ಫೈನಲ್ ಪಂದ್ಯ: ವರದಿ",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/16/ipl-2027-to-begin-on-march-27-final-scheduled-for-may-30-ahead-of-wtc-final-report"
+        },
+        {
+          "title": "SPORTS : ಐಪಿಎಲ್ 20ನೇ ಆವೃತ್ತಿಗೆ ಮುಹೂರ್ತ ಫಿಕ್ಸ್ – ಮುಂದಿನ ವರ್ಷ ಮಾರ್ಚ್ 27ರಿಂದ ಟೂರ್ನಿ ಆರಂಭ!",
+          "url": "https://kannadanewsnow.com/news.php?title=sports-muhurta-fix-for-ipl-20th-edition-tournament-starts-from-march-27-next-year"
         }
       ]
     }
