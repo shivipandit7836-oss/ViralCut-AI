@@ -2,169 +2,191 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T11:14:41.954883+00:00",
+  "fetched_at": "2026-12-23T12:13:04.968377+00:00",
   "trends": [
     {
-      "title": "राकेश बेदी",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "Naseeruddin Shah on Dhurandhar: धुरंधर पर बयान देकर बुरे फंसे नसीरुद्दीन शाह, भड़की इंडस्ट्री, दो-टूक कहा- बिना शर्त माफी मांगो",
-          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naseeruddin-shah-dhurandhar-comment-sparks-controversy-fwice-iftda-demands-apology-rakesh-bedi-reaction-aditya-dhar-tmovj-dskc-2728391-2026-12-22"
-        },
-        {
-          "title": "नसीरुद्दीन की टिप्पणी के बीच जॉन अब्राहम ने की ‘धुरंधर’ और आदित्य धर की जमकर तारीफ | नसीरुद्दीन ने कहा कि उन्हें कोई 'धुरंधर' जैसी फिल्म... | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%A8%E0%A4%B8-%E0%A4%B0-%E0%A4%A6-%E0%A4%A6-%E0%A4%A8-%E0%A4%95--%E0%A4%9F-%E0%A4%AA-%E0%A4%AA%E0%A4%A3--%E0%A4%95--%E0%A4%AC-%E0%A4%9A-%E0%A4%9C-%E0%A4%A8-%E0%A4%85%E0%A4%AC-%E0%A4%B0-%E0%A4%B9%E0%A4%AE-%E0%A4%A8--%E0%A4%95---%E0%A4%A7-%E0%A4%B0-%E0%A4%A7%E0%A4%B0--%E0%A4%94%E0%A4%B0-%E0%A4%86%E0%A4%A6-%E0%A4%A4-%E0%A4%AF-%E0%A4%A7%E0%A4%B0-%E0%A4%95--%E0%A4%9C%E0%A4%AE%E0%A4%95%E0%A4%B0-%E0%A4%A4-%E0%A4%B0-%E0%A4%AB-1797952832294"
-        },
-        {
-          "title": "क्या संदीप रेड्डी वांगा ने नसीरुद्दीन पर साधा निशाना?: नए कलाकारों पर कही ये बात, बोले- ये ऑस्कर वाला नाटक है",
-          "url": "https://www.amarujala.com/entertainment/bollywood/sandeep-reddy-vanga-says-oscar-worthy-dig-after-naseeruddin-shah-dhurandhar-remark-2026-12-23"
-        }
-      ]
-    },
-    {
-      "title": "friday ott releases",
+      "title": "eenadu",
       "traffic": "1000+",
-      "published_at": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 04:00:00 -0800",
       "news": [
         {
-          "title": "Friday OTT releases (December 25, 2026): 4 new movies & shows on Netflix, JioHotstar & more",
-          "url": "https://www.gqindia.com/content/friday-ott-releases-december-25-2026-4-new-movies-and-shows-on-netflix-jiohotstar-and-more"
+          "title": "2027 బ్యాంక్‌ సెలవులు.. తెలుగు రాష్ట్రాల పూర్తి జాబితా ఇదే",
+          "url": "https://www.eenadu.net/telugu-news/business/andhra-pradesh-telangana-2027-bank-holidays-full-list-in-telugu/0105/126233971"
         },
         {
-          "title": "What’s Coming to Netflix This Week – December 21 to 27, 2026",
-          "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-christmas-week-dec-21-to-27-2026/"
+          "title": "2027 బ్యాంకు సెలవుల జాబితా ఇదే.!",
+          "url": "https://www.andhrajyothy.com/2026/business/bank-holiday-list-2027-check-month-wise-complete-list-sj-1588505.html"
         },
         {
-          "title": "King to Emily in Paris: 9 Theatrical and OTT Releases This Week (December 21—27)",
-          "url": "https://www.idiva.com/entertainment/bollywood/king-to-emily-in-paris-9-theatrical-and-ott-releases-this-week-december-21-to-27/18099339"
+          "title": "తెలుగు రాష్ట్రాల్లో 2027 బ్యాంకుల సెలవుల జాబితా..!!",
+          "url": "https://telugu.oneindia.com/news/andhra-pradesh/rbi-releases-2027-state-wise-bank-holiday-calendar-check-complete-list-520489.html"
         }
       ]
     },
     {
-      "title": "மாணவர்",
+      "title": "ఇడుపు కాయితం",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 02:20:00 -0800",
-      "news": []
+      "published_at": "Wed, 23 Dec 2026 04:00:00 -0800",
+      "news": [
+        {
+          "title": "Idupu Kayitham Box Office : 10 రోజులుగా తగ్గని క్రేజ్.. థియేటర్లలో ఇడుపు కాయితం వసూళ్ల సునామీ..",
+          "url": "https://tv9telugu.com/entertainment/idupu-kayitham-10-day-box-office-collection-strong-worldwide-run-for-priyadarshi-film-1984998.html"
+        },
+        {
+          "title": "Idupu Kayitham Movie: 'ఇడుపుకాయితం' సినిమా కోసం నాగదుర్గ ఎంత రెమ్యునరేషన్ తీసుకుందో తెలుసా?",
+          "url": "https://telugu.news18.com/photogallery/movies/idupu-kayitham-movie-naga-durga-remuneration-viral-here-is-the-full-details-bh-3284484.html"
+        },
+        {
+          "title": "తెలంగాణలో బ్లాక్ బస్టర్.. ఆంధ్రాలో డిజాస్టర్.. అన్నా నీ సినిమాకు ఏంటీ పరిస్థితి..!",
+          "url": "https://telugu.oneindia.com/entertainment/idupukayitam-movie-blockbuster-in-telangana-but-disaster-in-andhra-what-is-the-reason-for-this-520059.html"
+        }
+      ]
     },
     {
-      "title": "tovino",
+      "title": "બેંક",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 04:00:00 -0800",
       "news": [
         {
-          "title": "'പറഞ്ഞത് ബോധവത്കരണത്തിന്,​ ടൊവിനോയെ വലിച്ചിഴയ്ക്കരുത്'; ആരോപണങ്ങളിൽ വ്യക്തത വരുത്തി റിനി",
-          "url": "https://www.keralakaumudi.com/cinema/news/rini-clarification-tovino-allegations-controversy-1840012"
+          "title": "૪ દિવસ, ૫૭ બેન્ક, ૧૧૧૩ ખાતા અને ૯૨ કરોડનું સાઈબર ફ્રોડ",
+          "url": "https://www.gujaratsamachar.com/news/news-focus/4-days-57-banks-1113-accounts-and-cyber-fraud-worth-rs-92-crore-28302648129"
         },
         {
-          "title": "ദയവുചെയ്ത് ടൊവിനോ എന്ന വലിയ കലാകാരനെ ഇതിലേക്ക് വലിച്ചിഴയ്ക്കരുത്: ആരോപണം തിരുത്തി റിനി ആൻ ജോർജ്",
-          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/rini-ann-george-clarifies-tovino-thomas-fake-message.html"
+          "title": "બેંક ઓફ મહારાષ્ટ્રના કથિત સાયબર ફ્રોડમાં પોલીસને મળી મોટી સફળતા; ₹15 કરોડ ફ્રીઝ, 6 શખ્સોની અટકાયત",
+          "url": "https://www.gstv.in/news/india/police-make-major-breakthrough-in-bank-of-maharashtras-alleged-cyber-fraud-rs15-crore-freeze-6-persons-detained"
         },
         {
-          "title": "‘ദയവ്‌ ചെയ്ത് ഇതിലേക്കു ടോവിനോ തോമസിനെ വലിച്ചിഴക്കരുത്’: കുറിപ്പുമായി റിനി",
-          "url": "https://www.vanitha.in/celluloid/movies/2026/12/23/rini-ann-george-about-tovino-thomas-news.amp.html"
+          "title": "BCCI ના કરોડો રૂપિયા કેવી રીતે રહે છે સુરક્ષિત? 3.92 કરોડની ઘટના બાદ બોર્ડે સમજાવી પેમેન્ટ અપ્રુવલ...",
+          "url": "https://tv9gujarati.com/sports/bcci-rs-3-92-crore-cyber-attack-how-the-boards-3-step-payment-security-system-works-1568927.html"
         }
       ]
     },
     {
-      "title": "ಪೆಟ್ರೋಲ್",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 02:20:00 -0800",
-      "news": []
-    },
-    {
-      "title": "dl83",
-      "traffic": "1000+",
-      "published_at": "Wed, 23 Dec 2026 02:10:00 -0800",
-      "news": [
-        {
-          "title": "Kerala lottery Dhanalekshmi DL-83 result today 23/12/2026: ₹1 cr first prize for DF 391366 | Check complete list",
-          "url": "https://www.onmanorama.com/news/kerala/2026/12/23/dhanalekshmi-dl-83-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
-        },
-        {
-          "title": "Kerala Lottery results Sthree Sakthi SS-551 weekly lottery Tuesday (December 22, 2026) winner list and how to claim prizes",
-          "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/22/kerala-lottery-result-sthree-sakthi-ss-weekly-list-of-winners-claim-prizes-every-tuesday-draw-rs-1-crore-first-prize-30-lakh-second-prize-5-lakh-third-prize.html"
-        },
-        {
-          "title": "Kerala lottery Suvarna Keralam SK-82 result today 18/12/2026: ₹1 cr first prize for RZ 810864 | Check complete list",
-          "url": "https://www.onmanorama.com/news/kerala/2026/12/18/suvarna-keralam-sk-82-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
-        }
-      ]
-    },
-    {
-      "title": "ಅಧಿಕಾರಿ",
+      "title": "udhayanidhi stalin",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 02:10:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 04:00:00 -0800",
       "news": [
         {
-          "title": "6 ವರ್ಷದ ಮಗನನ್ನು IAS ಅಧಿಕಾರಿ ಬಳಿ ಸೆಲ್ಫಿಗೆ ಕಳಿಸಿ ಪೇಚಿಗೆ ಸಿಲುಕಿದ ತಾಯಿ: ಪುಣೆ-ಬೆಂಗಳೂರು ವಿಮಾನದಲ್ಲಿ ಸ್ವಾರಸ್ಯಕರ ಘಟನೆ",
-          "url": "https://vijaykarnataka.com/news/mumbai/mother-and-awkward-situation-sending-6-year-old-son-to-selfie-with-ias-officer-tukaram-mundhe/articleshow/136953313.cms"
+          "title": "Udhayanidhi Stalin expresses regret over double-entendre remark against CM Vijay, MLA Tharahai Cuthbert",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/udhayanidhi-stalin-expresses-regret-over-double-entendre-remark-against-cm-vijay-mla-tharahai-cuthbert/article71848235.ece"
         },
         {
-          "title": "ತಪ್ಪಾಯಿತು...ಮಗನನ್ನು IAS ಅಧಿಕಾರಿ ಬಳಿ ಸೆಲ್ಫಿಗೆ ಕಳಿಸಿ ಪೇಚಿಗೆ ಸಿಲುಕಿದ ತಾಯಿ",
-          "url": "https://www.prajavani.net/news/viral/ias-officer-tukaram-mundhe-viral-flight-incident-boy-selfie-4482185"
+          "title": "'Won't apologise, will stand by call to eradicate Sanatan Dharma': Udhayanidhi reiterates stand at Christmas event",
+          "url": "https://www.deccanherald.com/india/tamil-nadu/wont-apologise-will-stand-by-call-to-eradicate-sanatan-dharma-udhayanidhi-reiterates-stand-at-christmas-event-4264572"
         },
         {
-          "title": "ಅಕ್ರಮ ಸಂಬಂಧ; ಪತ್ನಿಯಿಂದ CMಗೆ ದೂರು: IAS ಅಧಿಕಾರಿ ಸದ್ನೇಕ್ ಸಿಂಗ್, ACS ಪಂಖಿ ಹಜಾರಿಕಾ ಅಮಾನತು!",
-          "url": "https://www.kannadaprabha.com/nation/2026/Dec/22/two-assam-officers-suspended-over-misconduct-in-securing-official-accommodation"
+          "title": "Minister Aadhav asks MLAs to move breach of privilege motion against LoP Udhayanidhi Stalin",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/23/minister-aadhav-asks-mlas-to-move-breach-of-privilege-motion-against-lop-udhayanidhi-stalin"
         }
       ]
     },
     {
-      "title": "పెట్టుబడి",
-      "traffic": "1000+",
-      "published_at": "Wed, 23 Dec 2026 02:00:00 -0800",
+      "title": "दाउद इब्राहिम",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 03:50:00 -0800",
       "news": [
         {
-          "title": "SIP: SIPలో పెట్టుబడి ఎప్పుడు చేయాలి? రోజా..వారమా..నెలా?",
-          "url": "https://www.eenadu.net/telugu-news/business/daily-vs-weekly-vs-monthly-sips/0103/126233967"
+          "title": "High Court dismisses plea against demolition of Dawood's former residence in Mumbai",
+          "url": "https://www.thehindu.com/news/national/maharashtra/high-court-dismisses-plea-against-demolition-of-dawoods-former-residence-in-mumbai/article71848458.ece"
         },
         {
-          "title": "రూ.100 కోట్ల రూట్‌మ్యాప్ ! ప్రతీ నెలా రూ.10 వేల పెట్టుబడితో కోటీశ్వరులవ్వచ్చా?",
-          "url": "https://tv9telugu.com/videos/business-videos/achieving-rs-100-crore-wealth-the-rs-10000-monthly-sip-roadmap-video-tv9d-1980521.html"
+          "title": "FPJ Quick Take At 5 PM: ‘Rahul Gandhi Stopped From Visiting Bengal Mine Blast Site, HC Clears Dawoods",
+          "url": "https://www.freepressjournal.in/india/fpj-quick-take-at-5-pm-rahul-gandhi-stopped-from-visiting-bengal-mine-blast-site-hc-clears-dawoods-former-mumbai-residence-for-demolition-your-daily-evening-guide-to-news-headlines-23-december-2026"
         },
         {
-          "title": "100 ఆదా చేస్తే 30 లక్షలు… లక్షాధికారులను చేసే ఈ సిప్ లెక్క మీరే చూడండి",
-          "url": "https://www.bigtvlive.com/business/100-daily-sip-could-grow-into-31-lakh-in-21-years-see-the-mutual-fund-calculation.html"
+          "title": "Dawood Ibrahim’s former Mumbai home ‘Musafirkhana’ to be demolished, orders Bombay HC",
+          "url": "https://indianexpress.com/article/cities/mumbai/dawood-ibrahim-former-home-musafirkhana-demolition-bombay-high-court-11018059/"
         }
       ]
     },
     {
-      "title": "mohammed shami",
+      "title": "aqi",
       "traffic": "500+",
-      "published_at": "Wed, 23 Dec 2026 02:00:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 03:50:00 -0800",
       "news": [
         {
-          "title": "Mohammad Shami, star cricketer, set to join politics",
-          "url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece"
+          "title": "Dense fog paralyses Delhi airport, passengers stranded inside aircraft for hours",
+          "url": "https://www.thehindu.com/news/cities/Delhi/over-100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport/article71847740.ece"
         },
         {
-          "title": "Mohammed Shami Meets PM Modi At UP Rally Amid Buzz Over Joining RLD",
-          "url": "https://www.ndtv.com/india-news/mohammed-shami-meets-pm-narendra-modi-at-up-rally-amid-buzz-over-joining-rld-12503825"
+          "title": "Delhi Freezes: Flights Delayed, AQI 400+, PM Modi Urges Caution; Cyberattack Hits IMD|Firstpost Live",
+          "url": "https://www.firstpost.com/videos/firstpost-live/delhi-freezes-flights-delayed-aqi-400-pm-modi-urges-caution-cyberattack-hits-imdfirstpost-live-vd2433112/"
         },
         {
-          "title": "Political debut for Mohammed Shami? Jayant Chaudhary’s RLD may field cricketer from Amroha in 2027",
-          "url": "https://theprint.in/politics/political-debut-for-mohammed-shami-jayant-chaudharys-rld-may-field-cricketer-from-amroha-in-2027/3133181/"
+          "title": "Low visibility in parts of Delhi amid dense fog conditions",
+          "url": "https://theprint.in/india/low-visibility-in-parts-of-delhi-amid-dense-fog-conditions/3134160/"
         }
       ]
     },
     {
-      "title": "భారతీయ రిజర్వ్ బ్యాంక్",
-      "traffic": "2000+",
-      "published_at": "Wed, 23 Dec 2026 01:50:00 -0800",
+      "title": "महिला",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 03:50:00 -0800",
       "news": [
         {
-          "title": "హుటాహుటిన బ్యాంకులకు 5.5 లక్షల కోట్ల నగదు విడుదల: 2010 తర్వాత మొదటిసారి",
-          "url": "https://telugu.oneindia.com/news/business/rbi-has-offered-to-inject-rs-5-5-lakh-crore-through-liquidity-operations-banks-have-access-to-money-520431.html"
+          "title": "खैरा खास के स्कूल में जागरूकता कार्यक्रम: महिला कल्याण विभाग ने सरकारी योजनाओं व हेल्पलाइन की दी जानकारी",
+          "url": "https://www.bhaskar.com/local/uttar-pradesh/gonda/pandrikripal/news/mahila-kalyan-vibhag-awareness-program-pandri-kripal-khaira-khas-140076037.html"
         },
         {
-          "title": "2010 తర్వాత అతిపెద్ద నగదు కొరతను ఎదుర్కొంటున్న భారత బ్యాంకులు",
-          "url": "https://telugu.economictimes.com/news/business/india-banks-cash-squeeze-liquidity-deficit-3-4-trillion-rupees-rbi/articleshow/136949953.cms"
+          "title": "करोड़ों की मालकिन, घर में नोटों के बंडल... अकेले जिंदगी गुजार रहीं संतोष की मौत ने खड़े किए सवाल",
+          "url": "https://www.aajtak.in/uttar-pradesh/story/shahjahanpur-77-year-old-woman-santosh-living-alone-cash-gold-silver-recovered-crores-rs-lclg-strc-2727809-2026-12-22"
         },
         {
-          "title": "Bank Cash Shortage: బ్యాంకుల్లో మళ్లీ డబ్బు కొరత.. రంగంలోకి దిగిన RBI.. అసలేం జరుగుతోంది?",
-          "url": "https://telugu.news18.com/news/business/indian-banks-cash-crunch-rbi-67-lakh-crore-deposits-maturity-kb-ws-n-3285625.html"
+          "title": "बुजुर्ग महिला का घर पर मिला शव, अंदर नोटों का अंबार, गिनने में लगे 9 घंटे, 12 KG सोना-चांदी और 187 कारतूस भ",
+          "url": "https://www.indiatv.in/uttar-pradesh/shahjahanpur-elderly-woman-dead-body-76-lakh-cash-12-kg-of-gold-and-silver-187-cartridges-2026-12-22-1260920"
+        }
+      ]
+    },
+    {
+      "title": "ಯೂಸುಫ್ ಪಠಾಣ್",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "news": [
+        {
+          "title": "ಮಹುವಾ ಮೊಯಿತ್ರಾ ವಿರುದ್ಧ ಯೂಸುಫ್ ಪಠಾಣ್ ಮಾನನಷ್ಟ ಮೊಕದ್ದಮೆ : ಮಧ್ಯಸ್ಥಿಕೆಗೆ ವಹಿಸಿದ ದೆಹಲಿ ಹೈಕೋರ್ಟ್",
+          "url": "https://naanugauri.com/delhi-high-court-refers-yusuf-pathans-defamation-suit-against-mahua-moitra-to-mediation/"
+        },
+        {
+          "title": "ಮಹುವಾ ಮೊಯಿತ್ರಾ ವಿರುದ್ಧ 2 ಕೋಟಿ ರೂ. ಮಾನನಷ್ಟ ಮೊಕದ್ದಮೆ ಹೂಡಿದ ಯೂಸುಫ್ ಪಠಾಣ್",
+          "url": "https://www.varthabharati.in/national/yusuf-pathan-files-defamation-case-before-delhi-high-court-against-tmc-mp-mahua-moitra-2300812"
+        }
+      ]
+    },
+    {
+      "title": "sydney thunder vs adelaide strikers standings",
+      "traffic": "20000+",
+      "published_at": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "Thunder squad confirmed for Strikers rematch",
+          "url": "https://www.sydneythunder.com.au/news/4627225/thunder-squad-confirmed-for-strikers-rematch"
+        },
+        {
+          "title": "Scott stars as Strikers cruise past Thunder in BBL",
+          "url": "https://www.canberratimes.com.au/story/9413786/scott-stars-as-strikers-cruise-past-thunder-in-bbl/"
+        },
+        {
+          "title": "Strikers name squad for first home clash against Thunder",
+          "url": "https://www.adelaidestrikers.com.au/news/4627248/strikers-name-squad-for-first-home-clash-against-thunder"
+        }
+      ]
+    },
+    {
+      "title": "rrb ntpc exam city intimation slip",
+      "traffic": "500+",
+      "published_at": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "RRB NTPC Graduate City Slip 2026 link active; check December exam schedule and admit card",
+          "url": "https://timesofindia.indiatimes.com/education/news/rrb-ntpc-graduate-city-slip-2026-link-active-check-december-exam-schedule-and-admit-card/articleshow/136871967.cms"
+        },
+        {
+          "title": "RRB NTPC Graduate Admit Card 2026 Shortly for December 23 Exam; Check Download Steps Here",
+          "url": "https://www.telegraphindia.com/edugraph/news/rrb-ntpc-graduate-admit-card-2026-shortly-for-december-23-exam-check-download-steps-here/cid/2195150"
+        },
+        {
+          "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts",
+          "url": "https://www.adda247.com/exams/railway/rrb-ntpc-graduate-cbt-1-exam-analysis-2026/"
         }
       ]
     }
