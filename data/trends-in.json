@@ -2,24 +2,81 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T19:44:50.940114+00:00",
+  "fetched_at": "2026-12-23T20:38:06.722507+00:00",
   "trends": [
+    {
+      "title": "timothee chalamet",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Kylie Jenner and Timothée Chalamet Double Down on Date-Night Dressing for SNL",
+          "url": "https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12"
+        },
+        {
+          "title": "Kylie Jenner Turns Up The Heat In A Leather Gucci Mini Dress At SNL After-Party With Timothee Chalamet",
+          "url": "https://www.ndtv.com/lifestyle/kylie-jenner-turns-up-the-heat-in-a-leather-gucci-mini-dress-at-snl-after-party-with-timothee-chalamet-12492726"
+        },
+        {
+          "title": "Kylie Jenner Shares Cheeky Backstage Glimpse From Timothée Chalamet’s SNL Appearance",
+          "url": "https://www.eonline.com/news/1439010/kylie-jenner-supports-timothee-chalamet-during-snl-hosting-gig"
+        }
+      ]
+    },
+    {
+      "title": "मार्को जानसेन",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "IPL 2027: पंजाब किंग्स से पंगा, अब टेस्ट में फुस्स... जानसेन पर कप्तान बावुमा ने दागे तीखे सवाल",
+          "url": "https://www.aajtak.in/sports/cricket/story/marco-jansen-ipl-controversy-temba-bavuma-test-performance-bmsp-dskc-2727251-2026-12-21"
+        },
+        {
+          "title": "क्रिकेट साउथ अफ्रीका ने तोड़ी चुप्पी, PSL में खेलने के लिए जानसेन की ओर से NOC का कोई अनुरोध ही नहीं आया",
+          "url": "https://www.indiatv.in/sports/cricket/cricket-south-africa-breaks-its-silence-no-request-for-an-noc-to-play-in-the-psl-was-ever-received-from-marco-jansen-2026-12-18-1260391"
+        },
+        {
+          "title": "यानसन को खुद से पूछना होगा कि क्या बाहरी चीजें उनके प्रदर्शन को प्रभावित कर रही हैं: बावुमा",
+          "url": "https://hindi.theprint.in/sports/yanson-needs-to-ask-himself-if-external-factors-are-affecting-his-performance-bavuma-3/1097396/"
+        }
+      ]
+    },
+    {
+      "title": "emirates",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "Emirates and Wasl Group to develop cabin crew residential community Wadi Al Safa 4",
+          "url": "https://www.khaleejtimes.com/business/emirates-wasl-group-develop-cabin-crew-residential-community-wadi-al-safa-4"
+        },
+        {
+          "title": "Emirates to house 6,000 cabin crew in new Wasl homes",
+          "url": "https://gulfnews.com/business/aviation/emirates-to-house-6000-cabin-crew-in-new-wasl-homes-1.500792349"
+        },
+        {
+          "title": "Wasl Group, Emirates to develop housing for 6,000 cabin crew",
+          "url": "https://www.wam.ae/en/article/c3vp04a-wasl-group-emirates-develop-housing-for-6000-cabin"
+        }
+      ]
+    },
     {
       "title": "ക്രിസ്റ്റ്യാനോ റൊണാള്ഡോ",
       "traffic": "500+",
       "published_at": "Wed, 23 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "1,000 ഗോളിലേക്ക് ഷോർട്ട്‌കട്ടോ? റൊണാൾഡോയ്ക്ക് 996 ഗോളെന്ന് ലൂസ; കണക്കുകളിൽ വൻ തർക്കം",
-          "url": "https://chandrikadaily.com/shortcut-to-1000-goals-lusa-puts-cristiano-ronaldo-at-996-amid-tally-debate.html"
-        },
-        {
           "title": "ക്രിസ്റ്റ്യാനോ റൊണാൾഡോക്ക് ഗോൾഡൻ ബൂട്ട് കടുപ്പം, ഒന്നാം സ്ഥാനക്കാരനുമായി ഏഴ് ഗോൾ വ്യത്യാസം; വെല്ലുവിളിയായി നെസ്റിയും",
           "url": "https://malayalam.samayam.com/sports/football/football-news/cristiano-ronaldo-likely-to-miss-golden-boot-in-saudi-pro-league-again-7-goal-distance-from-to-standing-player/articleshow/136975732.cms"
         },
         {
-          "title": "Saudi Super Cup | സൗദി സൂപ്പർ കപ്പ് കിരീടം അൽ നസ്റിന് | Al Nassr Beat Al Ahli 3-1 to Win Saudi Super Cup",
-          "url": "https://www.kairalinewsonline.com/ml/sports/al-nassr-beat-al-ahli-win-saudi-super-cup-ronaldo-amj1/"
+          "title": "ചരിത്രത്തിലേക്കുള്ള ദൂരം 9 ഗോളുകൾ: വേട്ട തുടർന്ന് റൊണാൾഡോ",
+          "url": "https://chandrikadaily.com/cristiano-ronaldo-need-9-goals-to-complete-1000-goals-in-football.html"
+        },
+        {
+          "title": "'990'... അതോ... '991'! റൊണാള്‍ഡോ ശരിക്കും എത്ര ഗോള്‍ അടിച്ചു?",
+          "url": "https://www.samakalikamalayalam.com/sports-news/cristiano-ronaldos-historic-1000-goal-countdown-hit-by-a-statistical-twist"
         }
       ]
     },
@@ -62,25 +119,6 @@
       ]
     },
     {
-      "title": "avengers doomsday india box office",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
-      "news": [
-        {
-          "title": "‘Avengers: Doomsday’ Continues To Conquer Records With $43M+ Tuesday; ‘Dune 3’ Nears $100M – Box Office",
-          "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ inches towards Rs 500-crore mark in India, despite weekday slowdown",
-          "url": "https://www.telegraphindia.com/entertainment/avengers-doomsday-inches-towards-rs-500-crore-mark-in-india-despite-weekday-slowdown/cid/2195768"
-        },
-        {
-          "title": "Avengers Doomsday box office day 6: MCU film earns Rs 400 cr in India as Shah Rukh’s King approaches",
-          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-rs-400-crore-11017643/"
-        }
-      ]
-    },
-    {
       "title": "athimanoharam",
       "traffic": "200+",
       "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
@@ -101,7 +139,7 @@
     },
     {
       "title": "harry potter tv series",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
       "news": [
         {
@@ -119,78 +157,40 @@
       ]
     },
     {
-      "title": "dada movie review",
+      "title": "avengers doomsday india box office",
       "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ Continues To Conquer Records With $43M+ Tuesday; ‘Dune 3’ Nears $100M – Box Office",
+          "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ inches towards Rs 500-crore mark in India, despite weekday slowdown",
+          "url": "https://www.telegraphindia.com/entertainment/avengers-doomsday-inches-towards-rs-500-crore-mark-in-india-despite-weekday-slowdown/cid/2195768"
+        },
+        {
+          "title": "Avengers Doomsday box office day 6: MCU film earns Rs 400 cr in India as Shah Rukh’s King approaches",
+          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-rs-400-crore-11017643/"
+        }
+      ]
+    },
+    {
+      "title": "dada movie review",
+      "traffic": "500+",
       "published_at": "Wed, 23 Dec 2026 10:20:00 -0800",
       "news": [
         {
-          "title": "DADA Movie Twitter Review: బాలకృష్ణ 'దాదా' మూవీ ట్విట్టర్ రివ్యూ ఇదే..",
-          "url": "https://telugu.oneindia.com/entertainment/balakrishna-dada-twitter-review-news-for-the-film-is-set-for-a-worldwide-release-on-december-24th-520537.html"
+          "title": "Dada Movie: 'దాదా' మూవీ నుంచి రొమాంటిక్ మెలోడీ రిలీజ్.. కప్ స్టెప్ మాత్రం కేక.. ఇలాంటివి బాలయ్యకే సాధ్యం అబ్బా..!",
+          "url": "https://telugu.news18.com/videos/movies/dada-movie-romantic-melody-andhama-chandama-song-out-now-bh-3286560.html"
         },
         {
           "title": "బాలయ్య దాదా మూవీ ప్రీ రిలీజ్ ఈవెంట్.. (ఫోటోలు)",
           "url": "https://www.sakshi.com/photos/movies/nandamuri-balakrishna-and-manchu-manoj-dada-movie-pre-release-event-photos-2994457"
         },
         {
-          "title": "‘దాదా’ vs ‘రియాలిటీ’.. సెన్సార్ పూర్తి.. రెండింటికీ ఒకే సర్టిఫికెట్",
-          "url": "https://telugu.samayam.com/telugu-movies/cinema-news/balakrishna-dada-and-kiran-abbavaram-reality-censor-completed-both-films-gets-ua-certificate-ahead-of-christmas-release/articleshow/136945595.cms"
-        }
-      ]
-    },
-    {
-      "title": "ബെന് സ്റ്റോക്സ്",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 10:20:00 -0800",
-      "news": [
-        {
-          "title": "ബെൻ സ്റ്റോക്സ് കൊൽക്കത്ത ക്യാപ്റ്റൻ, പ്രഖ്യാപനം ലേലത്തിൽ 14 കോടിക്ക് ടീമിലെത്തിച്ചതിന് പിന്നാലെ",
-          "url": "https://www.mathrubhumi.com/sports/cricket/ben-stokes-captain-kolkata-knight-riders-ipl-2027-x0z9z0fi"
-        },
-        {
-          "title": "ആഭ്യന്തര ക്രിക്കറ്റില്‍ മിന്നി, പക്ഷേ ഐപിഎല്‍ ലേലത്തില്‍ അവഗണന! അനീതിയോ?",
-          "url": "https://www.asianetnews.com/sports-special/why-do-players-who-performed-well-in-domestic-cricket-go-unsold-in-the-ipl-auction-articleshow-8pbeg7t"
-        },
-        {
-          "title": "മലയാളി താരങ്ങളെ ആർ‍ക്കും വേണ്ട, വിഘ്നേഷ് പുത്തൂരും അൺസോൾഡ്, ഐപിഎലിൽ രണ്ട് കേരള താരങ്ങള്‍ മാത്രം",
-          "url": "https://www.manoramaonline.com/sports/cricket/2026/12/17/ipl-mini-auction-kerala-cricketers-unsold.html"
-        }
-      ]
-    },
-    {
-      "title": "simon cowell",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 10:10:00 -0800",
-      "news": [
-        {
-          "title": "Simon Cowell & Fiancée Lauren Silverman Enjoy Beach Day in St. Barts Ahead of Christmas",
-          "url": "https://www.imdb.com/news/ni66164486/?ref_=nwc_art_perm"
-        },
-        {
-          "title": "Simon Cowell & Fiancée Lauren Silverman Enjoy Beach Day in St. Barts Ahead of Christmas",
-          "url": "https://www.newsbreak.com/just-jared-291401107/5085607966006-simon-cowell-fianc-e-lauren-silverman-enjoy-beach-day-in-st-barts-ahead-of-christmas"
-        },
-        {
-          "title": "Simon Cowell & Fiancée Lauren Silverman Enjoy Beach Day in St. Barts Ahead of Christmas",
-          "url": "https://www.justjared.com/2026/12/22/simon-cowell-lauren-silverman-st-barts-christmas-vacation-2026/"
-        }
-      ]
-    },
-    {
-      "title": "ahaan panday",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 10:00:00 -0800",
-      "news": [
-        {
-          "title": "\"Best man in whole wide world\": Aneet Padda's birthday wish for Ahaan Panday is quite adorable",
-          "url": "https://www.aninews.in/news/entertainment/bollywood/best-man-in-whole-wide-world-aneet-paddas-birthday-wish-for-ahaan-panday-is-quite-adorable20261223215221/"
-        },
-        {
-          "title": "Aneet Padda's \"My Ahaana\" Birthday Post For Ahaan Panday Breaks The Internet (And Many Hearts)",
-          "url": "https://www.ndtv.com/entertainment/my-ahaan-aneet-paddas-birthday-post-for-saiyaara-co-star-wins-hearts-12505756"
-        },
-        {
-          "title": "Aneet Padda Calls Birthday Star Ahaan Panday The Best Man in The Whole Wide World | Filmfare.com",
-          "url": "https://www.filmfare.com/photos/aneet-padda-calls-birthday-star-ahaan-panday-the-best-man-in-the-whole-wide-world-87874.html"
+          "title": "DADA Movie Twitter Review: బాలకృష్ణ 'దాదా' మూవీ ట్విట్టర్ రివ్యూ ఇదే..",
+          "url": "https://telugu.oneindia.com/entertainment/balakrishna-dada-twitter-review-news-for-the-film-is-set-for-a-worldwide-release-on-december-24th-520537.html"
         }
       ]
     }
