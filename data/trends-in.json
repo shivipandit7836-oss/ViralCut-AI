@@ -2,191 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T12:13:04.968377+00:00",
+  "fetched_at": "2026-12-23T13:35:22.014763+00:00",
   "trends": [
     {
-      "title": "eenadu",
+      "title": "rights",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "Opinion | Santa Monica's use of 'tectonic' Supreme Court case imperils California voting rights law",
+          "url": "https://calmatters.org/commentary/2026/12/santa-monica-california-voting-rights/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
+        },
+        {
+          "title": "Another California court drives a stake into the heart of the Voting Rights Act",
+          "url": "https://democracysos.substack.com/p/another-california-court-drives-a"
+        },
+        {
+          "title": "Today is the last day of trading in subscription rights in Minesto's ongoing rights issue",
+          "url": "https://www.tradingview.com/news/prnewswire:45e5309322016:0-today-is-the-last-day-of-trading-in-subscription-rights-in-minesto-s-ongoing-rights-issue/"
+        }
+      ]
+    },
+    {
+      "title": "हारिस रऊफ",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "आईपीएल छोड़कर पीएसएल जाने वालों पर सख़्त बीसीसीआई, पाकिस्तान में हो रही हैं ये बातें",
+          "url": "https://www.bbc.com/hindi/articles/cmdx1176d03vo"
+        },
+        {
+          "title": "IPL की बादशाहत, PSL की फजीहत! माइकल क्लार्क बोले- क्या तीन साल तक खिलाड़ियों को पैसे दे पाएगा पाकिस्तान?",
+          "url": "https://www.aajtak.in/sports/cricket/story/ipl-a-proven-league-but-where-is-psl-money-coming-from-michael-clarke-questions-aksp-dskc-2728195-2026-12-22"
+        },
+        {
+          "title": "पाकिस्तान के तेज गेंदबाज ने PSL पर उठाए सवाल, विदेशी खिलाड़ियों को करोड़ों देने",
+          "url": "https://www.abplive.com/sports/cricket/pakistani-fast-bowler-haris-rauf-raises-questions-about-the-psl-comments-on-paying-millions-to-foreign-players-like-mitchell-marsh-3230942"
+        }
+      ]
+    },
+    {
+      "title": "स्टॉक",
+      "traffic": "5000+",
+      "published_at": "Wed, 23 Dec 2026 05:00:00 -0800",
+      "news": [
+        {
+          "title": "AGI Stock Crash: छापेमारी की खबर से क्रैश हुआ ये शेयर, 20% का लोअर सर्किट",
+          "url": "https://www.aajtak.in/business/news/photo/agi-infra-share-crash-hits-20-percent-lower-circuit-after-news-of-ed-search-tutc-2728437-2026-12-22"
+        },
+        {
+          "title": "आज इन 9 शेयरों ने ला दी पोर्टफोलियो में तबाही! हर एक में लगा 20% का लोअर सर्किट | Tap to know more | Inshorts",
+          "url": "https://inshorts.com/hi/news/nse-%E0%A4%AA%E0%A4%B0-9-%E0%A4%B6-%E0%A4%AF%E0%A4%B0---%E0%A4%AE---20--%E0%A4%B2-%E0%A4%85%E0%A4%B0-%E0%A4%B8%E0%A4%B0-%E0%A4%95-%E0%A4%9F--agi-infra-%E0%A4%B2%E0%A4%97-%E0%A4%A4-%E0%A4%B0-%E0%A4%A6-%E0%A4%B8%E0%A4%B0--%E0%A4%A6-%E0%A4%A8-%E0%A4%A7%E0%A4%A1--%E0%A4%AE-1798027401181"
+        },
+        {
+          "title": "Penny Stock: 6 दिन में निवेशकों का पैसा आधा, 10 रुपये से नीचे आया छुटकू शेयर का भाव, आखिर ऐसा क्या हुआ?",
+          "url": "https://www.livemint.com/hindi/market/penny-stock-under-rs-10-motisons-jewellers-shares-hit-back-to-back-lower-circuit-stock-down-46-percent-in-six-days-241798015615578.html"
+        }
+      ]
+    },
+    {
+      "title": "बिग बॉस",
       "traffic": "1000+",
-      "published_at": "Wed, 23 Dec 2026 04:00:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 05:00:00 -0800",
       "news": [
         {
-          "title": "2027 బ్యాంక్‌ సెలవులు.. తెలుగు రాష్ట్రాల పూర్తి జాబితా ఇదే",
-          "url": "https://www.eenadu.net/telugu-news/business/andhra-pradesh-telangana-2027-bank-holidays-full-list-in-telugu/0105/126233971"
+          "title": "बिग बॉस 20: सलमान ख़ान की टिप्पणी से नाराज़ एमसी स्टैन ने टॉयलेट में फेंकी विनिंग ट्रॉफ़ी, काज़ी तौक़ीर की हार पर भी विवाद",
+          "url": "https://www.bbc.com/hindi/articles/c6z77jd1jz2ro"
         },
         {
-          "title": "2027 బ్యాంకు సెలవుల జాబితా ఇదే.!",
-          "url": "https://www.andhrajyothy.com/2026/business/bank-holiday-list-2027-check-month-wise-complete-list-sj-1588505.html"
+          "title": "MC Stan Trophy Row: सलमान से पंगा, टॉयलेट में फेंकी ट्रॉफी...विवादों में एमसी स्टैन, फेम पाकर आया घमंड?",
+          "url": "https://www.aajtak.in/entertainment/television/story/mc-stan-salman-fued-controversy-islam-path-transformation-bigg-boss-trophy-flushed-yung-dsa-tmovh-dskc-2728797-2026-12-23"
         },
         {
-          "title": "తెలుగు రాష్ట్రాల్లో 2027 బ్యాంకుల సెలవుల జాబితా..!!",
-          "url": "https://telugu.oneindia.com/news/andhra-pradesh/rbi-releases-2027-state-wise-bank-holiday-calendar-check-complete-list-520489.html"
+          "title": "MC स्टैन ने कमोड में रखी बिग बॉस की ट्रॉफी, यंग DSA ने कसा तंज! 'लक्ष्मी की रिस्पेक्ट करो'",
+          "url": "https://hindi.news18.com/news/entertainment/viral-social-mc-stan-placed-bigg-boss-trophy-in-commode-yung-dsa-took-dig-said-laxmi-chi-lakshmi-ws-l-11078924.html"
         }
       ]
     },
     {
-      "title": "ఇడుపు కాయితం",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "news": [
-        {
-          "title": "Idupu Kayitham Box Office : 10 రోజులుగా తగ్గని క్రేజ్.. థియేటర్లలో ఇడుపు కాయితం వసూళ్ల సునామీ..",
-          "url": "https://tv9telugu.com/entertainment/idupu-kayitham-10-day-box-office-collection-strong-worldwide-run-for-priyadarshi-film-1984998.html"
-        },
-        {
-          "title": "Idupu Kayitham Movie: 'ఇడుపుకాయితం' సినిమా కోసం నాగదుర్గ ఎంత రెమ్యునరేషన్ తీసుకుందో తెలుసా?",
-          "url": "https://telugu.news18.com/photogallery/movies/idupu-kayitham-movie-naga-durga-remuneration-viral-here-is-the-full-details-bh-3284484.html"
-        },
-        {
-          "title": "తెలంగాణలో బ్లాక్ బస్టర్.. ఆంధ్రాలో డిజాస్టర్.. అన్నా నీ సినిమాకు ఏంటీ పరిస్థితి..!",
-          "url": "https://telugu.oneindia.com/entertainment/idupukayitam-movie-blockbuster-in-telangana-but-disaster-in-andhra-what-is-the-reason-for-this-520059.html"
-        }
-      ]
-    },
-    {
-      "title": "બેંક",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "news": [
-        {
-          "title": "૪ દિવસ, ૫૭ બેન્ક, ૧૧૧૩ ખાતા અને ૯૨ કરોડનું સાઈબર ફ્રોડ",
-          "url": "https://www.gujaratsamachar.com/news/news-focus/4-days-57-banks-1113-accounts-and-cyber-fraud-worth-rs-92-crore-28302648129"
-        },
-        {
-          "title": "બેંક ઓફ મહારાષ્ટ્રના કથિત સાયબર ફ્રોડમાં પોલીસને મળી મોટી સફળતા; ₹15 કરોડ ફ્રીઝ, 6 શખ્સોની અટકાયત",
-          "url": "https://www.gstv.in/news/india/police-make-major-breakthrough-in-bank-of-maharashtras-alleged-cyber-fraud-rs15-crore-freeze-6-persons-detained"
-        },
-        {
-          "title": "BCCI ના કરોડો રૂપિયા કેવી રીતે રહે છે સુરક્ષિત? 3.92 કરોડની ઘટના બાદ બોર્ડે સમજાવી પેમેન્ટ અપ્રુવલ...",
-          "url": "https://tv9gujarati.com/sports/bcci-rs-3-92-crore-cyber-attack-how-the-boards-3-step-payment-security-system-works-1568927.html"
-        }
-      ]
-    },
-    {
-      "title": "udhayanidhi stalin",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "news": [
-        {
-          "title": "Udhayanidhi Stalin expresses regret over double-entendre remark against CM Vijay, MLA Tharahai Cuthbert",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/udhayanidhi-stalin-expresses-regret-over-double-entendre-remark-against-cm-vijay-mla-tharahai-cuthbert/article71848235.ece"
-        },
-        {
-          "title": "'Won't apologise, will stand by call to eradicate Sanatan Dharma': Udhayanidhi reiterates stand at Christmas event",
-          "url": "https://www.deccanherald.com/india/tamil-nadu/wont-apologise-will-stand-by-call-to-eradicate-sanatan-dharma-udhayanidhi-reiterates-stand-at-christmas-event-4264572"
-        },
-        {
-          "title": "Minister Aadhav asks MLAs to move breach of privilege motion against LoP Udhayanidhi Stalin",
-          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/23/minister-aadhav-asks-mlas-to-move-breach-of-privilege-motion-against-lop-udhayanidhi-stalin"
-        }
-      ]
-    },
-    {
-      "title": "दाउद इब्राहिम",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "news": [
-        {
-          "title": "High Court dismisses plea against demolition of Dawood's former residence in Mumbai",
-          "url": "https://www.thehindu.com/news/national/maharashtra/high-court-dismisses-plea-against-demolition-of-dawoods-former-residence-in-mumbai/article71848458.ece"
-        },
-        {
-          "title": "FPJ Quick Take At 5 PM: ‘Rahul Gandhi Stopped From Visiting Bengal Mine Blast Site, HC Clears Dawoods",
-          "url": "https://www.freepressjournal.in/india/fpj-quick-take-at-5-pm-rahul-gandhi-stopped-from-visiting-bengal-mine-blast-site-hc-clears-dawoods-former-mumbai-residence-for-demolition-your-daily-evening-guide-to-news-headlines-23-december-2026"
-        },
-        {
-          "title": "Dawood Ibrahim’s former Mumbai home ‘Musafirkhana’ to be demolished, orders Bombay HC",
-          "url": "https://indianexpress.com/article/cities/mumbai/dawood-ibrahim-former-home-musafirkhana-demolition-bombay-high-court-11018059/"
-        }
-      ]
-    },
-    {
-      "title": "aqi",
+      "title": "ಪ್ರತಿಭಟನೆ",
       "traffic": "500+",
-      "published_at": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 05:00:00 -0800",
       "news": [
         {
-          "title": "Dense fog paralyses Delhi airport, passengers stranded inside aircraft for hours",
-          "url": "https://www.thehindu.com/news/cities/Delhi/over-100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport/article71847740.ece"
+          "title": "ಮೇಕೆದಾಟು: ತ.ನಾಡು ತಕರಾರು ಖಂಡಿಸಿ ಕೈ ಸಂಸದರ ಪ್ರತಿಭಟನೆ",
+          "url": "https://sanjevani.com/mekedatu-congress-mps-protest-against-tamil-nadus-objection/"
         },
         {
-          "title": "Delhi Freezes: Flights Delayed, AQI 400+, PM Modi Urges Caution; Cyberattack Hits IMD|Firstpost Live",
-          "url": "https://www.firstpost.com/videos/firstpost-live/delhi-freezes-flights-delayed-aqi-400-pm-modi-urges-caution-cyberattack-hits-imdfirstpost-live-vd2433112/"
+          "title": "Delhi Mekedatu Protest: ಮೇಕೆದಾಟು ಯೋಜನೆ ಪರ, ವಿರೋಧ ಪ್ರತಿಭಟನೆ, ಕರ್ನಾಟಕ ಕಾಂಗ್ರೆಸ್ ಸಂಸದರಿಂದ ಪರ, ಡಿಎಂಕೆಯಿಂದ ವಿರೋಧ -",
+          "url": "https://kannada.timesnownews.com/news/delhi-mekedatu-protests-for-and-against-the-mekedatu-project-in-delhi-parliament-house-karnataka-congress-mps-demonstrate-in-its-favor-while-the-dmk-protests-against-it-article-156716145"
         },
         {
-          "title": "Low visibility in parts of Delhi amid dense fog conditions",
-          "url": "https://theprint.in/india/low-visibility-in-parts-of-delhi-amid-dense-fog-conditions/3134160/"
+          "title": "‘ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ತಮಿಳುನಾಡಿಗೆ ಅದರ ಪಾಲಿನ ನೀರು ನೀಡಿದೆ, ಕರ್ನಾಟಕ ಈಗ ತನ್ನ ಪಾಲು ಕೇಳುತ್ತಿದೆ’: CM ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್; Video",
+          "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/23/sc-gave-tn-its-share-ktaka-asks-for-its-own-shivakumar-on-mekedatu-row-2"
         }
       ]
     },
     {
-      "title": "महिला",
+      "title": "பிக் பாஸ்",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 05:00:00 -0800",
       "news": [
         {
-          "title": "खैरा खास के स्कूल में जागरूकता कार्यक्रम: महिला कल्याण विभाग ने सरकारी योजनाओं व हेल्पलाइन की दी जानकारी",
-          "url": "https://www.bhaskar.com/local/uttar-pradesh/gonda/pandrikripal/news/mahila-kalyan-vibhag-awareness-program-pandri-kripal-khaira-khas-140076037.html"
+          "title": "பிக் பாஸ் கோப்பையை கழிப்பறையில் வீசிய வெற்றியாளர்!",
+          "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/23/winner-throws-bigg-boss-trophy-into-the-toilet"
         },
         {
-          "title": "करोड़ों की मालकिन, घर में नोटों के बंडल... अकेले जिंदगी गुजार रहीं संतोष की मौत ने खड़े किए सवाल",
-          "url": "https://www.aajtak.in/uttar-pradesh/story/shahjahanpur-77-year-old-woman-santosh-living-alone-cash-gold-silver-recovered-crores-rs-lclg-strc-2727809-2026-12-22"
+          "title": "பிக்பாஸ் வெற்றிக் கோப்பையை டாய்லெட்டில் வைத்த டைட்டில் வின்னர்..!",
+          "url": "https://www.dailythanthi.com/cinema/cinemanews/the-title-winner-placed-the-bigg-boss-winning-trophy-in-the-toilet"
         },
         {
-          "title": "बुजुर्ग महिला का घर पर मिला शव, अंदर नोटों का अंबार, गिनने में लगे 9 घंटे, 12 KG सोना-चांदी और 187 कारतूस भ",
-          "url": "https://www.indiatv.in/uttar-pradesh/shahjahanpur-elderly-woman-dead-body-76-lakh-cash-12-kg-of-gold-and-silver-187-cartridges-2026-12-22-1260920"
+          "title": "கழிவறையில் பிக்பாஸ் டைட்டில் டிராபி.. தூக்கி வீசிய வெற்றியாளர்? அதிர்ச்சியில் ரசிகர்கள்!",
+          "url": "https://www.puthiyathalaimurai.com/cinema/bigg-boss/bigg-boss-winner-throws-the-title-trophy-into-the-toilet-shocking-fans"
         }
       ]
     },
     {
-      "title": "ಯೂಸುಫ್ ಪಠಾಣ್",
+      "title": "সালমান খান",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 03:50:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 05:00:00 -0800",
       "news": [
         {
-          "title": "ಮಹುವಾ ಮೊಯಿತ್ರಾ ವಿರುದ್ಧ ಯೂಸುಫ್ ಪಠಾಣ್ ಮಾನನಷ್ಟ ಮೊಕದ್ದಮೆ : ಮಧ್ಯಸ್ಥಿಕೆಗೆ ವಹಿಸಿದ ದೆಹಲಿ ಹೈಕೋರ್ಟ್",
-          "url": "https://naanugauri.com/delhi-high-court-refers-yusuf-pathans-defamation-suit-against-mahua-moitra-to-mediation/"
+          "title": "Salman Khan: বিগ বস কি সত্যি ছাড়ছেন সলমন? গ্র্যান্ড ফিনালেতে ধোঁয়াশা রাখলেন ভাইজান",
+          "url": "https://bangla.asianetnews.com/entertainment/salman-khan-hints-at-bigg-boss-exit-during-season-20-grand-finale/articleshow-sudrmow"
         },
         {
-          "title": "ಮಹುವಾ ಮೊಯಿತ್ರಾ ವಿರುದ್ಧ 2 ಕೋಟಿ ರೂ. ಮಾನನಷ್ಟ ಮೊಕದ್ದಮೆ ಹೂಡಿದ ಯೂಸುಫ್ ಪಠಾಣ್",
-          "url": "https://www.varthabharati.in/national/yusuf-pathan-files-defamation-case-before-delhi-high-court-against-tmc-mp-mahua-moitra-2300812"
+          "title": "‘বিগ বস’ ছাড়ছেন সালমান খান?",
+          "url": "https://www.kalerkantho.com/online/entertainment/2026/12/22/1783545"
+        },
+        {
+          "title": "‘কোনও গ্যারান্টি নেই...’, বিগ বসের সঞ্চালনায় ইতি টানলেন সলমন? কাজীর হারের পরেই ঘোষণা ‘টাইগার’-এর!",
+          "url": "https://www.aajkaal.in/entertainment/is-salman-khan-bidding-goodbye-to-bigg-boss-after-more-than-a-decade-524979"
         }
       ]
     },
     {
-      "title": "sydney thunder vs adelaide strikers standings",
-      "traffic": "20000+",
-      "published_at": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "title": "ક્રિકેટ",
+      "traffic": "1000+",
+      "published_at": "Wed, 23 Dec 2026 05:00:00 -0800",
       "news": [
         {
-          "title": "Thunder squad confirmed for Strikers rematch",
-          "url": "https://www.sydneythunder.com.au/news/4627225/thunder-squad-confirmed-for-strikers-rematch"
+          "title": "T20માં ભારતનો વિશ્વ રેકોર્ડ! શ્રીલંકા સામે પાકિસ્તાનને પછાડીને રચ્યો ઈતિહાસ!",
+          "url": "https://sandesh.com/cricket/news/india-world-record-most-t20i-wins-against-one-team-sri-lanka"
         },
         {
-          "title": "Scott stars as Strikers cruise past Thunder in BBL",
-          "url": "https://www.canberratimes.com.au/story/9413786/scott-stars-as-strikers-cruise-past-thunder-in-bbl/"
+          "title": "વૈભવ સૂર્યવંશીએ રાજકોટમાં રચ્યો ઈતિહાસ, 15 વર્ષની ઉંમરે ભાર…",
+          "url": "https://www.gujaratsamachar.com/news/sports/vaibhav-suryavanshi-created-history-in-rajkot-became-the-youngest-player-to-play-an-international-match-on-indian-soil-at-the-age-of-15-67388021336"
         },
         {
-          "title": "Strikers name squad for first home clash against Thunder",
-          "url": "https://www.adelaidestrikers.com.au/news/4627248/strikers-name-squad-for-first-home-clash-against-thunder"
+          "title": "અભિષેક શર્મા અને ઈશાન કિશન વચ્ચે એકબીજાથી આગળ નીકળવાની હરીફાઈ, આ વર્ષે T20I માં બનાવ્યા છે સૌથી વધુ રન",
+          "url": "https://gujarati.webdunia.com/article/cricket-news/the-batter-who-scores-the-most-t20-international-runs-in-the-year-2026-126122200017_1.html"
         }
       ]
     },
     {
-      "title": "rrb ntpc exam city intimation slip",
+      "title": "শাহরুখ খান",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 05:00:00 -0800",
+      "news": [
+        {
+          "title": "আগেও শাহরুখের ছবিতে অভিনয় করেছিলেন সুহানা-অনন্যা, বাদ পড়ে সেই দৃশ্য! কী হয়েছিল শুটিংয়ে?",
+          "url": "https://www.anandabazar.com/entertainment/suhana-khan-and-ananya-panday-shot-in-shah-rukh-khan-movie-earlier-but-scene-was-deleted-dgtl/cid/1734978"
+        },
+        {
+          "title": "King Box Office Day 1 Advance Booking: মুক্তির আগেই বক্স অফিসে বিরাট রেকর্ড 'কিং'-এর, কত কোটির অ্যাডভান্স বুকিং পেল শাহরুখের ছবি?",
+          "url": "https://bengali.news18.com/photogallery/entertainment/king-2026-overall-advance-booking-report-pre-sales-56-crore-will-break-jawan-opening-day-record-rds-3006258.html"
+        },
+        {
+          "title": "সলমনের ‘মাতৃভূমি’কে মুক্তির আগেই টেক্কা, বক্স অফিসে ঝড় তুলতে তৈরি শাহরুখের ‘কিং’!",
+          "url": "https://www.thewall.in/entertainment/shah-rukh-khans-king-crosses-rs-60-crore-worldwide-in-advance-bookings-ahead-of-release/tid/212594"
+        }
+      ]
+    },
+    {
+      "title": "પેન્શન",
       "traffic": "500+",
-      "published_at": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 04:50:00 -0800",
       "news": [
         {
-          "title": "RRB NTPC Graduate City Slip 2026 link active; check December exam schedule and admit card",
-          "url": "https://timesofindia.indiatimes.com/education/news/rrb-ntpc-graduate-city-slip-2026-link-active-check-december-exam-schedule-and-admit-card/articleshow/136871967.cms"
+          "title": "8માં પગાર પંચને લઈને આવ્યો એક્સિસ બેંક રિચર્સનો રિપોર્ટ, પગાર વધારા માટે હજુ કેટલા મહિના રાહ જોવાની બાકી?",
+          "url": "https://gujarati.news18.com/photogallery/business/8th-pay-commission-salary-may-increase-by-more-than-14-percent-employees-may-have-to-wait-sv-2689236.html"
         },
         {
-          "title": "RRB NTPC Graduate Admit Card 2026 Shortly for December 23 Exam; Check Download Steps Here",
-          "url": "https://www.telegraphindia.com/edugraph/news/rrb-ntpc-graduate-admit-card-2026-shortly-for-december-23-exam-check-download-steps-here/cid/2195150"
+          "title": "8માં પગારપંચ પર કામના સમાચાર - 8th Pay Commission",
+          "url": "https://www.vtvgujarati.com/news-details/8th-pay-commission-outlook-salary-hike-likely-by-october-2027-fiscal-impact-mapped"
         },
         {
-          "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts",
-          "url": "https://www.adda247.com/exams/railway/rrb-ntpc-graduate-cbt-1-exam-analysis-2026/"
+          "title": "Video: કેન્દ્ર સરકારના કર્મચારીઓ અને પેન્શન ધારકો માટે મોટા સમાચાર",
+          "url": "https://www.gstv.in/news/india/big-news-for-central-government-employees-and-pensioners"
         }
       ]
     }
