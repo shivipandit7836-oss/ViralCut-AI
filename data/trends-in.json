@@ -2,30 +2,118 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T10:20:38.704652+00:00",
+  "fetched_at": "2026-12-23T11:14:41.954883+00:00",
   "trends": [
     {
-      "title": "mohammed shami",
+      "title": "राकेश बेदी",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 02:00:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 02:40:00 -0800",
       "news": [
         {
-          "title": "Mohammad Shami, star cricketer, set to join politics",
-          "url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece"
+          "title": "Naseeruddin Shah on Dhurandhar: धुरंधर पर बयान देकर बुरे फंसे नसीरुद्दीन शाह, भड़की इंडस्ट्री, दो-टूक कहा- बिना शर्त माफी मांगो",
+          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naseeruddin-shah-dhurandhar-comment-sparks-controversy-fwice-iftda-demands-apology-rakesh-bedi-reaction-aditya-dhar-tmovj-dskc-2728391-2026-12-22"
         },
         {
-          "title": "Cricket to politics: Mohammed Shami likely to join RLD, contest 2027 UP polls",
-          "url": "https://www.newindianexpress.com/states/uttar-pradesh/2026/Dec/21/cricket-to-politics-mohammed-shami-likely-to-join-rld-contest-2027-up-polls"
+          "title": "नसीरुद्दीन की टिप्पणी के बीच जॉन अब्राहम ने की ‘धुरंधर’ और आदित्य धर की जमकर तारीफ | नसीरुद्दीन ने कहा कि उन्हें कोई 'धुरंधर' जैसी फिल्म... | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%A8%E0%A4%B8-%E0%A4%B0-%E0%A4%A6-%E0%A4%A6-%E0%A4%A8-%E0%A4%95--%E0%A4%9F-%E0%A4%AA-%E0%A4%AA%E0%A4%A3--%E0%A4%95--%E0%A4%AC-%E0%A4%9A-%E0%A4%9C-%E0%A4%A8-%E0%A4%85%E0%A4%AC-%E0%A4%B0-%E0%A4%B9%E0%A4%AE-%E0%A4%A8--%E0%A4%95---%E0%A4%A7-%E0%A4%B0-%E0%A4%A7%E0%A4%B0--%E0%A4%94%E0%A4%B0-%E0%A4%86%E0%A4%A6-%E0%A4%A4-%E0%A4%AF-%E0%A4%A7%E0%A4%B0-%E0%A4%95--%E0%A4%9C%E0%A4%AE%E0%A4%95%E0%A4%B0-%E0%A4%A4-%E0%A4%B0-%E0%A4%AB-1797952832294"
         },
         {
-          "title": "Mohammed Shami Likely To Share Stage With PM Modi, Yogi Adityanath In Hapur",
-          "url": "https://www.rediff.com/cricket/report/mohammed-shami-likely-to-share-stage-with-pm-modi-yogi-adityanath-in-hapur/20261222.htm"
+          "title": "क्या संदीप रेड्डी वांगा ने नसीरुद्दीन पर साधा निशाना?: नए कलाकारों पर कही ये बात, बोले- ये ऑस्कर वाला नाटक है",
+          "url": "https://www.amarujala.com/entertainment/bollywood/sandeep-reddy-vanga-says-oscar-worthy-dig-after-naseeruddin-shah-dhurandhar-remark-2026-12-23"
+        }
+      ]
+    },
+    {
+      "title": "friday ott releases",
+      "traffic": "1000+",
+      "published_at": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "news": [
+        {
+          "title": "Friday OTT releases (December 25, 2026): 4 new movies & shows on Netflix, JioHotstar & more",
+          "url": "https://www.gqindia.com/content/friday-ott-releases-december-25-2026-4-new-movies-and-shows-on-netflix-jiohotstar-and-more"
+        },
+        {
+          "title": "What’s Coming to Netflix This Week – December 21 to 27, 2026",
+          "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-christmas-week-dec-21-to-27-2026/"
+        },
+        {
+          "title": "King to Emily in Paris: 9 Theatrical and OTT Releases This Week (December 21—27)",
+          "url": "https://www.idiva.com/entertainment/bollywood/king-to-emily-in-paris-9-theatrical-and-ott-releases-this-week-december-21-to-27/18099339"
+        }
+      ]
+    },
+    {
+      "title": "மாணவர்",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "news": []
+    },
+    {
+      "title": "tovino",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "news": [
+        {
+          "title": "'പറഞ്ഞത് ബോധവത്കരണത്തിന്,​ ടൊവിനോയെ വലിച്ചിഴയ്ക്കരുത്'; ആരോപണങ്ങളിൽ വ്യക്തത വരുത്തി റിനി",
+          "url": "https://www.keralakaumudi.com/cinema/news/rini-clarification-tovino-allegations-controversy-1840012"
+        },
+        {
+          "title": "ദയവുചെയ്ത് ടൊവിനോ എന്ന വലിയ കലാകാരനെ ഇതിലേക്ക് വലിച്ചിഴയ്ക്കരുത്: ആരോപണം തിരുത്തി റിനി ആൻ ജോർജ്",
+          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/rini-ann-george-clarifies-tovino-thomas-fake-message.html"
+        },
+        {
+          "title": "‘ദയവ്‌ ചെയ്ത് ഇതിലേക്കു ടോവിനോ തോമസിനെ വലിച്ചിഴക്കരുത്’: കുറിപ്പുമായി റിനി",
+          "url": "https://www.vanitha.in/celluloid/movies/2026/12/23/rini-ann-george-about-tovino-thomas-news.amp.html"
+        }
+      ]
+    },
+    {
+      "title": "ಪೆಟ್ರೋಲ್",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "news": []
+    },
+    {
+      "title": "dl83",
+      "traffic": "1000+",
+      "published_at": "Wed, 23 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "Kerala lottery Dhanalekshmi DL-83 result today 23/12/2026: ₹1 cr first prize for DF 391366 | Check complete list",
+          "url": "https://www.onmanorama.com/news/kerala/2026/12/23/dhanalekshmi-dl-83-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
+        },
+        {
+          "title": "Kerala Lottery results Sthree Sakthi SS-551 weekly lottery Tuesday (December 22, 2026) winner list and how to claim prizes",
+          "url": "https://www.theweek.in/kerala-lottery-results/lucky-draw/2026/12/22/kerala-lottery-result-sthree-sakthi-ss-weekly-list-of-winners-claim-prizes-every-tuesday-draw-rs-1-crore-first-prize-30-lakh-second-prize-5-lakh-third-prize.html"
+        },
+        {
+          "title": "Kerala lottery Suvarna Keralam SK-82 result today 18/12/2026: ₹1 cr first prize for RZ 810864 | Check complete list",
+          "url": "https://www.onmanorama.com/news/kerala/2026/12/18/suvarna-keralam-sk-82-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
+        }
+      ]
+    },
+    {
+      "title": "ಅಧಿಕಾರಿ",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 02:10:00 -0800",
+      "news": [
+        {
+          "title": "6 ವರ್ಷದ ಮಗನನ್ನು IAS ಅಧಿಕಾರಿ ಬಳಿ ಸೆಲ್ಫಿಗೆ ಕಳಿಸಿ ಪೇಚಿಗೆ ಸಿಲುಕಿದ ತಾಯಿ: ಪುಣೆ-ಬೆಂಗಳೂರು ವಿಮಾನದಲ್ಲಿ ಸ್ವಾರಸ್ಯಕರ ಘಟನೆ",
+          "url": "https://vijaykarnataka.com/news/mumbai/mother-and-awkward-situation-sending-6-year-old-son-to-selfie-with-ias-officer-tukaram-mundhe/articleshow/136953313.cms"
+        },
+        {
+          "title": "ತಪ್ಪಾಯಿತು...ಮಗನನ್ನು IAS ಅಧಿಕಾರಿ ಬಳಿ ಸೆಲ್ಫಿಗೆ ಕಳಿಸಿ ಪೇಚಿಗೆ ಸಿಲುಕಿದ ತಾಯಿ",
+          "url": "https://www.prajavani.net/news/viral/ias-officer-tukaram-mundhe-viral-flight-incident-boy-selfie-4482185"
+        },
+        {
+          "title": "ಅಕ್ರಮ ಸಂಬಂಧ; ಪತ್ನಿಯಿಂದ CMಗೆ ದೂರು: IAS ಅಧಿಕಾರಿ ಸದ್ನೇಕ್ ಸಿಂಗ್, ACS ಪಂಖಿ ಹಜಾರಿಕಾ ಅಮಾನತು!",
+          "url": "https://www.kannadaprabha.com/nation/2026/Dec/22/two-assam-officers-suspended-over-misconduct-in-securing-official-accommodation"
         }
       ]
     },
     {
       "title": "పెట్టుబడి",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published_at": "Wed, 23 Dec 2026 02:00:00 -0800",
       "news": [
         {
@@ -43,8 +131,27 @@
       ]
     },
     {
+      "title": "mohammed shami",
+      "traffic": "500+",
+      "published_at": "Wed, 23 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "Mohammad Shami, star cricketer, set to join politics",
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece"
+        },
+        {
+          "title": "Mohammed Shami Meets PM Modi At UP Rally Amid Buzz Over Joining RLD",
+          "url": "https://www.ndtv.com/india-news/mohammed-shami-meets-pm-narendra-modi-at-up-rally-amid-buzz-over-joining-rld-12503825"
+        },
+        {
+          "title": "Political debut for Mohammed Shami? Jayant Chaudhary’s RLD may field cricketer from Amroha in 2027",
+          "url": "https://theprint.in/politics/political-debut-for-mohammed-shami-jayant-chaudharys-rld-may-field-cricketer-from-amroha-in-2027/3133181/"
+        }
+      ]
+    },
+    {
       "title": "భారతీయ రిజర్వ్ బ్యాంక్",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published_at": "Wed, 23 Dec 2026 01:50:00 -0800",
       "news": [
         {
@@ -58,139 +165,6 @@
         {
           "title": "Bank Cash Shortage: బ్యాంకుల్లో మళ్లీ డబ్బు కొరత.. రంగంలోకి దిగిన RBI.. అసలేం జరుగుతోంది?",
           "url": "https://telugu.news18.com/news/business/indian-banks-cash-crunch-rbi-67-lakh-crore-deposits-maturity-kb-ws-n-3285625.html"
-        }
-      ]
-    },
-    {
-      "title": "অ্যান্টিবায়োটিক",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 01:50:00 -0800",
-      "news": [
-        {
-          "title": "রান্নার পরও মুরগির মাংসে ৬৯ শতাংশ পর্যন্ত অ্যান্টিবায়োটিক",
-          "url": "https://thedailycampus.com/agri-university/288406"
-        },
-        {
-          "title": "রান্নার পরও ঝুঁকি: ব্রয়লার মাংসে অ্যান্টিবায়োটিকের অবশিষ্টাংশ থেকে তৈরি হচ্ছে নতুন রাসায়নিক উপজাত",
-          "url": "https://bangla.thefinancialexpress.com.bd/sci-tech/rannar-proo-jhunnki-brylar-mangse-azntibayotiker-obsishtangs-theke-toiri-hcche-ntun-rasaynik-upjat"
-        },
-        {
-          "title": "রান্নার পরও মুরগির মাংসে থাকে ৬৯ শতাংশ পর্যন্ত অ্যান্টিবায়োটিক",
-          "url": "https://www.thedhakaxpress.com/education/news/28534"
-        }
-      ]
-    },
-    {
-      "title": "williams f1",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 01:50:00 -0800",
-      "news": [
-        {
-          "title": "Exclusive: Alex Albon reveals Williams’ ‘relentless uneasiness’ in F1 recovery mission",
-          "url": "https://racingnews365.com/exclusive-alex-albon-reveals-williams-relentless-uneasiness-in-f1-recovery-mission"
-        },
-        {
-          "title": "Williams Gives Vowles Five Races to Restore Competitiveness",
-          "url": "https://www.limapagi.id/en/williams-vowles-five-race-ultimatum"
-        },
-        {
-          "title": "Albon and Sainz explain why they have kept faith in Williams despite 2026 'blip'",
-          "url": "https://www.formula1.com/es-ES/latest/article/albon-and-sainz-explain-why-they-have-kept-faith-in-williams-despite-2026-blip.3NJSyES6rh2yDPi5mSl9Ru"
-        }
-      ]
-    },
-    {
-      "title": "weihnachten",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 01:40:00 -0800",
-      "news": [
-        {
-          "title": "Weihnachten wird teuer: Wo in Europa die Inflation Familien am stärksten trifft",
-          "url": "https://de.euronews.com/2026/12/23/weihnachten-wird-teuer-wo-in-europa-die-inflation-familien-am-starksten-trifft"
-        },
-        {
-          "title": "Jährliche Inflationsrate in der Eurozone im November bei 3,7 % bestätigt",
-          "url": "https://de.marketscreener.com/boerse-nachrichten/jaehrliche-inflationsrate-in-der-eurozone-im-november-bei-3-7-bestaetigt-ce7850dcd08bfe26"
-        },
-        {
-          "title": "Der Börsen-Tag: Euroraum-Inflation deutlich zu hoch",
-          "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Euroraum-Inflation-deutlich-zu-hoch-id31655654.html"
-        }
-      ]
-    },
-    {
-      "title": "cat result",
-      "traffic": "10000+",
-      "published_at": "Wed, 23 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "CAT Result 2026 (OUT) LIVE: IIM CAT Scorecard Download Link, Toppers List, Cutoff Updates",
-          "url": "https://www.shiksha.com/news/mba-cat-result-2026-live-updates-iimcat-ac-in-scorecard-download-link-blogId-250020"
-        },
-        {
-          "title": "CAT 2026 Results Declared: 12 score 100 percentile, 3 women among top scorers",
-          "url": "https://indianexpress.com/article/education/cat-2026-results-out-12-score-100-percentile-3-women-among-top-scorers-11018021/"
-        },
-        {
-          "title": "CAT 2026 Result (OUT) LIVE: IIM Indore CAT Scorecard Available at iimcat.ac.in; Cut Off, Percentile Score, & States Wise List Here",
-          "url": "https://www.jagranjosh.com/news/cat-2026-result-live-download-iim-indore-scorecard-at-iimcat-ac-in-check-toppers-cut-off-selection-process-latest-updates-here-lb-206924"
-        }
-      ]
-    },
-    {
-      "title": "oicl ao recruitment notification",
-      "traffic": "5000+",
-      "published_at": "Wed, 23 Dec 2026 01:30:00 -0800",
-      "news": [
-        {
-          "title": "OICL AO Recruitment 2026, Short Notification Out For 596 Posts",
-          "url": "https://www.bankersadda.com/oicl-ao-recruitment-2026/"
-        },
-        {
-          "title": "OICL AO Recruitment 2026: Short notice out for 596 vacancies, applications open December 29",
-          "url": "https://bestcolleges.indiatoday.in/news-detail/oicl-ao-recruitment-2026-short-notice-out-for-596-vacancies-applications-open-december-29-13201"
-        },
-        {
-          "title": "OICL AO Recruitment 2026: 596 administrative officer posts announced: Apply online from December 29; Check last date to apply, exam dates and preparation plan here",
-          "url": "https://www.educationtimes.com/news-oicl-ao-recruitment-2026-596-administrative-officer-posts-announced/articleshow/136947913.cms"
-        }
-      ]
-    },
-    {
-      "title": "राशन कार्ड",
-      "traffic": "500+",
-      "published_at": "Wed, 23 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "सरकार ने 37 लाख बंद राशन कार्ड और 8.2 लाख डुप्लीकेट नाम पकड़े,, राज्यसभा में मंत्रालय ने दी जानकारी",
-          "url": "https://www.jagran.com/news/national-smart-pds-uncovers-37m-inactive-ration-cards-82l-duplicates-40477937.html"
-        },
-        {
-          "title": "राशन कार्ड रद्द होने से बचाना है? ई-केवाईसी से लेकर नियमित राशन उठाने तक, ये काम जरूर करें",
-          "url": "https://ndtv.in/utility-news/why-ration-card-cancelled-37-lakh-ration-cards-at-risk-of-cancellation-8-lakh-duplicates-flagged-mistakes-that-could-stop-your-grain-supply-12502671"
-        },
-        {
-          "title": "सवा दो करोड़ राशन कार्ड कैंसिल, 1.33 करोड़ लाभार्थी कम हुए, सब्सिडी में भी 31% कटौती, सरकार ने गिनाए कारण",
-          "url": "https://ndtv.in/business-news/ration-cards-deleted-2-crore-25-lakhs-pmgkay-beneficiaries-food-subsidy-cut-govt-reply-in-rajya-sabha-parliament-12502804"
-        }
-      ]
-    },
-    {
-      "title": "ഗൗതം ഗംഭീര്",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 01:10:00 -0800",
-      "news": [
-        {
-          "title": "ഗംഭീർ ഉറങ്ങുന്ന വീഡിയോ പകർത്തി ഇൻഫ്ലുവൻസർമാർക്ക് കൊടുത്തു; ടീം ബസ് ക്ലീനറെ പിരിച്ചുവിട്ടു | അനധികൃത വീഡിയോ ചിത്രീകരണം: ബസ് ക്ലീനറെ പുറത്താക്കി | Gautam Gambhir Bus Video: Cleaner Removed Ove",
-          "url": "https://www.mathrubhumi.com/sports/cricket/gautam-gambhir-bus-video-cleaner-removed-bcci-lrjpze80"
-        },
-        {
-          "title": "ഗംഭീറിന്റെ വീഡിയോ ലീക്കായി! ഉടൻ നടപടിയെടുത്ത് ബിസിസിഐ | BCCI Takes Action After Gautam Gambhir's Sleeping Video Leaked From Team Bus",
-          "url": "https://www.malayalamtv9.com/sports/cricket-news/bcci-takes-action-after-gautam-gambhirs-sleeping-video-leaked-from-team-bus-2259163.html"
-        },
-        {
-          "title": "ടീം ബസിൽ ഉറങ്ങുന്ന ഗൗതം ഗംഭീറിന്റെ വീഡിയോ ചോർന്നു; ജീവനക്കാരനെ പുറത്താക്കി ബിസിസിഐ | BCCI Removes Bus Cleaner",
-          "url": "https://timeskerala.com/sports/bcci-removes-bus-cleaner/"
         }
       ]
     }
