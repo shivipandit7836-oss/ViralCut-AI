@@ -2,182 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T08:06:55.778481+00:00",
+  "fetched_at": "2026-12-23T09:20:12.454855+00:00",
   "trends": [
     {
-      "title": "thu vs str",
+      "title": "সরকার",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 23:50:00 -0800",
-      "news": []
-    },
-    {
-      "title": "அன்புமணி ராமதாஸ்",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 23:50:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 01:00:00 -0800",
       "news": [
         {
-          "title": "காவிரி டெல்டாவில் டிஜிட்டல் சர்வே வேண்டாம்! ஏக்கருக்கு ரூ.40 ஆயிரம் இழப்பீடு",
-          "url": "https://tamil.abplive.com/news/tamil-nadu/assessment-of-crop-damage-in-the-cauvery-delta-opposition-to-digital-survey-anbumani-urges-for-inspections-to-be-conducted-by-officials-282273"
+          "title": "ঢাকায় ই-রিকশার ভাড়া ঠিক করে দিল সরকার; চলবে মিটারে",
+          "url": "https://www.tbsnews.net/bangla/video/news-details-582011"
         },
         {
-          "title": "பயிர் சேத சதவீதத்தை கணக்கிட அதிகாரிகளை பயன்படுத்துங்கள் அரசுக்கு பா.ம.க., வலியுறுத்தல்",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/pmk-urges-govt-to-use-officials-to-calculate-crop-loss-percentage/4408040"
+          "title": "ঢাকা মহানগরে ই-রিকশার ভাড়া নির্ধারণ",
+          "url": "https://dailyadin.com/national/35407"
         },
         {
-          "title": "திருவாரூரில் பாதிக்கப்பட்ட நெற்பயிர்களை டிஜிட்டல் சர்வே செய்யும் முறையை கைவிட வேண்டும்",
-          "url": "https://www.dinakaran.com/district/thiruvarur/thiruvarur-1912265-2/amp/?utm=relatedarticles"
+          "title": "ঢাকায় ই-রিকশার ভাড়া বেঁধে দিল সরকার, চলবে মিটারে",
+          "url": "https://swadhindesh.com/?p=18632"
         }
       ]
     },
     {
-      "title": "सार्वजनिक अवकाश",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 23:40:00 -0800",
+      "title": "విద్యార్థి",
+      "traffic": "500+",
+      "published_at": "Wed, 23 Dec 2026 00:50:00 -0800",
       "news": [
         {
-          "title": "UP Holiday News: हजरत अली के जन्मदिन पर 23 दिसंबर को छुट्टी का आदेश वायरल, सरकार ने बताया फर्जी",
-          "url": "https://navbharatlive.com/uttar-pradesh/up-holiday-news-hazrat-ali-birthday-december-23-holiday-viral-order-fake-government-clarification-ags10"
+          "title": "విద్యార్థుల భవిష్యత్తును కాలరాస్తున్న రాష్ట్ర ప్రభుత్వం",
+          "url": "https://www.andhrajyothy.com/2026/telangana/karimnagar/the-state-government-is-trampling-upon-the-future-of-students-1588306.html"
         },
         {
-          "title": "यूपी में 23 दिसंबर को नहीं है कोई सार्वजनिक छुट्टी, सरकार ने वायरल नोटिस को बताया फेक",
-          "url": "https://www.indiatv.in/uttar-pradesh/uttar-pradesh-no-public-holiday-on-december-23-in-state-government-says-viral-holiday-notice-is-fake-2026-12-22-1261050"
+          "title": "ప్రభుత్వ విద్యారంగాన్ని నిర్లక్ష్యం చేస్తున్న పాలకులు: ఎస్‌ఎఫ్‌ఐ",
+          "url": "https://www.eenadu.net/telugu-news/districts/mahbubnagar-news/532/126233359"
         },
         {
-          "title": "Chaudhary Charan Singh Jayanti School Holiday: चौधरी चरण सिंह जयंती पर क्या यूपी में स्कूल बंद रहेंगे? देखें क्‍या है आदेश",
-          "url": "https://www.jagranjosh.com/articles/chaudhary-charan-singh-jayanti-school-holiday-23-december-2026-up-order-check-here-1800020986-2"
+          "title": "Sircilla: విద్యార్థుల హామీల అమలులో కాంగ్రెస్ విఫలం: ఎస్ఎఫ్ఐ!",
+          "url": "https://www.hmtvlive.com/telugu-news/karimnagar/congress-failed-to-fulfil-student-promises-sfi-228983"
         }
       ]
     },
     {
-      "title": "पेट्रोल",
+      "title": "కుశాల్ మెండిస్",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 00:50:00 -0800",
+      "news": [
+        {
+          "title": "Kusal Mendis Emotional: చాలా బాధగా ఉంది.. శ్రీలంక కెప్టెన్ కీలక వ్యాఖ్యలు..!",
+          "url": "https://ntvtelugu.com/news/kusal-mendis-emotional-after-india-defeat-sri-lanka-captain-makes-key-statement-1047706.html"
+        },
+        {
+          "title": "లంక కెప్టెన్ పశ్చాత్తాపం.. ఓటమి భారం తనదేనన్న మెండిస్!",
+          "url": "https://www.ap7am.com/tn/891175/kusal-mendis-takes-full-responsibility-for-sri-lanka-loss-against-india"
+        },
+        {
+          "title": "టీమిండియా చేతిలో ఓటమికి పూర్తి బాధ్యత నాదే : శ్రీలంక కెప్టెన్ మెండీస్",
+          "url": "https://telugu.webdunia.com/article/cricket-news-update/sri-lanka-captain-kusal-mendis-accepted-responsibility-for-his-poor-performance-126122300016_1.html"
+        }
+      ]
+    },
+    {
+      "title": "ശ്രേയസ് അയ്യര്",
+      "traffic": "500+",
+      "published_at": "Wed, 23 Dec 2026 00:50:00 -0800",
+      "news": [
+        {
+          "title": "വീണ്ടും ബിസിസിഐയുടെ ‘സർപ്രൈസ്’! സിംബാബ്‌വെയ്ക്കെതിരായ ഏകദിന പരമ്പരയ്ക്കുള്ള ഇന്ത്യൻ ടീം പ്രഖ്യാപിച്ചു",
+          "url": "https://www.manoramaonline.com/sports/cricket/2026/12/23/india-squad-for-zimbabwe-odis-shreyas-iyer-to-lead-ishan-kishan-vice-captain.html"
+        },
+        {
+          "title": "കോലിയും രോഹിത്തും ഇടംപിടിച്ചു; നയിക്കാന്‍ ശ്രേയസ്; സിംബാബ്‌വെ പരമ്പരയ്ക്കുള്ള ടീമിതാ",
+          "url": "https://www.manoramanews.com/sports/cricket/2026/12/23/shreyas-iyer-captain-india-zimbabwe-odi.html"
+        },
+        {
+          "title": "രോഹിത് വീണ്ടും ക്യാപ്റ്റനാവില്ല; പരിഗണനയിലുള്ളത് മൂന്ന് താരങ്ങൾ",
+          "url": "https://chandrikadaily.com/selectors-dismiss-reports-that-rohit-sharma-will-return-to-captain-india-in-the-odi-series-against-zimbabwe.html"
+        }
+      ]
+    },
+    {
+      "title": "अश्विनी कुमार मिश्रा",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 00:50:00 -0800",
+      "news": [
+        {
+          "title": "सुप्रीम कोर्ट को मिले 2 नए न्यायाधीश, राष्ट्रपति ने की नियुक्ति, सर्वोच्च अदालत में अब 38 जजों की संख्या पू",
+          "url": "https://www.indiatv.in/india/national/justice-ashwani-mishra-senior-advocate-km-nataraj-appointed-supreme-court-judges-court-reaches-its-full-sanctioned-strength-of-38-2026-12-21-1260868"
+        },
+        {
+          "title": "सुप्रीम कोर्ट में 38 जजों की संख्या पूरी, मौजूदा 9 जज बन सकते हैं देश के अगले CJI; देखें लिस्ट",
+          "url": "https://www.jagran.com/news/national-supreme-court-gets-2-new-judges-justice-ashwini-kumar-mishra-and-justice-km-nataraj-strength-38-nine-future-cjis-40478164.html"
+        },
+        {
+          "title": "सुप्रीम कोर्ट के शपथ ग्रहण समारोह में हिस्सा लिया: मुख्य न्यायाधीश से मिले, दो न्यायाधीशों ने पद की शपथ ली",
+          "url": "https://www.bhaskar.com/local/uttar-pradesh/prayagraj/uruwa/news/supreme-court-oath-ceremony-new-judges-krishna-gautam-new-delhi-140064384.html"
+        }
+      ]
+    },
+    {
+      "title": "the further mis-adventures of cliff booth",
+      "traffic": "500+",
+      "published_at": "Wed, 23 Dec 2026 00:40:00 -0800",
+      "news": [
+        {
+          "title": "Brad Pitt’s New Quentin Tarantino Sequel Officially Arrives on Netflix in 24 Hours",
+          "url": "https://collider.com/brad-pitt-the-further-mis-adventures-of-cliff-booth-netflix-streaming-release-date-december-2026/"
+        },
+        {
+          "title": "Brad Pitt’s ‘Cliff Booth’ Rotten Tomatoes Audience Score Tops Critics’ As Film Shifts To Netflix",
+          "url": "https://www.forbes.com/sites/timlammers/2026/12/23/brad-pitts-cliff-booth-rotten-tomatoes-audience-score-tops-critics-as-film-shifts-to-netflix/"
+        },
+        {
+          "title": "Made in Hollywood",
+          "url": "https://www.netflix.com/tudum/features/cliff-booth-made-in-hollywood"
+        }
+      ]
+    },
+    {
+      "title": "aditya mittal",
       "traffic": "5000+",
-      "published_at": "Tue, 22 Dec 2026 23:30:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 00:40:00 -0800",
       "news": [
         {
-          "title": "Petrol-Diesel Price Cut: पेट्रोल 5 रुपये, तो डीजल 3 रुपये सस्ता, इस कंपनी ने घटाए दाम",
-          "url": "https://www.aajtak.in/business/utility/story/petrol-price-cut-by-5-rupee-per-litre-diesel-3-rupee-cheaper-nayara-energy-slashes-price-tutc-dskc-2728635-2026-12-23"
+          "title": "Rajasthan Royals acquisition complete; Aditya Mittal to serve as lead owner",
+          "url": "https://www.cricbuzz.com/cricket-news/141410/rajasthan-royals-acquisition-complete-aditya-mittal-to-serve-as-lead-owner"
         },
         {
-          "title": "पेट्रोल 5 रुपये और डीजल 3 रुपये हुआ सस्ता, Nayara Energy ने देशभर में घटाए ईंधन के दाम",
-          "url": "https://www.indiatv.in/paisa/business/nayara-energy-has-reduce-petrol-price-by-rs-5-per-litre-and-diesel-by-rs-3-per-litre-across-the-nation-2026-12-23-1261119"
+          "title": "Rajasthan Royals enter new ownership era as Westview Sports completes acquisition",
+          "url": "https://www.cricketworld.com/rajasthan-royals-enter-new-ownership-era-as-westview-sports-completes-acquisition/114950.htm"
         },
         {
-          "title": "नायरा एनर्जी ने घटाए पेट्रोल और डीज़ल के दाम | नायरा एनर्जी के देशभर में करीब 7,200 पेट्रोल पंप हैं | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%A8-%E0%A4%AF%E0%A4%B0--%E0%A4%8F%E0%A4%A8%E0%A4%B0-%E0%A4%9C--%E0%A4%A8--%E0%A4%98%E0%A4%9F-%E0%A4%8F-%E0%A4%AA-%E0%A4%9F-%E0%A4%B0-%E0%A4%B2-%E0%A4%94%E0%A4%B0-%E0%A4%A1-%E0%A4%9C-%E0%A4%B2-%E0%A4%95--%E0%A4%A6-%E0%A4%AE-1797999272970"
+          "title": "RR officially sold for ₹15,600 crore | Earlier, RCB was sold for ₹16,660 crore | Inshorts",
+          "url": "https://inshorts.com/en/news/rr-officially-sold-for--15-600-crore-1798007203609"
         }
       ]
     },
     {
-      "title": "കേരള",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 23:20:00 -0800",
-      "news": [
-        {
-          "title": "ഇളവുണ്ട്, വിവാദമില്ല: ഒരുവർഷം കഴിഞ്ഞാൽ പുതിയ ഫൈവ് സ്റ്റാറുകൾക്കു മാത്രം ബാർ",
-          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/23/kerala-liquor-policy-updates.html"
-        },
-        {
-          "title": "മ​ദ്യ​ന​യം സ്വാ​ഗ​താ​ർ​ഹം: കെ​സി​ബി​സി മ​ദ്യ​വി​രു​ദ്ധ സ​മി​തി",
-          "url": "https://www.deepika.com/kerala/liquor-policy/welcomed/liquor-policy-welcomed-kcbc-anti-liquor-committee-233460"
-        },
-        {
-          "title": "പുതിയ മദ്യനയത്തിന് മന്ത്രിസഭയുടെ അംഗീകാരം: ഒന്നാം തീയതിയിലെ ഡ്രൈഡേ തുടരും; പുതിയ ത്രീ സ്റ്റാർ ബാറുകൾ അനുവദിക്കില്ല",
-          "url": "https://www.southlive.in/cabinet-approves-new-liquor-policy-dry-day-on-the-1st-of-the-month-to-continue-no-new-3-star-bars-to-be-permitted/"
-        }
-      ]
-    },
-    {
-      "title": "overseas citizenship of india",
+      "title": "रेल",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 23:10:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 00:40:00 -0800",
       "news": [
         {
-          "title": "Watch: MHA: Foreigners, OCI holders cannot partake in anti-govt protests | Above the Fold | Dec 22, 2026",
-          "url": "https://www.thehindu.com/videos/shows/watch-mha-foreigners-oci-holders-cannot-partake-in-anti-govt-protests-above-the-fold-dec-22-2026/article71845603.ece"
+          "title": "11 दिनों तक रेल यात्रियों को होगी परेशानी, ट्रेनें प्रभावित",
+          "url": "https://www.bhaskar.com/local/bihar/motihari/raxaul/news/rail-passengers-will-face-problems-for-11-days-trains-will-be-affected-dbp-140068882.html"
         },
         {
-          "title": "Courting the diaspora, muffling the OCI voice",
-          "url": "https://indianexpress.com/article/opinion/editorials/courting-the-diaspora-muffling-the-oci-voice-11017169/"
+          "title": "मुजफ्फरपुर: 11 दिन ट्रेन ब्लॉक, यात्रियों की कौन-कौन सी ट्रेनें होंगी प्रभावित?",
+          "url": "https://www.prabhatkhabar.com/state/bihar/muzaffarpur/muzaffarpur-narkatiaganj-rail-block-trains-affected-december-2026"
         },
         {
-          "title": "Banning OCIs from speaking up shows the government’s double standard",
-          "url": "https://theprint.in/talk-point/banning-ocis-from-speaking-up-shows-the-governments-double-standard/3133698/"
+          "title": "बिहार के इस रेलखंड पर 11 दिनों का मेगा ब्लॉक, 22 दिसंबर से 1 जनवरी तक कई ट्रेनें प्रभावित",
+          "url": "https://www.etvbharat.com/hi/state/11-day-mega-block-on-muzaffarpur-narkatiaganj-rail-line-in-bihar-several-trains-affected-from-december-22-to-january-1-brs26122105665"
         }
       ]
     },
     {
-      "title": "ராஜ்மோகன்",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 23:00:00 -0800",
-      "news": [
-        {
-          "title": "காங்கிரஸ் எம்எல்ஏ., தாரகை கத்பர்ட் குறித்து பேச்சுக்கு வருத்தம் தெரிவித்தார் உதயநிதி",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/udhayanidhi-regrets-talking-about-congress-mla-tarakai-cuthbert/4411196"
-        },
-        {
-          "title": "நவீன செல்லூர் ராஜுவாக உதயநிதி மாறிவிட்டார்! தாரகை குறித்த பேச்சுக்கு ராஜ்மோகன் கண்டனம்!",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/23/minister-rajmohan-has-condemned-the-remarks-made-by-udhayanidhi-stalin-regarding-congress-mla-taragai"
-        },
-        {
-          "title": "யாரையும் அவமதிக்கும் நோக்கிலோ தவறான பொருளிலோ பேசவில்லை - உதயநிதி ஸ்டாலின் விளக்கம்",
-          "url": "https://www.dailythanthi.com/news/tamilnadu/udhayanidhi-stalin-clarifies-comments"
-        }
-      ]
-    },
-    {
-      "title": "anil ambani",
+      "title": "mathrubhumi",
       "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 23:00:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 00:30:00 -0800",
       "news": [
         {
-          "title": "Delhi court rules ED’s arrest of Anil Ambani’s Reliance Group ex-MD illegal in money laundering case",
-          "url": "https://theprint.in/judiciary/delhi-court-rules-eds-arrest-of-anil-ambanis-reliance-group-ex-md-illegal-in-money-laundering-case/3134139/"
+          "title": "ഖനിദുരന്തം നടന്നിട്ട് 10 നാൾ: 36 മൃതദേഹങ്ങൾ പുറത്ത് എത്തിച്ചു; തിരച്ചിൽ തുടരുന്നു",
+          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/23/asansol-coal-mine-disaster-dna-tests-completed.html"
         },
         {
-          "title": "Anil Ambani Group ex-MD’s arrest illegal: Delhi court flags ED’s failure to inform family",
-          "url": "https://indianexpress.com/article/legal-news/anil-ambani-group-ex-md-sateesh-seth-arrest-illegal-delhi-court-11017775/"
+          "title": "അസൻസോൾ ഖനി ദുരന്തം: കരാർ കമ്പനി ഡയറക്ടർ അറസ്റ്റിൽ, പലയിടങ്ങളിൽ ​ഒളിവിൽ കഴിയവേ പിടിയിലായത് ​ഗുജറാത്തിൽ നിന്ന്",
+          "url": "https://www.asianetnews.com/india-news/asansol-mine-disaster-director-of-the-contracting-company-arrested-articleshow-u76372f"
         },
         {
-          "title": "अनिल अंबानी की रिलायंस इंफ्रा और रिलायंस पावर के शेयरों में हाहाकार, एक साल में आधी से ज्यादा रकम स्वाहा",
-          "url": "https://navbharattimes.indiatimes.com/business/share-market/share-news/anil-ambani-reliance-infra-reliance-power-share-price-crash/articleshow/136928816.cms"
+          "title": "ചിനകുരി ഖനിയിൽ 2,000 മീറ്റർ ആഴത്തിൽ വരെ വൈദ്യുതി പുനഃസ്ഥാപിച്ചു: രക്ഷാപ്രവർത്തനം ഊർജിതമാക്കി | Chinakuri coal mine",
+          "url": "https://timeskerala.com/national/chinakuri-coal-mine-power-restored-2000-metres-inside-chinakuri-mine-rescue-intensifies/"
         }
       ]
     },
     {
-      "title": "आज तक",
-      "traffic": "2000+",
-      "published_at": "Tue, 22 Dec 2026 22:50:00 -0800",
+      "title": "capricorn horoscope today",
+      "traffic": "500+",
+      "published_at": "Wed, 23 Dec 2026 00:20:00 -0800",
       "news": [
         {
-          "title": "क्यों संसद में 'एंग्री यंगमैन' बन गए थे रवि किशन? आजतक को बताई वजह",
-          "url": "https://www.aajtak.in/india/news/story/bjp-mp-ravi-kishan-attacks-opposition-in-parliament-on-tribal-issues-and-rahul-gandhi-ntc-pvp-rpti-2728704-2026-12-23"
+          "title": "Horoscope Today: December 23, 2026",
+          "url": "https://www.vogue.in/content/horoscope-today-december-23-2026"
         },
         {
-          "title": "संसद में रवि किशन ने जैसे ही बोला 'हर हर महादेव', हो गया बवाल!",
-          "url": "https://www.amarujala.com/video/india-news/as-soon-as-ravi-kishan-said-har-har-mahadev-in-parliament-an-uproar-ensued-2026-12-22"
+          "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 23, 2026",
+          "url": "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-23-december-2026/18099338"
         },
         {
-          "title": "सांसद रवि किशन ने लोकसभा में विपक्ष को घेरा, बोले- मोदी-योगी सरकार ने वनटांगिया समाज को दिलाया सम्मान",
-          "url": "https://www.jagran.com/uttar-pradesh/gorakhpur-city-ravi-kishan-modiyogi-honored-vantangia-community-in-lok-sabha-40478112.html"
-        }
-      ]
-    },
-    {
-      "title": "வருண் சக்கரவர்த்தி",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 22:50:00 -0800",
-      "news": [
-        {
-          "title": "வருண் சக்கரவர்த்தி நம்பிக்கை குறைந்தது போல் தோன்றுகிறது.. சிஎஸ்கே பவுலிங் கோட்ச் கருத்து",
-          "url": "https://tamil.mykhel.com/cricket/varun-chakravarthy-bowling-looks-like-he-is-on-low-confidence-says-mohit-sharma-129151.html"
-        },
-        {
-          "title": "இனி தயவு செய்து என்னை மிஸ்டிரி ஸ்பின்னர் என்று அழைக்க வேண்டாம்.. வருண் சக்கரவர்த்தி உருக்கம்",
-          "url": "https://tamil.mykhel.com/cricket/varun-chakravarthy-speaks-about-the-mystery-spinner-tag-burden-affects-him-129067.html"
-        },
-        {
-          "title": "'இந்த ஐ.பி.எல்-லில் அத நிச்சயம் எதிர்பார்க்கலாம்’: வருண் சக்கரவர்த்தி பேட்டி",
-          "url": "https://tamil.indianexpress.com/sports/varun-chakaravarthy-interview-t20-world-cup-injuries-new-variations-tamil-news-12930835"
+          "title": "Cancer astrological prediction December 23, 2026: Warm family conversations and smart investments could shine | Astrology",
+          "url": "https://www.hindustantimes.com/astrology/horoscope/cancer-astrological-prediction-december-23-2026-101797933439007.html"
         }
       ]
     }
