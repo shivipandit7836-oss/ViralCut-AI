@@ -2,182 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T01:58:26.818868+00:00",
+  "fetched_at": "2026-12-23T02:51:35.445284+00:00",
   "trends": [
     {
-      "title": "कर्मचारी भविष्य निधि",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "EPFO New Update: अब UPI से निकाल सकेंगे PF का पैसा? जानें कितनी होगी एक बार की लिमिट",
-          "url": "https://navbharatlive.com/business/pfo-3-0-pf-withdrawal-via-upi-bhim-app-limit-launch-timeline-kns18"
-        },
-        {
-          "title": "EPFO New Rules 2026: ₹25000 वेज सीलिंग से 90% निकासी तक, PF के 9 बड़े बदलाव जो 2027 में बदल देंगे नियम",
-          "url": "https://www.jagran.com/business/personal-finance-epfo-new-rules-2026-9-big-pf-changes-for-employees-40477257.html"
-        },
-        {
-          "title": "EPF सब्सक्राइबर्स के अकाउंट कब तक मिलता है ब्याज? चेक करें रिटायरमेंट का नियम",
-          "url": "https://www.livehindustan.com/business/personal-finance/epfo-latest-updates-at-what-age-subscriber-gets-interest-rates-check-details-here-201797242199993.html"
-        }
-      ]
-    },
-    {
-      "title": "নির্মলা সীতারামন",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
-      "news": [
-        {
-          "title": "‘বন্ধকি গয়না নিলামের আগে ধার শোধের যুক্তিসঙ্গত সময় দিন’, নির্মলা- বচনে ‘স্বস্তি’তে স্বর্ণঋণের গ্রাহকেরা",
-          "url": "https://www.anandabazar.com/business/nirmala-sitharaman-urged-banks-to-give-gold-loan-borrowers-reasonable-time-before-auctioning-pledged-jewellery-dgtl/cid/1734573"
-        },
-        {
-          "title": "Gold Loan: সোনা নিলামে তাড়াহুড়ো না করার বার্তা নির্মলা সীতারমণের, দিনের শেষে ধাক্কা খেল একাধিক শেয়ার",
-          "url": "https://bangla.asianetnews.com/business/finance-minister-nirmala-sitharaman-directs-lenders-not-to-rush-gold-auctions-manappuram-muthoot-shares-slump/articleshow-m57v94w"
-        },
-        {
-          "title": "হু-হু করে কমছে সোনার দাম, ব্যাঙ্কগুলি যেন ঋণগ্রহীতাদের সময় দেয়, পরামর্শ নির্মলার",
-          "url": "https://www.sangbadpratidin.in/india/give-borrowers-reasonable-time-nirmala-sitharaman-urges-amid-falling-gold-price/pid/1486251/"
-        }
-      ]
-    },
-    {
-      "title": "അനന്യ പാണ്ഡെ",
+      "title": "সংবাদ",
       "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "‘അവളുടെ അച്ഛന്‍ ഷാറുഖ് ഖാനാണ്; ഉപദേശം നൽകേണ്ട കാര്യമില്ല, അക്ഷമയോടെ കാത്തിരിക്കുന്നു’",
-          "url": "https://www.manoramaonline.com/style/love-n-life/2026/12/17/ananya-panday-interview-about-suhana-friendship.html"
+          "title": "কৃত্রিম বুদ্ধিমত্তার জোয়ারে সাংবাদিকতার চ্যালেঞ্জ",
+          "url": "https://samakal.com/opinion/article/389740/%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AE-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%95%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9C"
         },
         {
-          "title": "അവളുടെ അച്ഛൻ ഷാറൂഖ് ഖാനാണ്, ഉപദേശം നൽകേണ്ട കാര്യമില്ല: അനന്യ പാണ്ഡേ",
-          "url": "https://www.keralakaumudi.com/cinema/news/ananya-panday-shah-rukh-khan-advice-1838269"
+          "title": "এনইউএস-এ কর্মরত এক ভিয়েতনামী বিজ্ঞানী এআই ব্যবহারের ক্ষেত্রে 'অতিরিক্ত আত্মবিশ্বাসের ফাঁদ' সম্পর্কে সতর্ক করেছেন।",
+          "url": "https://www.vietnam.vn/bn/nha-khoa-hoc-viet-lam-viec-tai-nus-canh-bao-cai-bay-tu-tin-khi-dung-ai"
         },
         {
-          "title": "'അവളുടെ അച്ഛന്‍ ഷാറുഖ് ഖാനാണ്, ഞാൻ ഉപദേശിക്കേണ്ട കാര്യമില്ല'",
-          "url": "https://www.manoramaonline.com/web-stories/life-style/2026/12/17/ananya-panday-interview-about-suhana-friendship-cinemahtml.html"
+          "title": "মিথেন নিঃসরণ শনাক্তে বাংলাদেশকে ৪৮ কোটি ইয়েন অনুদান দেবে জাইকা",
+          "url": "https://www.ajkerpatrika.com/national/ajpfq1q9uccfj"
         }
       ]
     },
     {
-      "title": "स्मृती मंधाना",
+      "title": "വിഷ്ണു വിശാല്",
       "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
-      "news": []
+      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "പെണ്‍കുട്ടികളുടെ പെര്‍സ്‌പെക്ടീവില്‍ പ്രണയം പറയുന്ന സിനിമ ചെയ്യണമെന്നാഗ്രഹമുണ്ട്: മമിത ബൈജു",
+          "url": "https://www.doolnews.com/mamitha-baiju-talks-about-her-wish-to-do-a-film-which-talks-about-the-story-with-female-perspective-64-159.html"
+        },
+        {
+          "title": "‘കരയുമ്പോൾ ഭംഗിയായിരിക്കേണ്ടതില്ല’; തുടക്കകാലത്തെ ഉപദേശം തള്ളിക്കളഞ്ഞതിനെക്കുറിച്ച് മമിത ബൈജു | Mamitha Baiju Rejects Early Career Advice",
+          "url": "https://timeskerala.com/entertainment/mamitha-baiju-rejects-early-career-advice/"
+        },
+        {
+          "title": "എന്തു ഭംഗിയാണ്, ഓരോ ഷോട്ടിലും മമിത മാജിക്!; ശ്രദ്ധിക്കപ്പെട്ട് ‘ഇരണ്ടു വാനം’ ട്രെയിലർ",
+          "url": "https://www.vanitha.in/celluloid/movies/2026/12/18/irandu-vaanam-trailer-mamitha-baiju-vishnu-vishal-romantic-fantasy-movie.html"
+        }
+      ]
     },
     {
-      "title": "गया",
+      "title": "குடிநீர்",
       "traffic": "100+",
-      "published_at": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "गया: छह करोड़ की कैथलैब मशीन पांच महीने से अस्पताल में, अब तक शुरू नहीं हुई इलाज की सुविधा",
-          "url": "https://www.prabhatkhabar.com/state/bihar/gaya/gaya-magadh-medical-cath-lab-machine-not-operational"
+          "title": "சென்னையில் 2 மாதங்களுக்கான நீர் மட்டுமே இருப்பு: மேயர் பிரியா",
+          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/22/only-2-months-worth-of-water-remains-in-chennai-mayor-priya"
         },
         {
-          "title": "ऑस्ट्रेलिया से पिता का पिंडदान करने गया पहुंची बेटी, पितरों के मोक्ष के लिए गया में सैलाब",
-          "url": "https://www.aajtak.in/bihar/story/daughter-arrives-from-australia-in-gaya-to-perform-pind-daan-for-her-father-bihar-news-lcly-strc-2727062-2026-12-21"
+          "title": "வடகிழக்கு பருவமழை போதிய அளவு பெய்யாததால் சென்னைக்கு குடிநீர் வழங்கும் பூண்டி நீர்த்தேக்கம் தண்ணீரின்றி…",
+          "url": "https://www.dinamalar.com/photos/today-photos/503319"
         },
         {
-          "title": "गया जी मिनी पितृपक्ष मेला: 5 लाख श्रद्धालुओं के आने की उम्मीद",
-          "url": "https://www.prabhatkhabar.com/state/bihar/gaya/watch-video-gaya-mini-pitru-paksha-mela-2026"
+          "title": "Special Report | Chennai | Water | அடியோடு ஏமாற்றிய பருவமழை.. | சென்னை ஏரிகளின் தற்போதைய நிலை?",
+          "url": "https://www.thanthitv.com/special-report/monsoon-rains-that-failed-completely-what-is-the-current-status-of-chennais-lakes"
         }
       ]
     },
     {
-      "title": "बोनस शेयर",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 17:30:00 -0800",
+      "title": "रिचार्ज",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "Sudarshan Chemical Industries की शेयर बायबैक की तैयारी, फैसला 24 दिसंबर को; कीमत 3% उछली",
-          "url": "https://hindi.moneycontrol.com/news/markets/sudarshan-chemical-industries-share-buyback-board-meeting-on-december-24-stock-rises-upto-3-percent-2490712.html"
+          "title": "Jio का 10+5 ऑफर, 10 महीने के रिचार्ज पर 5 महीने फ्री, 13+ OTT ऐप्स का फायदा",
+          "url": "https://www.aajtak.in/technology/tech-news/story/jio-home-10-plus-5-offer-15-month-validity-ott-apps-prym-dskc-2728039-2026-12-22"
         },
         {
-          "title": "बोनस शेयर की तैयारी में है कंपनी, इसी हफ्ते बोर्ड मीटिंग; 3 साल में 114% उछला स्टॉक",
-          "url": "https://www.livehindustan.com/business/share-market/sudarshan-chemical-board-meeting-this-week-bonus-share-on-agenda-check-201797907124976.html"
+          "title": "Jio ने पेश किया '10+5' ऑफर, 10 महीने के प्लान में 15 महीने की वैलिडिटी, 13 से ज्यादा फ्री OTT ऐप्स और भी बह",
+          "url": "https://www.indiatv.in/tech/tech-news/jio-home-10-plus-5-offer-at-rs-666-per-month-with-5-months-extra-validity-2026-12-21-1260861"
         },
         {
-          "title": "Bonus Share News: 50% डिविडेंड के साथ ही फ्री में मिलेंगे शेयर, इस कंपनी में आने वाला है बोनस इश्यू",
-          "url": "https://navbharattimes.indiatimes.com/business/share-market/share-news/shukra-medtech-board-to-consider-bonus-issue-and-50-percent-dividend-on-23-december-2026/articleshow/136787723.cms"
+          "title": "Airtel का 84 दिन वाला प्लान: डेली 2GB हाई-स्पीड डेटा, अनलिमिटेड कॉलिंग और कई एक्स्ट्रा बेनिफिट्स भी",
+          "url": "https://www.jagran.com/technology/tech-news-airtel-best-84-days-plan-with-daily-2gb-high-speed-5g-data-unlimited-calling-plus-adobe-express-premium-40477027.html"
         }
       ]
     },
     {
-      "title": "డిసెంబర్ 23",
+      "title": "23",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 18:30:00 -0800",
+      "news": [
+        {
+          "title": "Horoscope Today: December 23, 2026",
+          "url": "https://www.vogue.in/content/horoscope-today-december-23-2026"
+        },
+        {
+          "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 23, 2026",
+          "url": "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-23-december-2026/18099338"
+        },
+        {
+          "title": "Libra, Scorpio, Sagittarius horoscope today, December 23, 2026: Money matters, partnership talks and caree",
+          "url": "https://m.economictimes.com/astrology/horoscope/libra-scorpio-sagittarius-horoscope-today-december-23-2026-money-matters-partnership-talks-and-career-responsibilities-take-centre-stage/articleshow/136945337.cms"
+        }
+      ]
+    },
+    {
+      "title": "thailand vs uzbekistan",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 17:30:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
       "news": [
         {
-          "title": "రాశిఫలాలు 23 డిసెంబర్ 2026: శుభ యోగం వేళ మేషం, కన్య సహా ఈ 5 రాశులకు గణేశుని అనుగ్రహం!",
-          "url": "https://telugu.samayam.com/astrology/daily-astrology/today-horoscope-23-december-2026-telugu-rasi-phalalu-shubha-yoga-may-bring-prosperity-and-lord-ganeshs-blessings-to-these-zodiac-signs/articleshow/136952878.cms"
+          "title": "THAI vs UZ, 1st T20I, Uzbekistan tour of Thailand, 2026 - Commentary",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/185810/thai-vs-uz-1st-t20i-uzbekistan-tour-of-thailand-2026"
         },
         {
-          "title": "గ్రహం - అనుగ్రహం | రాశిఫలం - 23/12/2026 |",
-          "url": "https://www.eenadu.net/breaking-news/426014812"
+          "title": "December 18, 2026: Philippines vs Thailand Cricket Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/philippines-vs-thailand-dec-18-2026/"
         },
         {
-          "title": "Horoscope | 23-12-2026 బుధవారం.. మీ రాశి ఫలాలు",
-          "url": "https://www.ntnews.com/horoscope/horoscope-for-december-23rd-wednesday-2026-2590871"
+          "title": "December 14, 2026: Victorian Royals vs Melbourne Pirates Cricket Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/victorian-royals-vs-melbourne-pirates-dec-14-2026/"
         }
       ]
     },
     {
-      "title": "गौतम गंभीर",
+      "title": "goa",
       "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 17:30:00 -0800",
+      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
       "news": [
         {
-          "title": "गंभीर का टीम बस में सोते हुए वीडियो बनाने वाला सफाईकर्मी नौकरी से निकाला गया | सफाईकर्मी ने फुटेज बेचा था या नहीं इसकी पुष्टि नहीं हुई है | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%97-%E0%A4%AD-%E0%A4%B0-%E0%A4%95--%E0%A4%9F-%E0%A4%AE-%E0%A4%AC%E0%A4%B8-%E0%A4%AE---%E0%A4%B8-%E0%A4%A4--%E0%A4%B9-%E0%A4%8F-%E0%A4%B5-%E0%A4%A1-%E0%A4%AF--%E0%A4%AC%E0%A4%A8-%E0%A4%A8--%E0%A4%B5-%E0%A4%B2--%E0%A4%B8%E0%A4%AB-%E0%A4%88%E0%A4%95%E0%A4%B0-%E0%A4%AE--%E0%A4%A8-%E0%A4%95%E0%A4%B0--%E0%A4%B8--%E0%A4%A8-%E0%A4%95-%E0%A4%B2--%E0%A4%97%E0%A4%AF--1797955611405"
+          "title": "'We don't want to be Vietnam or Thailand': Goa tourism minister responds to criticism, addresses Uber's entry",
+          "url": "https://www.businesstoday.in/india/story/we-dont-want-to-be-vietnam-or-thailand-goa-tourism-minister-responds-to-criticism-addresses-ubers-entry-575098-2026-12-22"
         },
         {
-          "title": "गौतम गंभीर का चुपके से वीडियो बनाने वाले पर BCCI का एक्शन, नौकरी से निकाला गया",
-          "url": "https://www.abplive.com/sports/cricket/bcci-takes-action-fired-from-job-who-secretly-filmed-team-india-head-coach-gautam-gambhir-sleeping-in-bus-3230596"
+          "title": "Goa wants tourists. Is its taxi system driving them away?",
+          "url": "https://indianexpress.com/article/india/goa-taxi-controversy-tourism-decline-app-aggregators-pramod-sawant-11015394/"
         },
         {
-          "title": "बीसीसीआई का एक्शन: कोच गौतम गंभीर का चोरी-छिपे वीडियो बनाने पर कार्रवाई, बस कर्मचारी को ड्यूटी से हटाया",
-          "url": "https://www.amarujala.com/cricket/cricket-news/gautam-gambhir-video-bus-cleaner-removed-by-bcci-2026-12-22"
+          "title": "Goa tourism sees shift towards culinary, hinterland and experiential travel; operators report growth",
+          "url": "https://travel.economictimes.indiatimes.com/news/destination/states/goa-tourism-sees-shift-towards-culinary-hinterland-and-experiential-travel-operators-report-growth/136896067"
         }
       ]
     },
     {
-      "title": "పులి",
-      "traffic": "500+",
-      "published_at": "Tue, 22 Dec 2026 17:20:00 -0800",
+      "title": "ग्रेटर नोएडा",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
       "news": [
         {
-          "title": "పెద్దపులి సంచారంతో అప్రమత్తమైన అటవీ సమీప గ్రామాలు.. ప్రజలకు పోలీసుల హెచ్చరిక!",
-          "url": "https://www.dishadaily.com/telangana/nalgonda/tiger-spotted-in-neredugommu-mandal-police-issue-warning-to-the-public-610350"
+          "title": "कोहरे ने थामी रफ्तार, दादरी बाईपास पर वाहनों की भिड़ंत से मचा कोहराम; सभी वाहन चालक और सवार सुरक्षित",
+          "url": "https://navbharatlive.com/uttar-pradesh/noida/dense-fog-triggers-multi-vehicle-collision-on-dadri-bypass-greater-noida-many-injured-ags10"
         },
         {
-          "title": "Tiger Roaming | పట్నాపూర్ శివారులో పులి పాదముద్రలు..అప్రమత్తంగా ఉండాలని గ్రామస్థులకు హెచ్చరికలు",
-          "url": "https://www.ntnews.com/adilabad/tiger-footprints-on-the-outskirts-of-patnapur-villagers-warned-to-be-vigilant-2587361"
+          "title": "कोहरे का कहर! ग्रेटर नोएडा के दादरी बाईपास पर एक के बाद एक भिड़ीं कई गाड़ियां... मची अफरा-तफरी",
+          "url": "https://www.aajtak.in/uttar-pradesh/story/greater-noida-dadri-bypass-fog-accident-multiple-vehicles-collide-many-injured-up-weather-news-latest-update-lcly-strc-2727839-2026-12-22"
         },
         {
-          "title": "Leopard : కొమురంభీం జిల్లాలో పులి....భయాందోళనలో ప్రజలు",
-          "url": "https://www.telugupost.com/telangana/movement-tiger-komaram-bheem-district-causing-fear-1628066"
+          "title": "कोहरे में दादरी बाईपास पर कई वाहन टकराए: एक ट्रक और बस समेत 5-6 गाड़ियां क्षतिग्रस्त, कुछ लोगों को हल्की चो...",
+          "url": "https://www.bhaskar.com/local/uttar-pradesh/gautambudh-nagar/news/greater-noida-dadri-bypass-accident-bus-truck-collision-update-140061877.html"
         }
       ]
     },
     {
-      "title": "ಸ್ಮೃತಿ ಮಂದಾನ",
-      "traffic": "200+",
-      "published_at": "Tue, 22 Dec 2026 17:20:00 -0800",
+      "title": "new year's day 2027",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
       "news": [
         {
-          "title": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ನೆಲದಲ್ಲೇ ನಾಯಕಿ ಲಾರಾ ವೊಲ್ವಾರ್ಟ್‌ಗೆ ಶಾಕ್! ಮತ್ತೆ ಐಸಿಸಿ ನಂ.1 ಏಕದಿನ ಬ್ಯಾಟರ್ ಆದ ಸ್ಮೃತಿ ಮಂಧನಾ",
-          "url": "https://kannada.asianetnews.com/cricket-sports/icc-womens-odi-rankings-smriti-mandhana-hayley-matthews-no1-kvn/articleshow-t3pxoxo"
+          "title": "Buffalo prepares to ring in 2027 with 39th annual New Year's Eve ball drop",
+          "url": "https://www.btpm.org/local/2026-12-22/buffalo-prepares-to-ring-in-2027-with-39th-annual-new-years-eve-ball-drop"
         },
         {
-          "title": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ವಿರುದ್ಧ ಕ್ಲೀನ್ ಸ್ವೀಪ್‌ಗೆ ಸ್ಮೃತಿ ಪಡೆ ಸಜ್ಜು",
-          "url": "https://www.prajavani.net/sports/cricket/india-vs-south-africa-women-third-odi-preview-4479702"
+          "title": "Sean Ryan readies for first New Years Eve Ball Drop in Buffalo",
+          "url": "https://www.audacy.com/wben/news/local/sean-ryan-readies-for-first-new-years-eve-ball-drop-in-buffalo"
         },
         {
-          "title": "ಮಹಿಳೆಯರ ಏಕದಿನ ಬ್ಯಾಟಿಂಗ್ ರ‍್ಯಾಂಕಿಂಗ್‌: ಅಗ್ರ ಸ್ಥಾನಕ್ಕೆ ಮರಳಿದ ಸ್ಮೃತಿ ಮಂಧಾನ",
-          "url": "https://www.varthabharati.in/sports/womens-odi-batting-rankings-smriti-mandhana-returns-to-the-top-spot-2300776"
+          "title": "How to get 57 days off work in 2027 by using just 22 days of annual leave",
+          "url": "https://www.ladbible.com/ladwallet/how-to-get-57-days-off-work-using-just-22-days-of-leave-holiday-464807-20261214"
+        }
+      ]
+    },
+    {
+      "title": "सागर डिफेंस इंजीनियरिंग लिमिटेड",
+      "traffic": "100+",
+      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "news": [
+        {
+          "title": "सागर डिफेंस IPO : वाह रे IPO बाजार! प्रमोटरों की Exit, फंड मैनेजरों की मोटी कमाई और SEBI की खामोशी",
+          "url": "https://navbharatlive.com/business/sagar-defence-ipo-defence-story-or-exit-window-for-promoters-and-big-investors-kns18"
+        },
+        {
+          "title": "सागर डिफेंस इंजीनियरिंग के आईपीओ को पहले दिन 10 प्रतिशत अभिदान मिला",
+          "url": "https://bhasha.ptinews.com/home-detail/4384115"
+        },
+        {
+          "title": "सागर डिफेंस में म्यूचुअल फंड प्रबंधकों के निवेश संबंधी आरोपों की जांच कर रहा है सेबी",
+          "url": "https://hindi.theprint.in/india/economy/sebi-is-investigating-allegations-related-to-investments-by-mutual-fund-managers-in-sagar-defence/1100639/"
         }
       ]
     }
