@@ -2,8 +2,27 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T21:36:11.439546+00:00",
+  "fetched_at": "2026-12-23T22:37:58.012662+00:00",
   "trends": [
+    {
+      "title": "sydney sweeney",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 13:30:00 -0800",
+      "news": [
+        {
+          "title": "The Housemaid's Secret: Paul Feig teases ‘extra surprises’ in Sydney Sweeney's sequel, reveals release dat",
+          "url": "https://m.economictimes.com/entertainment/hollywood/the-housemaids-secret-paul-feig-teases-extra-surprises-in-sydney-sweeneys-sequel-reveals-release-date-and-cast/articleshow/136967028.cms"
+        },
+        {
+          "title": "Sydney Sweeney’s New R-Rated Thriller Adaptation’s Book Faithfulness Clarified By Director",
+          "url": "https://screenrant.com/sydney-sweeney-the-housemaids-secret-movie-book-faithfulness-paul-feig/"
+        },
+        {
+          "title": "The Housemaid’s Secret: Release Date, Cast and Plot",
+          "url": "https://adigitalboom.com/culture/the-housemaids-secret/"
+        }
+      ]
+    },
     {
       "title": "pedro pascal",
       "traffic": "100+",
@@ -29,8 +48,8 @@
       "published_at": "Wed, 23 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "Timothée Chalamet is a furious nepo reindeer in Christmas 'SNL' sketch",
-          "url": "https://mashable.com/entertainment/timothee-chalamet-snl-reindeer"
+          "title": "Timothée Chalamet's 'SNL' home shopping creation is ballsy work",
+          "url": "https://mashable.com/entertainment/timothee-chalamet-snl-shop-tv"
         },
         {
           "title": "SNL Ratings: Timothée Chalamet’s Holiday Episode Posts Mixed Results",
@@ -119,6 +138,25 @@
       ]
     },
     {
+      "title": "athimanoharam",
+      "traffic": "1000+",
+      "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
+      "news": [
+        {
+          "title": "‘ബ്ലോക്ബസ്റ്റർ ഉറപ്പിക്കാം’; ‘അതിമനോഹരം’ റിലീസിനു മുമ്പേ ചർച്ചയായി നിർമാതാവിന്റെ വാക്കുകൾ",
+          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/mohanlal-athimaanoharam-christmas-release-2024.html"
+        },
+        {
+          "title": "അവസാന കൗണ്ട്ഡൗൺ തുടങ്ങി; മോഹൻലാലിന്റെ 'അതിമനോഹരം' നാളെ തിയേറ്ററുകളിലേക്ക്",
+          "url": "https://www.asianetnews.com/entertainment-news/mohanlals-athimanoharam-release-update-articleshow-2yhoose"
+        },
+        {
+          "title": "‘വെറുപ്പിനെപ്പോലും തോല്‍പ്പിക്കുന്ന ആ മനുഷ്യന് വേണ്ടി’; വൈകാരിക കുറിപ്പുമായി തരുണ്‍ മൂര്‍ത്തി",
+          "url": "https://www.manoramanews.com/entertainment/latest/2026/12/23/tharun-moorthy-dedicates-athimanoharam-to-mohanlal-emotional-note-december-24-release.html"
+        }
+      ]
+    },
+    {
       "title": "avengers doomsday india box office",
       "traffic": "200+",
       "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
@@ -153,44 +191,6 @@
         {
           "title": "Inside Hogwarts — on the magical set of HBO’s ‘Harry Potter’",
           "url": "https://www.arabnews.com/entertainment/inside-hogwarts-on-the-magical-set-of-hbos-harry-potter-3017481"
-        }
-      ]
-    },
-    {
-      "title": "athimanoharam",
-      "traffic": "1000+",
-      "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
-      "news": [
-        {
-          "title": "‘ബ്ലോക്ബസ്റ്റർ ഉറപ്പിക്കാം’; ‘അതിമനോഹരം’ റിലീസിനു മുമ്പേ ചർച്ചയായി നിർമാതാവിന്റെ വാക്കുകൾ",
-          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/mohanlal-athimaanoharam-christmas-release-2024.html"
-        },
-        {
-          "title": "അവസാന കൗണ്ട്ഡൗൺ തുടങ്ങി; മോഹൻലാലിന്റെ 'അതിമനോഹരം' നാളെ തിയേറ്ററുകളിലേക്ക്",
-          "url": "https://www.asianetnews.com/entertainment-news/mohanlals-athimanoharam-release-update-articleshow-2yhoose"
-        },
-        {
-          "title": "‘വെറുപ്പിനെപ്പോലും തോല്‍പ്പിക്കുന്ന ആ മനുഷ്യന് വേണ്ടി’; വൈകാരിക കുറിപ്പുമായി തരുണ്‍ മൂര്‍ത്തി",
-          "url": "https://www.manoramanews.com/entertainment/latest/2026/12/23/tharun-moorthy-dedicates-athimanoharam-to-mohanlal-emotional-note-december-24-release.html"
-        }
-      ]
-    },
-    {
-      "title": "emily in paris season 6",
-      "traffic": "1000+",
-      "published_at": "Wed, 23 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "Lily Collins hints Emily in Paris could return after final series",
-          "url": "https://www.bbc.com/news/articles/cqrkg3pj5157o"
-        },
-        {
-          "title": "Lily Collins says ‘Emily in Paris’ influenced her family’s move from US to UK",
-          "url": "https://www.telegraphindia.com/entertainment/lily-collins-says-emily-in-paris-influenced-her-familys-move-from-us-to-uk/cid/2195425"
-        },
-        {
-          "title": "TV: Adventure of a lifetime",
-          "url": "https://www.gdnonline.com/Details/1416720/Adventure-of-a-lifetime-"
         }
       ]
     }
