@@ -2,24 +2,43 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T21:34:33.543580+00:00",
+  "fetched_at": "2026-12-24T22:41:20.666420+00:00",
   "trends": [
     {
-      "title": "csb bank cyber",
-      "traffic": "1000+",
-      "published_at": "Thu, 24 Dec 2026 13:00:00 -0800",
+      "title": "s",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 14:10:00 -0800",
       "news": [
         {
-          "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
-          "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece"
+          "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+          "url": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/"
         },
         {
-          "title": "Bank of India temporarily suspends digital banking services amid cyberattack threats",
-          "url": "https://www.telegraphindia.com/business/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats/cid/2195999"
+          "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+          "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market"
         },
         {
-          "title": "Spate of cyber incidents puts spotlight on PSU banks' digital readiness",
-          "url": "https://www.business-standard.com/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html"
+          "title": "Türkiye set to deliver S-400 systems to Indonesia, obtain US jets in 2027 | Daily Sabah",
+          "url": "https://www.dailysabah.com/politics/turkiye-set-to-deliver-s-400-systems-to-indonesia-obtain-us-jets-in-2027/news"
+        }
+      ]
+    },
+    {
+      "title": "jake paul vs cedric doumbe",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 13:20:00 -0800",
+      "news": [
+        {
+          "title": "Jake Paul vs. Cedric Doumbe live updates, results and analysis",
+          "url": "https://www.espn.in/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis"
+        },
+        {
+          "title": "Doumbe charges Paul at chaotic weigh-in",
+          "url": "https://www.bbc.com/sport/boxing/articles/c8933y353ygxo"
+        },
+        {
+          "title": "!~~@!* Jake Paul vs Doumbe Live Free BOXING 24 December 2026",
+          "url": "https://www.gwcommonwealth.com/node/477256"
         }
       ]
     },
@@ -29,16 +48,16 @@
       "published_at": "Thu, 24 Dec 2026 12:40:00 -0800",
       "news": [
         {
-          "title": "Inside Liv Pollock and Dacre Montgomery’s misty wedding at one of Sydney’s oldest tidal pools",
-          "url": "https://www.vogue.com.au/brides/weddings/liv-pollock-and-dacre-montgomery-sydney-wedding/image-gallery/61b365836e7ab41872959b92f7aa67c2"
+          "title": "Forget ‘Stranger Things,’ Stephen King’s 2-Season Sci-Fi Series Gets Everything Right",
+          "url": "https://collider.com/stephen-king-the-institute-sci-fi-series-stranger-things/"
         },
         {
-          "title": "Stranger Things star marries longtime love in romantic beachside ceremony",
-          "url": "https://www.hellomagazine.com/brides/942484/stranger-things-star-dacre-montgomery-weds-liv-pollock/"
+          "title": "‘The Institute’ Season 2 Finale Explained: Who the Hinge Really Was, and Why Sigsby Testified",
+          "url": "https://www.fanbolt.com/194226/the-institute-season-2-finale-explained-who-the-hinge-really-was-and-why-sigsby-testified/"
         },
         {
-          "title": "Dacre Montgomery Married Liv Pollock: The Wylie's Baths Wedding in Sydney, the Dress and the Details",
-          "url": "https://stupiddope.com/2026/12/dacre-montgomery-married-liv-pollock/"
+          "title": "The Institute Season 2 Episode 7 Recap & Review: A Promising Setup for the Season Finale",
+          "url": "https://www.horrorgeeklife.com/2026/12/23/the-institute-season-2-episode-7-break-on-through-recap/"
         }
       ]
     },
@@ -63,7 +82,7 @@
     },
     {
       "title": "srinagar weather",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Thu, 24 Dec 2026 12:10:00 -0800",
       "news": [
         {
@@ -81,6 +100,25 @@
       ]
     },
     {
+      "title": "manali weather",
+      "traffic": "500+",
+      "published_at": "Thu, 24 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Snow, celebrations, gridlock? Shimla, Kullu, Manali stare at Christmas rush",
+          "url": "https://indianexpress.com/article/cities/chandigarh/shimla-kullu-manali-christmas-rush-snowfall-forecast-traffic-parking-advisory-11019900/"
+        },
+        {
+          "title": "Himachal braces for white Christmas as Met issues orange alert for heavy snow, rain",
+          "url": "https://theprint.in/india/himachal-braces-for-white-christmas-as-met-issues-orange-alert-for-heavy-snow-rain/3133782/"
+        },
+        {
+          "title": "Planning a Christmas long weekend in Himachal? IMD forecasts heavy rain & snowfall across the hill state;",
+          "url": "https://m.economictimes.com/news/new-updates/planning-a-christmas-long-weekend-in-himachal-imd-forecasts-heavy-rain-and-snowfall-across-the-hill-state-manali-kufri-and-narkanda-may-get-a-white-christmas/articleshow/136983457.cms"
+        }
+      ]
+    },
+    {
       "title": "instagram story",
       "traffic": "100+",
       "published_at": "Thu, 24 Dec 2026 11:50:00 -0800",
@@ -90,12 +128,12 @@
           "url": "https://sports.yahoo.com/nfl/article/cowboys-wr-george-pickens-posts-on-his-social-media-everyone-needs-a-scapegoat-222337223.html"
         },
         {
-          "title": "Stephen Jones addresses decision on George Pickens at outset of Cowboys vs. Rams",
-          "url": "https://www.dallascowboys.com/news/stephen-jones-addresses-decision-to-sit-george-pickens-at-outset-of-cowboys-vs-rams"
+          "title": "Stephen Jones: George Pickens’ violation of team rules will factor into offseason decision",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stephen-jones-george-pickens-violation-of-team-rules-will-factor-into-offseason-decision"
         },
         {
-          "title": "Cowboys' George Pickens Posts Cryptic IG Story Video, 'Everyone Needs a Scapegoat'",
-          "url": "https://bleacherreport.com/articles/25548504-cowboys-george-pickens-posts-cryptic-ig-story-video-everyone-needs-scapegoat"
+          "title": "Brian Schottenheimer explains why George Pickens missed Cowboys' 1st drive",
+          "url": "https://www.dallascowboys.com/news/brian-schottenheimer-explains-why-george-pickens-missed-cowboys-1st-drive"
         }
       ]
     },
@@ -119,78 +157,40 @@
       ]
     },
     {
+      "title": "bank of india",
+      "traffic": "1000+",
+      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+          "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece"
+        },
+        {
+          "title": "Bank of India temporarily suspends digital banking services amid cyberattack threats",
+          "url": "https://www.telegraphindia.com/business/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats/cid/2195999"
+        },
+        {
+          "title": "Spate of cyber incidents puts spotlight on PSU banks' digital readiness",
+          "url": "https://www.business-standard.com/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html"
+        }
+      ]
+    },
+    {
       "title": "karan johar",
       "traffic": "200+",
       "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "\"Felt like a proud parent\": Karan Johar is all praise for Suhana Khan's performance in 'King'",
-          "url": "https://www.aninews.in/news/entertainment/bollywood/felt-like-a-proud-parent-karan-johar-is-all-praise-for-suhana-khans-performance-in-king20261224183338/"
+          "title": "Karan Johar threatens fresh legal action if CarryMinati mocks his feminine side again",
+          "url": "https://www.telegraphindia.com/entertainment/karan-johar-threatens-fresh-legal-action-if-carryminati-mocks-his-feminine-side-again/cid/2195927"
         },
         {
-          "title": "Karan Johar praises King; calls Suhana Khan a worthy successor to Shah Rukh Khan",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-praises-king-calls-suhana-khan-a-worthy-successor-to-shah-rukh-khan-11019842/"
+          "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/"
         },
         {
-          "title": "Karan Johar reviews Shah Rukh Khan's King, says it made him emotional seeing Suhana Khan on screen: ‘I felt like a proud parent’ | Bollywood",
-          "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-reviews-shah-rukh-khan-king-says-it-made-him-emotional-seeing-suhana-khan-on-screen-101798115458085.html"
-        }
-      ]
-    },
-    {
-      "title": "christmas carols",
-      "traffic": "100+",
-      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Kate Middleton Gets ‘into the Christmas Spirit’ with Festive Wreath Making",
-          "url": "https://people.com/kate-middleton-gets-into-christmas-spirit-festive-wreath-making-12413162"
-        },
-        {
-          "title": "How to Watch Kate Middleton's 'Together at Christmas' Carol Service in the U.S. on Christmas Eve, With Charlotte and Louis by Her Side",
-          "url": "https://parade.com/celebrities/how-to-watch-kate-middleton-together-at-christmas-carol-service-in-the-us-on-christmas-eve"
-        },
-        {
-          "title": "I attended Kate Middleton’s Together at Christmas concert – here’s what you don’t see on TV",
-          "url": "https://www.womanandhome.com/life/royal-news/kate-middleton-tac-joyful/"
-        }
-      ]
-    },
-    {
-      "title": "sec",
-      "traffic": "100+",
-      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Bryce Underwood hits the transfer portal + PCSA fallout & coaching buyout loopholes",
-          "url": "https://sports.yahoo.com/college-football/article/bryce-underwood-hits-the-transfer-portal--pcsa-fallout--coaching-buyout-loopholes-211337253.html"
-        },
-        {
-          "title": "“I Don’t Think There Is a Market”: Coach Jason Brown Suggests Deion Sanders May Want Bryce Underwood at Colorado Out of Transfer Portal",
-          "url": "https://www.newsbreak.com/college-sports-network-302312545/5086589092127-i-don-t-think-there-is-a-market-coach-jason-brown-suggests-deion-sanders-may-want-bryce-underwood-at-colorado-out-of-transfer-portal"
-        },
-        {
-          "title": "USA TODAY lists Auburn as a potential transfer destination for Bryce Underwood",
-          "url": "https://auburnwire.usatoday.com/story/sports/college/auburn/football/2026/12/24/auburn-football-transfer-portal-bryce-underwood-potential-suitor/93372215007/"
-        }
-      ]
-    },
-    {
-      "title": "merry christmas wishes 2026",
-      "traffic": "100+",
-      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Christmas around the world: See how people are celebrating",
-          "url": "https://www.usatoday.com/picture-gallery/news/world/2026/12/24/christians-celebrate-christmas/93374122007/"
-        },
-        {
-          "title": "Christians around the world get into festive mood on Christmas Eve",
-          "url": "https://www.timesofisrael.com/christians-around-the-world-get-into-festive-mood-on-christmas-eve/"
-        },
-        {
-          "title": "Merry Christmas 2026: 100+ Wishes, WhatsApp Messages, Quotes And Greetings To Share With Loved Ones",
-          "url": "https://www.ndtvprofit.com/trending/merry-christmas-2026-100-wishes-whatsapp-messages-quotes-and-greetings-to-share-with-loved-ones-12507664"
+          "title": "Karan Johar Reveals Why He Threw Lawsuit at Carryminati: ‘You are Making Fun of My Effeminate Side’",
+          "url": "https://www.mensxp.com/entertainment/celebrities/187440-karan-johar-reveals-why-he-threw-lawsuit-at-carryminati-you-are-making-fun-of-my-effeminate-side.html?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVmZGlkFlFLLzESO7HbkLiirVpxooiAlit01IpzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEfqJR2UQCwxZq-DvPg05OOWqCUHk1v43Na4i2irlDr2d-S0XnYHWybVGWhoBI_aem_PhZ4IOAYUKnuoN7BI_1-3Q"
         }
       ]
     }
