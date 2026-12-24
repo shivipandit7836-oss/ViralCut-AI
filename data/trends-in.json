@@ -2,176 +2,184 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T03:47:57.329268+00:00",
+  "fetched_at": "2026-12-24T04:51:23.700393+00:00",
   "trends": [
     {
-      "title": "ben vs ker",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 19:30:00 -0800",
+      "title": "അഭിഷേക് ശര്മ്മ",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 20:30:00 -0800",
       "news": [
         {
-          "title": "Bengal vs Kerala Vijay Hazare Trophy Live Streaming: Watch Shami in Action",
-          "url": "https://www.sportsdunia.com/cricket-news/bengal-vs-kerala-vht-live-streaming-elite-group-d-2026-27"
+          "title": "ബൗളർമാരെ തുണയ്ക്കുന്ന പിച്ചിൽ വെടിക്കെട്ടൊരുക്കുമോ വൈഭവും അഭിഷേകും ? പരമ്പര ജയം മോഹിച്ച് ഇന്ത്യ",
+          "url": "https://www.mathrubhumi.com/sports/cricket/india-vs-sri-lanka-2nd-t20i-cuttack-vaibhav-abhishek-a1ubm6nr"
+        },
+        {
+          "title": "സഞ്ജു ഇല്ല, അഭിഷേക്– വൈഭവ് കോംബോയുടെ പവർ ഇന്നറിയാം, ക്യാപ്റ്റനെങ്കിലും ശ്രേയസ് സേഫല്ല",
+          "url": "https://www.manoramaonline.com/sports/cricket/2026/12/22/vaibhav-suryavanshi-india-t20-debut-india-vs-sri-lanka-t20-series-rajkot-gautam-gambhir-india-bowling-strategy.html"
+        },
+        {
+          "title": "ശ്രീലങ്കയ്‌ക്കെതിരെ ആദ്യ ടി20യില്‍ ഇന്ത്യക്ക് ടോസ്; വൈഭവ് സൂര്യവംശി ഓപ്പണ്‍ ചെയ്യും, ഇഷാന്‍ കിഷന്‍ വിക്കറ്റ് കീപ്പര്‍",
+          "url": "https://www.asianetnews.com/cricket-sports/india-won-the-toss-against-sri-lanka-in-first-t20-match-articleshow-9nro1kn"
         }
       ]
     },
     {
-      "title": "suryakumar yadav",
+      "title": "सुनील गावस्कर",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 19:30:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 20:20:00 -0800",
       "news": [
+        {
+          "title": "'गावस्कर तानाशाह थे, अपनी मर्जी से चलाते थे टीम', गौतम गंभीर के समर्थन में पूर्व क्रिकेटर ने छेड़ी नई बहस",
+          "url": "https://www.aajtak.in/sports/cricket/story/ashok-malhotra-backs-gautam-gambhir-calls-sunil-gavaskar-dictator-captain-bcci-media-advisory-controversy-tspoa-dskc-2729353-2026-12-24"
+        },
+        {
+          "title": "सुनील गावस्कर खुद डिक्टेटर थे..., गौतम गंभीर के सपोर्ट में पूर्व क्रिकेटर ने",
+          "url": "https://www.abplive.com/sports/cricket/indian-cricket-team-head-coach-gautam-gambhir-controversy-former-cricketer-says-sunil-gavaskar-was-dictator-3231048"
+        },
+        {
+          "title": "IND vs SL: गौतम गंभीर पर क्यों भड़का पूर्व क्रिकेटर, इस प्लेयर को टीम से बाहर करने पर सुनाई खरी-खोटी",
+          "url": "https://hindi.asianetnews.com/sports/cricket/ind-vs-sl-ravichandran-ashwin-slams-gautam-gambhir-led-management-for-dropping-kuldeep-yadav-in-sri-lanka-odis-articleshow-iopf35k"
+        }
+      ]
+    },
+    {
+      "title": "vedanta aluminium share price",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "news": [
+        {
+          "title": "Vedanta Aluminium Buyback: A Sweet Deal or Stock Market Trap?",
+          "url": "https://www.equitymaster.com/detail.asp?date=12/23/2026&story=7&title=Vedanta-Aluminium-Buyback-A-Sweet-Deal-or-Stock-Market-Trap"
+        },
+        {
+          "title": "Vedanta Aluminium shares surge nearly 3% on ₹3,400-crore buyback bonanza",
+          "url": "https://www.business-standard.com/markets/news/vedanta-aluminium-shares-surge-nearly-3-on-3-400-crore-buyback-bonanza-126122300288_1.html"
+        },
+        {
+          "title": "Vedanta vs Vedanta Oil & Gas vs Hindustan Zinc vs Vedanta Aluminium Metal: Best Vedanta stock to buy amid share buyback",
+          "url": "https://www.livemint.com/market/stock-market-news/vedanta-vs-vedanta-oil-gas-vs-hindustan-zinc-vs-vedanta-aluminium-metal-best-vedanta-stock-to-buy-amid-share-buyb-11797998340044.html"
+        }
+      ]
+    },
+    {
+      "title": "varun",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "news": [
+        {
+          "title": "India spinner reveals CWC27 goal after frustrating period",
+          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/india-spinner-reveals-cwc27-goal-after-frustrating-period"
+        },
+        {
+          "title": "Varun Chakaravarthy eyes 2027 ODI World Cup berth, highlights domestic grind, injury recovery",
+          "url": "https://sportstar.thehindu.com/cricket/varun-chakaravarthy-eyes-2027-odi-world-cup-spot-injury-recovery-india-vs-sri-lanka-sl-v-ind-1st-t20i/article71847542.ece"
+        },
+        {
+          "title": "Varun: 'Tough to come to terms' with injuries",
+          "url": "https://www.cricinfo.com/cricket-videos/varun-chakravarthy-tough-to-come-to-terms-with-injuries-1568080"
+        }
+      ]
+    },
+    {
+      "title": "chama milind",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "news": [
+        {
+          "title": "Vijay Hazare Trophy 2026-27, Jammu & Kashmir vs Hyderabad: Match Highlights",
+          "url": "https://www.bcci.tv/videos/s-vijay-hazare-trophy-2026-27-jammu-and-kashmir-vs-hyderabad-match-highlights-7u5s1e"
+        },
         {
           "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/165511/player/13940/batting?inningsId=1"
+          "url": "https://www.cricbuzz.com/player-match-performance/match/165911/player/10301/bowling?inningsId=2"
         },
         {
-          "title": "Jaiswal 166*, Musheer 139* keep Mumbai unbeaten",
-          "url": "https://www.cricinfo.com/series/vijay-hazare-trophy-2026-27-1546523/madhya-pradesh-vs-bihar-elite-group-a-1546858/live-match-blog"
-        },
-        {
-          "title": "Jaiswal, Musheer tons power Mumbai to 8-wicket win in Ranji | The Pioneer Bhubaneswar - newspaper",
-          "url": "https://www.magzter.com/stories/newspaper/The-Pioneer-Bhubaneswar/JAISWAL-MUSHEER-TONS-POWER-MUMBAI-TO-8WICKET-WIN-IN-RANJI"
+          "title": "Milind on song as Hyderabad earns sensational win",
+          "url": "https://www.thehindu.com/sport/cricket/milind-on-song-as-hyderabad-earns-sensational-win/article71841805.ece"
         }
       ]
     },
     {
-      "title": "कनाडा",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 19:30:00 -0800",
+      "title": "ravi teja",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 20:20:00 -0800",
       "news": [
         {
-          "title": "अमेरिका, EU और कनाडा के साथ व्यापार समझौते आज के व्यापार के साथ भविष्य के लिए नए अवसर खोलेंगे: पीयूष गोयल",
-          "url": "https://ddnews.gov.in/trade-agreements-with-the-us-the-eu-and-canada-will-open-up-new-opportunities-for-the-future-building-upon-current-trade-piyush-goyal/"
+          "title": "రవితేజ కెరీర్‌లో హిట్ మూవీ.. ఆ సినిమా వదులుకున్న హీరో శ్రీరామ్",
+          "url": "https://www.tupaki.com/entertainment/sriram-misses-puri-jagannadh-film-amma-nanna-o-tamil-ammayi-1520568"
         },
         {
-          "title": "6 साल में 10 ट्रेड डील, किसानों के हितों से कोई समझौता नहीं... लोकसभा में बोले पीयूष गोयल",
-          "url": "https://www.aajtak.in/india/news/story/india-10-trade-agreements-farmers-protection-professionals-mobility-ntc-pvp-dskc-2728143-2026-12-22"
+          "title": "శ్రీరామ్ కెరీర్‌లో పూరి సినిమా పడుంటే..",
+          "url": "https://www.tupaki.com/entertainment/sriram-missed-puri-jagannadh-movie-1520577"
         },
         {
-          "title": "संसद के दोनों सदनों की कार्यवाही आज के लिए स्थगित, एस जयशंकर और पीयूष गोयल ने ट्रेड डील पर दी जानकारी",
-          "url": "https://www.indiatv.in/india/politics/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-gst-bill-corporate-law-sir-pm-modi-rahul-gandhi-2026-12-21-1260780"
+          "title": "'రవితేజ సూపర్ హిట్ మూవీ.. నేనే చేయాల్సింది': శ్రీరామ్",
+          "url": "https://www.sakshi.com/telugu-news/movies/maze-hero-sriram-about-ravi-teja-super-hit-movie-anot-2993735"
         }
       ]
     },
     {
-      "title": "सुल्तानपुर",
+      "title": "suns vs pacers",
       "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 19:30:00 -0800",
+      "published_at": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "news": [
+        {
+          "title": "Game Preview: Rebounding remains a priority as Phoenix hosts Indiana",
+          "url": "https://sports.yahoo.com/nba/articles/game-preview-rebounding-remains-priority-220000637.html"
+        },
+        {
+          "title": "Pacers vs Suns Tonight! Pacers CAN'T STAY HEALTHY...",
+          "url": "https://www.kens5.com/video/sports/pacers-vs-suns-tonight-pacers-cant-stay-healthy/535-c439d495-9b80-4f0e-a5d8-91eb9639431c"
+        },
+        {
+          "title": "‍‍‍⊕[ＷＡＴＣＨ ＬＩＶＥ ＮＯＷ]⊕ Denver Nuggets vs LA Lakers Live Basketball 24 December 2026",
+          "url": "https://www.enterprise-journal.com/node/559369"
+        }
+      ]
+    },
+    {
+      "title": "sjvn share price",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 20:10:00 -0800",
+      "news": [
+        {
+          "title": "SJVN shares jump over 18%; here's what triggered the surge in PSU stock",
+          "url": "https://www.business-standard.com/markets/news/sjvn-shares-jump-over-18-here-s-what-triggered-the-surge-in-psu-stock-126122200436_1.html"
+        },
+        {
+          "title": "This Navratna PSU stock under ₹100 jumps 29% in 2 days despite weakness on Dalal Street - Why? | Buy, sell, or hold?",
+          "url": "https://www.livemint.com/market/stock-market-news/this-navratna-psu-stock-under-rs-100-jumps-29-in-2-days-despite-weakness-on-dalal-street-why-buy-sell-or-hold-11798000466811.html"
+        },
+        {
+          "title": "Four PSU stocks that are surging in today's trade",
+          "url": "https://www.cnbctv18.com/market/sjvn-shipping-corporation-shares-four-psu-stocks-that-are-surging-in-trade-today-20058746.htm"
+        }
+      ]
+    },
+    {
+      "title": "devdutt padikkal",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 20:10:00 -0800",
+      "news": [
+        {
+          "title": "‘He’s silky smooth’: Shane Watson on Devdutt Padikkal",
+          "url": "https://indianexpress.com/article/sports/cricket/devdutt-padikkal-india-no-3-test-shane-watson-praise-bgt-11019029/"
+        },
+        {
+          "title": "“He’s a beautiful batter to watch in any format” - Shane Watson’s massive praise for India youngster ahead of BGT 2027",
+          "url": "https://www.sportskeeda.com/cricket/news-he-s-beautiful-batter-watch-format-shane-watson-s-massive-praise-india-youngster-ahead-bgt-2027"
+        },
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://m.cricbuzz.com/player-match-performance/match/165981/player/12625/bowling?inningsId=2"
+        }
+      ]
+    },
+    {
+      "title": "गुंतवणूक",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 20:10:00 -0800",
       "news": []
-    },
-    {
-      "title": "carlsberg share price",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 19:30:00 -0800",
-      "news": [
-        {
-          "title": "Carlsberg India IPO allotment finalised: How to check status online on NSE, BSE, MUFG Intime India; listing date, time here",
-          "url": "https://upstox.com/news/market-news/ipo/carlsberg-india-ipo-allotment-how-to-check-status-online-on-nse-bse-mufg-intime-india-listing-date-time-revealed/article-205407/"
-        },
-        {
-          "title": "Carlsberg Share Price Live: What should investors watch out for at listing? YES Securities decodes valuations, growth triggers",
-          "url": "https://www.moneycontrol.com/news/business/ipo/carlsberg-share-price-live-carlsberg-india-ipo-stock-price-listing-today-bse-nse-liveblog-14110484.html"
-        },
-        {
-          "title": "Carlsberg India IPO draws 65 times bids on final day, institutional demand surges 178 times",
-          "url": "https://www.telegraphindia.com/business/carlsberg-india-ipo-draws-65-times-bids-on-final-day-institutional-demand-surges-178-times/cid/2195482"
-        }
-      ]
-    },
-    {
-      "title": "মুর্শিদাবাদ",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 19:30:00 -0800",
-      "news": [
-        {
-          "title": "মুর্শিদাবাদ আর ইসলামপুরের নাম বদলের প্রস্তাব কেন আনছে পশ্চিমবঙ্গের বিজেপি সরকার?",
-          "url": "https://www.bbc.com/bengali/articles/cm5yyjd874yqo"
-        },
-        {
-          "title": "বদলাবে মুর্শিদাবাদের নাম? ইসলামপুর হবে ‘ঈশ্বরপুর’? রাজা শশাঙ্ক সেনের প্রসঙ্গ টেনে ইঙ্গিতবাহী বার্তা কার্তিক মহারাজের | Hindustan Times Bangla",
-          "url": "https://www.hindustantimes.com/bangla/bengal/islampur-to-be-renamed-ishwarpur-murshidabad-to-be-named-after-king-shashanka-271797920135289.html"
-        },
-        {
-          "title": "অবিভক্ত বাংলার শেষ রাজা, মুর্শিদাবাদের সঙ্গে শশাঙ্কের নাম যুক্ত করতে চান কার্তিক মহারাজ",
-          "url": "https://www.sangbadpratidin.in/bengal/name-of-king-shashank-may-be-connected-to-the-name-of-murshidabad-proposes-kartick-maharaj/pid/1481154/"
-        }
-      ]
-    },
-    {
-      "title": "सजीवन सजना",
-      "traffic": "500+",
-      "published_at": "Wed, 23 Dec 2026 19:20:00 -0800",
-      "news": [
-        {
-          "title": "9 मेडन ओवर, हैट्रिक और वर्ल्ड रिकॉर्ड... सजीवन सजना ने रच दिया नया इतिहास",
-          "url": "https://www.aajtak.in/sports/cricket/story/sajeevan-sajana-creates-world-record-9-maiden-overs-with-hat-trick-kerala-vs-uttarakhand-womens-one-day-tournament-tspoa-dskc-2729301-2026-12-24"
-        },
-        {
-          "title": "सजीवन सजना ने 9 मेडन ओवर और हैट्रिक लिए: 54 गेंदों पर नहीं दिया एक भी रन; 47 रन भी बनाए, केरलम 148 रन से जीता",
-          "url": "https://www.bhaskar.com/g/sports/cricket/news/sajeevan-sajana-kerala-cricket-historic-maiden-overs-record-140081990.html"
-        },
-        {
-          "title": "नौ ओवर, नौ मेडन और हैट्रिक, सजना के कमाल से जीता केरल | Dainik Jagran Delhi - newspaper",
-          "url": "https://www.magzter.com/stories/newspaper/Dainik-Jagran-Delhi/1798069922732"
-        }
-      ]
-    },
-    {
-      "title": "రియల్ ఎస్టేట్",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 19:20:00 -0800",
-      "news": [
-        {
-          "title": "Hyderabad: ఉల్లంఘనలపై రెరా ఆగ్రహం.. రియల్‌ సంస్థలకు భారీ జరిమానా",
-          "url": "https://www.eenadu.net/telugu-news/districts/hyderabad-heavy-fines-on-several-real-estate-firms/529/126234098"
-        },
-        {
-          "title": "అనుమతులు లేకుండా విక్రయాలు.. మూడు నిర్మాణ సంస్థలపై భారీ పెనాల్టీ విధించిన రెరా",
-          "url": "https://www.ap7am.com/tn/891301/tg-rera-cracks-down-on-unapproved-real-estate-projects-imposes-fines"
-        },
-        {
-          "title": "రియల్టర్లకు రూల్స్ టైట్ చేస్తున్న రెరా",
-          "url": "https://www.telugu360.com/te/telangana-rera-new-digital-modules-promoter-connect-quarterly-progress-report/"
-        }
-      ]
-    },
-    {
-      "title": "infosys",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 19:20:00 -0800",
-      "news": [
-        {
-          "title": "Government: Infosys, NHAI among cos with tax ‘irregularities’",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/government-infosys-nhai-among-cos-with-tax-irregularities/articleshow/136967454.cms"
-        },
-        {
-          "title": "In 5 years, 21,000 GST evasion cases of Rs 3.24 lakh cr booked against companies",
-          "url": "https://indianexpress.com/article/business/gst-evasion-cases-india-infosys-nhai-gaming-firms-rajya-sabha-data-11017320/"
-        },
-        {
-          "title": "DGGI detects Rs 4,637 crore GST evasion in Visakhapatnam zone, recovers only 15.8%",
-          "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/23/dggi-detects-rs-4637-crore-gst-evasion-in-visakhapatnam-zone-recovers-only-158"
-        }
-      ]
-    },
-    {
-      "title": "bucks vs timberwolves",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 19:20:00 -0800",
-      "news": [
-        {
-          "title": "Licensable picture: NBA: Minnesota Timberwolves at Milwaukee Bucks",
-          "url": "https://www.reutersconnect.com/item/nba-minnesota-timberwolves-at-milwaukee-bucks/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NTY2NTc"
-        },
-        {
-          "title": "Timberwolves Bucks Basketball",
-          "url": "https://www.corsicanadailysun.com/sports/national_sports/timberwolves-bucks-basketball/image_091b16a2-bbab-57e9-bcd9-0bec5354fc44.html"
-        },
-        {
-          "title": "NBA Game Preview #31: Wolves at Bucks Discussion Thread",
-          "url": "https://sports.yahoo.com/nba/articles/nba-game-preview-31-wolves-010000316.html"
-        }
-      ]
     }
   ]
 }
