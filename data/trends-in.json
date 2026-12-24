@@ -2,174 +2,174 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T09:20:12.329183+00:00",
+  "fetched_at": "2026-12-24T10:19:24.324968+00:00",
   "trends": [
     {
-      "title": "nikhil chaudhary",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 01:00:00 -0800",
+      "title": "ஆதார்",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "ஆதார் எண் பாதுகாப்புக்கு! டிச. 31-க்குள் இ-மெயிலை இலவசமாக இணைக்கலாம் வீட்டிலிருந்தே!",
+          "url": "https://www.dinamani.com/evergreen/2026/Dec/24/aadhaar-link-email-free-from-home-by-december-31st"
+        },
+        {
+          "title": "இலவச ஆதார் அப்டேட் : டிசம்பர் 31 தான் கடைசி நாள்.. ஆதாரில் எதையெல்லாம் இலவசமாக மாற்றலாம்?",
+          "url": "https://tamil.goodreturns.in/classroom/free-aadhaar-email-update-ends-december-31-2026-how-to-change-your-email-on-the-aadhaar-app-at-hom-086223.html"
+        },
+        {
+          "title": "ஆதார் அட்டையில் இ-மெயில் ஐடி மாற்றணுமா?கட்டணமின்றி மாற்ற இதுதான் கடைசி நாள்!",
+          "url": "https://tamil.news18.com/photogallery/technology/need-to-change-the-e-mail-id-on-your-aadhaar-card-this-is-the-last-day-to-do-it-free-of-charge-asg-2279992.html"
+        }
+      ]
+    },
+    {
+      "title": "हरिद्वार",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 01:50:00 -0800",
+      "news": [
+        {
+          "title": "दिल्ली से हरिद्वार का सफर अब ढाई घंटे में होगा पूरा, कल से शुरू हो रहा नए 6 लेन हाईवे का ट्रायल",
+          "url": "https://www.indiatv.in/paisa/my-profit/delhi-to-haridwar-journey-in-just-2-5-hours-from-tomorrow-trail-run-on-6-lane-haridwar-spur-begin-december-25-2026-12-24-1261354"
+        },
+        {
+          "title": "हलगोया-हरिद्वार सिक्सलेन हाईवे पर 25 दिसंबर से दौड़ेंगी गाड़ियां, अगले आदेश तक टोल फ्री रहेगा सफर",
+          "url": "https://www.jagran.com/uttar-pradesh/saharanpur-halgoiaharidwar-sixlane-highway-opens-dec-25-tollfree-40477664.html"
+        },
+        {
+          "title": "दिल्ली-देहरादून आर्थिक गलियारे से जुड़ने वाला हरिद्वार खंड 25 दिसंबर से परीक्षण के लिए खुलेगा",
+          "url": "https://hindi.theprint.in/india/haridwar-section-connecting-delhi-dehradun-economic-corridor-to-open-for-trial-runs-from-december-25-2/1102932/"
+        }
+      ]
+    },
+    {
+      "title": "डेविड वॉर्नर",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 01:50:00 -0800",
+      "news": [
+        {
+          "title": "David Warner को IPL में नहीं मिला भाव, PSL ने कंगारू खिलाड़ी को कप्‍तानी के साथ दिया आकर्षक ऑफर",
+          "url": "https://www.jagran.com/cricket/headlines-david-warner-joins-pindiz-for-psl-2027-could-become-captain-after-did-not-get-shortlisted-for-ipl-2027-mini-auction-40479504.html"
+        },
+        {
+          "title": "पीएसएल 2027: पाकिस्तान सुपर लीग में डेविड वॉर्नर की एंट्री, 'द पिंडीज' ने सीधे करार कर टीम से जोड़ा",
+          "url": "https://www.amarujala.com/cricket/cricket-news/david-warner-joins-the-pindiz-for-psl-2027-2026-12-24"
+        },
+        {
+          "title": "14 हजार रन, 120 अर्धशतक जड़ने वाले ऑस्ट्रेलिया खिलाड़ की PSL से डील, जीत चुका है IPL की ट्रॉफी",
+          "url": "https://www.patrika.com/cricket-news/david-warner-joins-the-pindiz-for-psl-2027-know-australian-former-t20-records-21294394"
+        }
+      ]
+    },
+    {
+      "title": "దొనకొండ",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 01:50:00 -0800",
+      "news": [
+        {
+          "title": "ఒంగోలు టు దొనకొండ కొత్త రైల్వే లైన్‌కు ఆమోదం.. ఎంపీ కీలక ప్రకటన, ఈ రూట్‌లోనే.. శ్రీశైలం వెళ్లే భక్తులకు ఉపయోగం",
+          "url": "https://telugu.samayam.com/andhra-pradesh/ongole/ongole-mp-magunta-srinivasulu-reddy-on-approving-new-ongole-to-donakonda-railway-line/articleshow/137002543.cms"
+        }
+      ]
+    },
+    {
+      "title": "nothing phone 4c specs",
+      "traffic": "5000+",
+      "published_at": "Thu, 24 Dec 2026 01:30:00 -0800",
+      "news": [
+        {
+          "title": "Nothing Phone (4c) leaks ahead of its imminent unveiling - GSMArena.com news",
+          "url": "https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php"
+        },
+        {
+          "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
+          "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece"
+        },
+        {
+          "title": "New Nothing Phone (4c) leak points to the cheapest Nothing phone yet",
+          "url": "https://www.phonearena.com/news/new-nothing-phone-4c-leak-points-to-the-cheapest-nothing-phone-yet_id185763"
+        }
+      ]
+    },
+    {
+      "title": "बांगलादेश",
+      "traffic": "1000+",
+      "published_at": "Thu, 24 Dec 2026 01:30:00 -0800",
       "news": []
     },
     {
-      "title": "cm kisan yojana",
+      "title": "जनगणना",
       "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 01:00:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 01:30:00 -0800",
       "news": [
         {
-          "title": "UP Farmer ID Registration: यूपी के किसान घर बैठे बनाएं फार्मर आईडी, जानें e-KYC से डाउनलोड तक पूरा प्रोसेस",
-          "url": "https://navbharatlive.com/uttar-pradesh/up-farmer-id-registration-online-step-by-step-process-kns18"
+          "title": "पॉश इलाकों में जनगणना कर्मियों को घुसने नहीं दे रहे लोग! बरेली में प्रशासन ने दी सख्त वार्निंग",
+          "url": "https://www.aajtak.in/elections/assembly-chunav/story/up-census-bareilly-posh-colonies-residents-not-cooperating-action-warning-ntc-amkr-dskc-2729535-2026-12-24"
         },
         {
-          "title": "CM Kisan Samman Nidhi: महिलाओं के बाद अब किसानों की बल्ले-बल्ले, यूपी सरकार खातों में डालेगी ₹5116, जानिए कब",
-          "url": "https://www.aajtak.in/business/utility/story/cm-kisan-samman-nidhi-up-more-than-1-crore-farmers-to-receive-5116-in-first-week-of-january-tutc-dskc-2729533-2026-12-24"
+          "title": "उत्तराखंड में तेजी से चल रही जनगणना, 17-18 दिनों में 68 प्रतिशत आबादी की गणना पूरी",
+          "url": "https://www.jagran.com/uttarakhand/dehradun-city-uttarakhand-census-68-population-counted-sanskrit-push-40473908.html"
         },
         {
-          "title": "CM Kisan Kalyan Yojana: महिलाओं के बाद अब किसानों के खाते में आएंगे 5000 रुपये, बिना Farmer ID नहीं मिलेंगे पैसे, तुरंत ऐसे बनवाएं",
-          "url": "https://www.jagranjosh.com/general-knowledge/cm-kisan-kalyan-yojana-farmers-get-5000-rupees-farmer-id-mandatory-how-to-apply-documents-in-hindi-1820015168-2"
+          "title": "Nainital News: मेडिकल कॉलेज परिसर में जनगणना को गए प्रगणकों को लौटाया",
+          "url": "https://www.amarujala.com/uttarakhand/nainital/enumerators-who-had-gone-to-the-medical-college-campus-for-the-census-were-turned-away-haldwani-news-c-337-1-ha11021-139747-2026-12-18"
         }
       ]
     },
     {
-      "title": "aryan khan",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 01:00:00 -0800",
-      "news": [
-        {
-          "title": "Shah Rukh Khan's 'King' Sets Up Sequel, Aryan Khan's Cameo Revealed In Post-Credit Scene",
-          "url": "https://www.imdb.com/news/ni66166244/?ref_=nmnw_art_perm"
-        },
-        {
-          "title": "‘King’ post-credits scene sets the stage for a big-bang Bollywood acting debut",
-          "url": "https://www.telegraphindia.com/entertainment/king-post-credits-scene-sets-the-stage-for-a-big-bang-bollywood-acting-debut/cid/2195937"
-        },
-        {
-          "title": "King Ending Explained: Shah Rukh Khan-Suhana Khan Film Has A Surprise Cameo And A Hint To A Sequel",
-          "url": "https://www.idiva.com/entertainment/bollywood/king-ending-explained-shah-rukh-khan-suhana-khan-film-has-a-surprise-cameo-and-a-hint-to-a-sequel/18099373"
-        }
-      ]
-    },
-    {
-      "title": "shai hope",
+      "title": "কলকাতা হাইকোর্ট",
       "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 00:50:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 01:20:00 -0800",
       "news": [
         {
-          "title": "Melbourne Renegades v Hobart Hurricanes: match preview",
-          "url": "https://www.cricket.com.au/news/4627547/melbourne-renegades-v-hobart-hurricanes-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
+          "title": "সরকারি জমির ভুয়ো দলিল তৈরির অভিযোগ! দুই মামলায় অভিষেকের আপ্তসহায়কের জামিন খারিজ হাই কোর্টে",
+          "url": "https://www.anandabazar.com/west-bengal/calcutta-high-court-rejects-former-personal-assistant-to-trinamool-congress-mp-abhishek-banerjee-sumit-roys-bail-pleas-in-two-cases-dgtl/cid/1735132"
         },
         {
-          "title": "Big Bash League 2026-27 LIVE: Melbourne Renegades vs Hobart Hurricanes - cricket score & commentary",
-          "url": "https://www.bbc.com/sport/cricket/live/cvlyj63r4098t"
+          "title": "একটি মামলায় সুমিতের অন্তর্বর্তী জামিন মঞ্জুর হাইকোর্টের, তবে বাকি দু’টিতে স্বস্তি দিল না আদালত",
+          "url": "https://www.thewall.in/west-bengal/sumit-roy-gets-2-month-interim-bail-in-one-case-but-plea-rejected-in-twos/tid/212645"
         },
         {
-          "title": "Big Bash Tips Matches 12 and 13: An opener to short and one to back to go big",
-          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-12-and-13-an-opener-to-short-and-one-to-back-on-boxing-day-221226-194.html"
+          "title": "Abhishek Banerjee PA Sumit Roy: জমি দুর্নীতি থেকে চাকরির নামে টাকা, দুই মামলায় জামিন অধরা অভিষেকের আপ্তসহায়ক সুমিতের",
+          "url": "https://bengali.news18.com/news/kolkata/abhishek-banerjee-aide-sumit-roy-bail-rejected-two-cases-calcutta-high-court-sal-3007394.html"
         }
       ]
     },
     {
-      "title": "संयुक्त राष्ट्र के महासचिव",
+      "title": "divya agarwal",
       "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 00:50:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 01:20:00 -0800",
       "news": [
         {
-          "title": "UN की पहली महिला कार्यवाहक प्रमुख बनीं कैथरीन पोलार्ड, दो महीने तक संभालेंगी कमान",
-          "url": "https://www.aajtak.in/world/story/catherine-pollard-first-woman-caretaker-un-secretary-general-ntc-aktw-dskc-2729325-2026-12-24"
+          "title": "Divya Agarwal confirms filing for divorce from Apurva, talks about loyalty in marriage",
+          "url": "https://indianexpress.com/article/entertainment/television/divya-agarwal-confirms-divorce-from-apurva-padgaonkar-talks-about-loyalty-in-marriage-11019498/"
         },
         {
-          "title": "कैथरीन पोलार्ड: पर्दे के पीछे रहकर काम करने, नेतृत्व का दशकों लम्बा अनुभव",
-          "url": "https://news.un.org/hi/story/2026/12/1088955"
+          "title": "Exclusive! Divya Agarwal and Apurva Padgaonkar heading for divorce: When loyalty is compromised in a marr",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/exclusive-divya-agarwal-and-apurva-padgaonkar-heading-for-divorce-when-loyalty-is-compromised-in-a-marriage-there-is-little-point-in-holding-on-to-it/articleshow/137002746.cms"
         },
         {
-          "title": "भारत ने संयुक्त राष्ट्र की कार्यवाहक महासचिव कैथरीन पोलार्ड को समर्थन दिया",
-          "url": "https://bhasha.ptinews.com/home-detail/4389564"
+          "title": "Actress Divya Agarwal to divorce husband | Her husband is a restaurateur | Inshorts",
+          "url": "https://inshorts.com/en/news/actress-divya-agarwal-to-divorce-husband-1798100609412"
         }
       ]
     },
     {
-      "title": "catherine pollard",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 00:50:00 -0800",
+      "title": "oracle co-ceo on job cuts",
+      "traffic": "2000+",
+      "published_at": "Thu, 24 Dec 2026 01:20:00 -0800",
       "news": [
         {
-          "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+          "title": "Oracle's cloud division faces 100-hour weeks, pay complaints and senior departures",
+          "url": "https://www.calcalistech.com/ctechnews/article/sp04ltcka"
         },
         {
-          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-          "url": "https://news.un.org/en/story/2026/12/1169065"
+          "title": "As reports of 40,000-plus Oracle layoffs go viral, here’s what co-CEO said on job cuts days ago: First qu",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-reports-of-40000-plus-oracle-layoffs-go-viral-heres-what-co-ceo-said-on-job-cuts-days-ago-first-question-we-ask-is-well-do-we-have-/articleshow/137006967.cms"
         },
         {
-          "title": "Catherine Pollard sworn in as UN interim chief",
-          "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece"
-        }
-      ]
-    },
-    {
-      "title": "തീരുവ",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 00:40:00 -0800",
-      "news": [
-        {
-          "title": "ഖത്തറിൽ ഇന്ത്യൻ സെറാമിക് ടൈലുകൾക്ക് 106% വരെ ഇറക്കുമതി തീരുവ; നടപടി 2030 വരെ തുടരും",
-          "url": "https://www.suprabhaatham.com/details/479985/qatar-extends-anti-dumping-duty-indian-ceramic-tiles-2030"
-        }
-      ]
-    },
-    {
-      "title": "adhure hum adhure tum",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 00:40:00 -0800",
-      "news": [
-        {
-          "title": "‘Adhure Hum Adhure Tum’ movie review: Not the Imran Khan comeback we have been waiting for",
-          "url": "https://www.thehindu.com/entertainment/movies/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-netflix-gurfateh-pirzada/article71848623.ece"
-        },
-        {
-          "title": "‘Adhure Hum Adhure Tum’ trailer: Imran Khan returns for a film about a love triangle",
-          "url": "https://scroll.in/reel/1097845/adhure-hum-adhure-tum-trailer-imran-khan-returns-for-a-film-about-a-love-triangle"
-        },
-        {
-          "title": "Adhure Hum Adhure Tum movie review: Imran Khan-Bhumi Pednekar light up this rom com",
-          "url": "https://indianexpress.com/article/entertainment/movie-review/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-light-up-this-rom-com-11019429/"
-        }
-      ]
-    },
-    {
-      "title": "king movie review telugu",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 00:30:00 -0800",
-      "news": [
-        {
-          "title": "King Movie Review Telugu: రివ్యూ: కింగ్‌.. షారుక్‌ఖాన్‌ యాక్షన్‌ థ్రిల్లర్‌ ఎలా ఉంది?",
-          "url": "https://www.eenadu.net/telugu-news/movies/shah-rukh-khan-king-movie-review-in-telugu/0203/126234011"
-        },
-        {
-          "title": "King Movie | కింగ్ బాక్సాఫీస్ సునామీ: తొలి రోజు భారత్‌లో 20,000+ షోలు, 5,500 స్క్రీన్లలో గ్రాండ్ రిలీజ్",
-          "url": "https://www.ntnews.com/news/king-box-office-storm-20000-shows-across-5500-screens-on-day-1-in-india-2592248"
-        },
-        {
-          "title": "కింగ్ సినిమా విడుదలకు ముందు షారుఖ్ ఖాన్ కార్ల కలెక్షన్: క్యాడిలాక్ ఎస్కలేడ్ నుంచి హ్యుందాయ్ ఐయోనిక్ 5 వరకు",
-          "url": "https://www.cardekho.com/te/news/general/shah-rukh-khans-car-collection-ahead-of-king-from-cadillac-escalade-to-hyundai-ioniq-5-37179.htm"
-        }
-      ]
-    },
-    {
-      "title": "rte",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 00:10:00 -0800",
-      "news": [
-        {
-          "title": "Karnataka private schools cry foul over CAG findings, allege harassment by education officials",
-          "url": "https://www.deccanherald.com/india/karnataka/karnataka-private-schools-cry-foul-over-cag-findings-allege-harassment-by-education-officials-4265771"
-        },
-        {
-          "title": "Private schools association objects to RTE refund notices, seeks clarity on CAG findings",
-          "url": "https://www.thehindu.com/news/national/karnataka/private-schools-association-objects-to-rte-refund-notices-seeks-clarity-on-cag-findings/article71841440.ece"
-        },
-        {
-          "title": "KAMS flags RTE 'irregularities' in CAG report",
-          "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/22/kams-flags-rte-irregularities-in-cag-report"
+          "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
+          "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html"
         }
       ]
     }
