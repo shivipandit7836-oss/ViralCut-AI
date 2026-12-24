@@ -2,8 +2,103 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-23T23:36:14.928489+00:00",
+  "fetched_at": "2026-12-24T00:54:06.265094+00:00",
   "trends": [
+    {
+      "title": "आधार",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 16:30:00 -0800",
+      "news": [
+        {
+          "title": "Aadhaar Card Free Update: 31 दिसंबर डेडलाइन, फटाफट फ्री में कराएं आधार में ये अपडेट",
+          "url": "https://www.aajtak.in/business/utility/photo/aadhaar-card-free-email-id-update-uidai-service-by-31-december-tutd-2728787-2026-12-23"
+        },
+        {
+          "title": "आधार ऐप के जरिए फ्री में email अड्रेस कैसे करें अपडेट? 31 दिसंबर के बाद देना होगा चार्ज",
+          "url": "https://www.indiatv.in/tech/tips-and-tricks/how-to-update-email-address-of-aadhaar-using-app-for-free-before-31st-december-2026-12-22-1261014"
+        },
+        {
+          "title": "Aadhaar App से ईमेल ID अपडेट करने का सबसे आसान तरीका, अभी नहीं देनी पड़ेगी 75 रुपये फीस",
+          "url": "https://www.jagran.com/technology/tech-news-uidai-offers-free-aadhaar-email-id-updates-till-december-31-heres-how-to-avail-the-benefit-40478215.html"
+        }
+      ]
+    },
+    {
+      "title": "சொத்து",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "அரசு ஊழியர்கள் சொத்து விபரம் வெளியிட வரும் 31ம் தேதியுடன் முடிகிறது கெடு!",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/disclosure-of-property-details-of-government-employees-ends-on-the-31st/4411567"
+        },
+        {
+          "title": "தமிழக அரசு ஊழியா்கள் 79% போ்\nசொத்து விவரம் தாக்கல் செய்யவில்லை: டிச. 31-இல் கெடு முடிகிறது",
+          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/22/79-of-tamil-nadu-govt-employees-yet-to-file-asset-details-dec-31-deadline-nears"
+        },
+        {
+          "title": "அரசு ஊழியர்கள் சொத்துக் கணக்கு: டிச.31 கடைசி நாள், 79% பேர் இன்னும் தாக்கல் செய்யவில்லை",
+          "url": "https://tamil.oneindia.com/news/chennai/tamil-nadu-government-staff-asset-declaration-79-yet-to-file-as-december-31-deadline-nears-855553.html"
+        }
+      ]
+    },
+    {
+      "title": "gabit band",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "Gabit launches new health and fitness wearable, Gabit Band",
+          "url": "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band"
+        },
+        {
+          "title": "Gabit launches screenless fitness band with 18-day battery life, priced at ₹13,500",
+          "url": "https://m.economictimes.com/magazines/panache/gabit-launches-screenless-fitness-band-with-18-day-battery-life-priced-at-13500/articleshow/136973228.cms"
+        },
+        {
+          "title": "Gabit Band opens for pre-orders at ₹10,000, lasts 18 days",
+          "url": "https://www.newsbytesapp.com/news/science/gabit-band-opens-for-pre-orders-at-rs10000-lasts-18-days/tldr"
+        }
+      ]
+    },
+    {
+      "title": "అక్షర్ పటేల్",
+      "traffic": "200+",
+      "published_at": "Wed, 23 Dec 2026 14:30:00 -0800",
+      "news": [
+        {
+          "title": "IND vs SL: ఇదీ కొట్టేస్తారా",
+          "url": "https://www.eenadu.net/telugu-news/sports/india-vs-sri-lanka-2nd-t20-today/0499/126234295"
+        },
+        {
+          "title": "భారత్‌ జోరు సాగనీ...",
+          "url": "https://www.sakshi.com/telugu-news/sports/india-sri-lanka-second-t20-preview-2996181"
+        },
+        {
+          "title": "అభిషేక్, ఇషాన్, వైభవ్ తుఫాన్ బ్యాటింగ్.. 5 వికెట్ల తేడాతో శ్రీలంకపై భారత్ గెలుపు",
+          "url": "https://www.v6velugu.com/team-india-beat-sri-lanka-in-the-first-t20i"
+        }
+      ]
+    },
+    {
+      "title": "xc",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 13:30:00 -0800",
+      "news": [
+        {
+          "title": "← 2018 MTB XC Championships",
+          "url": "https://canadiancyclist.com/index.php/photos/4299/2018-mtb-xc-championships/135465"
+        },
+        {
+          "title": "Merida full suspension xc for sale !",
+          "url": "https://bikehub.co.za/classifieds/item/dual-suspension-bikes/976566/merida-full-suspension-xc-for-sale"
+        },
+        {
+          "title": "← MTB National Championships - XC 1:30 start part 2",
+          "url": "https://canadiancyclist.com/index.php/photos/1363/mtb-national-championships-xc-130-start-part-2/861"
+        }
+      ]
+    },
     {
       "title": "sydney sweeney",
       "traffic": "100+",
@@ -20,6 +115,25 @@
         {
           "title": "The Housemaid’s Secret: Release Date, Cast and Plot",
           "url": "https://adigitalboom.com/culture/the-housemaids-secret/"
+        }
+      ]
+    },
+    {
+      "title": "ana de armas",
+      "traffic": "100+",
+      "published_at": "Wed, 23 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "Ana de Armas' (Very) R-Rated 125-Minute Action Thriller Flop Is Officially a Streaming Hit",
+          "url": "https://movieweb.com/ballerina-ana-de-armas-streaming-hit-prime-video-2026/"
+        },
+        {
+          "title": "Ballerina Secures Prime Video Streaming Hit With 259 Top 10 Days",
+          "url": "https://www.suaralandak.co.id/en/ballerina-prime-video-streaming-hit"
+        },
+        {
+          "title": "Ana De Armas' 8 R-Rated & NC-17 Movies, Ranked From Worst To Best",
+          "url": "https://screenrant.com/ana-de-armas-r-rated-nc-17-movies-ranked-worst-best/"
         }
       ]
     },
@@ -48,22 +162,22 @@
       "published_at": "Wed, 23 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "Exclusive | Kylie Jenner’s boyfriend Timothée Chalamet and her ex Travis Scott have ‘no relationship at all’",
-          "url": "https://pagesix.com/2026/12/22/celebrity-news/kylie-jenners-boyfriend-timothee-chalamet-and-her-ex-travis-scott-have-no-relationship-at-all/"
+          "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
+          "url": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768"
         },
         {
-          "title": "Why Timothee Chalamet has 'no relationship at all' with girlfriend Kylie Jenner's baby daddy Travis Scott",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16389053/Timothee-Chalamet-no-relationship-Kylie-Jenner-baby-daddy-Travis-Scott.html"
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
         },
         {
-          "title": "Why Timothée Chalamet and Travis Scott Reportedly Have “No Relationship At All”",
-          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74781107/timothee-chalamet-travis-scott-no-relationship/"
+          "title": "More Voices Join Bullying Sin Fronteras in Calling for an International Agency for AI Oversight",
+          "url": "https://bullyingsinfronteras.blogspot.com/2026/12/more-voices-join-bullying-sin-fronteras.html"
         }
       ]
     },
     {
       "title": "मार्को जानसेन",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published_at": "Wed, 23 Dec 2026 12:00:00 -0800",
       "news": [
         {
@@ -77,120 +191,6 @@
         {
           "title": "यानसन को खुद से पूछना होगा कि क्या बाहरी चीजें उनके प्रदर्शन को प्रभावित कर रही हैं: बावुमा",
           "url": "https://hindi.theprint.in/sports/yanson-needs-to-ask-himself-if-external-factors-are-affecting-his-performance-bavuma-4/1097414/"
-        }
-      ]
-    },
-    {
-      "title": "ക്രിസ്റ്റ്യാനോ റൊണാള്ഡോ",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "ക്രിസ്റ്റ്യാനോ റൊണാൾഡോക്ക് ഗോൾഡൻ ബൂട്ട് കടുപ്പം, ഒന്നാം സ്ഥാനക്കാരനുമായി ഏഴ് ഗോൾ വ്യത്യാസം; വെല്ലുവിളിയായി നെസ്റിയും",
-          "url": "https://malayalam.samayam.com/sports/football/football-news/cristiano-ronaldo-likely-to-miss-golden-boot-in-saudi-pro-league-again-7-goal-distance-from-to-standing-player/articleshow/136975732.cms"
-        },
-        {
-          "title": "Saudi Super Cup | സൗദി സൂപ്പർ കപ്പ് കിരീടം അൽ നസ്റിന് | Al Nassr Beat Al Ahli 3-1 to Win Saudi Super Cup",
-          "url": "https://www.kairalinewsonline.com/ml/sports/al-nassr-beat-al-ahli-win-saudi-super-cup-ronaldo-amj1/"
-        },
-        {
-          "title": "ചരിത്രത്തിലേക്കുള്ള ദൂരം 9 ഗോളുകൾ: വേട്ട തുടർന്ന് റൊണാൾഡോ",
-          "url": "https://chandrikadaily.com/cristiano-ronaldo-need-9-goals-to-complete-1000-goals-in-football.html"
-        }
-      ]
-    },
-    {
-      "title": "akshay kumar",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Akshay Kumar, R. Madhavan add a dash of fun to Anil Kapoor’s 70th birthday bash as they arrive holding balloons",
-          "url": "https://www.aninews.in/news/entertainment/bollywood/akshay-kumar-r-madhavan-add-a-dash-of-fun-to-anil-kapoor8217s-70th-birthday-bash-as-they-arrive-holding-balloons20261223230354/"
-        },
-        {
-          "title": "'23rd Belonged To Him': Anil Kapoor Remembers Father Surinder Ahead Of His 70th Birthday",
-          "url": "https://www.ndtv.com/entertainment/23rd-belonged-to-him-anil-kapoor-remembers-father-surinder-ahead-of-his-70th-birthday-12503493/amp/1?utm_source=www.ndtv.com&utm_medium=amp-page&utm_campaign=trendingstories"
-        },
-        {
-          "title": "Anil, Boney Kapoor remember late father on birth anniversary | Tap to know more | Inshorts",
-          "url": "https://inshorts.com/en/news/anil--boney-kapoor-tribute-late-father-surinder-on-birthday-1798022566182"
-        }
-      ]
-    },
-    {
-      "title": "turkish cup",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "24 Aralık hangi maçlar var? Maç programı ve kanalları",
-          "url": "https://www.habercitv.com.tr/24-aralik-hangi-maclar-var-mac-programi-ve-kanallari"
-        },
-        {
-          "title": "BUGÜNKÜ MAÇ PROGRAMI VE SAATLERİ 23 ARALIK ÇARŞAMBA || Bu akşam maç var mı? Bugün hangi maçlar var, kimin maçı var, saat kaçta?",
-          "url": "https://www.hurriyet.com.tr/sporarena/galeri-mac-programi-23-aralik-2026-bugun-hangi-maclar-var-kimin-maci-var-saat-kacta-43424306"
-        },
-        {
-          "title": "Türkiye Kupası’nda Bugün 6 Karşılaşma Var",
-          "url": "https://www.besniguncel.com/turkiye-kupasinda-bugun-6-karsilasma-var"
-        }
-      ]
-    },
-    {
-      "title": "steve smith cricket",
-      "traffic": "100+",
-      "published_at": "Wed, 23 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Steve Smith agrees three-year PSL deal with Multan Sultans",
-          "url": "https://www.cricbuzz.com/cricket-news/141404/steve-smith-agrees-three-year-psl-deal-with-multan-sultans"
-        },
-        {
-          "title": "Steve Smith’s $4.5 million PSL deal fuels pay disparity concerns among local players",
-          "url": "https://www.telegraphindia.com/sports/cricket/steve-smiths-4-5-million-pakistan-super-league-deal-fuels-pay-disparity-concerns-among-local-players/cid/2195804"
-        },
-        {
-          "title": "Rs 41.73 Crore Deal For Steve Smith From Pakistan Super League, Joins Compatriot Mitchell Marsh",
-          "url": "https://sports.ndtv.com/cricket/rs-41-73-crore-deal-for-steve-smith-from-pakistan-super-league-joins-compatriot-mitchell-marsh-12501295"
-        }
-      ]
-    },
-    {
-      "title": "athimanoharam",
-      "traffic": "1000+",
-      "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
-      "news": [
-        {
-          "title": "‘ബ്ലോക്ബസ്റ്റർ ഉറപ്പിക്കാം’; ‘അതിമനോഹരം’ റിലീസിനു മുമ്പേ ചർച്ചയായി നിർമാതാവിന്റെ വാക്കുകൾ",
-          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/23/mohanlal-athimaanoharam-christmas-release-2024.html"
-        },
-        {
-          "title": "‘വെറുപ്പിനെപ്പോലും തോല്‍പ്പിക്കുന്ന ആ മനുഷ്യന് വേണ്ടി’; വൈകാരിക കുറിപ്പുമായി തരുണ്‍ മൂര്‍ത്തി",
-          "url": "https://www.manoramanews.com/entertainment/latest/2026/12/23/tharun-moorthy-dedicates-athimanoharam-to-mohanlal-emotional-note-december-24-release.html"
-        },
-        {
-          "title": "ആഷിക് ഉസ്മാന് അതിരടി ലാഭം, ഓവര്‍സീസിലും കേരളത്തിന് പുറത്തും വേണ്ടത്ര സ്‌ക്രീനില്ലെങ്കിലും ഗംഭീര പ്രീ സെയിലുമ..",
-          "url": "https://www.doolnews.com/without-over-promotion-and-less-screens-outside-kerala-athimanoharam-got-best-pre-sale-collection-64-144.html"
-        }
-      ]
-    },
-    {
-      "title": "avengers doomsday india box office",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 10:50:00 -0800",
-      "news": [
-        {
-          "title": "‘Avengers: Doomsday’ Continues To Conquer Records With $43M+ Tuesday; ‘Dune 3’ Nears $100M – Box Office",
-          "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ inches towards Rs 500-crore mark in India, despite weekday slowdown",
-          "url": "https://www.telegraphindia.com/entertainment/avengers-doomsday-inches-towards-rs-500-crore-mark-in-india-despite-weekday-slowdown/cid/2195768"
-        },
-        {
-          "title": "Avengers Doomsday box office day 6: MCU film earns Rs 400 cr in India as Shah Rukh’s King approaches",
-          "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-6-rs-400-crore-11017643/"
         }
       ]
     }
