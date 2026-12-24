@@ -2,169 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T13:34:21.940735+00:00",
+  "fetched_at": "2026-12-24T14:47:30.181436+00:00",
   "trends": [
     {
-      "title": "cricket match",
-      "traffic": "2000+",
-      "published_at": "Thu, 24 Dec 2026 05:20:00 -0800",
-      "news": [
-        {
-          "title": "Delhi vs Chhattisgarh at Ahmedabad, Vijay Hazare Trophy Elite, 24 Dec 2026",
-          "url": "https://www.bcci.tv/matches/1203bc17-e6bc-4c84-94cb-071dddda6c9a/delhi-vs-chhattisgarh/commentary"
-        },
-        {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/166081/player/8182/batting?inningsId=2"
-        },
-        {
-          "title": "Vijay Hazare Trophy 2026-27: Mandal, Pradhan lead Chhattisgarh to memorable chase against Delhi",
-          "url": "https://sportstar.thehindu.com/cricket/delhi-vs-chhattisgarh-match-result-highlights-scores-vijay-hazare-trophy-2026-27/article71852791.ece"
-        }
-      ]
-    },
-    {
-      "title": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "traffic": "200000+",
-      "published_at": "Thu, 24 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "Cricbuzz Live: India vs Sri Lanka, 2nd T20I | Pre-match show",
-          "url": "https://m.cricbuzz.com/cricket-videos/226008/cricbuzz-live-india-vs-sri-lanka-2nd-t20i-pre-match-show"
-        },
-        {
-          "title": "Ind vs SL 2nd T20I - Sri Lanka eye comeback against juggernaut India side",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-match-blog"
-        },
-        {
-          "title": "IND vs SL 2026, 2nd T20I: Pitch report",
-          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-2nd-t20i-pitch-report-9sffs4"
-        }
-      ]
-    },
-    {
-      "title": "भारतीय क्रिकेट टीम बनाम श्रीलंका क्रिकेट टीम के मैच का स्कोरकार्ड",
-      "traffic": "10000+",
-      "published_at": "Thu, 24 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "वैभव सूर्यवंशी और अभिषेक शर्मा: क्या टी20 की सबसे विस्फोटक जोड़ी यही है?",
-          "url": "https://www.bbc.com/hindi/articles/ckg556nle8y0o"
-        },
-        {
-          "title": "India vs Sri Lanka 2nd T20I Live Score: भारत-श्रीलंका के बीच आज दूसरा टी20, वैभव-अभिषेक मचाएंगे धमाल, ऐसी हो सकती है प्लेइंग-11",
-          "url": "https://www.aajtak.in/sports/cricket/story/india-vs-sri-lanka-2nd-t20i-live-cricket-score-ind-sl-match-cuttack-tspoa-tspok-aksp-dskc-2729662-2026-12-24"
-        },
-        {
-          "title": "युवराज सिंह के एक ओवर में छह छक्कों के रिकॉर्ड से चूके, अभिषेक शर्मा बोले- इसकी उम्मीद नहीं थी",
-          "url": "https://www.indiatv.in/sports/cricket/abhishek-sharma-missed-out-yuvraj-singh-record-of-six-sixes-in-an-over-said-hadnt-expected-it-2026-12-23-1261098"
-        }
-      ]
-    },
-    {
-      "title": "ભારતીય રાષ્ટ્રીય ક્રિકેટ ટીમ વિ. શ્રીલંકા રાષ્ટ્રીય ક્રિકેટ ટીમ મેચનું સ્કોરકાર્ડ",
-      "traffic": "1000+",
-      "published_at": "Thu, 24 Dec 2026 05:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "वैभव सूर्यवंशी",
-      "traffic": "1000+",
-      "published_at": "Thu, 24 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "वैभव सूर्यवंशी के दिल में दबी रह गईं दो ख्वाहिशें, अब नई इच्छा पर टिकीं निगाहें! क्या पूरा होगा सपना?",
-          "url": "https://www.aajtak.in/sports/cricket/story/vaibhav-sooryavanshi-picks-indian-legend-the-toughest-bowler-he-has-faced-aksp-dskc-2729823-2026-12-24"
-        },
-        {
-          "title": "वैभव सूर्यवंशी के लिए सबसे मुश्किल गेंदबाज कौन? बुमराह नहीं, इस भारतीय का लिया नाम",
-          "url": "https://www.abplive.com/sports/cricket/most-difficult-bowler-vaibhav-sooryavanshi-faces-so-far-named-mohammed-shami-in-rapid-fire-3231268"
-        },
-        {
-          "title": "Public Opinion: पहली गेंद पर भी छक्का लगाने का साहस; सूर्यवंशी की बैटिंग पर जोधपुर वाले फिदा, जानें क्या कह...",
-          "url": "https://hindi.news18.com/cricket/public-opinion-on-team-india-win-boosts-jodhpur-cricket-fans-15-year-old-vaibhav-suryavanshi-inspires-youth-local18-ws-l-11080207.html"
-        }
-      ]
-    },
-    {
-      "title": "இந்தியா தேசிய கிரிக்கெட் அணி - இலங்கை தேசிய கிரிக்கெட் அணி போட்டியின் ஸ்கோர்கார்டு",
-      "traffic": "1000+",
-      "published_at": "Thu, 24 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "வைபவ் சூர்யவன்ஷி - அபிஷேக் சர்மா: டி20 கிரிக்கெட்டின் ஆபத்தான அதிரடி ஜோடியா?",
-          "url": "https://www.bbc.com/tamil/articles/c6y994z93gzpo"
-        },
-        {
-          "title": "இன்று 2வது போட்டி: டி20 தொடரை கைப்பற்றும் முனைப்பில் களமிறங்கும் இந்திய அணி",
-          "url": "https://www.maalaimalar.com/sports/cricket/indvsl-2nd-t20-match-today"
-        },
-        {
-          "title": "முதல் டி20 போட்டி: இந்தியாவுக்கு 169 ரன்கள் இலக்கு நிர்ணயித்த இலங்கை",
-          "url": "https://www.dailythanthi.com/sports/cricket/india-vs-sri-lanka-first-t20-rajkot-169-target"
-        }
-      ]
-    },
-    {
-      "title": "కల్వకుంట్ల తారక రామారావు",
+      "title": "rodri barcelona",
       "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 06:30:00 -0800",
       "news": [
         {
-          "title": "Telangana News: అండాల అక్రమ సేకరణ కేసులో శైలిమ, గోపీకృష్ణలకు నిరాశ",
-          "url": "https://www.eenadu.net/telugu-news/telangana/the-high-court-dismissed-the-petitions-of-shailima-and-gopikrishna/1801/126234742"
+          "title": "Rodri quiere «dar un empujón» al Barcelona en la lucha por la Champions",
+          "url": "https://www.fotmob.com/news/1e6s70zzfk1c31o7t534iqgm48_es-rodri-quiere-dar-un-empujon-al-barcelona-en-la-lucha-por-la-champions"
         },
         {
-          "title": "నాపై ఎఫ్‌ఐఆర్‌లను కొట్టేయండి",
-          "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/ktr-wife-shailima-telangana-high-court-quash-eight-firs-egg-collection-case-1588660.html"
+          "title": "\"Creo que en el Barça es donde ganaré más títulos\"",
+          "url": "https://es.besoccer.com/noticia/rodri-hernandez-barca-ganare-titulos-1449316"
         },
         {
-          "title": "ఎఫ్‌ఐఆర్‌లను కొట్టివేయాలని హైకోర్టును ఆశ్రయించిన కేటీఆర్ భార్య శైలిమ",
-          "url": "https://www.v6velugu.com/ktr%E2%80%99s-wife-shailima-approaches-high-court-seeks-quashing-of-firs-in-illegal-egg-donation-and-trafficking-case"
+          "title": "El impacto de la pausa",
+          "url": "https://www.latribunadecuenca.es/noticia/z301489d3-0745-48dd-a3160098c977be0f/202612/el-impacto-de-la-pausa"
         }
       ]
     },
     {
-      "title": "अमृता खानविलकर",
+      "title": "toyota ebella discount",
       "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 05:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "ind बनाम sl",
-      "traffic": "10000+",
-      "published_at": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 06:30:00 -0800",
       "news": [
         {
-          "title": "भारत के लिए ऐतिहासिक होगा आज का मुकाबला, इंग्लैंड और ऑस्ट्रेलिया के बाद ऐसा करने वाली तीसरी टीम बनेगी",
-          "url": "https://www.indiatv.in/sports/cricket/today-historic-match-for-india-become-third-team-after-england-australia-to-play-2000-intl-match-2026-12-24-1261294"
+          "title": "Maruti e Vitara And Toyota Ebella Discounted By Up To Rs. 7 Lakh",
+          "url": "https://gaadiwaadi.com/maruti-e-vitara-and-toyota-ebella-discounted-by-up-to-rs-7-lakh/"
         },
         {
-          "title": "IND vs SL 2nd T20I Playing 11: प्र‍िंस यादव OUT, स‍िराज IN... कटक टी20 में टीम इंड‍िया की प्लेइंग 11 में बदलाव की जरूरत",
-          "url": "https://www.aajtak.in/sports/cricket/story/india-vs-sri-lanka-2nd-t20i-playing-11-cuttack-siraj-prince-team-theekshana-tspok-dskc-2729014-2026-12-24"
+          "title": "7 Lakh Discount On Toyota eBella: India's Most Discounted Mass Market EV",
+          "url": "https://www.cartoq.com/car-news/toyota-ebella-rs-7-lakh-discount/"
         },
         {
-          "title": "किन 5 क्रिकेटरों ने भारत के पहले 2,000 मैचों में 25% से अधिक में लिया है हिस्सा? | भारत-श्रीलंका मैच शाम 7 बजे शुरू होगा | Inshorts",
-          "url": "https://inshorts.com/hi/news/%E0%A4%95-%E0%A4%A8-5-%E0%A4%95-%E0%A4%B0-%E0%A4%95-%E0%A4%9F%E0%A4%B0---%E0%A4%A8--%E0%A4%AD-%E0%A4%B0%E0%A4%A4-%E0%A4%95--%E0%A4%AA%E0%A4%B9%E0%A4%B2--2-000-%E0%A4%AE-%E0%A4%9A---%E0%A4%AE---25--%E0%A4%B8--%E0%A4%85%E0%A4%A7-%E0%A4%95-%E0%A4%AE---%E0%A4%B2-%E0%A4%AF--%E0%A4%B9--%E0%A4%B9-%E0%A4%B8-%E0%A4%B8----1798109532280"
+          "title": "Toyota Urban Cruiser Ebella at ₹18.60 lakh? What to know about the ₹5 lakh discount",
+          "url": "https://www.businesstoday.in/latest/trends/photo/toyota-urban-cruiser-ebella-at-rs18-60-lakh-what-to-know-about-the-rs5-lakh-discount-575145-2026-12-22"
         }
       ]
     },
     {
-      "title": "shahbaz ahmed",
-      "traffic": "5000+",
-      "published_at": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "title": "ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 06:30:00 -0800",
       "news": [
         {
-          "title": "Vaibhav Sooryavanshi પર પાર્થિવ પટેલનો વિશ્વાસ, કહ્યું- ડરવાની કોઈ જરૂર નથી",
-          "url": "https://sandesh.com/cricket/news/parthiv-patel-backs-vaibhav-sooryavanshi-ind-vs-sl-t20"
+          "title": "ಕೇಂದ್ರದಿಂದ ಕರ್ನಾಟಕಕ್ಕೆ ವಿಶೇಷ ಕೊಡುಗೆ; ಸಿಹಿ ಸುದ್ದಿ ಹಂಚಿಕೊಂಡ ಪ್ರಹ್ಲಾದ್ ಜೋಶಿ",
+          "url": "https://kannada.asianetnews.com/karnataka-districts/centre-approves-two-new-postal-zones-for-karnataka-to-boost-administrative-efficiency/articleshow-2bi2cgc"
         },
         {
-          "title": "વૈભવ સૂર્યવંશી પર ફિદા થયા વસીમ અક્રમ, કહ્યું - સદીમાં એકવાર જ આવો ખેલાડી પેદા થાય છે",
-          "url": "https://www.etvbharat.com/gu/sports/vaibhav-sooryavanshi-a-talent-that-comes-once-in-centuries-says-wasim-akram-gjs26121906039"
+          "title": "ಅಂಚೆ ಇಲಾಖೆ ಆಡಳಿತದಲ್ಲಿ ಮಹತ್ವದ ಬದಲಾವಣೆ; ದಕ್ಷಿಣ ಕರ್ನಾಟಕ ಅಂಚೆ ವಲಯದ ಕೇಂದ್ರ ಕಚೇರಿ ಬೆಂಗಳೂರಿನಿಂದ ಮೈಸೂರಿಗೆ ಶಿಫ್ಟ್..!",
+          "url": "https://www.kannadaprabha.com/karnataka/2026/Dec/24/mysuru-to-become-south-karnataka-postal-region-headquarters"
         },
         {
-          "title": "વૈભવ સૂર્યવંશીથી નારાજ થયો અભિષેક શર્મા! ખભા પર હાથ મૂક્યો તો વારંવાર કર્યો નજરઅંદાજ",
-          "url": "https://www.gstv.in/news/sports/abhishek-sharma-got-upset-with-vaibhav-suryavanshi-a-hand-on-the-shoulder-was-often-ignored"
+          "title": "ರಾಜ್ಯಕ್ಕೆ ಕೇಂದ್ರದ ಹೊಸ ವರ್ಷದ ಕೊಡುಗೆ : ಎರಡು ಹೊಸ 'ಅಂಚೆ ವಲಯ' ರಚನೆ - ಎಲ್ಲೆಲ್ಲಿ?",
+          "url": "https://vijaykarnataka.com/news/karnataka/two-new-postal-zones-new-year-gift-to-karnataka-from-union-government/articleshow/136979547.cms"
+        }
+      ]
+    },
+    {
+      "title": "नोएडा",
+      "traffic": "500+",
+      "published_at": "Thu, 24 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Noida News: टाटा ओपन में नोएडा के गोल्फरों का शानदार प्रदर्शन",
+          "url": "https://www.amarujala.com/delhi-ncr/noida/impressive-performance-by-golfers-from-noida-at-the-tata-open-noida-news-c-1-noi1095-5067736-2026-12-24"
+        },
+        {
+          "title": "Tata Open Golf Tournament: 20 पेशेवर गोल्फरों में होगी टक्कर, जमशेदपुर में शुरू हुआ टूर्नामेंट",
+          "url": "https://www.prabhatkhabar.com/video/tata-open-golf-tournament-20-OMFc4CnuUsg"
+        },
+        {
+          "title": "टाटा ओपन गोल्फ टूर्नामेंट कल से, दो करोड़ है इनामी राशि",
+          "url": "https://www.livehindustan.com/jharkhand/jamshedpur/tata-open-golf-tournament-to-feature-120-players-across-two-jamshedpur-courses-201798058513126.html"
+        }
+      ]
+    },
+    {
+      "title": "दिव्या अग्रवाल",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Divya Agarwal Divorce: शादी होते ही उजड़ी गृहस्थी, पति ने दिया धोखा! 2 साल बाद तलाक लेंगी दिव्या, छोड़ा ससुराल",
+          "url": "https://www.aajtak.in/entertainment/bollywood-news/photo/divya-agarwal-marriage-breaks-after-2-years-confirm-divorce-apurva-padgaonkar-cheating-allegation-tmovh-2729765-2026-12-24"
+        },
+        {
+          "title": "खुद को डायमंड डिगर बताने वालीं दिव्या अग्रवाल अपने पति को देंगी तलाक | साल 2024 में शादी के बंधन में बंधे दिव्या और अपूर्वा | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%96-%E0%A4%A6-%E0%A4%95--%E0%A4%A1-%E0%A4%AF%E0%A4%AE-%E0%A4%A1-%E0%A4%A1-%E0%A4%97%E0%A4%B0-%E0%A4%AC%E0%A4%A4-%E0%A4%A8--%E0%A4%B5-%E0%A4%B2---%E0%A4%A6-%E0%A4%B5-%E0%A4%AF--%E0%A4%85%E0%A4%97-%E0%A4%B0%E0%A4%B5-%E0%A4%B2-%E0%A4%85%E0%A4%AA%E0%A4%A8--%E0%A4%AA%E0%A4%A4--%E0%A4%95--%E0%A4%A6--%E0%A4%97--%E0%A4%A4%E0%A4%B2-%E0%A4%95-1798100268601"
+        },
+        {
+          "title": "शादी के 3 साल बाद टूटा ''बिग बॉस'' विनर का रिश्ता! Apurva से तलाक लेंगी एक्ट्रेस",
+          "url": "https://nari.punjabkesari.in/nari/news/bigg-boss-ott-winner-divya-agarwal-confirms-separation-from-husband-apurva-2412567"
+        }
+      ]
+    },
+    {
+      "title": "आईसीसी",
+      "traffic": "500+",
+      "published_at": "Thu, 24 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "ICC Action: विकेट लेने के बाद नमन धीर ने दिखाए तेवर, ICC ने काटी 15% मैच फीस; खाते में जुड़ा डिमेरिट पॉइंट",
+          "url": "https://navbharatlive.com/sports/naman-dhir-fined-icc-15-percent-match-fee-demerit-point-india-vs-sri-lanka-t20-kns18"
+        },
+        {
+          "title": "छक्का खाओ, विकेट पाओ, नमन धीर की ये ट्रिक बनी बल्लेबाजों का काल, 6 बैट्समैन हो चुके हैं आउट",
+          "url": "https://www.indiatv.in/sports/cricket/naman-dhir-six-t20i-wickets-have-one-incredible-thing-in-common-2026-12-22-1261049"
+        },
+        {
+          "title": "नमन धीर पर लगा जुर्माना, कामिंडु मेंडिस को आउट करने के बाद दिया था ‘सेंडऑफ’",
+          "url": "https://www.jansatta.com/khel/ind-vs-sl-1st-t20i-naman-dhir-fined-for-send-off-to-kamindu-mendis-india-vs-sri-lanka/4829861/"
+        }
+      ]
+    },
+    {
+      "title": "christmas song",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Remember When Blake Shelton Wrote a Christmas Song With His Own Mother?",
+          "url": "https://americansongwriter.com/remember-when-blake-shelton-wrote-a-christmas-song-with-his-own-mother/"
+        },
+        {
+          "title": "7 Questions: Christmas music edition. Take the quiz.",
+          "url": "https://www.postandcourier.com/charleston_scene/trivia/7-questions-christmas-music-edition/article_ab3c4346-e677-4798-bba8-7c592fb28597.html"
+        },
+        {
+          "title": "Quiz: How Quickly Can You Finish These Christmas Song Lyrics?",
+          "url": "https://www.mentalfloss.com/quizzes/music/can-you-finish-christmas-song-lyrics"
+        }
+      ]
+    },
+    {
+      "title": "girish kathpalia",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Thought of killing ourselves: Delhi HC Justice Girish Kathpalia slams Collegium for superseding him twice",
+          "url": "https://www.barandbench.com/news/thought-of-killing-ourselves-delhi-hc-justice-girish-kathpalia-slams-collegium-for-superseding-him-twice"
+        },
+        {
+          "title": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing...",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/justice-girish-kathpalia-mounts-scathing-criticism-of-collegium-in-farewell-address-563968"
+        },
+        {
+          "title": "'We thought of killing ourselves': Retiring Delhi High Court judge says 'I am here despite Collegium system’, slams opaque elevation process",
+          "url": "https://www.deccanherald.com/india/we-thought-of-killing-ourselves-retiring-delhi-high-court-judge-says-i-am-here-despite-collegium-system-slams-opaque-elevation-process-4266586"
+        }
+      ]
+    },
+    {
+      "title": "t20 match",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Punjab Under-23s vs Tamil Nadu Under-23s at Trivandrum, Men's U23 State A Trophy Elite T20, Final, 23 Dec 2026",
+          "url": "https://www.bcci.tv/matches/a00d0016-e8fa-4800-8de4-ed319f72ef6f/punjab-under-23s-vs-tamil-nadu-under-23s"
+        },
+        {
+          "title": "Punjab wins men’s under-23 title",
+          "url": "https://www.thehindu.com/sport/cricket/punjab-wins-mens-under-23-title/article71849362.ece"
+        },
+        {
+          "title": "Punjab beat TN to lift U-23 Elite Trophy",
+          "url": "https://www.tribuneindia.com/news/sports/punjab-beat-tn-to-lift-u-23-elite-trophy/"
+        }
+      ]
+    },
+    {
+      "title": "city",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Tamil Nadu: Plan afoot to shore up supply of potable water by 1,008 MLD",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/24/tamil-nadu-plan-afoot-to-shore-up-supply-of-potable-water-by-1008-mld"
+        },
+        {
+          "title": "After seven years, Chennai Metrowater revives agricultural well plan to augment city supply",
+          "url": "https://www.thehindu.com/news/cities/chennai/after-seven-years-chennai-metrowater-revives-agricultural-well-plan-to-augment-city-supply/article71852639.ece"
+        },
+        {
+          "title": "As groundwater runs dry, Chennai braces for a harsh summer of tankers",
+          "url": "https://www.deccanherald.com/india/tamil-nadu/as-groundwater-runs-dry-chennai-braces-for-a-harsh-summer-of-tankers-4264150"
         }
       ]
     }
