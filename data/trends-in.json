@@ -2,11 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T19:41:55.337948+00:00",
+  "fetched_at": "2026-12-24T20:37:53.052604+00:00",
   "trends": [
     {
+      "title": "srinagar weather",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Kashmir authorities urge people to avoid unnecessary travel amid snowfall forecast",
+          "url": "https://www.telegraphindia.com/india/kashmir-authorities-urge-people-to-avoid-unnecessary-travel-amid-snowfall-forecast/cid/2196003"
+        },
+        {
+          "title": "Fresh rain, snow likely in Kashmir",
+          "url": "https://theprint.in/india/fresh-rain-snow-likely-in-kashmir/3135345/"
+        },
+        {
+          "title": "Chillai Kalan Tightens Grip As J&K Braces For Snowfall This Week, Gulmarg Freezes At -5.8°C, Pahalgam Slips Below Zero",
+          "url": "https://www.dailyexcelsior.com/chillai-kalan-tightens-grip-as-jk-braces-for-snowfall-this-week-gulmarg-freezes-at-5-8c-pahalgam-slips-below-zero/"
+        }
+      ]
+    },
+    {
+      "title": "sydney sweeney",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "Sydney Sweeney’s 110-Minute Hulu Western Thriller Is a Streaming Must-Watch",
+          "url": "https://collider.com/sydney-sweeney-western-thriller-americana-hulu-streaming-december-2026/"
+        },
+        {
+          "title": "Sydney Sweeney Thriller Streaming: Where to Watch Nocturne, The Housemaid and Americana",
+          "url": "https://www.bbntimes.com/society/sydney-sweeney-thriller-streaming-where-to-watch"
+        },
+        {
+          "title": "Sydney Sweeney's (Very) R-Rated 90-Minute Thriller Flop Lands New Streaming Home",
+          "url": "https://movieweb.com/nocturne-sydney-sweeney-hbo-max-stream-january-2027/"
+        }
+      ]
+    },
+    {
+      "title": "instagram story",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 11:50:00 -0800",
+      "news": [
+        {
+          "title": "Cowboys WR George Pickens posts on his social media: 'Everyone needs a scapegoat'",
+          "url": "https://sports.yahoo.com/nfl/article/cowboys-wr-george-pickens-posts-on-his-social-media-everyone-needs-a-scapegoat-222337223.html"
+        },
+        {
+          "title": "Stephen Jones addresses decision on George Pickens at outset of Cowboys vs. Rams",
+          "url": "https://www.dallascowboys.com/news/stephen-jones-addresses-decision-to-sit-george-pickens-at-outset-of-cowboys-vs-rams"
+        },
+        {
+          "title": "Cowboys' George Pickens Posts Cryptic IG Story Video, 'Everyone Needs a Scapegoat'",
+          "url": "https://bleacherreport.com/articles/25548504-cowboys-george-pickens-posts-cryptic-ig-story-video-everyone-needs-scapegoat"
+        }
+      ]
+    },
+    {
+      "title": "gavaskar",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 11:40:00 -0800",
+      "news": [
+        {
+          "title": "‘When Sunny bhai was there, he was the dictator’: Gavaskar’s former teammate defends Gambhir’s Christchurch remarks",
+          "url": "https://www.telegraphindia.com/sports/cricket/gavaskar-was-a-dictator-former-indian-batter-backs-gambhirs-outburst-against-critics/cid/2195953"
+        },
+        {
+          "title": "'Gavaskar was a dictator, Gambhir can't please 1.4 billion people': Ashok Malhotra defends India's coach",
+          "url": "https://www.deccanherald.com/sports/cricket/gavaskar-was-a-dictator-gambhir-cant-please-14-billion-people-ashok-malhotra-defends-indian-coach-4266250"
+        },
+        {
+          "title": "‘Just stupid’: Kirti Azad slams Ashok Malhotra over ‘dictator’ remark on Sunil Gavaskar",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/just-stupid-kirti-azad-slams-ashok-malhotra-over-dictator-remark-on-sunil-gavaskar/articleshow/137016031.cms"
+        }
+      ]
+    },
+    {
+      "title": "bank of india",
+      "traffic": "500+",
+      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Bank of India temporarily suspends digital banking services amid cyberattack threats",
+          "url": "https://www.telegraphindia.com/business/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats/cid/2195999"
+        },
+        {
+          "title": "BOI temporarily halts digital fund transfers after cyber incident; SBI Life reports security event",
+          "url": "https://www.newindianexpress.com/business/2026/Dec/24/boi-temporarily-halts-digital-fund-transfers-after-cyber-incident-sbi-life-reports-security-event"
+        },
+        {
+          "title": "Bank of India suspends digital banking services amid cyberattack attempts",
+          "url": "https://psuwatch.com/newsupdates/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts"
+        }
+      ]
+    },
+    {
+      "title": "karan johar",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Karan Johar threatens fresh legal action if CarryMinati mocks his feminine side again",
+          "url": "https://www.telegraphindia.com/entertainment/karan-johar-threatens-fresh-legal-action-if-carryminati-mocks-his-feminine-side-again/cid/2195927"
+        },
+        {
+          "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/"
+        },
+        {
+          "title": "Karan Johar Reveals Why He Threw Lawsuit at Carryminati: ‘You are Making Fun of My Effeminate Side’",
+          "url": "https://www.mensxp.com/entertainment/celebrities/187440-karan-johar-reveals-why-he-threw-lawsuit-at-carryminati-you-are-making-fun-of-my-effeminate-side.html?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVmZGlkFlFLLzESO7HbkLiirVpxooiAlit01IpzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEfqJR2UQCwxZq-DvPg05OOWqCUHk1v43Na4i2irlDr2d-S0XnYHWybVGWhoBI_aem_PhZ4IOAYUKnuoN7BI_1-3Q"
+        }
+      ]
+    },
+    {
+      "title": "christmas carols",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Kate Middleton Gets ‘into the Christmas Spirit’ with Festive Wreath Making",
+          "url": "https://people.com/kate-middleton-gets-into-christmas-spirit-festive-wreath-making-12413162"
+        },
+        {
+          "title": "How to watch 'Royal Carols: Together at Christmas' 2026 online — stream for free",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/watch-royal-carols-together-christmas-170000269.html"
+        },
+        {
+          "title": "I attended Kate Middleton’s Together at Christmas concert – here’s what you don’t see on TV",
+          "url": "https://www.womanandhome.com/life/royal-news/kate-middleton-tac-joyful/"
+        }
+      ]
+    },
+    {
+      "title": "sec",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Miami named a potential landing spot for SEC OT ranked ahead of Jackson Cantwell",
+          "url": "https://caneswarning.com/miami-named-a-potential-landing-spot-for-sec-ot-ranked-ahead-of-jackson-cantwell"
+        },
+        {
+          "title": "How Connor Howes' Departure Changes Pete Golding's Transfer Portal Priorities",
+          "url": "https://sports.yahoo.com/college-football/articles/connor-howes-departure-changes-pete-223001186.html"
+        },
+        {
+          "title": "5 Landing Spots to Watch for Transfer OT Connor Howes",
+          "url": "https://mikefarrellsports.com/college/5-landing-spots-to-watch-for-transfer-ot-connor-howes/"
+        }
+      ]
+    },
+    {
+      "title": "merry christmas wishes 2026",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "Christians worldwide share faith and joy on Christmas: See the moment",
+          "url": "https://www.usatoday.com/picture-gallery/news/world/2026/12/24/christians-celebrate-christmas/93374122007/"
+        },
+        {
+          "title": "Christians around the world get into festive mood on Christmas Eve",
+          "url": "https://www.timesofisrael.com/christians-around-the-world-get-into-festive-mood-on-christmas-eve/"
+        },
+        {
+          "title": "Christmas Captions 2026: Short, Cute, Funny & Aesthetic Captions for Merry Christmas",
+          "url": "https://www.jagranjosh.com/articles/christmas-captions-2026-short-cute-funny-aesthetic-captions-for-merry-christmas-1800021061-1"
+        }
+      ]
+    },
+    {
       "title": "shimla weather",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published_at": "Thu, 24 Dec 2026 11:20:00 -0800",
       "news": [
         {
@@ -20,177 +191,6 @@
         {
           "title": "Planning a Christmas long weekend in Himachal? IMD forecasts heavy rain & snowfall across the hill state;",
           "url": "https://m.economictimes.com/news/new-updates/planning-a-christmas-long-weekend-in-himachal-imd-forecasts-heavy-rain-and-snowfall-across-the-hill-state-manali-kufri-and-narkanda-may-get-a-white-christmas/articleshow/136983457.cms"
-        }
-      ]
-    },
-    {
-      "title": "ক্রিসমাস",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "বড়দিনের আগে ঘর সাজাতে পারেননি, খুদের আবদার রাখতে শেষ মুহূর্তে কী করবেন?",
-          "url": "https://www.anandabazar.com/lifestyle/home-decor/quick-christmas-room-decoration-last-minute-ideas-for-kids-dgtl/cid/1735222"
-        },
-        {
-          "title": "বছর শেষে বড়দিনের উদযাপনে থাক ভারতীয় ঐতিহ্যের ছোঁয়া! একেবারে দেশী স্টাইলে সাজিয়ে তুলুন ক্রিসমাস ট্রি",
-          "url": "https://www.aajkaal.in/lifestyle/decorate-your-christmas-tree-in-desi-style-this-christmas-525092"
-        },
-        {
-          "title": "বড়দিনে ঘর সাজাতে চান নতুনভাবে? অল্প খরচে অনলাইনে কিনে নিন নজরকাড়া ৫টি ক্রিসমাস ডেকরেশন সামগ্রী",
-          "url": "https://www.khaboronline.com/shopping/christmas-home-decoration-items-online-shopping/"
-        }
-      ]
-    },
-    {
-      "title": "instagram video",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Amanda Bynes Seen With Apparent Nitrous Oxide Canister in New Video",
-          "url": "https://www.tmz.com/2026/12/22/amanda-bynes-spotted-with-alleged-nitrous-oxide-canister/"
-        },
-        {
-          "title": "Amanda Bynes sparks concern with Instagram return after denying nitrous oxide use",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/amanda-bynes-sparks-concern-instagram-164847989.html"
-        },
-        {
-          "title": "Amanda Bynes speaks out amid photos of actress with canister",
-          "url": "https://ew.com/amanda-bynes-speaks-out-amid-photos-with-canister-12410375"
-        }
-      ]
-    },
-    {
-      "title": "vrushakarma ott release",
-      "traffic": "100+",
-      "published_at": "Thu, 24 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Vrushakarma OTT Release: Plot; When, Where To Watch Naga Chaitanya's Supernatural Thriller?",
-          "url": "https://www.ndtvprofit.com/entertainment/cinema-tollywood-movie-vrushakarma-ott-release-date-time-where-to-watch-naga-chaitanya-telugu-film-online-streaming-zee5-12498067"
-        },
-        {
-          "title": "Vrushakarma Worldwide Box Office: Surpasses Lifetime Of Venkatesh Daggubati's Aadarsha Kutumbam House No. 47",
-          "url": "https://www.koimoi.com/box-office/vrushakarma-worldwide-box-office-surpasses-lifetime-of-venkatesh-daggubatis-aadarsha-kutumbam-house-no-47/"
-        },
-        {
-          "title": "'Vrushakarma' box office collection day 20: Naga Chaitanya Akkineni starrer reaches Rs. 75.12 cr worldwid",
-          "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-box-office-collection-day-20-naga-chaitanya-akkineni-starrer-reaches-rs-75-12-cr-worldwide-karthik-varma-dandu-directorial-holds-steady-in-week-3/articleshow/136999577.cms"
-        }
-      ]
-    },
-    {
-      "title": "tanmay bhat",
-      "traffic": "100+",
-      "published_at": "Thu, 24 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "Tanmay Bhat Apologises To Medha Shankr After His Koffee With Karan Remark",
-          "url": "https://www.ndtv.com/entertainment/tanmay-bhat-apologises-to-medha-shankr-after-his-koffee-with-karan-remark-12508575"
-        },
-        {
-          "title": "SIT files 1,220-page chargesheet in Shiv Sena (UBT) leader Pradeep Purnekar murder case Maharashtra`s Thane",
-          "url": "https://www.mid-day.com/text-shots/sit-files-1220-page-chargesheet-in-shiv-sena-ubt-leader-pradeep-purnekar-murder-case-maharashtras-thane-23665421"
-        },
-        {
-          "title": "Tanmay Bhat apologises to Medha Shankr after naming her in Koffee With Karan 9 rapid-fire round; 12th Fail actress REACTS!",
-          "url": "https://www.bollywoodhungama.com/news/features/tanmay-bhat-apologises-to-medha-shankr-after-naming-her-in-koffee-with-karan-9-rapid-fire-round-12th-fail-actress-reacts/"
-        }
-      ]
-    },
-    {
-      "title": "grinch",
-      "traffic": "100+",
-      "published_at": "Thu, 24 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States",
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states"
-        },
-        {
-          "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees",
-          "url": "https://apnews.com/article/somali-refugee-deportation-trump-lawsuit-2df3232a2da86bcb67853ff020ecdc5f"
-        },
-        {
-          "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-          "url": "https://www.reuters.com/world/us-judge-temporarily-blocks-trump-effort-deport-somali-refugees-2026-12-23/"
-        }
-      ]
-    },
-    {
-      "title": "25",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "24 दिसंबर 2026 का राशिफल: पौष प्रतिपदा पर कुंभ-मीन को करियर में लाभ, वृश्चिक को आर्थिक लाभ; जानें आपके लिए",
-          "url": "https://www.indiatv.in/rashifal/24-december-2026-ka-rashifal-guruwar-today-thursday-horoscope-daily-rashifal-mesh-se-lekar-meen-all-12-zodiac-sign-in-hindi-2026-12-24-1261163"
-        },
-        {
-          "title": "Aaj ka Rashifal 24 दिसंबर 2026: धनु राशि वाले किसी को पैसा उधार न दें, जानें आज क्या कहती है आपकी राशि",
-          "url": "https://www.aajtak.in/religion/rashiphal/story/aaj-ka-rashifal-24-december-2026-mesh-to-meen-guruvaar-rashi-daily-horoscope-today-in-hindi-dskc-2728885-2026-12-24"
-        },
-        {
-          "title": "Aaj Ka Tarot Rashifal, 25 December 2026: मेष के लिए विदेश में अवसर, कर्क के साथ होगा विश्वासघात, वृश्चिक का...",
-          "url": "https://hindi.news18.com/astro/daily-horoscope-aaj-ka-tarot-rashifal-25-december-2026-aries-cancer-scorpio-sagittarius-check-all-12-zodiac-signs-tarot-card-prediction-11082226.html"
-        }
-      ]
-    },
-    {
-      "title": "christmas card",
-      "traffic": "100+",
-      "published_at": "Thu, 24 Dec 2026 10:50:00 -0800",
-      "news": [
-        {
-          "title": "Kate Middleton’s New Family Christmas Photos Include a Sweet Moment With Princess Charlotte",
-          "url": "https://www.elle.com/culture/celebrities/a74752427/kate-middleton-prince-william-2026-family-christmas-photos/"
-        },
-        {
-          "title": "Princess Charlotte, 11, Shows Off Elegant Manicure in Family Christmas Card",
-          "url": "https://www.instyle.com/princess-charlotte-pink-manicure-christmas-card-12406773"
-        },
-        {
-          "title": "The Prince and Princess of Wales share six new family portraits for a different kind of Christmas card",
-          "url": "https://www.harpersbazaar.com/uk/culture/entertainment/a74757274/prince-william-kate-middleton-2026-holiday-card-six-new-family-photos/"
-        }
-      ]
-    },
-    {
-      "title": "dev",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "‘Drugs are the biggest pollutants of social environment’: Maharashtra Governor Jishnu Dev Varma warns youth against addiction",
-          "url": "https://www.deccanherald.com/india/maharashtra/drugs-are-the-biggest-pollutants-of-social-environment-maharashtra-governor-jishnu-dev-varma-warns-youth-against-addiction-4266841"
-        },
-        {
-          "title": "Maharashtra Governor Jishnu Dev Varma Leads Meditation Session, Drug-Free Pledge At Yuva Manthan 2026 In",
-          "url": "https://www.freepressjournal.in/mumbai/maharashtra-governor-jishnu-dev-varma-leads-meditation-session-drug-free-pledge-at-yuva-manthan-2026-in-panvel"
-        },
-        {
-          "title": "23.12.2026: Governor presides over the ‘Nasha Mukt Bharat Abhiyan’ at the Children’s Welfare Centre, Versova",
-          "url": "https://lokbhavan.maharashtra.gov.in/en/gallery/23-12-2026-governor-presides-over-the-nasha-mukt-bharat-abhiyan-at-the-childrens-welfare-centre-versova/"
-        }
-      ]
-    },
-    {
-      "title": "today",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "Mega Medicover deal raises political questions",
-          "url": "https://telanganatoday.com/medicover-takeover-raises-political-questions"
-        },
-        {
-          "title": "Taurus Horoscope Today: December 24, 2026",
-          "url": "https://www.vogue.in/content/taurus-horoscope-today-december-24-2026"
-        },
-        {
-          "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 24, 2026",
-          "url": "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-24-december-2026/18099345"
         }
       ]
     }
