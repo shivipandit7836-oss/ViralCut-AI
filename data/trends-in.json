@@ -2,24 +2,81 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T16:45:35.969483+00:00",
+  "fetched_at": "2026-12-24T17:39:21.244963+00:00",
   "trends": [
     {
-      "title": "kusal mendis",
-      "traffic": "20000+",
-      "published_at": "Thu, 24 Dec 2026 08:30:00 -0800",
+      "title": "शाओमी",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 09:00:00 -0800",
       "news": [
         {
-          "title": "India vs Sri Lanka 2nd T20I: SL win toss, opt to bowl",
-          "url": "https://www.thehindu.com/sport/cricket/india-sri-lanka-second-mens-t20i-cuttack-december-24-2026/article71853807.ece"
+          "title": "Smart TV 55 Inch: सबसे सस्ते स्मार्ट TV, मिलेगा 55 इंच का साइज, 4K और Wifi का सपोर्ट",
+          "url": "https://www.aajtak.in/technology/tech-news/photo/top-5-smart-tv-55-inch-tv-flipkart-amazon-ttecr-2728800-2026-12-24"
         },
         {
-          "title": "‘No moral right to watch match when fans are deprived’: Cuttack mayor refuses pass",
-          "url": "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/24/no-moral-right-to-watch-match-when-fans-are-deprived-cuttack-mayor-refuses-pass"
+          "title": "Xiaomi 55-Inch TV With Dolby Vision | डॉल्बी विज़न वाले शाओमी 55-इंच टीवी",
+          "url": "https://www.jagran.com/smart-choice/gadget-zone/xiaomi-55-inch-tvs-with-dolby-vision-sharp-4k-visuals-and-smart-watching-9519"
         },
         {
-          "title": "'Devine blessings before big clash': Netizens react to Cuttack pitch puja ahead of IND-SL T20I",
-          "url": "https://www.ap7am.com/en/142134/devine-blessings-before-big-clash-netizens-react-to-cuttack-pitch-puja-ahead-of-ind-sl-t20i"
+          "title": "₹40 हजार से शुरू: 65-इंच QLED Smart TV | फैमिली के लिए बेस्ट",
+          "url": "https://www.prabhatkhabar.com/technology/cheapest-65-inch-4k-qled-smart-tv-in-india-price-features"
+        }
+      ]
+    },
+    {
+      "title": "player",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "Eagles vs. Texans Injury Report: Saquon Barkley and Jalen Carter Status",
+          "url": "https://news.bet365.com/en-us/article/eagles-vs-texans-injury-report/2026122415255720704"
+        },
+        {
+          "title": "Best bets for Thursday Night Football: NFL Week 16 Christmas Eve 2026",
+          "url": "https://sports.yahoo.com/betting/articles/best-bets-thursday-night-football-150000431.html"
+        },
+        {
+          "title": "Polymarket Promo Code WCPVIP: Get Up to $70 Bonus for Texans vs. Eagles (Dec. 24)",
+          "url": "https://washingtoncitypaper.com/article/800305/polymarket-promo-code-wcpvip-70-bonus-texans-vs-eagles-december-24-2026/"
+        }
+      ]
+    },
+    {
+      "title": "वरुण चक्रवर्ती",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "वनडे टीम में वापसी के लिए बेताब हैं वरुण चक्रवर्ती, विश्व कप 2027 के स्क्वाड में बनाना चाहते हैं जगह",
+          "url": "https://www.jagran.com/cricket/apni-baat-varun-chakravarthy-leans-on-vijay-hazare-for-odi-return-world-cup-2027-40478966.html"
+        },
+        {
+          "title": "पिछले छह महीने के ‘अजीब दौर’ के बाद चक्रवर्ती की नजरें वनडे विश्व कप खेलने पर",
+          "url": "https://hindi.theprint.in/sports/after-a-strange-phase-of-the-last-six-months-chakravarthy-is-eyeing-the-odi-world-cup/1101457/"
+        },
+        {
+          "title": "उंगली टूटी फिर पैर पर चढ़ा प्लास्टर, तमाम चोटों के बाद चैंपियन जैसी वापसी, अब नजरें 2027 वर्ल्ड कप पर",
+          "url": "https://hindi.news18.com/cricket/team-india-mystery-spinner-varun-chakaravarthy-who-aspires-to-play-next-years-odi-world-cup-and-is-putting-his-body-through-the-rigours-of-domestic-cricket-to-stake-his-claim-ws-n-11079391.html"
+        }
+      ]
+    },
+    {
+      "title": "bhukamp",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "हिमाचल में महसूस किए भूकंप के तेज झटके, चंडीगढ़-मोहाली में भी डोली धरती; दहशत के बीच घरों से बाहर निकले लोग - strong earthquake tremors felt across himachal people rushed out of their homes injured casualty",
+          "url": "https://www.jagran.com/himachal-pradesh/kangra-strong-earthquake-tremors-felt-across-himachal-people-rushed-out-of-their-homes-injured-casualty-40480161.html"
+        },
+        {
+          "title": "पंजाब-चंडीगढ़ में भूकंप के झटके: हिमाचल के कांगड़ा में भी हिली धरती, लोग घरों से बाहर निकले",
+          "url": "https://www.bhaskar.com/local/chandigarh/news/himachal-kangra-punjab-chandigarh-earthquake-updates-tremors-140088647.html"
+        },
+        {
+          "title": "पंजाब-चंडीगढ़ में डोली धरती: महसूस किए गए भूंकप के झटके, घरों से बाहर निकले लोग",
+          "url": "https://www.amarujala.com/punjab/chandigarh-punjab/earthquake-tremors-felt-in-punjab-and-chandigarh-2026-12-24"
         }
       ]
     },
@@ -63,20 +120,20 @@
     },
     {
       "title": "earthquakes today",
-      "traffic": "200+",
+      "traffic": "500+",
       "published_at": "Thu, 24 Dec 2026 08:20:00 -0800",
       "news": [
         {
-          "title": "Magnitude 2.4 earthquake shakes Hudson Valley early Wednesday",
-          "url": "https://gothamist.com/news/magnitude-24-earthquake-shakes-hudson-valley-early-wednesday"
+          "title": "Did you feel it? Small earthquake reported in New York's Rockland County",
+          "url": "https://www.nbcnewyork.com/westchester/new-york-earthquake-reported-rockland-westchester/6587925/"
         },
         {
           "title": "Earthquake's Impact Felt In CT: Did You Feel It?",
           "url": "https://patch.com/connecticut/across-ct/earthquakes-impact-felt-ct-did-you-feel-it"
         },
         {
-          "title": "Nyack earthquake reveals previously unknown fault line",
-          "url": "https://abc7ny.com/post/magnitude-24-earthquake-strikes-nyack-rockland-county-ny/20190323/"
+          "title": "Magnitude 2.4 earthquake shakes Hudson Valley early Wednesday",
+          "url": "https://gothamist.com/news/magnitude-24-earthquake-shakes-hudson-valley-early-wednesday"
         }
       ]
     },
@@ -101,96 +158,39 @@
     },
     {
       "title": "top instagram live views in india",
-      "traffic": "5000+",
+      "traffic": "10000+",
       "published_at": "Thu, 24 Dec 2026 08:10:00 -0800",
       "news": [
         {
-          "title": "Bigg Boss 20's 2nd Runner-Up ScoutOP Sets New Record With Over 1 Million Instagram Live Viewers",
-          "url": "https://www.ndtv.com/entertainment/bigg-boss-20s-2nd-runner-up-scoutop-sets-new-record-with-over-1-million-instagram-live-viewers-12506906"
+          "title": "How ScoutOP lost Bigg Boss 20, yet shattered BTS and Elvish Yadav’s Instagram Live records overnight",
+          "url": "https://www.indulgexpress.com/entertainment/ott/2026/Dec/24/how-scoutop-lost-bigg-boss-20-yet-shattered-bts-and-elvish-yadavs-instagram-live-records-overnight"
         },
         {
-          "title": "Bigg Boss’s ScoutOp said to have beaten BTS in Live Insta record as fans welcome his return from reality s",
-          "url": "https://m.economictimes.com/entertainment/ott/bigg-bosss-scoutop-said-to-have-beaten-bts-in-live-insta-record-as-fans-welcome-his-return-from-reality-show/articleshow/137001133.cms"
+          "title": "Scout OP Creates Instagram Record, Hits 3.2 Million Broadcast Members and Over 1 Million Live Viewers",
+          "url": "https://punjabimania.com/post/scout-op-creates-instagram-record-hits-32-million-broadcast-members-and-over-1-million-live-viewers"
         },
         {
-          "title": "Bigg Boss 20’s ScoutOP breaks Asian Instagram Live record with 1.29 million viewers; surpasses BTS’ V and",
-          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20s-scoutop-breaks-asian-instagram-live-record-with-1-29-million-viewers-surpasses-bts-v-and-jungkook/articleshow/137001405.cms"
+          "title": "Qazi Touqeer’s Instagram Live Draws 1.4 Million Concurrent Viewers",
+          "url": "https://kashmirlife.net/qazi-touqeers-instagram-live-draws-1-4-million-concurrent-viewers-466930/"
         }
       ]
     },
     {
       "title": "janith liyanage",
-      "traffic": "10000+",
+      "traffic": "20000+",
       "published_at": "Thu, 24 Dec 2026 08:00:00 -0800",
       "news": [
         {
-          "title": "India vs Sri Lanka 2026 - 3rd ODI",
-          "url": "https://www.bcci.tv/photos/india-vs-sri-lanka-2026-3rd-odi"
+          "title": "Tilak Varmas Lightning-Fast Throw Sends Janith Liyanage Packing For A Golden Duck | VIDEO",
+          "url": "https://www.freepressjournal.in/sports/tilak-varmas-lightning-fast-throw-sends-janith-liyanage-packing-for-a-golden-duck-video"
         },
         {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/151635/player/9311/bowling?inningsId=1"
+          "title": "Cricbuzz Live: SL opt to bowl first | India unchanged",
+          "url": "https://www.cricbuzz.com/cricket-videos/226008/cricbuzz-live-sl-opt-to-bowl-first-india-unchanged"
         },
         {
-          "title": "‘He reads conditions like a professor’: Irfan Pathan praises Jasprit Bumrah",
-          "url": "https://indianexpress.com/article/sports/cricket/irfan-pathan-praise-jasprit-bumrah-professor-india-sri-lanka-11012854/"
-        }
-      ]
-    },
-    {
-      "title": "trabzonspor vs sebat gençlikspor",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 08:00:00 -0800",
-      "news": [
-        {
-          "title": "Trabzonspor'da Onana izinli, bu sezon ilk defa forma giyecek!",
-          "url": "https://www.61saat.com/trabzonsporda-onana-izinli-bu-sezon-ilk-defa-forma-giyecek"
-        },
-        {
-          "title": "Ve Thomas Reis'tan Richarlison için ilk açıklama geldi! Transfer sorusuna yanıt",
-          "url": "https://www.ntvspor.net/futbol/galeri-ve-thomas-reistan-richarlison-icin-ilk-aciklama-geldi-transfer-sorusuna-yanit-435334"
-        },
-        {
-          "title": "Sebat Spor'da Ekrem Terzi Trabzonspor maçı öncesi konuştu: İnşallah iyi olan kazanır! | İZLE",
-          "url": "https://www.fotomac.com.tr/turkiye-kupasi/2026/12/24/sebat-sporda-ekrem-terzi-trabzonspor-maci-oncesi-konustu-insallah-iyi-olan-kazanir-izle"
-        }
-      ]
-    },
-    {
-      "title": "qazi touqeer live instagram views",
-      "traffic": "2000+",
-      "published_at": "Thu, 24 Dec 2026 07:50:00 -0800",
-      "news": [
-        {
-          "title": "\"He treats me like a bachcha...unhone mujhse phone pe aadha ghanta baat kari\": Qazi urges people not to misinterpret Salman Khan's 'gaana-waana' remark",
-          "url": "https://www.aninews.in/news/entertainment/bollywood/he-treats-me-like-a-bachchaunhone-mujhse-phone-pe-aadha-ghanta-baat-kari-qazi-urges-people-not-to-misinterpret-salman-khans-gaana-waana-remark20261224202418/"
-        },
-        {
-          "title": "BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/bjp-blames-omar-abdullahs-tweet-for-qazi-touqueers-loss-in-reality-tv-show/article71842484.ece"
-        },
-        {
-          "title": "Did ‘Bigg Boss 20’ runner-up Qazi Touqeer sense ‘something fishy’ before winner announcement?",
-          "url": "https://www.telegraphindia.com/entertainment/did-bigg-boss-20-runner-up-qazi-touqeer-sense-something-fishy-before-winner-announcement/cid/2195556"
-        }
-      ]
-    },
-    {
-      "title": "masaba gupta",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 07:50:00 -0800",
-      "news": [
-        {
-          "title": "Stay Curious, Keep Experimenting: Masaba Gupta on Her Evolving Design Language",
-          "url": "https://www.deccanchronicle.com/lifestyle/fashion-beauty/masaba-guptas-indian-caribbean-roots-take-centre-stage-at-the-blenders-pride-fashion-tour-2026-2017093"
-        },
-        {
-          "title": "Video | Masaba Fashion Show | Neena Gupta Wears What She Wants! Masaba on Her Mom’s Fearless Fashion",
-          "url": "https://www.ndtv.com/video/masaba-fashion-show-neena-gupta-wears-what-she-wants-masaba-on-her-mom-s-fearless-fashion-1213697"
-        },
-        {
-          "title": "Ananya Panday Gives Bridal Dressing A New Meaning",
-          "url": "https://www.rediff.com/getahead/report/ananya-panday-gives-bridal-dressing-a-new-meaning/20261221.htm"
+          "title": "Playing XI - IND vs SL 2nd T20I | Sri Lanka tour of India Squad",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/match-playing-xi"
         }
       ]
     }
