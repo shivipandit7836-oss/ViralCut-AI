@@ -2,195 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T17:39:21.244963+00:00",
+  "fetched_at": "2026-12-24T18:42:26.634547+00:00",
   "trends": [
     {
-      "title": "शाओमी",
+      "title": "happy christmas day",
       "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 10:20:00 -0800",
+      "news": [
+        {
+          "title": "Why the King's Christmas message is coming from Highgrove this year",
+          "url": "https://www.bbc.com/news/articles/c3x22ller1dno"
+        },
+        {
+          "title": "King Charles Stars in New Photo from Private Home Before Key Christmas Speech",
+          "url": "https://people.com/king-charles-stars-new-photo-private-home-christmas-speech-12410665"
+        },
+        {
+          "title": "Details of King Charles's Christmas broadcast revealed - as he offers rare glimpse into his private home",
+          "url": "https://news.sky.com/story/details-of-king-charless-christmas-broadcast-revealed-as-he-offers-rare-glimpse-into-his-private-home-13627115"
+        }
+      ]
+    },
+    {
+      "title": "once upon a time in hollywood",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 10:20:00 -0800",
+      "news": [
+        {
+          "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+          "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film"
+        },
+        {
+          "title": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth: the ‘AI’ wagon shot is different on Netflix",
+          "url": "https://www.imdb.com/news/ni66166032/?ref_=nmnw_art_perm"
+        }
+      ]
+    },
+    {
+      "title": "sandeep reddy vanga",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 10:20:00 -0800",
+      "news": [
+        {
+          "title": "Dear Naseeruddin Shah, patriotism is not a cinematic sin",
+          "url": "https://indianexpress.com/article/opinion/columns/dear-naseeruddin-shah-patriotism-is-not-a-cinematic-sin-11019775/"
+        },
+        {
+          "title": "Rakesh Bedi Questions Naseeruddin Shah’s Dhurandhar Criticism, Cites ‘You Also Did The Dirty Picture’ Jibe",
+          "url": "https://www.news18.com/movies/bollywood/rakesh-bedi-questions-naseeruddin-shahs-dhurandhar-criticism-cites-you-also-did-the-dirty-picture-jibe-ws-klt-10482151.html"
+        },
+        {
+          "title": "Sandeep Reddy Vanga takes a dig at ‘attention-seeking actors’, says everyone wants to enter the Grand Prix",
+          "url": "https://telanganatoday.com/sandeep-reddy-vanga-takes-a-dig-at-attention-seeking-actors-says-everyone-wants-to-enter-the-grand-prix"
+        }
+      ]
+    },
+    {
+      "title": "ozempic",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "Tamannaah Bhatia Breaks Silence On Ozempic Rumours, \"A Woman's Body Is Constantly Changing\"",
+          "url": "https://www.ndtv.com/lifestyle/tamannaah-bhatia-breaks-silence-on-ozempic-rumours-a-womans-body-is-constantly-changing-12494199"
+        },
+        {
+          "title": "Clearing the air on rumours",
+          "url": "https://bangaloremirror.indiatimes.com/entertainment/bollywood/ahaan-and-aneet-to-reunite-for-satranga-in-2027/articleshow/136936544.cms"
+        },
+        {
+          "title": "'Sindhi heritage, curves going anywhere'; Tamannaah Bhatia responds to new makeover - CINEMA - CINE NEWS",
+          "url": "https://www.keralakaumudi.com/en/cinema/cine-news/tamannah-bhatia-about-curves-body-shape-1840001"
+        }
+      ]
+    },
+    {
+      "title": "turkish cup",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "TV'de bugünkü maç programı ve saatleri 24 Aralık Perşembe || Bu akşam maç var mı? Bugün hangi maçlar var, kimin maçı var, saat kaçta?",
+          "url": "https://www.hurriyet.com.tr/sporarena/galeri-mac-programi-24-aralik-2026-bugun-hangi-maclar-var-kimin-maci-var-saat-kacta-43425411"
+        },
+        {
+          "title": "GÜNÜN MAÇLARI 24 ARALIK 2026: Bugünkü Maçlar Neler? Beşiktaş ve Trabzonspor ZTK Maçları Hangi Kanalda, Saat Kaçta? 24 Aralık Perşembe Günün Maçları",
+          "url": "https://radyodurak.net/haberler/gunun-maclari-24-aralik-2026-bugunku-maclar-neler-besiktas-ve-trabzonspor-ztk-maclari-hangi-kanalda-saat-kacta-24-aralik"
+        },
+        {
+          "title": "Türkiye Kupası'nda dünün sonuçları ve bugünün programı",
+          "url": "https://www.birgun.net/haber/turkiye-kupasi-nda-dunun-sonuclari-ve-bugunun-programi-753777"
+        }
+      ]
+    },
+    {
+      "title": "beşiktaş vs eskişehirspor",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 09:50:00 -0800",
+      "news": [
+        {
+          "title": "Eskişehirspor taraftarından İstanbul’da tribün şovu",
+          "url": "https://www.haber26.com.tr/spor/eskisehirspor-taraftarindan-istanbul-da-tribun-sovu"
+        },
+        {
+          "title": "Beşiktaş, Kartal Kayra Yılmaz ile 1-0 öne geçti!",
+          "url": "https://www.fotomac.com.tr/turkiye-kupasi/2026/12/24/besiktas-kartal-kayra-yilmaz-ile-1-0-one-gecti"
+        },
+        {
+          "title": "Vincenzo Italiano: \"Üç kulvar da bizim için önemli\"",
+          "url": "https://www.ntvspor.net/futbol/vincenzo-italiano-uc-kulvar-da-bizim-icin-onemli-435340"
+        }
+      ]
+    },
+    {
+      "title": "india national cricket team vs sri lanka national cricket team",
+      "traffic": "500000+",
+      "published_at": "Thu, 24 Dec 2026 09:40:00 -0800",
+      "news": [
+        {
+          "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108"
+        },
+        {
+          "title": "India vs Sri Lanka, 3rd T20I: Preview",
+          "url": "http://www.cricbuzz.com/cricket-videos/226174/india-vs-sri-lanka-3rd-t20i-preview"
+        },
+        {
+          "title": "Chance for India to seal series with Axar Patel threat on sluggish Cuttack surface",
+          "url": "https://www.telegraphindia.com/sports/india-look-to-clinch-t20i-series-against-sri-lanka-after-five-wicket-win-in-rajkot-prnt/cid/2195869"
+        }
+      ]
+    },
+    {
+      "title": "hanuman ansh",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 09:30:00 -0800",
+      "news": [
+        {
+          "title": "Opinion | 'Ramayana' To 'Hanuman Ansh', Why India's Box Office Is Suddenly Full Of Gods And Gurus",
+          "url": "https://www.ndtv.com/opinion/hanuman-ansh-to-ramayan-why-indias-box-office-is-suddenly-full-of-gods-and-gurus-12503067"
+        },
+        {
+          "title": "Devotion was 2026's biggest special effect: The rise of faith at the box office",
+          "url": "https://www.wionews.com/entertainment/bollywood/devotion-was-2026-s-biggest-special-effect-the-rise-of-faith-at-the-box-office-hanuman-ansh-ramayana-vvann-1798023528043"
+        },
+        {
+          "title": "Hanuman Ansh Exclusive: Vishal Chaturvedi Spill Beans About The Sequel: I'm Expecting It To Happen In.....",
+          "url": "https://www.filmibeat.com/bollywood/news/2026/hanuman-ansh-exclusive-vishal-chaturvedi-spill-beans-about-the-sequel-im-expecting-it-to-happen-i-540833.html"
+        }
+      ]
+    },
+    {
+      "title": "qazi touqeer bigg boss",
+      "traffic": "2000+",
+      "published_at": "Thu, 24 Dec 2026 09:20:00 -0800",
+      "news": [
+        {
+          "title": "BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/bjp-blames-omar-abdullahs-tweet-for-qazi-touqueers-loss-in-reality-tv-show/article71842484.ece"
+        },
+        {
+          "title": "Qazi Touqeer on Salman Khan’s 30-minute call and Bigg Boss 20 loss: ‘Bigger than the trophy’",
+          "url": "https://indianexpress.com/article/entertainment/television/qazi-touqeer-on-salman-khans-30-minute-call-and-bigg-boss-20-loss-11020071/"
+        },
+        {
+          "title": "'Rockstar' Qazi Touqeer breaks record with first Instagram Live after Bigg Boss finale on Mohammad Rafi's",
+          "url": "https://m.economictimes.com/entertainment/ott/rockstar-qazi-touqeer-breaks-record-with-first-instagram-live-after-bigg-boss-finale-on-mohammad-rafis-birth-anniversary-unveils-salman-khans-next-big-film/articleshow/137021186.cms"
+        }
+      ]
+    },
+    {
+      "title": "nta",
+      "traffic": "1000+",
       "published_at": "Thu, 24 Dec 2026 09:00:00 -0800",
       "news": [
         {
-          "title": "Smart TV 55 Inch: सबसे सस्ते स्मार्ट TV, मिलेगा 55 इंच का साइज, 4K और Wifi का सपोर्ट",
-          "url": "https://www.aajtak.in/technology/tech-news/photo/top-5-smart-tv-55-inch-tv-flipkart-amazon-ttecr-2728800-2026-12-24"
+          "title": "NTA Records All-Time High JEE Mains 2027 Total Registrations: 14.80 Lakh Apply for Session 1",
+          "url": "https://www.shiksha.com/news/engineering-nta-records-all-time-high-jee-mains-2027-total-registrations-14-80-lakh-apply-for-session-1-blogId-250158"
         },
         {
-          "title": "Xiaomi 55-Inch TV With Dolby Vision | डॉल्बी विज़न वाले शाओमी 55-इंच टीवी",
-          "url": "https://www.jagran.com/smart-choice/gadget-zone/xiaomi-55-inch-tvs-with-dolby-vision-sharp-4k-visuals-and-smart-watching-9519"
+          "title": "JEE Main 2027: NTA Reopens Session 1 Correction Window After HC Ruling; Issues Special Category Notice",
+          "url": "https://www.telegraphindia.com/edugraph/news/nta-reopens-jee-main-2027-session-1-correction-window-for-himachal-pradesh-candidates/cid/2195729"
         },
         {
-          "title": "₹40 हजार से शुरू: 65-इंच QLED Smart TV | फैमिली के लिए बेस्ट",
-          "url": "https://www.prabhatkhabar.com/technology/cheapest-65-inch-4k-qled-smart-tv-in-india-price-features"
-        }
-      ]
-    },
-    {
-      "title": "player",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "Eagles vs. Texans Injury Report: Saquon Barkley and Jalen Carter Status",
-          "url": "https://news.bet365.com/en-us/article/eagles-vs-texans-injury-report/2026122415255720704"
-        },
-        {
-          "title": "Best bets for Thursday Night Football: NFL Week 16 Christmas Eve 2026",
-          "url": "https://sports.yahoo.com/betting/articles/best-bets-thursday-night-football-150000431.html"
-        },
-        {
-          "title": "Polymarket Promo Code WCPVIP: Get Up to $70 Bonus for Texans vs. Eagles (Dec. 24)",
-          "url": "https://washingtoncitypaper.com/article/800305/polymarket-promo-code-wcpvip-70-bonus-texans-vs-eagles-december-24-2026/"
-        }
-      ]
-    },
-    {
-      "title": "वरुण चक्रवर्ती",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "वनडे टीम में वापसी के लिए बेताब हैं वरुण चक्रवर्ती, विश्व कप 2027 के स्क्वाड में बनाना चाहते हैं जगह",
-          "url": "https://www.jagran.com/cricket/apni-baat-varun-chakravarthy-leans-on-vijay-hazare-for-odi-return-world-cup-2027-40478966.html"
-        },
-        {
-          "title": "पिछले छह महीने के ‘अजीब दौर’ के बाद चक्रवर्ती की नजरें वनडे विश्व कप खेलने पर",
-          "url": "https://hindi.theprint.in/sports/after-a-strange-phase-of-the-last-six-months-chakravarthy-is-eyeing-the-odi-world-cup/1101457/"
-        },
-        {
-          "title": "उंगली टूटी फिर पैर पर चढ़ा प्लास्टर, तमाम चोटों के बाद चैंपियन जैसी वापसी, अब नजरें 2027 वर्ल्ड कप पर",
-          "url": "https://hindi.news18.com/cricket/team-india-mystery-spinner-varun-chakaravarthy-who-aspires-to-play-next-years-odi-world-cup-and-is-putting-his-body-through-the-rigours-of-domestic-cricket-to-stake-his-claim-ws-n-11079391.html"
-        }
-      ]
-    },
-    {
-      "title": "bhukamp",
-      "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "हिमाचल में महसूस किए भूकंप के तेज झटके, चंडीगढ़-मोहाली में भी डोली धरती; दहशत के बीच घरों से बाहर निकले लोग - strong earthquake tremors felt across himachal people rushed out of their homes injured casualty",
-          "url": "https://www.jagran.com/himachal-pradesh/kangra-strong-earthquake-tremors-felt-across-himachal-people-rushed-out-of-their-homes-injured-casualty-40480161.html"
-        },
-        {
-          "title": "पंजाब-चंडीगढ़ में भूकंप के झटके: हिमाचल के कांगड़ा में भी हिली धरती, लोग घरों से बाहर निकले",
-          "url": "https://www.bhaskar.com/local/chandigarh/news/himachal-kangra-punjab-chandigarh-earthquake-updates-tremors-140088647.html"
-        },
-        {
-          "title": "पंजाब-चंडीगढ़ में डोली धरती: महसूस किए गए भूंकप के झटके, घरों से बाहर निकले लोग",
-          "url": "https://www.amarujala.com/punjab/chandigarh-punjab/earthquake-tremors-felt-in-punjab-and-chandigarh-2026-12-24"
-        }
-      ]
-    },
-    {
-      "title": "varun chakaravarthy",
-      "traffic": "5000+",
-      "published_at": "Thu, 24 Dec 2026 08:30:00 -0800",
-      "news": [
-        {
-          "title": "India spinner reveals CWC27 goal after frustrating period",
-          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/india-spinner-reveals-cwc27-goal-after-frustrating-period"
-        },
-        {
-          "title": "Varun Chakaravarthy hails Axar Patel, aspires to play 2027 ODI World Cup",
-          "url": "https://timesofindia.indiatimes.com/videos/sports/cricket/varun-chakaravarthy-hails-axar-patel-aspires-to-play-2027-odi-world-cup/videoshow/136968985.cms"
-        },
-        {
-          "title": "Varun: 'Tough to come to terms' with injuries",
-          "url": "https://www.cricinfo.com/cricket-videos/varun-chakravarthy-tough-to-come-to-terms-with-injuries-1568080"
-        }
-      ]
-    },
-    {
-      "title": "kamindu mendis",
-      "traffic": "50000+",
-      "published_at": "Thu, 24 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "DHIR FINED FOR BREACHING ICC CODE OF CONDUCT",
-          "url": "https://www.icc-cricket.com/media-releases/dhir-fined-for-breaching-icc-code-of-conduct"
-        },
-        {
-          "title": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
-          "url": "https://www.thehindu.com/sport/cricket/naman-dhir-fined-15-of-match-fee-for-icc-code-of-conduct-breach/article71850380.ece"
-        },
-        {
-          "title": "Mendis goes after a quick half century",
-          "url": "https://www.rediff.com/cricket/commentary/2026/dec/22/mendis-goes-after-a-quick-half-century/e80b8feae72a4a4c8b7ebecb6425b9e1"
-        }
-      ]
-    },
-    {
-      "title": "earthquakes today",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "Did you feel it? Small earthquake reported in New York's Rockland County",
-          "url": "https://www.nbcnewyork.com/westchester/new-york-earthquake-reported-rockland-westchester/6587925/"
-        },
-        {
-          "title": "Earthquake's Impact Felt In CT: Did You Feel It?",
-          "url": "https://patch.com/connecticut/across-ct/earthquakes-impact-felt-ct-did-you-feel-it"
-        },
-        {
-          "title": "Magnitude 2.4 earthquake shakes Hudson Valley early Wednesday",
-          "url": "https://gothamist.com/news/magnitude-24-earthquake-shakes-hudson-valley-early-wednesday"
-        }
-      ]
-    },
-    {
-      "title": "sabarimala temple",
-      "traffic": "1000+",
-      "published_at": "Thu, 24 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "What exactly is the ‘humanitarian crisis’ at Sabarimala?",
-          "url": "https://www.newindianexpress.com/explainers/2026/Dec/24/what-exactly-is-the-humanitarian-crisis-at-sabarimala"
-        },
-        {
-          "title": "Meet proposes more pilgrim facilities at Sabarimala, TDB chief rules out blame game",
-          "url": "https://www.thehindu.com/news/national/kerala/meet-proposes-more-pilgrim-facilities-at-sabarimala-tdb-chief-rules-out-blame-game/article71853088.ece"
-        },
-        {
-          "title": "Sabarimala overcrowding: Kerala High Court orders action on fake passes, waste accumulation",
-          "url": "https://www.barandbench.com/news/sabarimala-overcrowding-kerala-high-court-orders-action-on-fake-passes-waste-accumulation"
-        }
-      ]
-    },
-    {
-      "title": "top instagram live views in india",
-      "traffic": "10000+",
-      "published_at": "Thu, 24 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "How ScoutOP lost Bigg Boss 20, yet shattered BTS and Elvish Yadav’s Instagram Live records overnight",
-          "url": "https://www.indulgexpress.com/entertainment/ott/2026/Dec/24/how-scoutop-lost-bigg-boss-20-yet-shattered-bts-and-elvish-yadavs-instagram-live-records-overnight"
-        },
-        {
-          "title": "Scout OP Creates Instagram Record, Hits 3.2 Million Broadcast Members and Over 1 Million Live Viewers",
-          "url": "https://punjabimania.com/post/scout-op-creates-instagram-record-hits-32-million-broadcast-members-and-over-1-million-live-viewers"
-        },
-        {
-          "title": "Qazi Touqeer’s Instagram Live Draws 1.4 Million Concurrent Viewers",
-          "url": "https://kashmirlife.net/qazi-touqeers-instagram-live-draws-1-4-million-concurrent-viewers-466930/"
-        }
-      ]
-    },
-    {
-      "title": "janith liyanage",
-      "traffic": "20000+",
-      "published_at": "Thu, 24 Dec 2026 08:00:00 -0800",
-      "news": [
-        {
-          "title": "Tilak Varmas Lightning-Fast Throw Sends Janith Liyanage Packing For A Golden Duck | VIDEO",
-          "url": "https://www.freepressjournal.in/sports/tilak-varmas-lightning-fast-throw-sends-janith-liyanage-packing-for-a-golden-duck-video"
-        },
-        {
-          "title": "Cricbuzz Live: SL opt to bowl first | India unchanged",
-          "url": "https://www.cricbuzz.com/cricket-videos/226008/cricbuzz-live-sl-opt-to-bowl-first-india-unchanged"
-        },
-        {
-          "title": "Playing XI - IND vs SL 2nd T20I | Sri Lanka tour of India Squad",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/match-playing-xi"
+          "title": "In a first, JEE Main 2027 aspirants can withdraw from Session 1 exam; will get 80% fee refunded",
+          "url": "https://indianexpress.com/article/education/jee-main-2027-session-1-withdrawal-window-80-percent-application-fee-refund-nta-notice-jeemain-nta-gov-in-11019981/"
         }
       ]
     }
