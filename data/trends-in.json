@@ -2,195 +2,187 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T11:19:56.491783+00:00",
+  "fetched_at": "2026-12-24T12:12:56.649116+00:00",
   "trends": [
     {
-      "title": "jonny bairstow",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 03:00:00 -0800",
-      "news": [
-        {
-          "title": "PSL stars ready for replacement in IPL Names like Hasranga Bairstow in the church",
-          "url": "https://sandesh.com/cricket/news/psl-stars-ready-for-replacement-in-ipl-names-like-hasranga-bairstow-in-the-church"
-        },
-        {
-          "title": "ટીમ ઈન્ડિયામાંથી થઈ આ વ્યક્તિની વિદાય, ચાર વર્ષ સુધી સેવા આપ્યા બાદ ભાવુક મેસેજ સાથે કહ્યું અલવિદા",
-          "url": "https://www.gstv.in/news/sports/this-persons-departure-from-team-india-said-goodbye-with-an-emotional-message-after-serving-for-four-years"
-        },
-        {
-          "title": "CSKના ભૂતપૂર્વ ફિઝિયો ટોમી સિમસેક ભારતીય ટીમની રેસમાં: કમલેશ જૈનનું સ્થાન લેવા પ્રબળ દાવેદાર",
-          "url": "https://akilanews.com/sports-news-detail/former-csk-physio-tommy-simsek-race-indian-team-kamlesh"
-        }
-      ]
-    },
-    {
-      "title": "కొరటాల శివ",
+      "title": "today moon",
       "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 02:50:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 04:00:00 -0800",
       "news": [
         {
-          "title": "మాస్ సినిమాలకు బాలయ్య బ్రేక్? కొరటాల శివతో సరికొత్త ప్రయోగం!",
-          "url": "https://telugu.oneindia.com/entertainment/nandamuri-balakrishna-to-break-his-mass-image-new-experiment-with-koratala-siva-full-details-here-520613.html"
+          "title": "Horoscope Today: December 24, 2026",
+          "url": "https://www.vogue.in/content/horoscope-today-december-24-2026"
         },
         {
-          "title": "‘ఆకాశంలో ఒక తార’కు బంపరాఫర్.. బాలయ్య సినిమాలో సాత్విక వీరవల్లి!",
-          "url": "https://teluguone.com/tmdb/news/satvika-veeravalli-in-balakrishna-movie-tl-240102c1.html"
+          "title": "Love Horoscopes For Thursday, December 24: The Cancer Moon Squares Saturn",
+          "url": "https://www.yourtango.com/zodiac/love-horoscope-thursday-december-24-2026"
         },
         {
-          "title": "NBK112: బాలకృష్ణ – కొరటాల శివ సినిమాలో యంగ్ హీరోయిన్!",
-          "url": "https://ntvtelugu.com/movie-news/cinema-news/nbk112-sathvika-veeravalli-in-talks-for-key-role-in-balakrishna-koratala-siva-film-1048200.html"
+          "title": "Financial horoscope today, December 24, 2026: Aquarians will see strengthening of wealth and assets, know what your zodiac sign says",
+          "url": "https://www.msn.com/en-in/entertainment/general/financial-horoscope-today-december-24-2026-aquarians-will-see-strengthening-of-wealth-and-assets-know-what-your-zodiac-sign-says/ar-AA2kegGj?ocid=finance-verthp-feeds"
         }
       ]
     },
     {
-      "title": "राहुल गांधी",
-      "traffic": "1000+",
-      "published_at": "Thu, 24 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "आसनसोल में राहुल जिन पीड़ित परिवारों से मिले, उनको सुनिए...",
-          "url": "https://www.bbc.com/hindi/watch/cqm22820llpko"
-        },
-        {
-          "title": "Shri Rahul Gandhi, Leader of Opposition (Lok Sabha), addressed media after Meeting Asansol Mine Victims’ Families at Asansol | West Bengal",
-          "url": "https://inc.in/media/press-releases/rahul-gandhi-addressed-media-after-meeting-asansol-mine-victims-families-asansol"
-        },
-        {
-          "title": "राहुल गांधी के दौरे पर CM शुभेंदु का तंज- \"पूरा 30 मिनट का पैकेज था, आने-जाने को मिलाकर 2 घंटे का\"",
-          "url": "https://www.indiatv.in/west-bengal/suvendu-adhikari-taunt-rahul-gachinakuri-mine-site-visit-30-minute-package-total-two-hours-2026-12-23-1261258"
-        }
-      ]
-    },
-    {
-      "title": "tax",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "Healey breaks with teachers unions, opts Massachusetts into Trump education tax credit for 2028",
-          "url": "https://www.bostonglobe.com/2026/12/23/metro/healey-opts-in-federal-scholarship-tax-credit/"
-        },
-        {
-          "title": "Massachusetts Gov. Maura Healey opts in to Trump-backed school tax credit program",
-          "url": "https://www.nbcnews.com/politics/trump-administration/massachusetts-gov-maura-healey-opts-trump-backed-school-tax-credit-pro-rcna616215"
-        },
-        {
-          "title": "Healey signs on to federal tax credit program for school choice scholarships",
-          "url": "https://www.wbur.org/news/2026/12/23/massachusetts-healey-school-choice-trump-tax-credit"
-        }
-      ]
-    },
-    {
-      "title": "డబ్బు",
+      "title": "ಪಾಕಿಸ್ತಾನ ಸೂಪರ್ ಲೀಗ್",
       "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 02:40:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 04:00:00 -0800",
       "news": [
         {
-          "title": "8th Pay Commission: ఒక్కసారిగా ఉద్యోగుల చేతికి భారీగా డబ్బులు.. కార్లు, ఇళ్ల కొనుగోళ్లపై ప్రభావం!",
-          "url": "https://telugu.news18.com/photogallery/business/8th-pay-commission-salary-hike-pensioners-india-economic-growth-2028-kb-3287188.html"
+          "title": "'ನಮಗೂ ಹಣ ಕೊಡಿ!' ವಿದೇಶಿ ಸ್ಟಾರ್‌ಗಳಿಗೆ ಕೋಟಿ ಕೋಟಿ ಸುರಿಯುತ್ತಿರುವ ಪಿಎಸ್‌ಎಲ್ ವಿರುದ್ಧ ಸಿಡಿದೆದ್ದ ಹ್ಯಾರಿಸ್ ರೌಫ್!",
+          "url": "https://kannada.asianetnews.com/cricket-sports/haris-rauf-psl-local-players-salary-overseas-cricketers-kvn/articleshow-9adw11m"
         },
         {
-          "title": "కేంద్ర ఉద్యోగులకు 2027 అక్టోబర్‌లోనే తీపి కబురు? 8వ వేతన సంఘం అమలు, ఎరియర్స్‌పై బిగ్ రిపోర్ట్!",
-          "url": "https://telugu.economictimes.com/news/general/8th-pay-commission-axis-bank-estimates-1-83-fitment-factor-14-3-percent-salary-hike-october-2027-implementation/articleshow/136944654.cms"
+          "title": "ನಿಮ್ಮ ಈ 'ಸಂಭ್ರಮ' ಮುಗಿದ ನಂತರ ಐಪಿಎಲ್‌ಗೆ ಮರಳಿ ಬರಬೇಡಿ: PSLಗೆ ತೆರಳುವ ನಿರ್ಧಾರದ ಕುರಿತು ಮಿಚೆಲ್ ಮಾರ್ಷ್‌ಗೆ ರವಿ ಶಾಸ್ತ್ರಿ ಎಚ್ಚರಿಕೆ",
+          "url": "https://www.kannadaprabha.com/cricket/2026/Dec/22/dont-come-back-to-ipl-ravi-shastri-slams-mitchell-marsh-psls-deal-urges-ipl-to-impose-strict-rules-on-overseas-players"
         },
         {
-          "title": "8వ వేతన సంఘం: 14.3% జీతం పెంపు? 2027 అక్టోబరుకు అమలు | Hindustan Times Telugu",
-          "url": "https://www.hindustantimes.com/telugu/news/8th-pay-commission-axis-bank-salary-hike-261797939682610.html"
+          "title": "PSLನಲ್ಲಿ ವೇತನ ಅಸಮಾನತೆ ಪ್ರಶ್ನಿಸಿದ ಪಾಕಿಸ್ತಾನಿ ಆಟಗಾರರು: ಕೋಚ್ ಟಿಮ್ ಪೈನ್",
+          "url": "https://www.varthabharati.in/sports/coach-tim-paine-says-pakistani-cricketers-are-asking-about-the-equal-pay-in-psl-2300268"
         }
       ]
     },
     {
-      "title": "kn 655 lottery result",
-      "traffic": "1000+",
-      "published_at": "Thu, 24 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "Kerala lottery Karunya Plus KN-655 to be announced shortly",
-          "url": "https://www.onmanorama.com/news/kerala/2026/12/24/karunya-plus-kn-655-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
-        },
-        {
-          "title": "Kerala lottery result today LIVE (24-12-2026): Karunya Plus KN-655 winners list",
-          "url": "https://english.mathrubhumi.com/news/kerala/kerala-lottery-result-today-live-karunya-plus-kn-655-24-december-2026-imyz9a5z"
-        },
-        {
-          "title": "Kerala lottery Karunya Plus KN-654 result today 17/12/2026: ₹1 cr first prize for PN 997475 | Check complete list",
-          "url": "https://www.onmanorama.com/news/kerala/2026/12/17/karunya-plus-kn-654-lottery-results-kerala-1-crore-first-prize-list-winners-live.html"
-        }
-      ]
-    },
-    {
-      "title": "india vs sri lanka (dec 24, 2026) international cricket council pre match breakdown and analysis",
+      "title": "ధాన్యం",
       "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 02:30:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 03:50:00 -0800",
       "news": [
         {
-          "title": "India set to script history against Sri Lanka, become only the third nation to reach this milestone",
-          "url": "https://sports.yahoo.com/general/articles/india-set-script-history-against-103800576.html"
+          "title": "సర్వర్‌ మొరాయించి నిలిచిన ధాన్యం సేకరణ",
+          "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126233816"
         },
         {
-          "title": "100 Platoons of Police Deployed in Twin Cities Ahead of Barabati T20 Match |",
-          "url": "https://odishabarta.com/100-platoons-of-police-deployed-in-twin-cities-ahead-of-barabati-t20-match/"
+          "title": "రైస్‌ మిల్లర్లపై ఆధారపడటం తగ్గించేందుకు సైలోలు",
+          "url": "https://www.eenadu.net/telugu-news/telangana/general/1899/126234255"
         },
         {
-          "title": "‘No moral right to watch match when fans are deprived’: Cuttack mayor refuses pass",
-          "url": "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/24/no-moral-right-to-watch-match-when-fans-are-deprived-cuttack-mayor-refuses-pass"
+          "title": "ధాన్యం నిల్వకు 20 భారీ సైలో గోదాములు!",
+          "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-20-modern-grain-silos-rs-1500-crore-uttam-kumar-reddy-1588698.html"
         }
       ]
     },
     {
-      "title": "nothing phone 4c",
-      "traffic": "5000+",
-      "published_at": "Thu, 24 Dec 2026 02:20:00 -0800",
-      "news": [
-        {
-          "title": "Nothing Phone (4c) to launch next week, design teased - GSMArena.com news",
-          "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php"
-        },
-        {
-          "title": "New Nothing Phone (4c) leak points to the cheapest Nothing phone yet",
-          "url": "https://www.phonearena.com/news/new-nothing-phone-4c-leak-points-to-the-cheapest-nothing-phone-yet_id185763"
-        },
-        {
-          "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
-          "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece"
-        }
-      ]
-    },
-    {
-      "title": "సజీవన్ సజనా",
+      "title": "कैबिनेट",
       "traffic": "200+",
-      "published_at": "Thu, 24 Dec 2026 02:20:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 03:50:00 -0800",
       "news": [
         {
-          "title": "9 maidens, a hat-trick and a World Record to savour: Kerala all-rounder Sajana's dream day out",
-          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/9-maidens-a-hat-trick-and-a-world-record-to-savour-kerala-all-rounder-sajanas-dream-day-out"
+          "title": "कैबिनेट का बड़ा फैसला, 11220Cr के दो रेलवे प्रोजेक्‍ट को मिली मंजूरी",
+          "url": "https://www.aajtak.in/business/news/story/cabinet-approve-over-11200-crore-two-railways-projects-today-tutd-dskc-2729820-2026-12-24"
         },
         {
-          "title": "Sajana’s incredible spell of 9-9-0-3 rocks Uttarakhand",
-          "url": "https://www.thehindu.com/sport/cricket/sajanas-incredible-spell-of-9-9-0-3-rocks-uttarakhand/article71849208.ece"
+          "title": "मोदी कैबिनेट ने 2 नई रेल लाइन की सौगात दी, हैदराबाद-विजवाड़ा 6 लेन हाईवे को भी मंजूरी",
+          "url": "https://www.abplive.com/news/india/modi-cabinet-approves-hyderabad-vijayawada-6-lane-highway-odisha-two-rail-line-know-key-decisions-3231265"
         },
         {
-          "title": "Sajeevan Sajana achieves first-of-its-kind feat in List A cricket with nine maiden overs and hat-trick vs Uttarakhand | Cricket",
-          "url": "https://www.hindustantimes.com/cricket/sajeevan-sajana-achieves-first-of-its-kind-feat-in-list-a-cricket-with-nine-maiden-overs-and-hat-trick-vs-uttarakhand-101798105236721.html"
+          "title": "कैबिनेट: ओडिशा को दो नई रेल लाइन और हैदराबाद-विजयवाड़ा को छह लेन के हाईवे की सौगात; जानिए क्या अहम फैसले",
+          "url": "https://www.amarujala.com/business/business-diary/cabinet-approves-two-new-rail-lines-in-odisha-and-6-laning-of-hyderabad-vijayawada-nh-65-know-benefits-2026-12-24"
         }
       ]
     },
     {
-      "title": "sensex moneycontrol",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 02:20:00 -0800",
+      "title": "punjab vs chandigarh",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 03:50:00 -0800",
       "news": [
         {
-          "title": "Sensex gains 134 points, Nifty ends above 25,500 as crude oil prices fall",
-          "url": "https://www.telegraphindia.com/business/sensex-advances-133-points-to-settle-at-82965-nifty-rises-60-points-to-25526/cid/2195788"
+          "title": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
+          "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece"
         },
         {
-          "title": "Sensex gains 134 points, Nifty settles above 25,500 amid cautious trading",
-          "url": "https://bfsi.economictimes.indiatimes.com/articles/sensex-gains-134-points-nifty-settles-above-25500-amid-cautious-trading/136982062"
+          "title": "Polling underway for 35 wards of Chandigarh Municipal Corporation",
+          "url": "https://theprint.in/india/polling-underway-for-35-wards-of-chandigarh-municipal-corporation/3134136/"
         },
         {
-          "title": "Equities rebound on easing crude prices, snapping two-session losing streak",
-          "url": "https://www.thehindubusinessline.com/markets/equities-rebound-on-easing-crude-prices-snapping-two-session-losing-streak/article71849309.ece"
+          "title": "Why Chandigarh’s civic poll history suggests no party can take voters for granted",
+          "url": "https://indianexpress.com/article/cities/chandigarh/chandigarh-municipal-corporation-election-history-bjp-congress-aap-11019430/"
+        }
+      ]
+    },
+    {
+      "title": "hobart hurricanes vs melbourne renegades standings",
+      "traffic": "10000+",
+      "published_at": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "Melbourne Renegades v Hobart Hurricanes: match preview",
+          "url": "https://www.cricket.com.au/news/4627547/melbourne-renegades-v-hobart-hurricanes-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
+        },
+        {
+          "title": "Big Bash Tips Matches 12 and 13: An opener to short and one to back to go big",
+          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-12-and-13-an-opener-to-short-and-one-to-back-on-boxing-day-221226-194.html"
+        },
+        {
+          "title": "SQUAD: Melbourne Renegades name squad for Christmas Eve match",
+          "url": "https://www.melbournerenegades.com.au/news/4627442/melbourne-renegades-name-squad-for-christmas-eve-match"
+        }
+      ]
+    },
+    {
+      "title": "tripura cricket team vs odisha cricket team",
+      "traffic": "500+",
+      "published_at": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "Tripura vs Assam at Ranchi, Vijay Hazare Trophy Elite, 21 Dec 2026",
+          "url": "https://www.bcci.tv/matches/65837a33-4838-4726-93af-920d5492b23d/tripura-vs-assam/commentary"
+        },
+        {
+          "title": "TCA : List of Senior Mens Team For The Fifth Match of Vijay Hazare Trophy.",
+          "url": "https://www.tripurastarnews.com/tca-list-of-senior-mens-team-for-the-fifth-match-of-vijay-hazare-trophy/"
+        },
+        {
+          "title": "Assam Edge Tripura by Three Runs to Secure Second Vijay Hazare Trophy Win",
+          "url": "https://www.sentinelassam.com/sports-news/local-sports/assam-edge-tripura-by-three-runs-to-secure-second-vijay-hazare-trophy-win"
+        }
+      ]
+    },
+    {
+      "title": "संकष्टी चतुर्थी",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "Akhurath Sankashti Chaturthi 2026: 26 या 27 दिसंबर, कब है साल की आखिरी संकष्टी चतुर्थी, जानें अखुरथ संकष्टी की सही तिथि, शुभ मुहूर्त और चंद्रोदय का समय",
+          "url": "https://www.jansatta.com/religion/akhurath-sankashti-chaturthi-2026-date-time-shubh-muhurat-moonrise-time-and-singificance/4829309/"
+        },
+        {
+          "title": "अखुरथ संकष्टी चतुर्थी 2026: इस दिन गणेश जी की पूजा से दूर होंगे संकट, रावण ने भी रखा था यह व्रत",
+          "url": "https://navbharattimes.indiatimes.com/speakingtree/holistic-healing/akhuratha-sankashti-chaturthi-2026-vrat-katha-puja-vidhi/articleshow/136991302.cms"
+        },
+        {
+          "title": "Sakat Chauth 2027: 25 या 26 जनवरी कब है सकट चौथ? नोट करें पूजा मुहूर्त और चंद्रोदय का समय",
+          "url": "https://ndtv.in/faith/sakat-chauth-2027-date-puja-muhurat-moonrise-time-25-january-12506560"
+        }
+      ]
+    },
+    {
+      "title": "ലക്ഷദ്വീപ്",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "ലക്ഷദ്വീപിലെ ജനങ്ങളുടെ അവകാശങ്ങൾ സംരക്ഷിക്കണം: പ്രധാനമന്ത്രിക്ക് കത്തയച്ച് മുഖ്യമന്ത്രി",
+          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/23/kerala-cm-satheesan-letter-pm-modi-lakshadweep-cargo-restrictions.html"
+        },
+        {
+          "title": "ചരക്കുനീക്ക വിലക്കിനെതിരെ ലക്ഷദ്വീപിൽ പ്രതിഷേധം ശക്തമാകുന്നു",
+          "url": "https://www.asianetnews.com/india-news/protests-intensify-in-lakshadweep-against-the-ban-on-the-movement-of-goods-articleshow-89ss95r"
+        },
+        {
+          "title": "കടമ്മത്ത് പ്രതിഷേധ കേസ്; മുഴുവന്‍ പ്രതികളെയും വെറുതെ വിട്ട് കോടതി",
+          "url": "https://www.sirajlive.com/lakshadweep-kadmat-protesters-acquitted-andrott-court-slams-police-illegal-arrest.html"
+        }
+      ]
+    },
+    {
+      "title": "madhya pradesh vs baroda",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "Madhya Pradesh vs Baroda VHT Live Streaming: Krunal Pandya Up Against Yash Dubey",
+          "url": "https://www.sportsdunia.com/cricket-news/madhya-pradesh-vs-baroda-vht-live-streaming-elite-group-a-2026-27"
         }
       ]
     }
