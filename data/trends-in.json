@@ -2,191 +2,174 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T08:08:51.871372+00:00",
+  "fetched_at": "2026-12-24T09:20:12.329183+00:00",
   "trends": [
     {
-      "title": "nothing 4c",
+      "title": "nikhil chaudhary",
+      "traffic": "500+",
+      "published_at": "Thu, 24 Dec 2026 01:00:00 -0800",
+      "news": []
+    },
+    {
+      "title": "cm kisan yojana",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 23:50:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 01:00:00 -0800",
       "news": [
         {
-          "title": "Nothing Phone (4c) leaked image reveals a big design change, India launch tipped soon",
-          "url": "https://www.91mobiles.com/hub/nothing-phone-4c-leaked-image-design-change-india-launch/"
+          "title": "UP Farmer ID Registration: यूपी के किसान घर बैठे बनाएं फार्मर आईडी, जानें e-KYC से डाउनलोड तक पूरा प्रोसेस",
+          "url": "https://navbharatlive.com/uttar-pradesh/up-farmer-id-registration-online-step-by-step-process-kns18"
         },
         {
-          "title": "New Nothing Phone (4c) leak points to the cheapest Nothing phone yet",
-          "url": "https://www.phonearena.com/news/new-nothing-phone-4c-leak-points-to-the-cheapest-nothing-phone-yet_id185763"
+          "title": "CM Kisan Samman Nidhi: महिलाओं के बाद अब किसानों की बल्ले-बल्ले, यूपी सरकार खातों में डालेगी ₹5116, जानिए कब",
+          "url": "https://www.aajtak.in/business/utility/story/cm-kisan-samman-nidhi-up-more-than-1-crore-farmers-to-receive-5116-in-first-week-of-january-tutc-dskc-2729533-2026-12-24"
         },
         {
-          "title": "Nothing's New Ad Hints at a Small Phone, Laptop, Watch and Foldable in 2027",
-          "url": "https://gadgets.beebom.com/news/nothing-2027-products-small-phone-laptop-watch-foldable"
+          "title": "CM Kisan Kalyan Yojana: महिलाओं के बाद अब किसानों के खाते में आएंगे 5000 रुपये, बिना Farmer ID नहीं मिलेंगे पैसे, तुरंत ऐसे बनवाएं",
+          "url": "https://www.jagranjosh.com/general-knowledge/cm-kisan-kalyan-yojana-farmers-get-5000-rupees-farmer-id-mandatory-how-to-apply-documents-in-hindi-1820015168-2"
         }
       ]
     },
     {
-      "title": "तस्करी",
+      "title": "aryan khan",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 23:50:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 01:00:00 -0800",
       "news": [
         {
-          "title": "17 क्विंटल डोडा तस्करी के मामले में 8 माह सेफरार 20 हजार का ईनामी आरोपी गिरफ्तार",
-          "url": "https://www.bhaskar.com/local/rajasthan/ajmer/nasirabad/news/an-accused-carrying-a-reward-of-rs-20000-absconding-for-8-months-in-connection-with-the-smuggling-of-17-quintals-of-doda-has-been-arrested-dbp-140081026.html"
+          "title": "Shah Rukh Khan's 'King' Sets Up Sequel, Aryan Khan's Cameo Revealed In Post-Credit Scene",
+          "url": "https://www.imdb.com/news/ni66166244/?ref_=nmnw_art_perm"
         },
         {
-          "title": "अजमेर: ढाई करोड़ के डोडा पोस्त मामले में 20 हजार का इनामी तस्कर गिरफ्तार, 8 महीने से था फरार",
-          "url": "https://www.amarujala.com/rajasthan/ajmer/ajmer-20-thousand-rewarded-smuggler-arrested-in-2-5-crore-doda-post-case-2026-12-20"
+          "title": "‘King’ post-credits scene sets the stage for a big-bang Bollywood acting debut",
+          "url": "https://www.telegraphindia.com/entertainment/king-post-credits-scene-sets-the-stage-for-a-big-bang-bollywood-acting-debut/cid/2195937"
         },
         {
-          "title": "अवैध डोडा-पोस्त तस्करी में फरार आरोपी गिरफ्तार, लंबे समय से पुलिस को थी तलाश",
-          "url": "https://www.hindusthansamachar.in/Encyc/2026/12/18/ACCUSED-IN-ILLEGAL-POPPY-HUSK-.php"
+          "title": "King Ending Explained: Shah Rukh Khan-Suhana Khan Film Has A Surprise Cameo And A Hint To A Sequel",
+          "url": "https://www.idiva.com/entertainment/bollywood/king-ending-explained-shah-rukh-khan-suhana-khan-film-has-a-surprise-cameo-and-a-hint-to-a-sequel/18099373"
         }
       ]
     },
     {
-      "title": "hur vs ren",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 23:40:00 -0800",
+      "title": "shai hope",
+      "traffic": "500+",
+      "published_at": "Thu, 24 Dec 2026 00:50:00 -0800",
       "news": [
+        {
+          "title": "Melbourne Renegades v Hobart Hurricanes: match preview",
+          "url": "https://www.cricket.com.au/news/4627547/melbourne-renegades-v-hobart-hurricanes-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
+        },
         {
           "title": "Big Bash League 2026-27 LIVE: Melbourne Renegades vs Hobart Hurricanes - cricket score & commentary",
           "url": "https://www.bbc.com/sport/cricket/live/cvlyj63r4098t"
         },
         {
-          "title": "Stand named ‘The Fizz Bay’ as Mustafiz set for BBL debut",
-          "url": "https://www.daily-sun.com/sports/916446/stand-named-the-fizz-bay-as-mustafiz-set-for-bbl-debut"
-        },
-        {
-          "title": "REN vs HUR Match 11 Prediction, Match Preview And Playing XIs",
-          "url": "https://www.cricketnmore.com/cricket-news/ren-vs-hur-match-11-prediction-match-preview-and-playing-xis-210954"
+          "title": "Big Bash Tips Matches 12 and 13: An opener to short and one to back to go big",
+          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-12-and-13-an-opener-to-short-and-one-to-back-on-boxing-day-221226-194.html"
         }
       ]
     },
     {
-      "title": "சஜீவன் சஜனா",
+      "title": "संयुक्त राष्ट्र के महासचिव",
       "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 23:40:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 00:50:00 -0800",
       "news": [
         {
-          "title": "ஒரே போட்டியில் 9 மெய்டன் ஓவர்கள்: கேரள வீராங்கனை சஜனா சஜீவன் உலக சாதனை",
-          "url": "https://www.dinamalar.com/news/india-tamil-news/9-maiden-overs-in-a-single-match-keralas-sajana-sajeevan-sets-world-record/4412103"
+          "title": "UN की पहली महिला कार्यवाहक प्रमुख बनीं कैथरीन पोलार्ड, दो महीने तक संभालेंगी कमान",
+          "url": "https://www.aajtak.in/world/story/catherine-pollard-first-woman-caretaker-un-secretary-general-ntc-aktw-dskc-2729325-2026-12-24"
         },
         {
-          "title": "9 ஓவர்கள் மெய்டன்... லிஸ்ட் ஏ கிரிக்கெட்டில் உலக சாதனை படைத்த சஜீவன் சஜனா!",
-          "url": "https://www.dinamani.com/sports/cricket/2026/Dec/24/hat-trick-9-maiden-overs-sajeevan-sajana-sets-a-world-record-in-list-a-cricket"
+          "title": "कैथरीन पोलार्ड: पर्दे के पीछे रहकर काम करने, नेतृत्व का दशकों लम्बा अनुभव",
+          "url": "https://news.un.org/hi/story/2026/12/1088955"
         },
         {
-          "title": "9 ஓவர் பவுலிங், 0 ரன், 1 ஹாட்ரிக்.. உலக சாதனை படைத்த இந்திய வீராங்கனை சஜீவன் சஜனா.. எதிரணி வெறும் 40",
-          "url": "https://tamil.mykhel.com/cricket/sajeevan-sajana-creates-list-a-world-record-in-cuttack-with-9-overs-9-maidens-0-runs-hat-trick-129191.html"
+          "title": "भारत ने संयुक्त राष्ट्र की कार्यवाहक महासचिव कैथरीन पोलार्ड को समर्थन दिया",
+          "url": "https://bhasha.ptinews.com/home-detail/4389564"
         }
       ]
     },
     {
-      "title": "जेक फ्रेजर-मैक्गर्क",
+      "title": "catherine pollard",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 00:50:00 -0800",
+      "news": [
+        {
+          "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+        },
+        {
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "url": "https://news.un.org/en/story/2026/12/1169065"
+        },
+        {
+          "title": "Catherine Pollard sworn in as UN interim chief",
+          "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece"
+        }
+      ]
+    },
+    {
+      "title": "തീരുവ",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 00:40:00 -0800",
+      "news": [
+        {
+          "title": "ഖത്തറിൽ ഇന്ത്യൻ സെറാമിക് ടൈലുകൾക്ക് 106% വരെ ഇറക്കുമതി തീരുവ; നടപടി 2030 വരെ തുടരും",
+          "url": "https://www.suprabhaatham.com/details/479985/qatar-extends-anti-dumping-duty-indian-ceramic-tiles-2030"
+        }
+      ]
+    },
+    {
+      "title": "adhure hum adhure tum",
+      "traffic": "200+",
+      "published_at": "Thu, 24 Dec 2026 00:40:00 -0800",
+      "news": [
+        {
+          "title": "‘Adhure Hum Adhure Tum’ movie review: Not the Imran Khan comeback we have been waiting for",
+          "url": "https://www.thehindu.com/entertainment/movies/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-netflix-gurfateh-pirzada/article71848623.ece"
+        },
+        {
+          "title": "‘Adhure Hum Adhure Tum’ trailer: Imran Khan returns for a film about a love triangle",
+          "url": "https://scroll.in/reel/1097845/adhure-hum-adhure-tum-trailer-imran-khan-returns-for-a-film-about-a-love-triangle"
+        },
+        {
+          "title": "Adhure Hum Adhure Tum movie review: Imran Khan-Bhumi Pednekar light up this rom com",
+          "url": "https://indianexpress.com/article/entertainment/movie-review/adhure-hum-adhure-tum-movie-review-imran-khan-bhumi-pednekar-light-up-this-rom-com-11019429/"
+        }
+      ]
+    },
+    {
+      "title": "king movie review telugu",
       "traffic": "500+",
-      "published_at": "Wed, 23 Dec 2026 23:30:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 00:30:00 -0800",
       "news": [
         {
-          "title": "IPL छोड़ PSL गए मैकगर्क ने BBL में 32 गेंदों में जड़ा शतक, स्टीव स्मिथ को मुल्तान सुल्तांस से मिले 41.75 करोड़",
-          "url": "https://navbharatlive.com/sports/cricket/jake-fraser-mcgurk-fastest-bbl-century-32-balls-steve-smith-joins-psl-multan-sultans-rdu99"
+          "title": "King Movie Review Telugu: రివ్యూ: కింగ్‌.. షారుక్‌ఖాన్‌ యాక్షన్‌ థ్రిల్లర్‌ ఎలా ఉంది?",
+          "url": "https://www.eenadu.net/telugu-news/movies/shah-rukh-khan-king-movie-review-in-telugu/0203/126234011"
         },
         {
-          "title": "वैभव सूर्यवंशी का रिकॉर्ड तोड़ना चाहते थे जैक फ्रेजर, सबसे तेज शतक जड़ने के बाद",
-          "url": "https://www.abplive.com/sports/cricket/jack-fraser-mcgurk-reveals-he-wanted-to-break-vaibhav-sooryavanshi-fastest-hundred-record-3231137"
+          "title": "King Movie | కింగ్ బాక్సాఫీస్ సునామీ: తొలి రోజు భారత్‌లో 20,000+ షోలు, 5,500 స్క్రీన్లలో గ్రాండ్ రిలీజ్",
+          "url": "https://www.ntnews.com/news/king-box-office-storm-20000-shows-across-5500-screens-on-day-1-in-india-2592248"
         },
         {
-          "title": "सबसे तेज शतक ठोक जेक फ्रेजर-मैकगर्क ने रचा इतिहास, बीबीएल में किया बड़ा कारनामा",
-          "url": "https://www.indiatv.in/sports/cricket/jake-fraser-mcgurk-fastest-century-in-bbl-achieves-major-feat-in-the-big-bash-league-2026-12-22-1260982"
+          "title": "కింగ్ సినిమా విడుదలకు ముందు షారుఖ్ ఖాన్ కార్ల కలెక్షన్: క్యాడిలాక్ ఎస్కలేడ్ నుంచి హ్యుందాయ్ ఐయోనిక్ 5 వరకు",
+          "url": "https://www.cardekho.com/te/news/general/shah-rukh-khans-car-collection-ahead-of-king-from-cadillac-escalade-to-hyundai-ioniq-5-37179.htm"
         }
       ]
     },
     {
-      "title": "రుతురాజ్ గైక్వాడ్",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "Ruturaj Gaikwad ODI Exit: శుభ్‌మన్‌ గిల్‌ మాస్టర్ ప్లాన్‌.. రుతురాజ్ గైక్వాడ్‌కు వన్డేల్లో గుడ్‌బై?",
-          "url": "https://ntvtelugu.com/sports/shubman-gills-2027-world-cup-plan-is-ruturaj-gaikwad-set-for-odi-exit-1048229.html"
-        },
-        {
-          "title": "ODI WC 2027: వాళ్లిద్దరికి అవకాశాలు ఇస్తాం: టీమిండియా కోచ్‌",
-          "url": "https://www.sakshi.com/telugu-news/sports/shreyas-iyer-comeback-india-odi-xi-guaranteed-wc-2027-2991257"
-        },
-        {
-          "title": "Shreyas Iyer: శ్రేయస్‌కు మళ్లీ వన్డే పగ్గాలు",
-          "url": "https://www.eenadu.net/telugu-news/sports/team-india-squad-for-zimbabwe-odi-series-shreyas-back-as-captain/0499/126234284"
-        }
-      ]
-    },
-    {
-      "title": "క్రీడ",
-      "traffic": "200+",
-      "published_at": "Wed, 23 Dec 2026 23:30:00 -0800",
-      "news": [
-        {
-          "title": "నర్సాపూర్‌.. క్రీడలకు వేదిక",
-          "url": "https://www.sakshi.com/telugu-news/medak/2996394"
-        },
-        {
-          "title": "ఉత్సాహంగా ఖోఖో ఎంపిక పోటీలు",
-          "url": "https://www.eenadu.net/telugu-news/districts/adilabad-news/528/126229783"
-        },
-        {
-          "title": "PM Modi | 2036లోనూ మోదీనే ప్రధాని.. అసెంబ్లీలో సీఎం రేవంత్‌రెడ్డి ప్రకటన",
-          "url": "https://www.ntnews.com/telangana/telangana-announces-%E2%82%B96-crore-reward-for-olympic-gold-medal-winners-2591011"
-        }
-      ]
-    },
-    {
-      "title": "జబర్దస్త్",
-      "traffic": "1000+",
-      "published_at": "Wed, 23 Dec 2026 23:20:00 -0800",
-      "news": [
-        {
-          "title": "Bhanu : 11 ఏళ్ళ ప్రేమ.. పెళ్లి చేసుకున్న సోషల్ మీడియా స్టార్.. భాను పెళ్లి ఫోటోలు వైరల్..",
-          "url": "https://www.10tv.in/telugu-news/photo-gallery/social-media-fame-bhanu-married-her-lover-photos-goes-viral-sy-1173736.html"
-        },
-        {
-          "title": "రియాలిటీ షోలతో ఫేమస్.. పెళ్లితో సర్‌ప్రైజ్ ఇచ్చిన శ్రీదేవి డ్రామా కంపెనీ భాను!",
-          "url": "https://www.suryaa.com/telugu-news/cinema/sridevi-drama-company-actress-bhanu-surprises-fans-with-marriage-announcement"
-        },
-        {
-          "title": "పెళ్లి పీటలెక్కిన జబర్దస్త్ భాను.. వరుడు ఎవరంటే?",
-          "url": "https://www.bigtvlive.com/tv/jabardasth-comedian-m-bala-bhargavi-gets-married-with-her-boyfriend-photos-viral.html"
-        }
-      ]
-    },
-    {
-      "title": "haris rauf",
-      "traffic": "2000+",
-      "published_at": "Wed, 23 Dec 2026 23:20:00 -0800",
-      "news": [
-        {
-          "title": "'Give Us Money Too': Haris Rauf Questions PSL Pay Gap",
-          "url": "https://www.rediff.com/cricket/report/give-us-money-too-haris-rauf-questions-psl-pay-gap/20261223.htm"
-        },
-        {
-          "title": "'I don’t know where PSL money is coming from': Nasser Hussain raises concerns, calls for investment in do",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/i-dont-know-where-psl-money-is-coming-from-nasser-hussain-raises-concerns-calls-for-investment-in-domestic-cricket/articleshow/137000621.cms"
-        },
-        {
-          "title": "The idea was never sustainability: Multan Sultans owner Gohar Shah on PSL franchises splurging money for overseas stars | Cricket",
-          "url": "https://www.hindustantimes.com/cricket/the-idea-was-never-sustainability-multan-sultans-owner-gohar-shah-on-psl-franchises-splurging-money-for-overseas-stars-101798020568305.html"
-        }
-      ]
-    },
-    {
-      "title": "mukesh kumar",
+      "title": "rte",
       "traffic": "500+",
-      "published_at": "Wed, 23 Dec 2026 23:20:00 -0800",
+      "published_at": "Thu, 24 Dec 2026 00:10:00 -0800",
       "news": [
         {
-          "title": "बिना किसी तामझाम के रजरप्पा मंदिर पहुंचे टीम इंडिया के दो तेज गेंदबाज, मुकेश कुमार और आकाश दीप ने किए दर्शन",
-          "url": "https://www.jagran.com/jharkhand/ramgarh-cricketers-mukesh-kumar-akash-deep-visit-rajrappa-temple-40479405.html"
+          "title": "Karnataka private schools cry foul over CAG findings, allege harassment by education officials",
+          "url": "https://www.deccanherald.com/india/karnataka/karnataka-private-schools-cry-foul-over-cag-findings-allege-harassment-by-education-officials-4265771"
         },
         {
-          "title": "रजरप्पा मंदिर पहुंचे टीम इंडिया के तेज गेंदबाज मुकेश कुमार और आकाश दीप, मां छिन्नमस्तिका का लिया आशीर्वाद",
-          "url": "https://www.prabhatkhabar.com/state/jharkhand/ramgarh/mukesh-kumar-akash-deep-rajrappa-temple-blessings"
+          "title": "Private schools association objects to RTE refund notices, seeks clarity on CAG findings",
+          "url": "https://www.thehindu.com/news/national/karnataka/private-schools-association-objects-to-rte-refund-notices-seeks-clarity-on-cag-findings/article71841440.ece"
+        },
+        {
+          "title": "KAMS flags RTE 'irregularities' in CAG report",
+          "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/22/kams-flags-rte-irregularities-in-cag-report"
         }
       ]
     }
