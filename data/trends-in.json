@@ -2,8 +2,65 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-24T20:37:53.052604+00:00",
+  "fetched_at": "2026-12-24T21:34:33.543580+00:00",
   "trends": [
+    {
+      "title": "csb bank cyber",
+      "traffic": "1000+",
+      "published_at": "Thu, 24 Dec 2026 13:00:00 -0800",
+      "news": [
+        {
+          "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+          "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece"
+        },
+        {
+          "title": "Bank of India temporarily suspends digital banking services amid cyberattack threats",
+          "url": "https://www.telegraphindia.com/business/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats/cid/2195999"
+        },
+        {
+          "title": "Spate of cyber incidents puts spotlight on PSU banks' digital readiness",
+          "url": "https://www.business-standard.com/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html"
+        }
+      ]
+    },
+    {
+      "title": "stranger things",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "Inside Liv Pollock and Dacre Montgomery’s misty wedding at one of Sydney’s oldest tidal pools",
+          "url": "https://www.vogue.com.au/brides/weddings/liv-pollock-and-dacre-montgomery-sydney-wedding/image-gallery/61b365836e7ab41872959b92f7aa67c2"
+        },
+        {
+          "title": "Stranger Things star marries longtime love in romantic beachside ceremony",
+          "url": "https://www.hellomagazine.com/brides/942484/stranger-things-star-dacre-montgomery-weds-liv-pollock/"
+        },
+        {
+          "title": "Dacre Montgomery Married Liv Pollock: The Wylie's Baths Wedding in Sydney, the Dress and the Details",
+          "url": "https://stupiddope.com/2026/12/dacre-montgomery-married-liv-pollock/"
+        }
+      ]
+    },
+    {
+      "title": "toxic",
+      "traffic": "100+",
+      "published_at": "Thu, 24 Dec 2026 12:30:00 -0800",
+      "news": [
+        {
+          "title": "Chilean police clash with protestors over copper mine spill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill"
+        },
+        {
+          "title": "British copper mine in Chile behind major toxic spill will remain closed for 3 more weeks",
+          "url": "https://apnews.com/article/chile-mining-spill-copper-anglo-american-3e7432521bd95854c6e4364622437917"
+        },
+        {
+          "title": "Chile files criminal complaint against Anglo American for environmental damage",
+          "url": "https://theprint.in/world/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage/3133858/"
+        }
+      ]
+    },
     {
       "title": "srinagar weather",
       "traffic": "100+",
@@ -20,25 +77,6 @@
         {
           "title": "Chillai Kalan Tightens Grip As J&K Braces For Snowfall This Week, Gulmarg Freezes At -5.8°C, Pahalgam Slips Below Zero",
           "url": "https://www.dailyexcelsior.com/chillai-kalan-tightens-grip-as-jk-braces-for-snowfall-this-week-gulmarg-freezes-at-5-8c-pahalgam-slips-below-zero/"
-        }
-      ]
-    },
-    {
-      "title": "sydney sweeney",
-      "traffic": "100+",
-      "published_at": "Thu, 24 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "Sydney Sweeney’s 110-Minute Hulu Western Thriller Is a Streaming Must-Watch",
-          "url": "https://collider.com/sydney-sweeney-western-thriller-americana-hulu-streaming-december-2026/"
-        },
-        {
-          "title": "Sydney Sweeney Thriller Streaming: Where to Watch Nocturne, The Housemaid and Americana",
-          "url": "https://www.bbntimes.com/society/sydney-sweeney-thriller-streaming-where-to-watch"
-        },
-        {
-          "title": "Sydney Sweeney's (Very) R-Rated 90-Minute Thriller Flop Lands New Streaming Home",
-          "url": "https://movieweb.com/nocturne-sydney-sweeney-hbo-max-stream-january-2027/"
         }
       ]
     },
@@ -63,7 +101,7 @@
     },
     {
       "title": "gavaskar",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Thu, 24 Dec 2026 11:40:00 -0800",
       "news": [
         {
@@ -81,40 +119,21 @@
       ]
     },
     {
-      "title": "bank of india",
-      "traffic": "500+",
-      "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Bank of India temporarily suspends digital banking services amid cyberattack threats",
-          "url": "https://www.telegraphindia.com/business/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats/cid/2195999"
-        },
-        {
-          "title": "BOI temporarily halts digital fund transfers after cyber incident; SBI Life reports security event",
-          "url": "https://www.newindianexpress.com/business/2026/Dec/24/boi-temporarily-halts-digital-fund-transfers-after-cyber-incident-sbi-life-reports-security-event"
-        },
-        {
-          "title": "Bank of India suspends digital banking services amid cyberattack attempts",
-          "url": "https://psuwatch.com/newsupdates/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts"
-        }
-      ]
-    },
-    {
       "title": "karan johar",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Karan Johar threatens fresh legal action if CarryMinati mocks his feminine side again",
-          "url": "https://www.telegraphindia.com/entertainment/karan-johar-threatens-fresh-legal-action-if-carryminati-mocks-his-feminine-side-again/cid/2195927"
+          "title": "\"Felt like a proud parent\": Karan Johar is all praise for Suhana Khan's performance in 'King'",
+          "url": "https://www.aninews.in/news/entertainment/bollywood/felt-like-a-proud-parent-karan-johar-is-all-praise-for-suhana-khans-performance-in-king20261224183338/"
         },
         {
-          "title": "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-explains-defamation-suit-carryminati-make-him-live-in-court-11018563/"
+          "title": "Karan Johar praises King; calls Suhana Khan a worthy successor to Shah Rukh Khan",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-praises-king-calls-suhana-khan-a-worthy-successor-to-shah-rukh-khan-11019842/"
         },
         {
-          "title": "Karan Johar Reveals Why He Threw Lawsuit at Carryminati: ‘You are Making Fun of My Effeminate Side’",
-          "url": "https://www.mensxp.com/entertainment/celebrities/187440-karan-johar-reveals-why-he-threw-lawsuit-at-carryminati-you-are-making-fun-of-my-effeminate-side.html?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVmZGlkFlFLLzESO7HbkLiirVpxooiAlit01IpzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEfqJR2UQCwxZq-DvPg05OOWqCUHk1v43Na4i2irlDr2d-S0XnYHWybVGWhoBI_aem_PhZ4IOAYUKnuoN7BI_1-3Q"
+          "title": "Karan Johar reviews Shah Rukh Khan's King, says it made him emotional seeing Suhana Khan on screen: ‘I felt like a proud parent’ | Bollywood",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-reviews-shah-rukh-khan-king-says-it-made-him-emotional-seeing-suhana-khan-on-screen-101798115458085.html"
         }
       ]
     },
@@ -128,8 +147,8 @@
           "url": "https://people.com/kate-middleton-gets-into-christmas-spirit-festive-wreath-making-12413162"
         },
         {
-          "title": "How to watch 'Royal Carols: Together at Christmas' 2026 online — stream for free",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/watch-royal-carols-together-christmas-170000269.html"
+          "title": "How to Watch Kate Middleton's 'Together at Christmas' Carol Service in the U.S. on Christmas Eve, With Charlotte and Louis by Her Side",
+          "url": "https://parade.com/celebrities/how-to-watch-kate-middleton-together-at-christmas-carol-service-in-the-us-on-christmas-eve"
         },
         {
           "title": "I attended Kate Middleton’s Together at Christmas concert – here’s what you don’t see on TV",
@@ -143,16 +162,16 @@
       "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Miami named a potential landing spot for SEC OT ranked ahead of Jackson Cantwell",
-          "url": "https://caneswarning.com/miami-named-a-potential-landing-spot-for-sec-ot-ranked-ahead-of-jackson-cantwell"
+          "title": "Bryce Underwood hits the transfer portal + PCSA fallout & coaching buyout loopholes",
+          "url": "https://sports.yahoo.com/college-football/article/bryce-underwood-hits-the-transfer-portal--pcsa-fallout--coaching-buyout-loopholes-211337253.html"
         },
         {
-          "title": "How Connor Howes' Departure Changes Pete Golding's Transfer Portal Priorities",
-          "url": "https://sports.yahoo.com/college-football/articles/connor-howes-departure-changes-pete-223001186.html"
+          "title": "“I Don’t Think There Is a Market”: Coach Jason Brown Suggests Deion Sanders May Want Bryce Underwood at Colorado Out of Transfer Portal",
+          "url": "https://www.newsbreak.com/college-sports-network-302312545/5086589092127-i-don-t-think-there-is-a-market-coach-jason-brown-suggests-deion-sanders-may-want-bryce-underwood-at-colorado-out-of-transfer-portal"
         },
         {
-          "title": "5 Landing Spots to Watch for Transfer OT Connor Howes",
-          "url": "https://mikefarrellsports.com/college/5-landing-spots-to-watch-for-transfer-ot-connor-howes/"
+          "title": "USA TODAY lists Auburn as a potential transfer destination for Bryce Underwood",
+          "url": "https://auburnwire.usatoday.com/story/sports/college/auburn/football/2026/12/24/auburn-football-transfer-portal-bryce-underwood-potential-suitor/93372215007/"
         }
       ]
     },
@@ -162,7 +181,7 @@
       "published_at": "Thu, 24 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "Christians worldwide share faith and joy on Christmas: See the moment",
+          "title": "Christmas around the world: See how people are celebrating",
           "url": "https://www.usatoday.com/picture-gallery/news/world/2026/12/24/christians-celebrate-christmas/93374122007/"
         },
         {
@@ -170,27 +189,8 @@
           "url": "https://www.timesofisrael.com/christians-around-the-world-get-into-festive-mood-on-christmas-eve/"
         },
         {
-          "title": "Christmas Captions 2026: Short, Cute, Funny & Aesthetic Captions for Merry Christmas",
-          "url": "https://www.jagranjosh.com/articles/christmas-captions-2026-short-cute-funny-aesthetic-captions-for-merry-christmas-1800021061-1"
-        }
-      ]
-    },
-    {
-      "title": "shimla weather",
-      "traffic": "1000+",
-      "published_at": "Thu, 24 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Snow, celebrations, gridlock? Shimla, Kullu, Manali stare at Christmas rush",
-          "url": "https://indianexpress.com/article/cities/chandigarh/shimla-kullu-manali-christmas-rush-snowfall-forecast-traffic-parking-advisory-11019900/"
-        },
-        {
-          "title": "Himachal braces for white Christmas as Met issues orange alert for heavy snow, rain",
-          "url": "https://theprint.in/india/himachal-braces-for-white-christmas-as-met-issues-orange-alert-for-heavy-snow-rain/3133782/"
-        },
-        {
-          "title": "Planning a Christmas long weekend in Himachal? IMD forecasts heavy rain & snowfall across the hill state;",
-          "url": "https://m.economictimes.com/news/new-updates/planning-a-christmas-long-weekend-in-himachal-imd-forecasts-heavy-rain-and-snowfall-across-the-hill-state-manali-kufri-and-narkanda-may-get-a-white-christmas/articleshow/136983457.cms"
+          "title": "Merry Christmas 2026: 100+ Wishes, WhatsApp Messages, Quotes And Greetings To Share With Loved Ones",
+          "url": "https://www.ndtvprofit.com/trending/merry-christmas-2026-100-wishes-whatsapp-messages-quotes-and-greetings-to-share-with-loved-ones-12507664"
         }
       ]
     }
