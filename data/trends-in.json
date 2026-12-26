@@ -2,8 +2,141 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-26T20:18:52.717659+00:00",
+  "fetched_at": "2026-12-26T23:56:26.751233+00:00",
   "trends": [
+    {
+      "title": "kyle jamieson",
+      "traffic": "1000+",
+      "published_at": "Sat, 26 Dec 2026 15:40:00 -0800",
+      "news": [
+        {
+          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 3rd Test",
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/ball-by-ball-commentary"
+        },
+        {
+          "title": "(3) Australia v New Zealand: third men’s Test, day two – live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates"
+        },
+        {
+          "title": "LIVE BLOG: Smith, Green to resume in early day-two start",
+          "url": "https://www.cricket.com.au/news/4628041/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-third-test-xi-mcg-melbourne"
+        }
+      ]
+    },
+    {
+      "title": "कुंभ",
+      "traffic": "500+",
+      "published_at": "Sat, 26 Dec 2026 15:40:00 -0800",
+      "news": [
+        {
+          "title": "Kumbh Tarot Rashifal 27 December 2026: छोटी-सी बहस बिगाड़ सकती है काम, आज इन मामलों में रहें सतर्क!",
+          "url": "https://www.aajtak.in/religion/rashiphal/story/aquarius-tarot-daily-horoscope-today-27-december-2026-aaj-ka-kumbh-card-reading-prediction-hindi-sunday-dskc-2731630-2026-12-27"
+        },
+        {
+          "title": "आज का कुंभ राशिफल: सामाजिक कार्यक्रम में मान-सम्मान बढ़ सकता है, पढ़ें 27 दिसंबर का राशिफल",
+          "url": "https://www.amarujala.com/astrology/predictions/aaj-ka-kumbh-rashifal-27-deceember-2026-aquarius-horoscope-in-hindi-2026-12-26"
+        },
+        {
+          "title": "Weekly Horoscope Aquarius, 21 December 2026 - 27 December 2026: इस सप्ताह नौकरी और कारोबार में मिलेगी बड़ी सफलता, बढ़ेगी कमाई और मान-सम्मान, सेहत का रखें खास ख्याल",
+          "url": "https://www.gnttv.com/astrology/rashifal/story/aquarius-saptahik-rashifal-21-december-2026-27-december-2026-kumbh-weekly-horoscope-in-hindi-shk-1490084-2026-12-21"
+        }
+      ]
+    },
+    {
+      "title": "weather chandigarh",
+      "traffic": "200+",
+      "published_at": "Sat, 26 Dec 2026 15:40:00 -0800",
+      "news": [
+        {
+          "title": "Ludhiana braces for stormy weekend as IMD issues orange alert for rain, hail | Hindustan Times",
+          "url": "https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-braces-for-stormy-weekend-as-imd-issues-orange-alert-for-rain-hail-101798219235266.html"
+        },
+        {
+          "title": "Christmas showers hit Chandigarh Tricity: Rain, thunderstorms and hailstorms to lash over weekend",
+          "url": "https://www.tribuneindia.com/news/chandigarh/christmas-showers-hit-chandigarh-tricity-rain-thunderstorms-and-hailstorms-to-lash-over-weekend/"
+        },
+        {
+          "title": "Weather Woes: 1 Flight Cancelled, 14 Delayed",
+          "url": "https://timesofindia.indiatimes.com/city/chandigarh/weather-woes-1-flight-cancelled-14-delayed/articleshow/137026479.cms"
+        }
+      ]
+    },
+    {
+      "title": "man city",
+      "traffic": "1000+",
+      "published_at": "Sat, 26 Dec 2026 13:10:00 -0800",
+      "news": [
+        {
+          "title": "Gianluigi Donnarumma's Newcastle error sees Man City keeper take unwanted stat",
+          "url": "https://www.espn.in/football/story/_/id/50886794/gianluigi-donnarumma-man-city"
+        },
+        {
+          "title": "Tony Pulis column: Manchester City's Donnarumma problem",
+          "url": "https://www.bbc.com/sport/football/articles/cm4gg503g18yo"
+        },
+        {
+          "title": "Gianluigi Donnarumma: Should Man City goalkeeper be replaced after several high-profile mistakes?",
+          "url": "https://www.skysports.com/football/news/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes"
+        }
+      ]
+    },
+    {
+      "title": "covid 19 italy cases",
+      "traffic": "200+",
+      "published_at": "Sat, 26 Dec 2026 12:50:00 -0800",
+      "news": [
+        {
+          "title": "COVID-19 cases more than double in a week in Italy, rise to 4,587 | Perijove has spread to more than 30 countries | Inshorts",
+          "url": "https://inshorts.com/en/news/covid-19-cases-more-than-double-in-a-week-in-italy--rise-to-4-587-1798216033315"
+        },
+        {
+          "title": "New Covid Outbreak as Perijove Variant Spreads in US & Europe: 900 Hospitalised in Italy | Vantage",
+          "url": "https://www.firstpost.com/videos/vantage/new-covid-outbreak-as-perijove-variant-spreads-in-us-europe-900-hospitalised-in-italy-vantage-vd2444181/"
+        },
+        {
+          "title": "Covid Surges In Italy As China Reports MERS Cases: Symptoms, Risks And What We Know",
+          "url": "https://www.ndtvprofit.com/world/covid-surges-in-italy-as-china-reports-mers-cases-symptoms-risks-and-what-we-know-12514182"
+        }
+      ]
+    },
+    {
+      "title": "aishwarya rai",
+      "traffic": "100+",
+      "published_at": "Sat, 26 Dec 2026 12:40:00 -0800",
+      "news": [
+        {
+          "title": "From Cryotherapy To Wellness Trips In Austria: How King Star Anil Kapoor Looks 'Younger' At 70",
+          "url": "https://www.ndtv.com/lifestyle/from-cryotherapy-to-wellness-trips-in-austria-how-king-star-anil-kapoor-looks-younger-at-70-12511166"
+        },
+        {
+          "title": "Shah Rukh Khan, Salman Khan, Mukesh Ambani attend Anil Kapoor’s 70th birthday bash",
+          "url": "https://www.telegraphindia.com/entertainment/shah-rukh-khan-salman-khan-mukesh-ambani-attend-anil-kapoors-70th-birthday-bash/cid/2195959"
+        },
+        {
+          "title": "Neena Gupta shows less is always more in stunning House of Masaba dress for Anil Kapoor's 70th birthday bash | Fashion Trends",
+          "url": "https://www.hindustantimes.com/lifestyle/fashion/neena-gupta-shows-less-is-always-more-in-stunning-house-of-masaba-dress-for-anil-kapoors-70th-birthday-bash-101798105107731.html"
+        }
+      ]
+    },
+    {
+      "title": "amitabh bachchan",
+      "traffic": "200+",
+      "published_at": "Sat, 26 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Shah Rukh Khan leads celebrity TV Advertising visibility with 31 hours of daily airtime, MS Dhoni follows",
+          "url": "https://www.bollywoodhungama.com/news/features/shah-rukh-khan-leads-celebrity-tv-advertising-visibility-with-31-hours-of-daily-airtime-ms-dhoni-follows/"
+        },
+        {
+          "title": "Top 10 Indian celebrities who ruled TV advertisements in 2026",
+          "url": "https://www.siasat.com/top-10-indian-celebrities-who-ruled-tv-advertisements-in-2026-3606973/"
+        },
+        {
+          "title": "TV ad volumes fall 4% in Jan-Oct 2026; Reckitt tops advertisers: Report",
+          "url": "https://www.socialsamosa.com/report/tv-ad-volumes-fall-4-in-jan-oct-2026-reckitt-tops-advertisers-12943084"
+        }
+      ]
+    },
     {
       "title": "mammootty",
       "traffic": "200+",
@@ -25,16 +158,16 @@
     },
     {
       "title": "pm kisan yojana",
-      "traffic": "100+",
+      "traffic": "200+",
       "published_at": "Sat, 26 Dec 2026 11:50:00 -0800",
       "news": [
         {
-          "title": "CM किसान योजना की किस्त के साथ क्या आएगी PM Kisan Yojana की 25वीं किस्त?",
-          "url": "https://www.jagran.com/business/biz-will-25th-installment-of-the-pm-kisan-yojana-be-released-along-with-installment-of-cm-kisan-yojana-40477340.html"
+          "title": "PM Kisan 25th Installment: फरवरी 2027 में मिल सकते हैं 2,000 रुपये, जानें अगली किस्त पर क्या है अपडेट",
+          "url": "https://navbharatlive.com/utility-news/pm-kisan-25th-installment-date-february-2027-kns18"
         },
         {
-          "title": "पीएम सम्मान निधि: किसानों के डाटा पर तेजी से कार्य, जनवरी में मिलेंगे चार-चार हजार रुपये",
-          "url": "https://www.livehindustan.com/uttar-pradesh/bulandsehar/pm-kisan-yojana-data-verification-underway-for-january-installments-201798305895067.html"
+          "title": "CM किसान योजना की किस्त के साथ क्या आएगी PM Kisan Yojana की 25वीं किस्त?",
+          "url": "https://www.jagran.com/business/biz-will-25th-installment-of-the-pm-kisan-yojana-be-released-along-with-installment-of-cm-kisan-yojana-40477340.html"
         },
         {
           "title": "सरकारी योजना: क्या पिता पुत्र को एक साथ मिल सकता है पीएम किसान योजना का लाभ? जानें पात्रता का नियम",
@@ -43,154 +176,21 @@
       ]
     },
     {
-      "title": "sonmarg",
-      "traffic": "500+",
+      "title": "matias fernandez-pardo",
+      "traffic": "200+",
       "published_at": "Sat, 26 Dec 2026 11:50:00 -0800",
       "news": [
         {
-          "title": "J&K CM expresses grief over 7 deaths in avalanche, boulder strike incidents",
-          "url": "https://www.thehindu.com/news/national/jk-cm-expresses-grief-over-7-deaths-in-avalanche-boulder-strike-incidents/article71858662.ece"
+          "title": "Because of Fernandez-Pardo: 3/10 Newcastle signing is finished on Tyneside",
+          "url": "https://www.footballfancast.com/because-of-fernandez-pardo-newcastle-woltemade-finished-on-tyneside/"
         },
         {
-          "title": "Avalanches kill five in J-K, Ladakh, several feared trapped as IMD forecasts more snow and rain",
-          "url": "https://www.telegraphindia.com/india/avalanches-kill-five-in-j-k-ladakh-several-feared-trapped-as-imd-forecasts-more-snow-and-rain/cid/2196264"
+          "title": "How Newcastle can sign a better striker than Fernandez-Pardo in January",
+          "url": "https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january/"
         },
         {
-          "title": "Fresh Avalanche Hits J&K's Gurez, Several Feared Trapped",
-          "url": "https://www.ndtv.com/india-news/fresh-avalanche-hits-j-ks-gurez-hours-after-multiple-snow-slides-kill-3-several-feared-trapped-12516009"
-        }
-      ]
-    },
-    {
-      "title": "jk rowling",
-      "traffic": "200+",
-      "published_at": "Sat, 26 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "J.K. Rowling Issues Bold Reaction to New ‘Harry Potter’ Series",
-          "url": "https://www.imdb.com/news/ni66168468/?ref_=nwc_art_perm"
-        },
-        {
-          "title": "Harry Potter fans and critics give their verdicts on new TV show",
-          "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo"
-        },
-        {
-          "title": "Harry Potter and the Philosopher’s Stone TV review — diminishing returns",
-          "url": "https://www.ft.com/content/8f3b1012-679f-4e1c-950e-725c6183179d?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "title": "hull city",
-      "traffic": "100+",
-      "published_at": "Sat, 26 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "İlk 11’ler Hull City vs Liverpool: muhtemel 11'ler, sakat ve cezalı oyuncular | Premier League",
-          "url": "https://m.dongqiudi.com/tr/lineups/54483807"
-        },
-        {
-          "title": "Liverpool'a Boxing Day'de çifte darbe! Bradley Barcola ve Cody Gakpo Hull City maçında yok, Andoni Iraola'nın kadro sıkıntısı büyüyor",
-          "url": "https://www.goal.com/tr/haber/liverpool-a-boxing-day-de-cifte-darbe-bradley-barcola-ve-cody-gakpo-hull-city-macinda-yok-andoni-iraola-nin-kadro-sikintisi-buyuyor/blt4f6f8bda5f513e8d"
-        },
-        {
-          "title": "CANLI GOL | Hull City 0-1 Liverpool - Alexis Mac Allister (45. dakika)",
-          "url": "https://www.canligaste.com/canli-gol-hull-city-0-1-liverpool-alexis-mac-allister-45-dakika/980573/"
-        }
-      ]
-    },
-    {
-      "title": "gulmarg temperature",
-      "traffic": "100+",
-      "published_at": "Sat, 26 Dec 2026 11:20:00 -0800",
-      "news": [
-        {
-          "title": "Chillai Kalan Tightens Grip As J&K Braces For Snowfall This Week, Gulmarg Freezes At -5.8°C, Pahalgam Slips Below Zero",
-          "url": "https://www.dailyexcelsior.com/chillai-kalan-tightens-grip-as-jk-braces-for-snowfall-this-week-gulmarg-freezes-at-5-8c-pahalgam-slips-below-zero/"
-        },
-        {
-          "title": "Day temperatures fall across Kashmir",
-          "url": "https://www.greaterkashmir.com/weather/day-temperatures-fall-across-kashmir-12942354"
-        },
-        {
-          "title": "Night Chill Returns to Kashmir; Gulmarg Coldest at Minus 5.8°C",
-          "url": "https://kashmirage.net/2026/12/24/night-chill-returns-to-kashmir-gulmarg-coldest-at-minus-5-8c/"
-        }
-      ]
-    },
-    {
-      "title": "newcastle vs man city",
-      "traffic": "10000+",
-      "published_at": "Sat, 26 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Newcastle United v Manchester City: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live"
-        },
-        {
-          "title": "Bouaddi and Semenyo return for Newcastle clash",
-          "url": "https://www.mancity.com/news/mens/newcastle-v-city-2026-team-news-63933904"
-        },
-        {
-          "title": "Newcastle vs. Man City LIVE: Premier League updates, score and commentary",
-          "url": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score"
-        }
-      ]
-    },
-    {
-      "title": "king movie time",
-      "traffic": "2000+",
-      "published_at": "Sat, 26 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Shah Rukh Khan addresses 'King' backlash, confirms removal of scene over religious imagery",
-          "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/shah-rukh-khan-addresses-king-backlash-confirms-removal-of-scene-over-religious-imagery"
-        },
-        {
-          "title": "VHP welcomes removal of ‘King’ sequence featuring ‘women dressed as Maa Durga’",
-          "url": "https://theprint.in/india/vhp-welcomes-removal-of-king-sequence-featuring-women-dressed-as-maa-durga/3137272/"
-        },
-        {
-          "title": "Rs 25 lakh bounty on SRK's head over 'King' scene; actor says controversial sequence is out",
-          "url": "https://www.telegraphindia.com/entertainment/rs-25-lakh-bounty-on-srks-head-over-king-scene-actor-says-controversial-sequence-is-out/cid/2196263"
-        }
-      ]
-    },
-    {
-      "title": "vicky kaushal",
-      "traffic": "100+",
-      "published_at": "Sat, 26 Dec 2026 11:10:00 -0800",
-      "news": [
-        {
-          "title": "Katrina Kaif Ditches Christmas Red For A Rs 1.5 Lakh White Lace Dress",
-          "url": "https://www.ndtv.com/lifestyle/katrina-kaif-ditches-christmas-red-for-a-rs-1-5-lakh-white-lace-dress-12513870"
-        },
-        {
-          "title": "Inside Katrina Kaif's Christmas Celebrations: Kat glows as 'Mama Claus' with Vicky Kaushal and Isabelle; PICS",
-          "url": "https://www.pinkvilla.com/cinema/inside-vicky-kaushal-and-katrina-kaifs-christmas-celebration-with-actress-sister-isabelle-kaif-and-friends-pics-1407148"
-        },
-        {
-          "title": "Katrina Kaif skipped red for Christmas and wore cream maxi dress with statement earrings instead | Fashion Trends",
-          "url": "https://www.hindustantimes.com/lifestyle/fashion/katrina-kaif-skipped-red-for-christmas-and-wore-cream-maxi-dress-with-statement-earrings-instead-101798252233242.html"
-        }
-      ]
-    },
-    {
-      "title": "afc champions league",
-      "traffic": "200+",
-      "published_at": "Sat, 26 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "Postecoglou opens fire before Al-Wasl clash: Al-Nassr victims of an unfair schedule!",
-          "url": "https://www.goal.com/en-in/news/postecoglou-opens-fire-before-al-wasl-clash-al-nassr-victims-of-an-unfair-schedule/blt90effe869d28093d"
-        },
-        {
-          "title": "Cristiano Ronaldo might not play again until 2027 with Ange Postecoglou’s plan for Al Nassr star revealed",
-          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-might-not-play-again-until-2027-with-ange-postecoglous-plan-for-al-nassr-star-revealed"
-        },
-        {
-          "title": "Preview: Al Nassr Club (KSA) v Al Wasl FC (UAE)",
-          "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-nassr-club-ksa-v-al-wasl-fc-uae-1"
+          "title": "Fernandez Pardo Reshapes Newcastle Striker Hierarchy",
+          "url": "https://beritajejaring.co.id/en/fernandez-pardo-newcastle-striker-hierarchy"
         }
       ]
     }
