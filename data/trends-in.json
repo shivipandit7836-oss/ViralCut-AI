@@ -2,195 +2,195 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-28T11:08:16.877418+00:00",
+  "fetched_at": "2026-12-28T21:40:13.052276+00:00",
   "trends": [
     {
-      "title": "विधेयक",
+      "title": "weather bareilly",
+      "traffic": "200+",
+      "published_at": "Mon, 28 Dec 2026 13:20:00 -0800",
+      "news": [
+        {
+          "title": "यूपी: बरेली मंडल में मौसम ने ली करवट, गरज-चमक के साथ बूंदाबांदी, आने वाले दिनों में कोहरे का अलर्ट",
+          "url": "https://www.amarujala.com/uttar-pradesh/bareilly/weather-takes-turn-light-rain-accompanied-by-thunder-and-lightning-fog-alert-in-bareilly-2026-12-28"
+        },
+        {
+          "title": "उत्तर प्रदेश का वह जिला, जहां पूरे साल सबसे कम रहता है तापमान, जानें यहां",
+          "url": "https://www.jagranjosh.com/general-knowledge/the-district-in-uttar-pradesh-that-records-the-lowest-temperatures-throughout-the-year-1820015226-2"
+        },
+        {
+          "title": "सुबह कोहरे की चादर में लिपटा शहर, 26 से वर्षा के आसार",
+          "url": "https://www.inextlive.com/uttar-pradesh/bareilly/city-shrouded-in-a-blanket-of-morning-fog-rain-expected-from-the-26th-1798111421"
+        }
+      ]
+    },
+    {
+      "title": "porto vs nacional",
       "traffic": "500+",
-      "published_at": "Mon, 28 Dec 2026 02:50:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 12:20:00 -0800",
       "news": [
         {
-          "title": "ड्राइविंग लाइसेंस से लेकर ट्रैफिक चालान तक, बदलने वाले हैं कई बड़े नियम; नितिन गडकरी ने राज्यसभा में पेश कि",
-          "url": "https://www.indiatv.in/paisa/business/driving-licenses-to-traffic-challan-several-rules-are-set-to-change-nitin-gadkari-has-introduced-motor-vehicles-amendment-bill-2026-in-rajya-sabha-2026-12-28-1261936"
+          "title": "Preview: Porto vs Nacional - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html"
         },
         {
-          "title": "मोटर वाहन संशोधन विधेयक 2026 लोकसभा में पेश: बार-बार चालान पर रद्द होगा लाइसेंस, 16 साल के युवा चलाएंगे ई-बाइक",
-          "url": "https://www.amarujala.com/automobiles/motor-vehicles-bill-2026-introduced-in-lok-sabha-points-system-for-traffic-violations-2026-12-28"
+          "title": "FC Porto: William Gomes eyes end to island drought as Nacional visit",
+          "url": "https://onefootball.com/en/news/fc-porto-william-gomes-eyes-end-to-island-drought-as-nacional-visit-44029320"
         },
         {
-          "title": "ट्रैफिक नियम तोड़ने वालों की बढ़ेगी मुश्किल, बार-बार गलती पर लाइसेंस होगा रद या सस्पेंड",
-          "url": "https://www.jagran.com/news/national-nitin-gadkari-presents-motor-vehicle-amendment-bill-2026-40483883.html"
+          "title": "Zaidu's Porto Seek Eighth Straight Home League Win Against Nacional",
+          "url": "https://m.dongqiudi.com/en/news/50006337"
         }
       ]
     },
     {
-      "title": "irctc dividend payout news",
-      "traffic": "500+",
-      "published_at": "Mon, 28 Dec 2026 02:40:00 -0800",
-      "news": [
-        {
-          "title": "Dividend Alert: IRCTC declares Rs 6 interim payout, check record date",
-          "url": "https://www.financialexpress.com/business/industry-dividend-alert-irctc-declares-rs-6-interim-payout-check-record-date-4420687/"
-        },
-        {
-          "title": "Dividends, buyback & stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with reco",
-          "url": "https://m.economictimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms"
-        },
-        {
-          "title": "Dividend Stocks: Railway PSU announces 300% payout for 19 lakh retail shareholders; Details here",
-          "url": "https://www.cnbctv18.com/market/irctc-share-price-dividend-announcement-300-percent-on-face-value-record-date-retail-shareholders-govt-stake-20061456.htm"
-        }
-      ]
-    },
-    {
-      "title": "ஜி. ஆர். சுவாமிநாதன்",
-      "traffic": "1000+",
-      "published_at": "Mon, 28 Dec 2026 02:30:00 -0800",
-      "news": [
-        {
-          "title": "கிறிஸ்தவ இடஒதுக்கீடு விவகாரம்: உச்ச நீதிமன்றத்தில் தமிழக அரசு மேல்முறையீடு",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/27/tamil-nadu-government-has-filed-an-appeal-in-the-supreme-court-against-the-madras-high-courts-verdict-regarding-the-issue-of-reservation-for-christians"
-        },
-        {
-          "title": "“கிறிஸ்தவர்கள் இடஒதுக்கீடு வழக்கில் தவெக அரசு சரியான தரவுகளை அளிக்கவில்லை” - பழனிசாமி சாடல்",
-          "url": "https://www.hindutamil.in/news/tamilnadu/tvk-govt-failed-to-submit-proper-data-in-the-case-concerning-reservations-for-christians-says-eps"
-        },
-        {
-          "title": "மன்னர் காலத்தைப் போல் இட ஒதுக்கீடு கொடுத்தால் கோர்ட்டு சும்மா இருக்காது - நீதிபதி ஜி.ஆர்.சுவாமிநாதன் பேச்சு",
-          "url": "https://www.dailythanthi.com/news/tamilnadu/judge-gr-swaminathan-on-reservation-rules"
-        }
-      ]
-    },
-    {
-      "title": "न्यायाधीश",
-      "traffic": "1000+",
-      "published_at": "Mon, 28 Dec 2026 02:30:00 -0800",
-      "news": [
-        {
-          "title": "जस्टिस स्वामीनाथन के बयान से भड़की DMK, स्पीकर से कहा- महाभियोग प्रस्ताव पर विचार करें",
-          "url": "https://www.abplive.com/news/india/dmk-demands-impeachment-proceedings-against-justice-swaminathan-3232664"
-        },
-        {
-          "title": "‘डगमगा सकता है जनता का भरोसा’, कांग्रेस ने मद्रास HC जज के आरक्षण वाले बयान पर उठाए सवाल",
-          "url": "https://www.jagran.com/politics/national-public-trust-could-be-shaken-congress-raises-questions-over-high-court-judges-remarks-on-reservation-40483142.html"
-        },
-        {
-          "title": "न्यायमूर्ति स्वामीनाथन के खिलाफ महाभियोग का नोटिस लोकसभा अध्यक्ष के विचाराधीन : टी आर बालू",
-          "url": "https://hindi.theprint.in/india/impeachment-notice-against-justice-swaminathan-under-consideration-of-lok-sabha-speaker-tr-baalu/1109927/"
-        }
-      ]
-    },
-    {
-      "title": "हताहत",
+      "title": "mammootty",
       "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 02:30:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "अलीगढ़ में ओवरब्रिज की रेलिंग तोड़कर नीचे गिरा कैंटर: बजरी से लदा था वाहन, बड़ा हादसा टला",
-          "url": "https://www.bhaskar.com/local/uttar-pradesh/aligarh/koil/news/aligarh-truck-accident-baraula-jafarabad-overbridge-cantor-crash-140117127.html"
+          "title": "Ratheesh ‘hated’ acting, refused Mammootty film; asked before death: ‘Who’ll look after my family?’",
+          "url": "https://indianexpress.com/article/entertainment/malayalam/ratheesh-malayalam-superstar-last-days-friend-suresh-gopi-death-11020692/"
         },
         {
-          "title": "अलीगढ़ के बरौला पुल से नीचे गिरा गिट्टी से भरा डंपर, चालक-परिचालक सुरक्षित",
-          "url": "https://www.jagran.com/uttar-pradesh/aligarh-city-dumper-loaded-with-gravel-fell-from-baraula-bridge-driver-and-conductor-safe-dumper-removed-by-a-crane-40482822.html"
+          "title": "‘If I die, who'll look after them?’ Suresh Gopi wasn't in Ratheesh's list, yet became their pillar - CINEMA - CINE NEWS",
+          "url": "https://www.keralakaumudi.com/en/cinema/cine-news/%E2%80%98if-i-die-wholl-look-after-them%E2%80%99-suresh-gopi-wasnt-in-ratheeshs-list-yet-became-their-pillar-1840661"
         },
         {
-          "title": "कोहरे में गिट्टी से भरा ट्रक पुल से नीचे पलटा: फिरदौस नगर में ड्राइवर और सहकर्मी मौके से गए, किसी के हताहत ...",
-          "url": "https://www.bhaskar.com/local/uttar-pradesh/aligarh/firdous-nagar-firdaus-nagar-a/news/firdaus-nagar-truck-accident-barola-pul-no-casualties-140112991.html"
+          "title": "After Shah Rukh Khan's King, Anil Kapoor to play a powerful villain in Salman Khan's Monster",
+          "url": "https://www.moneycontrol.com/entertainment/after-shah-rukh-khan-s-king-anil-kapoor-to-play-a-powerful-villain-in-salman-khan-s-monster-article-14112211.html"
         }
       ]
     },
     {
-      "title": "ఇన్ఫోసిస్",
+      "title": "rahul gandhi",
+      "traffic": "100+",
+      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
+      "news": [
+        {
+          "title": "Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha",
+          "url": "https://www.thehindu.com/news/national/adivasis-are-angry-throughout-the-country-say-jmm-and-bharat-adivasi-party-in-lok-sabha/article71866309.ece"
+        },
+        {
+          "title": "'Why do they protect Adani round the clock?': Rahul Gandhi's attack sparks Lok Sabha uproar",
+          "url": "https://www.telegraphindia.com/india/rahul-gandhi-calls-adivasis-indias-original-inhabitants-objects-to-vanvasi-tag/cid/2196500"
+        },
+        {
+          "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says minister Jual Oram",
+          "url": "https://theprint.in/india/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/3138804/"
+        }
+      ]
+    },
+    {
+      "title": "once upon a time in hollywood",
       "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 02:30:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 11:50:00 -0800",
       "news": [
         {
-          "title": "జనవరిలో జీతాల పెంపు! ఇన్ఫోసిస్ గుడ్‌న్యూస్‌",
-          "url": "https://www.sakshi.com/telugu-news/business/infosys-may-give-salary-hikes-january-2027-2999490"
+          "title": "Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’",
+          "url": "https://www.wsj.com/arts-culture/film/tarantino-fincher-interview-cliff-booth-netflix-ba57a3a2"
         },
         {
-          "title": "ఇన్ఫోసిస్ ఉద్యోగులకు జాక్‌పాట్..!!",
-          "url": "https://telugu.oneindia.com/news/business/infosys-employees-could-receive-salary-hike-across-three-major-job-levels-with-the-it-services-major-521091.html"
+          "title": "‘The Further Mis-Adventures of Cliff Booth’ movie review: Brad Pitt coasts on a tide of sunshine, stellar sound and sparkling dialogue",
+          "url": "https://www.thehindu.com/entertainment/movies/the-further-mis-adventures-of-cliff-booth-movie-review-brad-pitt-quentin-tarantino-david-fincher-once-upon-a-time-in-hollywood/article71864757.ece"
         },
         {
-          "title": "Salary Hike: ఐటీ ఉద్యోగులకు బ్యాడ్‌న్యూస్.. ఇన్ఫోసిస్ వేతనాల పెంపు మరీ ఇంత తక్కువా? జనవరిలోనే బకాయిలతో విడుదల!",
-          "url": "https://telugu.samayam.com/business/business-news/infosys-to-roll-out-4-to-6-percent-salary-hikes-with-9-months-arrears-in-january-letters-likely-by-dec-29/articleshow/137102474.cms"
+          "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+          "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film"
         }
       ]
     },
     {
-      "title": "new ott release movies",
-      "traffic": "20000+",
-      "published_at": "Mon, 28 Dec 2026 02:20:00 -0800",
+      "title": "dubai",
+      "traffic": "100+",
+      "published_at": "Mon, 28 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "Friday OTT releases (December 25, 2026): 4 new movies & shows on Netflix, JioHotstar & more",
-          "url": "https://www.gqindia.com/content/friday-ott-releases-december-25-2026-4-new-movies-and-shows-on-netflix-jiohotstar-and-more"
+          "title": "Sheikh Hamdan welcomes global sports leaders as Dubai set to host World Sports Summit tomorrow",
+          "url": "https://gulfnews.com/sport/sheikh-hamdan-welcomes-global-sports-leaders-as-dubai-set-to-host-world-sports-summit-tomorrow-1.500797538"
         },
         {
-          "title": "OTT Releases This Week: Harry Potter, Emily In Paris, Haiwaan, Vishakha",
-          "url": "https://www.rediff.com/movies/report/ott-releases-this-week-vishakha-harry-potter-emily-in-paris-haiwaan/20261225.htm"
+          "title": "Beyond the game: Sports legends turn lessons from competition into business advice",
+          "url": "https://www.emirates247.com/sports/beyond-the-game-sports-legends-turn-lessons-from-competition-into-business-advice/9308"
         },
         {
-          "title": "Adhure Hum Adhure Tum To Haily Mary: Best OTT Releases",
-          "url": "https://telecomtalk.info/adhurehum-adhuretum-to-hailymary-best-ott-releases/1015552/"
+          "title": "Abu Dhabi poised to maximise economic returns from sport, international report finds",
+          "url": "https://www.wam.ae/en/article/c3z9m8l-abu-dhabi-poised-maximise-economic-returns-from"
         }
       ]
     },
     {
-      "title": "result",
-      "traffic": "500+",
-      "published_at": "Mon, 28 Dec 2026 02:20:00 -0800",
+      "title": "weather aligarh",
+      "traffic": "100+",
+      "published_at": "Mon, 28 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "Oklahoma Lottery Pick 3, Cash 5 results for Dec. 27, 2026",
-          "url": "https://www.yahoo.com/news/articles/oklahoma-lottery-pick-3-cash-041510822.html"
+          "title": "अलीगढ़ का मौसम: देर रात तक हुई बारिश, बढ़ी ठंड, आज भी बरसेंगे बादल",
+          "url": "https://www.amarujala.com/uttar-pradesh/aligarh/rain-continued-until-late-at-night-in-aligarh-2026-12-28?src=top-subnav"
         },
         {
-          "title": "Sunday Numbers Are In — Washington Lottery Winning Numbers for December 27, 2026: Match 4 12-14-15-21, Hit 5 13-15-27-38-42 — Check Yours",
-          "url": "https://www.mcgoo.com.au/sunday-numbers-are-in-washington-lottery-winning-numbers-for-december-27-2026-match-4-12-14-15-21-hit-5-13-15-27-38-42-check-yours/"
+          "title": "सुबह की धुंध ने बढ़ाई गलन, देर से निकले सूरज: अलीगढ़ में सुबह से छाई रही हल्की धुंध, देहात में कोहरे का असर",
+          "url": "https://www.bhaskar.com/local/uttar-pradesh/aligarh/news/aligarh-weather-update-morning-haze-fog-winter-cold-wave-140102357.html"
         },
         {
-          "title": "$720,000 Christmas Winner Found — Washington Lottery Winning Numbers for December 25, 2026: Pick 3 0-5-0, Hit 5 15-16-25-34-37 — You?",
-          "url": "https://www.theunionstar.com/720000-christmas-winner-found-washington-lottery-winning-numbers-for-december-25-2026-pick-3-0-5-0-hit-5-15-16-25-34-37-you/"
+          "title": "Aligarh Weather: रहें सावधान! आज और कल हो सकती है बारिश, लुढ़केगा तापामन",
+          "url": "https://www.jagran.com/uttar-pradesh/aligarh-city-imd-alert-rain-today-and-tomorrow-be-careful-know-aaj-ka-mausam-40482841.html"
         }
       ]
     },
     {
-      "title": "मेलबोर्न क्रिकेट मैदान",
+      "title": "viral video",
       "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 02:20:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 11:40:00 -0800",
       "news": [
         {
-          "title": "क्या है Boxing Day Test? कब और क्यों खेला जाता है यह खास टेस्ट मैच, जानें कैसे हुई इस परंपरा की शुरुआत",
-          "url": "https://navbharatlive.com/sports/cricket/what-is-boxing-day-test-history-tradition-aus-vs-nz-sa-vs-eng-2026-rdu99"
+          "title": "Punches, Shoves And Perfect Music Sync: Parents' Fight At Delhi School Sports Day Goes Viral",
+          "url": "https://www.ndtv.com/offbeat/viral-video-punches-shoves-and-perfect-music-sync-parents-fight-at-delhi-school-sports-day-event-12521055"
         },
         {
-          "title": "एक ही दिन शुरू होंगे दो टेस्ट मैच, आखिर क्या होता है बॉक्सिंग डे टेस्ट और कैसे पड़ा इसका नाम",
-          "url": "https://www.indiatv.in/sports/cricket/boxing-day-test-two-test-matches-will-begin-on-the-same-day-aus-vs-nz-and-sa-vs-eng-2026-12-25-1261513"
+          "title": "Parents’ clash at JLN Stadium goes viral",
+          "url": "https://dailypioneer.com/delhi/parents-clash-at-jln-stadium-goes-viral"
         },
         {
-          "title": "क्या है बॉक्सिंग डे टेस्ट ? कब और कैसे हुई इसकी शुरुआत, किन टीमों के बीच खेला गया पहला मुकाबला",
-          "url": "https://www.jagran.com/cricket/headlines-what-is-boxing-day-test-why-26-december-called-boxing-day-40482133.html"
+          "title": "Parents trade blows during school sports day at Delhi's Jawaharlal Nehru Stadium",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/parents-trade-blows-during-school-sports-day-at-delhis-jawaharlal-nehru-stadium/articleshow/137110437.cms"
         }
       ]
     },
     {
-      "title": "hdfc merchant services disruption news",
-      "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 02:10:00 -0800",
+      "title": "stranger things",
+      "traffic": "100+",
+      "published_at": "Mon, 28 Dec 2026 11:30:00 -0800",
       "news": [
         {
-          "title": "HDFC Bank issues clarification on NetBanking, mobile banking and UPI services; says: What's impacted and",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/hdfc-bank-issues-clarification-on-netbanking-mobile-banking-and-upi-services-says-whats-impacted-and-not/articleshow/137102885.cms"
+          "title": "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release",
+          "url": "https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/"
         },
         {
-          "title": "HDFC Bank merchant soundboxes affected, core banking services unaffected",
-          "url": "https://www.business-standard.com/industry/banking/hdfc-bank-merchant-services-third-party-disruption-core-banking-unaffected-126122800414_1.html"
+          "title": "Stranger Things new series release details: When and where to watch? Check how the franchise will continue",
+          "url": "https://m.economictimes.com/entertainment/ott/stranger-things-new-series-release-details-when-and-where-to-watch-check-how-the-franchise-will-continue-without-eleven-and-mike/articleshow/137109925.cms"
         },
         {
-          "title": "HDFC Bank Merchant App Access Hit By Third-Party Service Glitch; Core Banking Unaffected",
-          "url": "https://www.ndtvprofit.com/business/hdfc-bank-merchant-app-access-hit-by-third-party-service-glitch-core-banking-unaffected-12520524"
+          "title": "Stranger Things Returns in 2028 Without Hawkins: What We Know About Other Worlds",
+          "url": "https://adigitalboom.com/culture/other-worlds-stranger-things/"
+        }
+      ]
+    },
+    {
+      "title": "daniel radcliffe",
+      "traffic": "200+",
+      "published_at": "Mon, 28 Dec 2026 11:20:00 -0800",
+      "news": [
+        {
+          "title": "Dominic McLaughlin Details ‘Really Nice Chat’ with Daniel Radcliffe About Playing Harry Potter",
+          "url": "https://www.imdb.com/news/ni66168617/?ref_=nwc_art_perm"
+        },
+        {
+          "title": "Daniel Radcliffe paid special visit to new Harry Potter actor",
+          "url": "https://www.nine.com.au/entertainment/videos/daniel-radcliffe-paid-special-visit-to-new-harry-potter-actor/cmy6c77db00210gpjeroz65dr"
+        },
+        {
+          "title": "Dominic McLaughlin Recalls ‘Crazy’ Experience Meeting The OG Harry Potter",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/dominic-mclaughlin-recalls-crazy-experience-170000013.html"
         }
       ]
     }
