@@ -2,195 +2,183 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-28T21:40:13.052276+00:00",
+  "fetched_at": "2026-12-29T04:10:59.209573+00:00",
   "trends": [
     {
-      "title": "weather bareilly",
+      "title": "திருவிழா",
       "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 13:20:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 19:50:00 -0800",
       "news": [
         {
-          "title": "यूपी: बरेली मंडल में मौसम ने ली करवट, गरज-चमक के साथ बूंदाबांदी, आने वाले दिनों में कोहरे का अलर्ट",
-          "url": "https://www.amarujala.com/uttar-pradesh/bareilly/weather-takes-turn-light-rain-accompanied-by-thunder-and-lightning-fog-alert-in-bareilly-2026-12-28"
+          "title": "'வெற்றி தமிழர் திருவிழா' கொண்டாட்டத்திற்கு ரூ.70 கோடி: நிதித்துறை அனுமதி",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/rs-70-crore-for-vetri-tamilar-festival-celebrations-finance-department/4416177"
         },
         {
-          "title": "उत्तर प्रदेश का वह जिला, जहां पूरे साल सबसे कम रहता है तापमान, जानें यहां",
-          "url": "https://www.jagranjosh.com/general-knowledge/the-district-in-uttar-pradesh-that-records-the-lowest-temperatures-throughout-the-year-1820015226-2"
+          "title": "வறட்சியில் தமிழகம்: ரூ. 38 கோடியில் தேவையற்ற திருவிழா! ரத்து செய்ய சிபிஎம் வலியுறுத்தல்",
+          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/27/tamil-nadu-in-the-grip-of-drought-unnecessary-festival-planned-at-a-cost-of-rs-38-crore-cpm-demands-cancellation"
         },
         {
-          "title": "सुबह कोहरे की चादर में लिपटा शहर, 26 से वर्षा के आसार",
-          "url": "https://www.inextlive.com/uttar-pradesh/bareilly/city-shrouded-in-a-blanket-of-morning-fog-rain-expected-from-the-26th-1798111421"
+          "title": "Madurai | CM Vijay | TVK | Vetri Pongal | மதுரையில் CM விஜய் - லிஸ்ட்டே ரொம்ப பெருசா இருக்கே..",
+          "url": "https://www.thanthitv.com/news/breaking/madurai-cm-vijay-tvk-vetri-pongal-cm-vijay-in-madurai-the-list-is-quite-extensive"
         }
       ]
     },
     {
-      "title": "porto vs nacional",
+      "title": "pun vs raj",
+      "traffic": "200+",
+      "published_at": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "news": [
+        {
+          "title": "Is Punjab vs Rajasthan Vijay Hazare Trophy Live? Watch In-Form Uday Saharan Here",
+          "url": "https://www.sportsdunia.com/cricket-news/punjab-vs-rajasthan-vht-live-streaming-elite-group-c-2026-27"
+        }
+      ]
+    },
+    {
+      "title": "aadhaar app",
+      "traffic": "1000+",
+      "published_at": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "news": [
+        {
+          "title": "Aadhaar App crosses 10.15 crore downloads since January launch",
+          "url": "https://indiantelevision.com/technology/aadhaar-app-crosses-10-15-crore-downloads-since-january-launch/"
+        },
+        {
+          "title": "Aadhaar Card Update: Which Details Can You Change for Free Until 2027? Check Latest Deadline, Step-by-Step Online Process",
+          "url": "https://www.jagranjosh.com/general-knowledge/aadhaar-card-free-update-which-uidai-details-you-can-change-online-till-june-2027-check-new-deadline-stepbystep-process-1820015164-1"
+        },
+        {
+          "title": "Govt debunks claims that Aadhaar will become invalid after Dec 31 | Users advised to use official UIDAI platforms | Inshorts",
+          "url": "https://inshorts.com/en/news/govt-debunks-claims-that-aadhaar-will-become-invalid-after-dec-31-1798373256999"
+        }
+      ]
+    },
+    {
+      "title": "prabhsimran singh",
+      "traffic": "2000+",
+      "published_at": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "news": [
+        {
+          "title": "WATCH: Shreyas Iyer hands T20I trophy to Prabhsimran Singh and Prince Yadav after India’s 3-0 sweep over Sri Lanka",
+          "url": "https://crickettimes.com/2026/12/watch-shreyas-iyer-hands-t20i-trophy-to-prabhsimran-singh-and-prince-yadav-after-indias-3-0-sweep-over-sri-lanka/"
+        },
+        {
+          "title": "ഇഷാൻ കിഷനോ പ്രഭ്സിമ്രാനോ? ഇന്ത്യയുടെ വിക്കറ്റ് കീപ്പർ ആരാകും? നിർണ്ണായക തീരുമാനത്തിലേക്ക് ബിസിസിഐ",
+          "url": "https://malayalam.mykhel.com/cricket/ishan-kishan-vs-prabhsimran-singh-indias-t20-wicketkeeper-choice-2027-011-117729.html"
+        },
+        {
+          "title": "ഇഷാൻ കിഷന് വിശ്രമം നൽകി അവന് അവസരം നൽകണം: ആവശ്യവുമായി മുൻ ഇന്ത്യൻ താരം",
+          "url": "https://chandrikadaily.com/mohit-sharma-wants-ishan-kishan-to-be-rested-for-the-final-t20i-against-sri-lanka.html"
+        }
+      ]
+    },
+    {
+      "title": "mah vs del",
       "traffic": "500+",
-      "published_at": "Mon, 28 Dec 2026 12:20:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 19:40:00 -0800",
       "news": [
         {
-          "title": "Preview: Porto vs Nacional - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html"
+          "title": "Maharashtra vs Delhi at Ahmedabad, Vijay Hazare Trophy Elite, 29 Dec 2026",
+          "url": "https://www.bcci.tv/matches/324777d5-7512-41f1-aed3-f6ce2098efda/maharashtra-vs-delhi/stats"
         },
         {
-          "title": "FC Porto: William Gomes eyes end to island drought as Nacional visit",
-          "url": "https://onefootball.com/en/news/fc-porto-william-gomes-eyes-end-to-island-drought-as-nacional-visit-44029320"
-        },
-        {
-          "title": "Zaidu's Porto Seek Eighth Straight Home League Win Against Nacional",
-          "url": "https://m.dongqiudi.com/en/news/50006337"
+          "title": "Where to Watch Maharashtra vs Delhi VHT Live? Ruturaj Gaikwad Faces Digvesh Rathi",
+          "url": "https://www.sportsdunia.com/cricket-news/maharashtra-vs-delhi-vht-live-streaming-elite-group-c-2026-27"
         }
       ]
     },
     {
-      "title": "mammootty",
+      "title": "gukesh chess",
       "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 19:40:00 -0800",
       "news": [
         {
-          "title": "Ratheesh ‘hated’ acting, refused Mammootty film; asked before death: ‘Who’ll look after my family?’",
-          "url": "https://indianexpress.com/article/entertainment/malayalam/ratheesh-malayalam-superstar-last-days-friend-suresh-gopi-death-11020692/"
+          "title": "Gukesh out-earned Magnus Carlsen, Pragg to end 2nd in 2026 prize money list",
+          "url": "https://indianexpress.com/article/sports/chess/gukesh-out-earned-magnus-carlsen-pragg-2026-prize-money-list-11023117/"
         },
         {
-          "title": "‘If I die, who'll look after them?’ Suresh Gopi wasn't in Ratheesh's list, yet became their pillar - CINEMA - CINE NEWS",
-          "url": "https://www.keralakaumudi.com/en/cinema/cine-news/%E2%80%98if-i-die-wholl-look-after-them%E2%80%99-suresh-gopi-wasnt-in-ratheeshs-list-yet-became-their-pillar-1840661"
+          "title": "The World Rapid Championship Pays the Top 35. To Cover Your Flight and Hotel, Finish in the Top 25.",
+          "url": "https://worldchess.com/news/world-rapid-2026-cost-to-play"
         },
         {
-          "title": "After Shah Rukh Khan's King, Anil Kapoor to play a powerful villain in Salman Khan's Monster",
-          "url": "https://www.moneycontrol.com/entertainment/after-shah-rukh-khan-s-king-anil-kapoor-to-play-a-powerful-villain-in-salman-khan-s-monster-article-14112211.html"
+          "title": "Javokhir Sindarov to give 40 percent of his prize money to his coaches",
+          "url": "https://zamin.uz/en/sport/231092-javokhir-sindarov-to-give-40-percent-of-his-prize-money-to-his-coaches.html"
         }
       ]
     },
     {
-      "title": "rahul gandhi",
-      "traffic": "100+",
-      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha",
-          "url": "https://www.thehindu.com/news/national/adivasis-are-angry-throughout-the-country-say-jmm-and-bharat-adivasi-party-in-lok-sabha/article71866309.ece"
-        },
-        {
-          "title": "'Why do they protect Adani round the clock?': Rahul Gandhi's attack sparks Lok Sabha uproar",
-          "url": "https://www.telegraphindia.com/india/rahul-gandhi-calls-adivasis-indias-original-inhabitants-objects-to-vanvasi-tag/cid/2196500"
-        },
-        {
-          "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says minister Jual Oram",
-          "url": "https://theprint.in/india/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/3138804/"
-        }
-      ]
-    },
-    {
-      "title": "once upon a time in hollywood",
+      "title": "nikhil kamath",
       "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 11:50:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 19:40:00 -0800",
       "news": [
         {
-          "title": "Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’",
-          "url": "https://www.wsj.com/arts-culture/film/tarantino-fincher-interview-cliff-booth-netflix-ba57a3a2"
+          "title": "Amazon, Flipkart may face challenge from independent brands as consumers seek trust: Nikhil Kamath",
+          "url": "https://www.aninews.in/news/business/amazon-flipkart-may-face-challenge-from-independent-brands-as-consumers-seek-trust-nikhil-kamath20261228105343/"
         },
         {
-          "title": "‘The Further Mis-Adventures of Cliff Booth’ movie review: Brad Pitt coasts on a tide of sunshine, stellar sound and sparkling dialogue",
-          "url": "https://www.thehindu.com/entertainment/movies/the-further-mis-adventures-of-cliff-booth-movie-review-brad-pitt-quentin-tarantino-david-fincher-once-upon-a-time-in-hollywood/article71864757.ece"
+          "title": "Nikhil Kamath Flags Fake And Refurbished Products On Amazon, Questions Future Of E-Commerce",
+          "url": "https://www.ndtv.com/feature/nikhil-kamath-flags-fake-and-refurbished-products-on-amazon-questions-future-of-e-commerce-12520417"
         },
         {
-          "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
-          "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film"
+          "title": "Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart; says the next decade of online sh",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/zerodha-co-founder-nikhil-kamath-has-a-prediction-for-amazon-flipkart-says-the-next-decade-of-online-shopping-will-be-/articleshow/137098302.cms"
         }
       ]
     },
     {
-      "title": "dubai",
-      "traffic": "100+",
-      "published_at": "Mon, 28 Dec 2026 11:40:00 -0800",
-      "news": [
-        {
-          "title": "Sheikh Hamdan welcomes global sports leaders as Dubai set to host World Sports Summit tomorrow",
-          "url": "https://gulfnews.com/sport/sheikh-hamdan-welcomes-global-sports-leaders-as-dubai-set-to-host-world-sports-summit-tomorrow-1.500797538"
-        },
-        {
-          "title": "Beyond the game: Sports legends turn lessons from competition into business advice",
-          "url": "https://www.emirates247.com/sports/beyond-the-game-sports-legends-turn-lessons-from-competition-into-business-advice/9308"
-        },
-        {
-          "title": "Abu Dhabi poised to maximise economic returns from sport, international report finds",
-          "url": "https://www.wam.ae/en/article/c3z9m8l-abu-dhabi-poised-maximise-economic-returns-from"
-        }
-      ]
-    },
-    {
-      "title": "weather aligarh",
-      "traffic": "100+",
-      "published_at": "Mon, 28 Dec 2026 11:40:00 -0800",
-      "news": [
-        {
-          "title": "अलीगढ़ का मौसम: देर रात तक हुई बारिश, बढ़ी ठंड, आज भी बरसेंगे बादल",
-          "url": "https://www.amarujala.com/uttar-pradesh/aligarh/rain-continued-until-late-at-night-in-aligarh-2026-12-28?src=top-subnav"
-        },
-        {
-          "title": "सुबह की धुंध ने बढ़ाई गलन, देर से निकले सूरज: अलीगढ़ में सुबह से छाई रही हल्की धुंध, देहात में कोहरे का असर",
-          "url": "https://www.bhaskar.com/local/uttar-pradesh/aligarh/news/aligarh-weather-update-morning-haze-fog-winter-cold-wave-140102357.html"
-        },
-        {
-          "title": "Aligarh Weather: रहें सावधान! आज और कल हो सकती है बारिश, लुढ़केगा तापामन",
-          "url": "https://www.jagran.com/uttar-pradesh/aligarh-city-imd-alert-rain-today-and-tomorrow-be-careful-know-aaj-ka-mausam-40482841.html"
-        }
-      ]
-    },
-    {
-      "title": "viral video",
+      "title": "nuggets vs timberwolves",
       "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 11:40:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "Punches, Shoves And Perfect Music Sync: Parents' Fight At Delhi School Sports Day Goes Viral",
-          "url": "https://www.ndtv.com/offbeat/viral-video-punches-shoves-and-perfect-music-sync-parents-fight-at-delhi-school-sports-day-event-12521055"
+          "title": "Minnesota Timberwolves vs Denver Nuggets Prediction, Picks & Odds | NBA Monday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/minnesota-timberwolves-vs-denver-nuggets-prediction-odds-6020026/"
         },
         {
-          "title": "Parents’ clash at JLN Stadium goes viral",
-          "url": "https://dailypioneer.com/delhi/parents-clash-at-jln-stadium-goes-viral"
+          "title": "LaMelo Ball vs. Jamal Murray: Tired Legs And Big Questions As Timberwolves Visit Nuggets",
+          "url": "https://sports.yahoo.com/nba/articles/lamelo-ball-vs-jamal-murray-210420775.html"
         },
         {
-          "title": "Parents trade blows during school sports day at Delhi's Jawaharlal Nehru Stadium",
-          "url": "https://timesofindia.indiatimes.com/city/delhi/parents-trade-blows-during-school-sports-day-at-delhis-jawaharlal-nehru-stadium/articleshow/137110437.cms"
+          "title": "Denver Nuggets Injury Report: Every Status vs. Minnesota Timberwolves",
+          "url": "https://www.si.com/nba/nuggets/onsi/denver-nuggets-injury-report-every-status-vs-minnesota-timberwolves"
         }
       ]
     },
     {
-      "title": "stranger things",
-      "traffic": "100+",
-      "published_at": "Mon, 28 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release",
-          "url": "https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/"
-        },
-        {
-          "title": "Stranger Things new series release details: When and where to watch? Check how the franchise will continue",
-          "url": "https://m.economictimes.com/entertainment/ott/stranger-things-new-series-release-details-when-and-where-to-watch-check-how-the-franchise-will-continue-without-eleven-and-mike/articleshow/137109925.cms"
-        },
-        {
-          "title": "Stranger Things Returns in 2028 Without Hawkins: What We Know About Other Worlds",
-          "url": "https://adigitalboom.com/culture/other-worlds-stranger-things/"
-        }
-      ]
-    },
-    {
-      "title": "daniel radcliffe",
+      "title": "పంట",
       "traffic": "200+",
-      "published_at": "Mon, 28 Dec 2026 11:20:00 -0800",
+      "published_at": "Mon, 28 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "Dominic McLaughlin Details ‘Really Nice Chat’ with Daniel Radcliffe About Playing Harry Potter",
-          "url": "https://www.imdb.com/news/ni66168617/?ref_=nwc_art_perm"
+          "title": "Chandrababu: నష్టపోయిన ప్రతి రైతుకూ సబ్సిడీ, పంటల బీమా అందించాలి: చంద్రబాబు",
+          "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/ap-cm-chandrababu-review-meet-on-agriculture/1701/126237530"
         },
         {
-          "title": "Daniel Radcliffe paid special visit to new Harry Potter actor",
-          "url": "https://www.nine.com.au/entertainment/videos/daniel-radcliffe-paid-special-visit-to-new-harry-potter-actor/cmy6c77db00210gpjeroz65dr"
+          "title": "AP Farmers Good News: రైతులకు ప్రభుత్వం గుడ్‌న్యూస్.. పంట నష్టానికి ఇన్‌పుట్ సబ్సిడీ, బీమా పరిహారం!",
+          "url": "https://ntvtelugu.com/andhra-pradesh-news/amaravathi/ap-farmers-good-news-input-subsidy-crop-insurance-compensation-for-kharif-2026-1049598.html"
         },
         {
-          "title": "Dominic McLaughlin Recalls ‘Crazy’ Experience Meeting The OG Harry Potter",
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/dominic-mclaughlin-recalls-crazy-experience-170000013.html"
+          "title": "Cm Chandrababu: ఏపీలోని రైతులకు గుడ్ న్యూస్.. ఖరీఫ్ పంట నష్టంపై చంద్రబాబు సమీక్ష.. సబ్సిడీ, బీమాకు ఆదేశాలు!",
+          "url": "https://www.10tv.in/telugu-news/andhra-pradesh/ap-cm-chandrababu-naidu-review-on-kharif-2026-crop-loss-sn-1176193.html"
+        }
+      ]
+    },
+    {
+      "title": "কলকাতা হাইকোর্ট",
+      "traffic": "200+",
+      "published_at": "Mon, 28 Dec 2026 19:30:00 -0800",
+      "news": [
+        {
+          "title": "‘হাত খোলা আছে’, কালীগঞ্জে রুবেল শেখের এনকাউন্টার বিতর্কের মাঝেই পুলিশকে বার্তা মুখ্যমন্ত্রী শুভেন্দুর",
+          "url": "https://www.anandabazar.com/west-bengal/chief-minister-suvendu-adhikari-sends-a-stern-message-to-police-amid-the-kaliganj-encounter-row-dgtl/cid/1736090"
+        },
+        {
+          "title": "Kaliganj Accident: এনকাউন্টারে নিহত ট্রাকচালক রুবেল শেখের দ্বিতীয় ময়নাতদন্তে সম্মতি",
+          "url": "https://bengali.abplive.com/district/nadia-kaliganj-pool-car-accident-truck-driver-rubel-sheikh-killed-in-police-encounter-the-calcutta-high-court-has-not-granted-permission-for-a-second-post-mortem-1203317"
+        },
+        {
+          "title": "এনকাউন্টারে লরিচালকের মৃত্যুতে সিআইডি তদন্ত, ডিআইজিকে রিপোর্ট জমার নির্দেশ হাই কোর্টের",
+          "url": "https://www.sangbadpratidin.in/kolkata/cid-investigation-into-the-death-of-truck-driver-rubel-sheikhs-killed-in-an-encounter/pid/1493965/"
         }
       ]
     }
