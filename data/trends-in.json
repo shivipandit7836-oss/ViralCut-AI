@@ -2,191 +2,182 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-30T17:14:25.449118+00:00",
+  "fetched_at": "2026-12-30T22:53:53.250064+00:00",
   "trends": [
     {
-      "title": "project hail mary",
-      "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "5 Ryan Gosling Movies That Are Even Better Than Project Hail Mary, Ranked",
-          "url": "https://screenrant.com/ryan-gosling-movies-better-than-project-hail-mary/"
-        },
-        {
-          "title": "‘The movie I needed most’: The best films of 2026",
-          "url": "https://www.washingtonpost.com/opinions/2026/12/30/six-writers-pick-best-films-2026/"
-        },
-        {
-          "title": "Best Movies of 2026",
-          "url": "https://styleweekly.com/best-movies-of-2026/"
-        }
-      ]
+      "title": "దాదా",
+      "traffic": "100+",
+      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "news": []
     },
     {
-      "title": "who",
-      "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "WHO chief warns next pandemic could strike anytime, urges global preparedness",
-          "url": "https://risingkashmir.com/world/who-chief-warns-next-pandemic-could-strike-anytime-urges-global-preparedness-12961695"
-        },
-        {
-          "title": "WHO urges countries to strengthen pandemic preparedness, warns next outbreak could emerge anytime",
-          "url": "https://www.chinimandi.com/who-urges-countries-to-strengthen-pandemic-preparedness-warns-next-outbreak-could-emerge-anytime/"
-        },
-        {
-          "title": "The Next Pandemic Is A Matter Of When, Not If: WHO Expert Explains Why It Cannot Be Stopped",
-          "url": "https://www.healthandme.com/health-news/the-next-pandemic-is-a-matter-of-when-not-if-who-expert-explains-why-it-cannot-be-stopped-article-156732752"
-        }
-      ]
-    },
-    {
-      "title": "बंगाल क्रिकेट टीम",
-      "traffic": "2000+",
-      "published_at": "Wed, 30 Dec 2026 08:30:00 -0800",
-      "news": [
-        {
-          "title": "अभिषेक ने बनाए 92 गेंदों पर 110 रन, शाहबाज अहमद का भी शतक; बंगाल ने 452 रन बनाकर हासिल की बड़ी जीत",
-          "url": "https://www.jansatta.com/khel/abhishek-porel-scored-110-run-shahbaz-ahmed-hit-102-runs-took-3-wickets-bengal-beat-assam-vijay-hazare-trophy-2026-27-vht/4836259/"
-        },
-        {
-          "title": "श्रीलंका सीरीज में बेंच पर बैठे रहे खिलाड़ी ने मौका मिलते ही जड़ा शतक, वनडे में",
-          "url": "https://www.abplive.com/sports/shahbaz-ahmed-century-bengal-all-rounder-smashes-102-runs-off-51-balls-in-vijay-hazare-trophy-3233223"
-        },
-        {
-          "title": "VHT 2026: गंभीर और अय्यर ने जिसे नहीं दिया मौका, उसने विजय हजारे में मचाया तांडव; 200 की स्ट्राइक रेट से ठोका शतक",
-          "url": "https://www.jagran.com/cricket/headlines-shahbaz-ahmed-score-century-in-vijay-hazare-trophy-for-bengal-against-assam-40485020.html"
-        }
-      ]
-    },
-    {
-      "title": "diogenes vinicius",
-      "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "Principal hipótese é que onda fez barco inclinar e lançar passageiros ao mar em Búzios, diz Marinha",
-          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/principal-hipotese-e-que-onda-fez-barco-inclinar-e-lancar-passageiros-ao-mar-em-buzios-diz-marinha.shtml"
-        },
-        {
-          "title": "Investigação apura se bebê de Diógenes caiu no mar e vítimas pularam para resgatá-lo",
-          "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/investigacao-indica-que-bebe-de-diogenes-caiu-no-mar-e-vitimas-pularam-para-resgata-lo.ghtml"
-        },
-        {
-          "title": "Neymar, Gabigol, astros da seleção e outros jogadores se despedem de Diógenes",
-          "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687560/neymar-gabigol-astros-selecao-se-despedem-diogenes"
-        }
-      ]
-    },
-    {
-      "title": "सुहाना ख़ान",
-      "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 08:20:00 -0800",
-      "news": [
-        {
-          "title": "'Balance, Technique, Confidence': Suhana Khan's Coach Reveals How She Trained For King's Stunts Over 2 Years",
-          "url": "https://www.ndtv.com/lifestyle/suhana-khans-action-coach-for-king-reveals-how-she-prepared-for-the-film-over-two-years-12530455"
-        },
-        {
-          "title": "Shah Rukh Khan gives a glimpse of Suhana’s gruelling action prep for King - watch",
-          "url": "https://www.mid-day.com/text-shots/may-you-always-work-this-hard-shah-rukh-khan-shares-suhana-intense-action-training-for-king-watch-23665839"
-        },
-        {
-          "title": "Farah calls Suhana ‘a revelation’",
-          "url": "https://www.ahmedabadmirror.com/farah-calls-suhana-a-revelation/81928803.html"
-        }
-      ]
-    },
-    {
-      "title": "india vs south africa",
-      "traffic": "500000+",
-      "published_at": "Wed, 30 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "SA bowl first in T20I series decider; India unchanged",
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-3rd-t20i-potchefstroom-south-africa-bowl-first-in-t20i-series-decider-india-unchanged-1568883"
-        },
-        {
-          "title": "Tryon five-for, Kapp 71 end India's 12-match winning run",
-          "url": "https://www.cricbuzz.com/cricket-news/141471/tryon-five-for-kapp-71-end-indias-12-match-winning-run"
-        },
-        {
-          "title": "South Africa Women vs India Women 2026 - 2nd T20I",
-          "url": "https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i"
-        }
-      ]
-    },
-    {
-      "title": "मकर संक्रान्ति",
-      "traffic": "1000+",
-      "published_at": "Wed, 30 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "Makar Sankranti 2027: मकर संक्रांति पर 18 साल बाद शुभ योग, इन 3 राशियों की चांदी ही चांदी",
-          "url": "https://www.aajtak.in/religion/news/story/makar-sankranti-2027-rashifal-rahu-surya-budh-trigrahi-yog-after-18-years-lucky-zodiac-signs-predictions-tvisu-dskc-2734738-2026-12-30"
-        },
-        {
-          "title": "कहीं उत्तरायण तो कहीं पोंगल, भारत के इन राज्यों में अलग अंदाज में मनाया जाता है मकर संक्रांति का पर्व",
-          "url": "https://navbharatlive.com/religion/in-these-indian-states-the-festival-of-makar-sankranti-is-celebrated-in-a-unique-way-ssk08"
-        },
-        {
-          "title": "10 जनवरी को बनेगा राहु और बुध का संयोग; मकर, धनु, मेष और तुला राशि वालों को करियर- बिजनेस में तरक्की के योग",
-          "url": "https://www.jansatta.com/horoscope/rahu-budh-yuti-2027-capricorn-sagittarius-aries-libra-luck-can-be-more-shine/4835851/"
-        }
-      ]
-    },
-    {
-      "title": "കക്കോടി",
-      "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 08:10:00 -0800",
-      "news": [
-        {
-          "title": "രാഷ്ട്രീയ സംഘർഷം; കോഴിക്കോട്ടെ കുരുവട്ടൂർ, കക്കോടി ഗ്രാമപഞ്ചായത്തുകളിലെ വിവിധ പ്രദേശങ്ങളിൽ നിരോധനാജ്ഞ",
-          "url": "https://www.mathrubhumi.com/news/kerala/kozhikode-section-163-kuruvattur-kakodi-restrictions-l86w1olk"
-        },
-        {
-          "title": "കോഴിക്കോട്ടെ കുരുവട്ടൂര്‍, കക്കോടി ഗ്രാമപഞ്ചായത്തുകളിലെ വിവിധ പ്രദേശങ്ങളില്‍ നിരോധനാജ്ഞ",
-          "url": "https://www.thejasnews.com/news/kerala/prohibitory-orders-in-various-areas-of-kuruvattoor-and-kakkodi-grama-panchayats-in-kozhikode-279517"
-        }
-      ]
-    },
-    {
-      "title": "indw vs sa-w",
-      "traffic": "20000+",
-      "published_at": "Wed, 30 Dec 2026 08:00:00 -0800",
-      "news": [
-        {
-          "title": "Suné Luus rues lack of application after Paarl loss, praises Wyngaard fire",
-          "url": "https://iol.co.za/sport/cricket/proteas-women/2026-12-17-sun-luus-rues-lack-of-application-after-paarl-loss-praises-wyngaard-fire/"
-        },
-        {
-          "title": "SA bowl first in T20I series decider; India unchanged",
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-3rd-t20i-potchefstroom-south-africa-bowl-first-in-t20i-series-decider-india-unchanged-1568883"
-        },
-        {
-          "title": "Tryon five-for, Kapp 71 end India's 12-match winning run",
-          "url": "https://www.cricbuzz.com/cricket-news/141471/tryon-five-for-kapp-71-end-indias-12-match-winning-run"
-        }
-      ]
-    },
-    {
-      "title": "baththa",
+      "title": "dow jones industrial average",
       "traffic": "500+",
-      "published_at": "Wed, 30 Dec 2026 08:00:00 -0800",
+      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
       "news": [
         {
-          "title": "10 Best South Movies Of 2026",
-          "url": "https://www.rediff.com/movies/special/10-best-south-movies-of-2026/20261230.htm"
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
         },
         {
-          "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
-          "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece"
+          "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026"
         },
         {
-          "title": "'Bethlehem Kudumba Unit,' 'Mandaadi,' to 'DC': Five South cinema's biggest box office surprises of 2026",
-          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/bethlehem-kudumba-unit-mandaadi-to-dc-five-south-cinemas-biggest-box-office-surprises-of-2026/photostory/137082094.cms"
+          "title": "Markets News, Dec. 30, 2026: Stocks Fall for 3rd Straight Day as Fed Minutes Reinforce Rate-Hike Fears; Dow Drops 500 Points",
+          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12302026-12430367"
+        }
+      ]
+    },
+    {
+      "title": "aston villa vs liverpool f.c. standings",
+      "traffic": "2000+",
+      "published_at": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "news": [
+        {
+          "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
+        },
+        {
+          "title": "Aston Villa vs. Liverpool LIVE: Premier League score, updates and commentary",
+          "url": "https://www.espn.in/football/story/_/id/50920614/aston-villa-liverpool-live-premier-league-updates"
+        },
+        {
+          "title": "+![TOTAL SPORTEK],.!!Liverpool vs Aston villa LIVE Free STREAMS Premier League COVERAGE On TV Dec 30 2026",
+          "url": "https://steady.page/en/0ec492bf-105e-4a20-a991-ede83eb23032/posts/57836ba0-5b31-44c9-bb43-aa8e45fde629?dtx"
+        }
+      ]
+    },
+    {
+      "title": "joão pedro",
+      "traffic": "100+",
+      "published_at": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "news": [
+        {
+          "title": "Chizaram Ezenwata, de 18 anos, é titular do Chelsea contra o Ipswich",
+          "url": "https://www.tufutbolero.com/pt/noticias/chizaram-ezenwata-de-18-anos-e-titular-do-chelsea-contra-o-cdd3d6"
+        },
+        {
+          "title": "Chelsea domina e goleia por 4 a 0 em noite tranquila",
+          "url": "https://www.goal.com/br/not%C3%ADcias/chelsea-domina-e-goleia-por-4-a-0-em-noite-tranquila/blt3b349dd068c1bc3d"
+        },
+        {
+          "title": "Ipswich x Chelsea: palpite, horário e placar provável – Premier League (30/12)",
+          "url": "https://www.footboom1.com/br/news/football/1763258861-ipswich-vs-chelsea-prediction"
+        }
+      ]
+    },
+    {
+      "title": "florian wirtz",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "news": [
+        {
+          "title": "Pau Torres trifft gegen Liverpool in Villa Park, drei Jahre später",
+          "url": "https://www.tufutbolero.com/de/nachrichten/pau-torres-trifft-gegen-liverpool-in-villa-park-drei-jahre-000c9d"
+        },
+        {
+          "title": "Wirtz trifft und legt vor - FC Liverpool mit Top-Comeback bei Aston Villa",
+          "url": "https://www.sportschau.de/fussball/premier-league/52-nach-02-brutales-foul-ermoeglicht-liverpool-comeback,spielbericht-aston-villa-liverpool-100.html"
+        },
+        {
+          "title": "Mings sieht gegen Liverpool die Rote Karte",
+          "url": "https://sport.sky.de/fussball/artikel/mings-sieht-gegen-liverpool-die-rote-karte/13628713/34357"
+        }
+      ]
+    },
+    {
+      "title": "crystal palace f.c. vs afc bournemouth standings",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 14:00:00 -0800",
+      "news": [
+        {
+          "title": "‘Challenging but rewarding’: Fermanagh foster couple made MBEs for taking in more than 80 children",
+          "url": "https://www.breakingnews.ie/ireland/challenging-but-rewarding-fermanagh-foster-couple-made-mbes-for-taking-in-more-than-80-children-1162252968.html"
+        },
+        {
+          "title": "Caicedo nets twice and Rogers scores stunner as Chelsea overpower struggling Ipswich",
+          "url": "https://www.breakingnews.ie/soccer/caicedo-nets-twice-and-rogers-scores-stunner-as-chelsea-overpower-struggling-ipswich-1414092488.html"
+        },
+        {
+          "title": "Luke Humphries sends a warning to Ally Pally rivals after reaching last eight",
+          "url": "https://www.breakingnews.ie/soccer/luke-humphries-sends-a-warning-to-ally-pally-rivals-after-reaching-last-eight-1102864381.html"
+        }
+      ]
+    },
+    {
+      "title": "newcastle united f.c. vs nottingham forest standings",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 13:50:00 -0800",
+      "news": [
+        {
+          "title": "Fulham 1-2 Arsenal (Dec 30, 2026) Player Stats",
+          "url": "https://www.espn.com/soccer/player-stats/_/gameId/401879191"
+        },
+        {
+          "title": "Newcastle 2-2 Nottm Forest (Dec 30, 2026) Game Analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401879187"
+        },
+        {
+          "title": "Why Stephen A. is worried about Miami's national title chances",
+          "url": "http://www.espn.com/video/clip/_/id/50848968"
+        }
+      ]
+    },
+    {
+      "title": "fpl",
+      "traffic": "100+",
+      "published_at": "Wed, 30 Dec 2026 13:50:00 -0800",
+      "news": [
+        {
+          "title": "No FPL for Chelsea players and staff: Club issues diktat after team news leak",
+          "url": "https://sportstar.thehindu.com/football/epl/chelsea-fpl-ban-players-staff-team-news-link-joao-pedro-morgan-rogers/article71873858.ece"
+        },
+        {
+          "title": "Chelsea BAN players and staff from playing Fantasy Premier League! Xabi Alonso's Blues order immediate shutdown of FPL accounts after Morgan Rogers accidentally leaked Joao Pedro's injury return",
+          "url": "https://www.goal.com/en-in/news/chelsea-ban-fpl-accounts-after-joao-pedro-leak/blt7238b5cecda2950d"
+        },
+        {
+          "title": "Chelsea stars ordered to delete Fantasy Football teams after huge team news leak",
+          "url": "https://www.thesun.co.uk/sport/41543509/chelsea-players-ordered-delete-fpl-rogers-leak-pedro/"
+        }
+      ]
+    },
+    {
+      "title": "pl matches",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 13:50:00 -0800",
+      "news": [
+        {
+          "title": "Everton 0-0 Man City: Rulli justifies decision to drop Donnarumma",
+          "url": "https://www.bbc.com/sport/football/articles/cw2334r01velo"
+        },
+        {
+          "title": "Key talking points from Tuesday's matches",
+          "url": "https://www.premierleague.com/en/news/4805129/key-talking-points-from-tuesdays-matches"
+        },
+        {
+          "title": "David Moyes warns Everton fans: 'Be careful what you wish for'",
+          "url": "https://www.espn.in/football/story/_/id/50918952/david-moyes-everton-man-city-transfer-market"
+        }
+      ]
+    },
+    {
+      "title": "new year's eve 2027",
+      "traffic": "100+",
+      "published_at": "Wed, 30 Dec 2026 13:20:00 -0800",
+      "news": [
+        {
+          "title": "What time does Walmart close on New Year’s Eve 2026? Stores to keep regular hours on December 31 and New Y",
+          "url": "https://m.economictimes.com/world/business/walmart-new-years-eve-hours-2026-new-years-day-2027-opening-closing-time/articleshow/137169642.cms"
+        },
+        {
+          "title": "What's open and closed on New Year's Eve and New Year's Day? Here's what to know",
+          "url": "https://www.scrippsnews.com/life/holidays-and-celebrations/whats-open-and-closed-on-new-years-eve-and-new-years-day-heres-what-to-know"
+        },
+        {
+          "title": "Can You Shop Aldi Stores on New Year's Day?",
+          "url": "https://shopping.yahoo.com/home-garden/kitchen/articles/shop-aldi-stores-years-day-090500820.html"
         }
       ]
     }
