@@ -2,178 +2,187 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-30T01:49:49.123944+00:00",
+  "fetched_at": "2026-12-30T09:12:32.395084+00:00",
   "trends": [
     {
-      "title": "pat cummins",
-      "traffic": "50000+",
-      "published_at": "Tue, 29 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "Australia v New Zealand: third men’s Test, day five – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates"
-        },
-        {
-          "title": "Smith weathers Kiwi heat to hold key to Aussie Test fortunes",
-          "url": "https://www.cricket.com.au/news/4628897/match-report-day-four-australia-v-new-zealand-test-series-mcg-stats-highlights-latest-news-head-smith-blundell"
-        },
-        {
-          "title": "New Zealand remain on top in sizzling Melbourne Test",
-          "url": "https://www.icc-cricket.com/news/new-zealand-remain-on-top-in-sizzling-melbourne-test"
-        }
-      ]
-    },
-    {
-      "title": "बिटकॉइन",
-      "traffic": "100+",
-      "published_at": "Tue, 29 Dec 2026 17:30:00 -0800",
-      "news": [
-        {
-          "title": "36 हजार करोड़ से ज्यादा का Bitcoin नहीं लौटाया, CBI ने 23 आरोपियों के खिलाफ दाखिल की दो चार्जशीट",
-          "url": "https://www.aajtak.in/india/news/story/gain-bitcoin-cryptocurrency-scam-cbi-chargesheet-23-accused-ntc-pvzs-rpti-2734318-2026-12-29"
-        },
-        {
-          "title": "सीबीआई: 36000 करोड़ के गेन बिटकॉइन क्रिप्टोकरेंसी धोखाधड़ी केस में चार्जशीट, क्या है चीन-दुबई-सिंगापुर कनेक्शन",
-          "url": "https://www.amarujala.com/india-news/cbi-chargesheets-23-in-gainbitcoin-scam-over-unreturned-bitcoin-worth-more-than-rs-36-000-crore-2026-12-29"
-        },
-        {
-          "title": "36 हजार करोड़ के बिटकॉइन का हिसाब नहीं, GainBitcoin घोटाले में CBI ने 23 आरोपियों के खिलाफ दाखिल की चार्जशीट",
-          "url": "https://ndtv.in/india/no-trace-bitcoin-worth-rs-36-000-crore-cbi-files-two-charge-sheets-against-23-accused-in-gainbitcoin-scam-12527933"
-        }
-      ]
-    },
-    {
-      "title": "రుతుపవనం",
-      "traffic": "500+",
-      "published_at": "Tue, 29 Dec 2026 17:20:00 -0800",
-      "news": [
-        {
-          "title": "southwest monsoon: వచ్చే ‘నైరుతి’లో కరవు తీరా వర్షాలు",
-          "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/ample-rainfall-expected-during-the-upcoming-southwest-monsoon/1799/126238625"
-        },
-        {
-          "title": "జ్యోతిష్యం: ఎల్ నినో వేడికి గ్రహాలే కారణమా? 2027లో ఎండలు ఎక్కువా, వర్షాలు ఎక్కువా?",
-          "url": "https://www.v6velugu.com/-planets-behind-el-nino-heat-summer-and-monsoon-forecast-2027-as-per-astrology"
-        }
-      ]
-    },
-    {
-      "title": "வானிலை",
-      "traffic": "50000+",
-      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
-      "news": [
-        {
-          "title": "சென்னை உள்பட 22 மாவட்டங்களில் மிதமான மழைக்கு வாய்ப்பு",
-          "url": "https://www.polimernews.com/tamilnadunews/tamil-nadu-rain-alert-22-districts-fishermen-warning-12961048"
-        },
-        {
-          "title": "சென்னையிலேயே அம்பத்தூர், ஆவடியில் அதிகபட்ச மழை! திடீர் மழையின் பின்னணி!",
-          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/29/highest-rainfall-in-chennai-recorded-in-ambattur-and-avadi-the-story-behind-this-sudden-downpour"
-        },
-        {
-          "title": "TN Rains| தமிழகமே `வறட்சி’ என அறிவிக்கப்பட்ட நாளான இன்று இயற்கை அளித்த இன்ப அதிர்ச்சி",
-          "url": "https://www.thanthitv.com/news/breaking/tn-rains-a-pleasant-surprise-from-nature-on-the-very-day-tamil-nadu-was-declared-drought-hit"
-        }
-      ]
-    },
-    {
-      "title": "കാലാവസ്ഥ",
-      "traffic": "2000+",
-      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
-      "news": [
-        {
-          "title": "ന്യൂ ഇയർ ആഘോഷിക്കാൻ പുറത്തിറങ്ങുന്നവരുടെ ശ്രദ്ധയ്ക്ക്; കേരളത്തിലെ അന്തരീക്ഷം മാറും",
-          "url": "https://www.keralakaumudi.com/kerala/general/kerala-weather-rain-1841823"
-        },
-        {
-          "title": "തിരുവനന്തപുരത്ത് ശക്തമായ മഴ, മറ്റ് 2 ജില്ലകളിൽ വരും മണിക്കൂറുകളിൽ മഴ സാധ്യത, ഓറഞ്ച് അലർട്ട്",
-          "url": "https://malayalam.oneindia.com/news/kerala/heavy-rain-lashes-thiruvananthapuram-two-other-districts-likely-to-receive-heavy-rainfall-in-the-co-608171.html"
-        },
-        {
-          "title": "സന്നിധാനം, പമ്പ, നിലയ്ക്കൽ മേഖലകളിൽ ഇടിമിന്നൽ മുന്നറിയിപ്പ്; മൂന്ന് ദിവസം മഴയ്ക്ക് സാധ്യത, യെല്ലോ അലേർട്ട്",
-          "url": "https://www.expresskerala.com/news/lightning-warning-for-sannidhanam-pamba-and-nilakkal-regions-rain-likely-for-the-next-three-days-yellow-alert-issued.html"
-        }
-      ]
-    },
-    {
-      "title": "టీవీ9 - తెలుగు",
+      "title": "पोलीस",
       "traffic": "200+",
-      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿ",
-      "traffic": "100+",
-      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
+      "published_at": "Wed, 30 Dec 2026 00:50:00 -0800",
       "news": [
         {
-          "title": "Vijay Hazare Trophy: ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿ| ಕರುಣ್ ನಾಯರ್ ಶತಕ; ಟೂರ್ನಿಯಲ್ಲಿ ಸ್ಮರಣ್ ಪಡೆ ‘ಅಜೇಯ’",
-          "url": "https://www.prajavani.net/sports/cricket/karnataka-vs-odisha-vijay-hazare-trophy-karun-nair-century-manvanth-kumar-five-wickets-4496670"
-        },
-        {
-          "title": "Vijay Hazare: ಕರುಣ್‌ ಶತಕ-ಮನ್ವಂತ್‌ ಬೌಲಿಂಗ್‌ ಮ್ಯಾಜಿಕ್: ಕರ್ನಾಟಕ ತಂಡಕ್ಕೆ ರೋಚಕ ಜಯ",
-          "url": "https://udayavani.com/sports-news/Thrilling-win-for-the-Karnataka-team-against-Odisha-in-Vijay-Hazare-trophy-347141?lang=kn"
-        },
-        {
-          "title": "Vijay Hazare Trophy: ಕರುಣ್‌ ನಾಯರ್‌ ಅಮೋಘ ಶತಕ; ಕ್ವಾರ್ಟರ್‌ ಫೈನಲ್‌ಗೆ ಕರ್ನಾಟಕ ಲಗ್ಗೆ",
-          "url": "https://publictv.in/vijay-hazare-trophy-karnataka-go-unbeaten-as-eight-teams/"
+          "title": "Video | MNS Protest | कथित भ्रष्टाचाराचा आरोप, मनसेने हवेली तहसील कार्यालयात उधळल्या नोटा",
+          "url": "https://marathi.ndtv.com/videos/mns-protests-alleged-corruption-by-throwing-currency-notes-at-haveli-tehsil-office-1217058"
         }
       ]
     },
     {
-      "title": "शुक्र ग्रह",
+      "title": "brisbane roar vs perth glory",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 00:40:00 -0800",
+      "news": [
+        {
+          "title": "Brisbane Roar vs Perth Glory: A-League Men stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cm3vvrd1k1wkt"
+        },
+        {
+          "title": "Late strike takes Perth Glory to top of ALW ladder",
+          "url": "https://www.bluemountainsgazette.com.au/story/9415487/late-strike-takes-perth-glory-to-top-of-alw-ladder/"
+        },
+        {
+          "title": "Hore’s scoring dilemma as he braces for Roar return",
+          "url": "https://thewest.com.au/sport/perth-glory/a-league-men-perth-glory-attacker-henry-hore-reflects-on-time-at-brisbane-roar-ahead-of-return-c-23347068"
+        }
+      ]
+    },
+    {
+      "title": "మద్యం",
       "traffic": "1000+",
-      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
+      "published_at": "Wed, 30 Dec 2026 00:30:00 -0800",
       "news": [
         {
-          "title": "Guru Shukra Kendra Yog 2027: जल्द चमकेगी 3 राशियों की किस्मत, गुरु-शुक्र का खास योग लाएगा दोगुनी खुशियां!",
-          "url": "https://www.aajtak.in/religion/news/story/guru-shukra-kendra-yog-2027-3-rashiyon-ki-chamkegi-kismat-rashifal-jupiter-venus-kendra-yog-january-lucky-zodiac-signs-tviss-dskc-2734294-2026-12-29"
+          "title": "New Year: న్యూ ఇయర్‌.. ఏపీలో మద్యం విక్రయాల వేళల్లో సడలింపులు",
+          "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/relaxations-in-liquor-sale-timings-in-ap-for-new-year/1701/126238751"
         },
         {
-          "title": "3 जनवरी को शुक्र-गुरु बनाएंगे केंद्र योग, वृषभ, सिंह और वृश्चिक राशि वालों के लिए खुल सकते हैं धन और उन्नति के रास्ते",
-          "url": "https://www.jansatta.com/horoscope/shukra-guru-gochar-2027-venus-jupiter-on-120-degree-make-kendra-drashti-yog-taurus-leo-and-scorpio-may-get-more-profit-in-new-year/4834918/"
+          "title": "New Year 2027: న్యూ ఇయర్ గుడ్ న్యూస్.. అర్ధరాత్రి వరకు వైన్స్, మెట్రో సర్వీస్",
+          "url": "https://telugu.news18.com/news/telangana/new-year-2027-ap-telangana-liquor-shops-bars-hyderabad-metro-timings-osk-ws-kln-3289855.html"
         },
         {
-          "title": "नए साल में 6 राशियां रहेंगी मालामाल, 1 जनवरी से शुक्र देंगे शुभ फल",
-          "url": "https://www.livehindustan.com/astrology/venus-transit-2027-shukra-gochar-6-zodiacs-prosper-in-new-year-rashifal-201798546255372.html"
+          "title": "న్యూ ఇయర్ వేడుకల్లో ఏపీ ప్రభుత్వం మద్యం అమ్మకాల టార్గెట్",
+          "url": "https://www.sakshi.com/video/news-videos/chandrababu-govt-new-plan-liquor-selling-december-31-3001312"
         }
       ]
     },
     {
-      "title": "తెలంగాణ రాష్ట్ర పోలీస్",
-      "traffic": "100+",
-      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
+      "title": "ashton turner",
+      "traffic": "500+",
+      "published_at": "Wed, 30 Dec 2026 00:30:00 -0800",
       "news": [
         {
-          "title": "3.14% పెరిగిన నేరాలు",
-          "url": "https://www.eenadu.net/telugu-news/telangana/general/1899/126238572"
+          "title": "Turner 'urges patience' for Morris, backs misfiring imports",
+          "url": "https://www.cricket.com.au/news/4629210/ashton-turner-urges-patience-for-lance-morris-backs-aneurin-donald-and-zak-crawley-to-improve-stats-highlights-latest-news-perth-scorchers-bbl16"
         },
         {
-          "title": "తెలంగాణ పోలీస్ శాఖ వార్షిక నివేదికను విడుదల చేసిన డీజీపీ",
-          "url": "https://prajasakti.com/te-IN/telangana/telangana/dgp-releases-the-annual-report-of-the-telangana-police-department"
+          "title": "Australia urged to take ‘calculated risk’ on Lance Morris by Channel Seven expert Trent Copeland",
+          "url": "https://thewest.com.au/sport/cricket/australia-urged-to-take-calculated-risk-on-lance-morris-by-channel-seven-expert-trent-copeland-c-23352473"
         },
         {
-          "title": "Hyderabad Crime Report 2026 : సైబర్ నేరాల్లో 47 శాతం పెరుగుదల.. రూ. 220.47 కోట్లు నష్టం",
-          "url": "https://telugu.oneindia.com/news/telangana/hyderabad-47-percent-increase-in-cyber-crimes-cp-mahesh-bhagwat-revealed-in-the-annual-crime-report-521125.html"
+          "title": "The Turner tactic that shows ‘Wild Thing’ ready for Tests",
+          "url": "https://thewest.com.au/sport/perth-scorchers/aaron-kirby-lance-morris-control-combined-with-raw-pace-shows-hes-ready-for-baggy-green-call-c-23342430"
         }
       ]
     },
     {
-      "title": "dear lottery sambad",
-      "traffic": "5000+",
-      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
+      "title": "सोनमर्ग",
+      "traffic": "500+",
+      "published_at": "Wed, 30 Dec 2026 00:30:00 -0800",
       "news": [
         {
-          "title": "Nagaland Dear Lottery Result Today, December 29, 2026: Who Won Rs 1 Crore? Check Out 6 PM And 8 PM Winning Numbers",
-          "url": "https://newsable.asianetnews.com/india/nagaland-dear-lottery-result-today-december-29-2026-who-won-rs-1-crore-check-out-6-pm-and-8-pm-winning-numbers-articleshow-zw71cgy"
+          "title": "Black Ice: कश्मीर में बर्फबारी के बाद मौतों का आंकड़ा 24 पहुंचा, -13°C की ठंड में ब्लैक आइस का खतरा बढ़ा",
+          "url": "https://www.aajtak.in/science/story/kashmir-snowfall-24-deaths-sonamarg-tourists-rescued-minus-13-cold-wave-black-ice-lahaul-spiti-rptc-2734602-2026-12-30"
         },
         {
-          "title": "Nagaland Lottery Result Today, 27 December 2026 LIVE: Sambad Dear 1PM Sunday Weekly Lucky Draw for Rs 1 Crore",
-          "url": "https://www.goodreturns.in/personal-finance/nagaland-lottery-result-today-27-december-2026-live-sambad-dear-1pm-sunday-weekly-lucky-draw-rs1cror-1556645.html"
+          "title": "होटल की तीसरी मंजिल तक बर्फ ही बर्फ? सोनमर्ग में 3 दिन से फंसी महिला शेयर किया Video; नजारा हैरान कर देगा",
+          "url": "https://www.indiatv.in/viral/news/snow-piled-up-to-the-third-floor-of-a-hotel-woman-stranded-in-sonamarg-for-three-days-shares-a-shocking-video-2026-12-30-1262225"
         },
         {
-          "title": "Nagaland State Lottery Sambad Dear Shine Tuesday result for December 29, 2026",
-          "url": "https://www.easternmirrornagaland.com/nagaland-state-lottery-sambad-dear-shine-tuesday-result-for-december-29-2026"
+          "title": "सर्दी का कहर: जम्मू कश्मीर में मरने वालों की संख्या 23 हुई, हिमाचल प्रदेश में पांच लोग लापता",
+          "url": "https://hindi.theprint.in/india/winter-havoc-death-toll-rises-to-23-in-jammu-and-kashmir-five-missing-in-himachal-pradesh-2/1113102/"
+        }
+      ]
+    },
+    {
+      "title": "മമിത ബൈജു",
+      "traffic": "500+",
+      "published_at": "Wed, 30 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "കരിയർ ബെസ്റ്റ് പ്രകടനവുമായി മമിത; എഴുത്തിൽ രാക്ഷസനെന്ന് വീണ്ടും തെളിയിച്ച് രാം കുമാർ: ഇരണ്ടു വാനം റിവ്യൂ",
+          "url": "https://www.manoramaonline.com/movies/movie-reviews/2026/12/29/irandu-vaanam-malayalam-review-mamitha-baiju-ram-kumar.html"
+        },
+        {
+          "title": "'മമിതയായിരുന്നില്ല നായിക, ലുക്ക് ടെസ്റ്റിന് വിളിച്ചപ്പോള്‍ അവര്‍ വരുന്നില്ലെന്ന് പറഞ്ഞു'; വെളിപ്പെടുത്തി സംവിധായകന്‍",
+          "url": "https://www.manoramanews.com/entertainment/latest/2026/12/28/mamitha-baiju-irandu-vaanam-casting-story-director-ramkumar-revelation.html"
+        },
+        {
+          "title": "Mamitha Baiju | മമിതാ ബൈജു രാജ്യത്തെ 'ഏറ്റവും വലിയ ലേഡി സൂപ്പർ സ്റ്റാർ'! ഹൈദരാബാദ് തിയേറ്ററിലെ പ്രദർശനം വൈറൽ",
+          "url": "https://malayalam.news18.com/news/film/mamitha-baiju-indias-biggest-female-superstar-theatre-tribute-in-hyderabad-mm-799650.html"
+        }
+      ]
+    },
+    {
+      "title": "jumanji",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 00:20:00 -0800",
+      "news": [
+        {
+          "title": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari",
+          "url": "https://www.wsj.com/arts-culture/film/jumanji-open-world-review-snipe-hunt-of-a-safari-0de92b80"
+        },
+        {
+          "title": "Dwayne Johnson Breaks Guy Ritchie’s 17-Year-Old Box-Office Record With ‘Jumanji: Open World’",
+          "url": "https://www.imdb.com/news/ni66171078/?ref_=nmnw_art_perm"
+        },
+        {
+          "title": "Jumanji: Open World",
+          "url": "https://www.pluggedin.com/movie-reviews/jumanji-open-world-2026/"
+        }
+      ]
+    },
+    {
+      "title": "shah rukh khan king box office",
+      "traffic": "1000+",
+      "published_at": "Wed, 30 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "Is Shah Rukh Khan's Latest Really A KING-Sized Disappointment?",
+          "url": "https://www.rediff.com/movies/column/king-movie-review-shah-rukh-khan-and-suhana-khans-action-drama-is-entertaining-but-flawed/20261229.htm"
+        },
+        {
+          "title": "Siddharth Anand reacts to claims of paid negativity as ‘King’ crosses Rs 350 crore worldwide",
+          "url": "https://www.telegraphindia.com/entertainment/siddharth-anand-reacts-to-claims-of-paid-negativity-as-king-crosses-rs-350-crore-worldwide/cid/2196590"
+        },
+        {
+          "title": "King Box Office Collection Day 6: Shah Rukh Khan's Film All Set To Enter ₹400 Crore Club, Crosses Dilwale Lif",
+          "url": "https://www.idiva.com/entertainment/bollywood/king-box-office-collection-day-6-shah-rukh-khan-film-all-set-to-enter-rs-400-crore-club-crosses-dilwale-lifetime/18099438"
+        }
+      ]
+    },
+    {
+      "title": "lok sabha 8th cpc pension",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "8th Pay Commission: Why Budget 2027 May Bring No Salary Hike News",
+          "url": "https://www.ndtv.com/business-news/8th-pay-commission-union-budget-2027-salary-pension-hike-implementation-update-february-1-12529538"
+        },
+        {
+          "title": "8th Pay Commission: Centre clarifies whether pensioners will get revised pension; here's what retirees should know",
+          "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-centre-clarifies-whether-pensioners-will-get-revised-pension-heres-what-retirees-should-know-11798479512640.html"
+        },
+        {
+          "title": "8th Pay Commission: Will 63% DA be merged into basic pay and reset to zero, or continue separately? Motil",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-will-63-da-be-merged-into-basic-pay-and-reset-to-zero-or-continue-separately-motilal-oswal-estimates-show-how-the-choice-could-change-the-governments-annual-salary-bill-and-the-consumption-boost-for-government-employees/articleshow/137131085.cms"
+        }
+      ]
+    },
+    {
+      "title": "bandhan bank",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 00:00:00 -0800",
+      "news": [
+        {
+          "title": "Bank of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore",
+          "url": "https://www.ndtv.com/business-news/bank-of-india-hit-by-cyberattack-hackers-drain-67-accounts-of-rs-5-22-crore-12529771"
+        },
+        {
+          "title": "Explained: Why cyberattacks on Indian banks risen in December 2026",
+          "url": "https://bfsi.economictimes.indiatimes.com/articles/explained-why-cyberattacks-on-indian-banks-risen-in-december-2026/137155822"
+        },
+        {
+          "title": "Financial institutions' losses from cyber incidents rise over 5x in 2026",
+          "url": "https://www.business-standard.com/finance/news/financial-institutions-losses-from-cyber-incidents-rise-over-5x-in-2026-126122901011_1.html"
         }
       ]
     }
