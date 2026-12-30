@@ -2,187 +2,178 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-29T20:43:48.185795+00:00",
+  "fetched_at": "2026-12-30T01:49:49.123944+00:00",
   "trends": [
     {
-      "title": "once upon a time in hollywood",
+      "title": "pat cummins",
+      "traffic": "50000+",
+      "published_at": "Tue, 29 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "Australia v New Zealand: third men’s Test, day five – live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates"
+        },
+        {
+          "title": "Smith weathers Kiwi heat to hold key to Aussie Test fortunes",
+          "url": "https://www.cricket.com.au/news/4628897/match-report-day-four-australia-v-new-zealand-test-series-mcg-stats-highlights-latest-news-head-smith-blundell"
+        },
+        {
+          "title": "New Zealand remain on top in sizzling Melbourne Test",
+          "url": "https://www.icc-cricket.com/news/new-zealand-remain-on-top-in-sizzling-melbourne-test"
+        }
+      ]
+    },
+    {
+      "title": "बिटकॉइन",
       "traffic": "100+",
-      "published_at": "Tue, 29 Dec 2026 12:30:00 -0800",
+      "published_at": "Tue, 29 Dec 2026 17:30:00 -0800",
       "news": [
         {
-          "title": "Margot Robbie and Sydney Sweeney’s (Very) R-Rated Tarantino Hit Officially Has a New Streaming Home",
-          "url": "https://collider.com/once-upon-a-time-in-hollywood-streaming-move-peacock-2027/"
+          "title": "36 हजार करोड़ से ज्यादा का Bitcoin नहीं लौटाया, CBI ने 23 आरोपियों के खिलाफ दाखिल की दो चार्जशीट",
+          "url": "https://www.aajtak.in/india/news/story/gain-bitcoin-cryptocurrency-scam-cbi-chargesheet-23-accused-ntc-pvzs-rpti-2734318-2026-12-29"
         },
         {
-          "title": "Once Upon a Time in Hollywood Moves to Peacock in the US",
-          "url": "https://tbreak.com/once-upon-a-time-in-hollywood-peacock-2027/"
+          "title": "सीबीआई: 36000 करोड़ के गेन बिटकॉइन क्रिप्टोकरेंसी धोखाधड़ी केस में चार्जशीट, क्या है चीन-दुबई-सिंगापुर कनेक्शन",
+          "url": "https://www.amarujala.com/india-news/cbi-chargesheets-23-in-gainbitcoin-scam-over-unreturned-bitcoin-worth-more-than-rs-36-000-crore-2026-12-29"
         },
         {
-          "title": "The Further Mis-Adventures of Cliff Booth is Brad Pitt Seduction 101",
-          "url": "https://thewire.in/film/the-further-mis-adventures-of-cliff-booth-is-brad-pitt-seduction-101"
+          "title": "36 हजार करोड़ के बिटकॉइन का हिसाब नहीं, GainBitcoin घोटाले में CBI ने 23 आरोपियों के खिलाफ दाखिल की चार्जशीट",
+          "url": "https://ndtv.in/india/no-trace-bitcoin-worth-rs-36-000-crore-cbi-files-two-charge-sheets-against-23-accused-in-gainbitcoin-scam-12527933"
         }
       ]
     },
     {
-      "title": "delhi temperature",
-      "traffic": "1000+",
-      "published_at": "Tue, 29 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "North India flight disruptions: Delhi, Lucknow hit by fog, IndiGo issues passenger alert",
-          "url": "https://www.telegraphindia.com/business/north-india-flight-disruptions-delhi-lucknow-hit-by-fog-indigo-issues-passenger-alert/cid/2196598"
-        },
-        {
-          "title": "4 flights cancelled at Lucknow airport due to fog, low visibility",
-          "url": "https://theprint.in/india/4-flights-cancelled-at-lucknow-airport-due-to-fog-low-visibility/3138904/"
-        },
-        {
-          "title": "Delhi's Air Quality Improves After Rainfall, Stays In 'Poor' Category",
-          "url": "https://www.ndtv.com/india-news/delhis-air-quality-improves-after-rainfall-stays-in-poor-category-12522839"
-        }
-      ]
-    },
-    {
-      "title": "robert pattinson",
-      "traffic": "100+",
-      "published_at": "Tue, 29 Dec 2026 12:10:00 -0800",
-      "news": [
-        {
-          "title": "James Bond Favorite Aaron Taylor-Johnson Reacts To Robert Pattinson's 007 Casting",
-          "url": "https://www.slashfilm.com/2359179/aaron-taylor-johnson-robert-pattinson-james-bond-casting-reaction/"
-        },
-        {
-          "title": "Marvel Star Addresses Losing James Bond Role to Robert Pattinson",
-          "url": "https://www.cbr.com/aaron-taylor-johnson-losing-james-bond-robert-pattinson/"
-        },
-        {
-          "title": "‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘Cry to Heaven’",
-          "url": "https://www.wtyefm.com/2026/12/28/werwulf-star-aaron-taylor-johnson-on-running-naked-on-all-fours-why-hes-super-excited-for-robert-pattinsons-james-bond-and-reuniting-with-tom-for/"
-        }
-      ]
-    },
-    {
-      "title": "championship",
-      "traffic": "200+",
-      "published_at": "Tue, 29 Dec 2026 12:00:00 -0800",
-      "news": [
-        {
-          "title": "2026 FIDE Blitz World Championships Day 1: Niemann Leads Open, Song Leads Women With 7-Game Streak",
-          "url": "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
-        },
-        {
-          "title": "World Blitz Chess Championship 2026: Praggnanandhaa defeats defending champion Magnus Carlsen",
-          "url": "https://sportstar.thehindu.com/chess/world-blitz-championship-2026-praggnanandhaa-beats-carlsen-round-seven-results-score/article71869694.ece"
-        },
-        {
-          "title": "The instructive rook endgame between Pragg and Carlsen at World Rapid 2026",
-          "url": "https://chessbase.in/news/the-instructive-game-between-praggnanandhaa-and-magnus-carlsen-at-world-rapid-2026"
-        }
-      ]
-    },
-    {
-      "title": "omar marmoush",
-      "traffic": "200+",
-      "published_at": "Tue, 29 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "De Zerbi reflects on Tottenham's home unbeaten run after Boxing Day win",
-          "url": "https://onefootball.com/de/video/de-zerbi-reflects-on-tottenhams-home-unbeaten-run-after-boxing-day-win-44028560"
-        }
-      ]
-    },
-    {
-      "title": "gerónimo rulli",
+      "title": "రుతుపవనం",
       "traffic": "500+",
-      "published_at": "Tue, 29 Dec 2026 11:40:00 -0800",
+      "published_at": "Tue, 29 Dec 2026 17:20:00 -0800",
       "news": [
         {
-          "title": "Kudus met nieuwe knieblessure en Tonali ziek tegen Brighton",
-          "url": "https://www.tufutbolero.com/nl/nieuws/kudus-met-nieuwe-knieblessure-en-tonali-ziek-tegen-brighton-12a29a"
+          "title": "southwest monsoon: వచ్చే ‘నైరుతి’లో కరవు తీరా వర్షాలు",
+          "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/ample-rainfall-expected-during-the-upcoming-southwest-monsoon/1799/126238625"
         },
         {
-          "title": "LIVE Premier League | Brighton naast Tottenham, Donnarumma is na blunders basisplaats kwijt bij Manchester City",
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-premier-league-brighton-naast-tottenham-donnarumma-is-na-blunders-basisplaats-kwijt-bij-manchester-city/166841701.html"
-        },
-        {
-          "title": "LIVE Premier League | Rulli (ex-Ajax) vervangt blunderende Donnarumma bij Manchester City, stuntclub Brighton op bezoek bij Spurs",
-          "url": "https://www.gelderlander.nl/voetbal/live-premier-league-rulli-ex-ajax-vervangt-blunderende-donnarumma-bij-manchester-city-stuntclub-brighton-op-bezoek-bij-spurs~a30ffe95/"
+          "title": "జ్యోతిష్యం: ఎల్ నినో వేడికి గ్రహాలే కారణమా? 2027లో ఎండలు ఎక్కువా, వర్షాలు ఎక్కువా?",
+          "url": "https://www.v6velugu.com/-planets-behind-el-nino-heat-summer-and-monsoon-forecast-2027-as-per-astrology"
         }
       ]
     },
     {
-      "title": "trillion",
-      "traffic": "100+",
-      "published_at": "Tue, 29 Dec 2026 11:40:00 -0800",
+      "title": "வானிலை",
+      "traffic": "50000+",
+      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
       "news": [
         {
-          "title": "Popularity of Japanese anime and manga surges among British teenagers",
-          "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers"
+          "title": "சென்னை உள்பட 22 மாவட்டங்களில் மிதமான மழைக்கு வாய்ப்பு",
+          "url": "https://www.polimernews.com/tamilnadunews/tamil-nadu-rain-alert-22-districts-fishermen-warning-12961048"
         },
         {
-          "title": "Anime Market Hits Record ¥4.45 Trillion in 2025",
-          "url": "https://animecorner.me/japan-anime-market-record-4-45-trillion-yen-2025/"
+          "title": "சென்னையிலேயே அம்பத்தூர், ஆவடியில் அதிகபட்ச மழை! திடீர் மழையின் பின்னணி!",
+          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/29/highest-rainfall-in-chennai-recorded-in-ambattur-and-avadi-the-story-behind-this-sudden-downpour"
         },
         {
-          "title": "Anime goes from local hit to global licensing machine",
-          "url": "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1"
+          "title": "TN Rains| தமிழகமே `வறட்சி’ என அறிவிக்கப்பட்ட நாளான இன்று இயற்கை அளித்த இன்ப அதிர்ச்சி",
+          "url": "https://www.thanthitv.com/news/breaking/tn-rains-a-pleasant-surprise-from-nature-on-the-very-day-tamil-nadu-was-declared-drought-hit"
         }
       ]
     },
     {
-      "title": "meta glasses",
-      "traffic": "100+",
-      "published_at": "Tue, 29 Dec 2026 11:40:00 -0800",
+      "title": "കാലാവസ്ഥ",
+      "traffic": "2000+",
+      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
       "news": [
         {
-          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-          "url": "https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece"
+          "title": "ന്യൂ ഇയർ ആഘോഷിക്കാൻ പുറത്തിറങ്ങുന്നവരുടെ ശ്രദ്ധയ്ക്ക്; കേരളത്തിലെ അന്തരീക്ഷം മാറും",
+          "url": "https://www.keralakaumudi.com/kerala/general/kerala-weather-rain-1841823"
         },
         {
-          "title": "Amsterdam judges slam the shutters on Meta’s smart glasses",
-          "url": "https://indiantelevision.com/mam/amsterdam-judges-slam-the-shutters-on-metas-smart-glasses/"
+          "title": "തിരുവനന്തപുരത്ത് ശക്തമായ മഴ, മറ്റ് 2 ജില്ലകളിൽ വരും മണിക്കൂറുകളിൽ മഴ സാധ്യത, ഓറഞ്ച് അലർട്ട്",
+          "url": "https://malayalam.oneindia.com/news/kerala/heavy-rain-lashes-thiruvananthapuram-two-other-districts-likely-to-receive-heavy-rainfall-in-the-co-608171.html"
         },
         {
-          "title": "Did Smart Glasses Ban Just Shift Meta (META) Investment Narrative?",
-          "url": "https://simplywall.st/stocks/us/media/nasdaq-meta/meta-platforms/news/did-smart-glasses-ban-just-shift-meta-meta-investment-narrat"
+          "title": "സന്നിധാനം, പമ്പ, നിലയ്ക്കൽ മേഖലകളിൽ ഇടിമിന്നൽ മുന്നറിയിപ്പ്; മൂന്ന് ദിവസം മഴയ്ക്ക് സാധ്യത, യെല്ലോ അലേർട്ട്",
+          "url": "https://www.expresskerala.com/news/lightning-warning-for-sannidhanam-pamba-and-nilakkal-regions-rain-likely-for-the-next-three-days-yellow-alert-issued.html"
         }
       ]
     },
     {
-      "title": "cricket south africa",
-      "traffic": "10000+",
-      "published_at": "Tue, 29 Dec 2026 11:30:00 -0800",
-      "news": [
-        {
-          "title": "Rabada, Nortje claim four apiece to sink England",
-          "url": "https://www.cricbuzz.com/cricket-news/141465/rabada-nortje-claim-four-apiece-to-sink-england"
-        },
-        {
-          "title": "England crumble as Proteas seal big win to level series",
-          "url": "https://www.cricket.com.au/news/4629200/match-report-south-africa-v-england-test-series-stats-highlights-latest-news-root-rabada-nortje"
-        },
-        {
-          "title": "South Africa bounce back with a stellar win in Centurion",
-          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-bounce-back-with-a-stellar-win-in-centurion"
-        }
-      ]
-    },
-    {
-      "title": "philly",
+      "title": "టీవీ9 - తెలుగు",
       "traffic": "200+",
-      "published_at": "Tue, 29 Dec 2026 11:30:00 -0800",
+      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿ",
+      "traffic": "100+",
+      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
       "news": [
         {
-          "title": "Arrest made after pork with anti-Muslim note was mailed to Philly mosque",
-          "url": "https://www.nbcphiladelphia.com/news/local/arrest-made-after-pork-with-anti-muslim-note-was-mailed-to-philly-mosque/4518692/"
+          "title": "Vijay Hazare Trophy: ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿ| ಕರುಣ್ ನಾಯರ್ ಶತಕ; ಟೂರ್ನಿಯಲ್ಲಿ ಸ್ಮರಣ್ ಪಡೆ ‘ಅಜೇಯ’",
+          "url": "https://www.prajavani.net/sports/cricket/karnataka-vs-odisha-vijay-hazare-trophy-karun-nair-century-manvanth-kumar-five-wickets-4496670"
         },
         {
-          "title": "Suspect connected to anti-Muslim letters sent to 2 Philadelphia mosques arrested",
-          "url": "https://www.fox29.com/news/suspect-connected-anti-muslim-letters-sent-2-philadelphia-mosques-arrested"
+          "title": "Vijay Hazare: ಕರುಣ್‌ ಶತಕ-ಮನ್ವಂತ್‌ ಬೌಲಿಂಗ್‌ ಮ್ಯಾಜಿಕ್: ಕರ್ನಾಟಕ ತಂಡಕ್ಕೆ ರೋಚಕ ಜಯ",
+          "url": "https://udayavani.com/sports-news/Thrilling-win-for-the-Karnataka-team-against-Odisha-in-Vijay-Hazare-trophy-347141?lang=kn"
         },
         {
-          "title": "Investigation underway after mosque in Philadelphia's Germantown section receives threatening voicemail",
-          "url": "https://6abc.com/post/investigation-underway-mosque-philadelphias-germantown-section-receives-threatening-voicemail/20202804/"
+          "title": "Vijay Hazare Trophy: ಕರುಣ್‌ ನಾಯರ್‌ ಅಮೋಘ ಶತಕ; ಕ್ವಾರ್ಟರ್‌ ಫೈನಲ್‌ಗೆ ಕರ್ನಾಟಕ ಲಗ್ಗೆ",
+          "url": "https://publictv.in/vijay-hazare-trophy-karnataka-go-unbeaten-as-eight-teams/"
+        }
+      ]
+    },
+    {
+      "title": "शुक्र ग्रह",
+      "traffic": "1000+",
+      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
+      "news": [
+        {
+          "title": "Guru Shukra Kendra Yog 2027: जल्द चमकेगी 3 राशियों की किस्मत, गुरु-शुक्र का खास योग लाएगा दोगुनी खुशियां!",
+          "url": "https://www.aajtak.in/religion/news/story/guru-shukra-kendra-yog-2027-3-rashiyon-ki-chamkegi-kismat-rashifal-jupiter-venus-kendra-yog-january-lucky-zodiac-signs-tviss-dskc-2734294-2026-12-29"
+        },
+        {
+          "title": "3 जनवरी को शुक्र-गुरु बनाएंगे केंद्र योग, वृषभ, सिंह और वृश्चिक राशि वालों के लिए खुल सकते हैं धन और उन्नति के रास्ते",
+          "url": "https://www.jansatta.com/horoscope/shukra-guru-gochar-2027-venus-jupiter-on-120-degree-make-kendra-drashti-yog-taurus-leo-and-scorpio-may-get-more-profit-in-new-year/4834918/"
+        },
+        {
+          "title": "नए साल में 6 राशियां रहेंगी मालामाल, 1 जनवरी से शुक्र देंगे शुभ फल",
+          "url": "https://www.livehindustan.com/astrology/venus-transit-2027-shukra-gochar-6-zodiacs-prosper-in-new-year-rashifal-201798546255372.html"
+        }
+      ]
+    },
+    {
+      "title": "తెలంగాణ రాష్ట్ర పోలీస్",
+      "traffic": "100+",
+      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
+      "news": [
+        {
+          "title": "3.14% పెరిగిన నేరాలు",
+          "url": "https://www.eenadu.net/telugu-news/telangana/general/1899/126238572"
+        },
+        {
+          "title": "తెలంగాణ పోలీస్ శాఖ వార్షిక నివేదికను విడుదల చేసిన డీజీపీ",
+          "url": "https://prajasakti.com/te-IN/telangana/telangana/dgp-releases-the-annual-report-of-the-telangana-police-department"
+        },
+        {
+          "title": "Hyderabad Crime Report 2026 : సైబర్ నేరాల్లో 47 శాతం పెరుగుదల.. రూ. 220.47 కోట్లు నష్టం",
+          "url": "https://telugu.oneindia.com/news/telangana/hyderabad-47-percent-increase-in-cyber-crimes-cp-mahesh-bhagwat-revealed-in-the-annual-crime-report-521125.html"
+        }
+      ]
+    },
+    {
+      "title": "dear lottery sambad",
+      "traffic": "5000+",
+      "published_at": "Tue, 29 Dec 2026 17:10:00 -0800",
+      "news": [
+        {
+          "title": "Nagaland Dear Lottery Result Today, December 29, 2026: Who Won Rs 1 Crore? Check Out 6 PM And 8 PM Winning Numbers",
+          "url": "https://newsable.asianetnews.com/india/nagaland-dear-lottery-result-today-december-29-2026-who-won-rs-1-crore-check-out-6-pm-and-8-pm-winning-numbers-articleshow-zw71cgy"
+        },
+        {
+          "title": "Nagaland Lottery Result Today, 27 December 2026 LIVE: Sambad Dear 1PM Sunday Weekly Lucky Draw for Rs 1 Crore",
+          "url": "https://www.goodreturns.in/personal-finance/nagaland-lottery-result-today-27-december-2026-live-sambad-dear-1pm-sunday-weekly-lucky-draw-rs1cror-1556645.html"
+        },
+        {
+          "title": "Nagaland State Lottery Sambad Dear Shine Tuesday result for December 29, 2026",
+          "url": "https://www.easternmirrornagaland.com/nagaland-state-lottery-sambad-dear-shine-tuesday-result-for-december-29-2026"
         }
       ]
     }
