@@ -2,26 +2,39 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2026-12-30T22:53:53.250064+00:00",
+  "fetched_at": "2026-12-31T03:34:14.981480+00:00",
   "trends": [
     {
-      "title": "దాదా",
-      "traffic": "100+",
-      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
-      "news": []
-    },
-    {
-      "title": "dow jones industrial average",
-      "traffic": "500+",
-      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "title": "चालान",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 19:20:00 -0800",
       "news": [
         {
-          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-          "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+          "title": "केंद्र सरकार ने नागरिकों को फर्जी ई-चालान SMS और धोखाधड़ी वाले भुगतान लिंक से किया सावधान",
+          "url": "https://ddnews.gov.in/the-central-government-has-warned-citizens-against-fake-e-challan-sms-messages-and-fraudulent-payment-links/"
         },
         {
-          "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes",
+          "title": "फर्जी चालान APK से ठगी करने वाला स्कूल टॉपर गिरफ्तार: झारखण्ड से चला रहा था साइबर ठगी का नेटवर्क, 30 हजार ल...",
+          "url": "https://www.bhaskar.com/local/uttarakhand/dehradun/news/jharkhand-cyber-fraud-network-deoghar-arrest-fake-apk-scam-140144978.html"
+        },
+        {
+          "title": "देहरादून: आईटीआई के छात्र ने चालान के नाम पर 30 हजार लोगों को भेजी एपीके फाइल, देवघर से आरोपी गिरफ्तार",
+          "url": "https://www.amarujala.com/dehradun/dehradun-fake-apk-files-sent-to-30-000-people-under-the-pretext-of-traffic-challans-cyber-criminal-arrested-2026-12-30"
+        }
+      ]
+    },
+    {
+      "title": "kitco metals inc.",
+      "traffic": "1000+",
+      "published_at": "Wed, 30 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026"
+        },
+        {
+          "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
         },
         {
           "title": "Markets News, Dec. 30, 2026: Stocks Fall for 3rd Straight Day as Fed Minutes Reinforce Rate-Hike Fears; Dow Drops 500 Points",
@@ -30,154 +43,150 @@
       ]
     },
     {
-      "title": "aston villa vs liverpool f.c. standings",
-      "traffic": "2000+",
-      "published_at": "Wed, 30 Dec 2026 14:30:00 -0800",
-      "news": [
-        {
-          "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
-        },
-        {
-          "title": "Aston Villa vs. Liverpool LIVE: Premier League score, updates and commentary",
-          "url": "https://www.espn.in/football/story/_/id/50920614/aston-villa-liverpool-live-premier-league-updates"
-        },
-        {
-          "title": "+![TOTAL SPORTEK],.!!Liverpool vs Aston villa LIVE Free STREAMS Premier League COVERAGE On TV Dec 30 2026",
-          "url": "https://steady.page/en/0ec492bf-105e-4a20-a991-ede83eb23032/posts/57836ba0-5b31-44c9-bb43-aa8e45fde629?dtx"
-        }
-      ]
-    },
-    {
-      "title": "joão pedro",
+      "title": "शार्दुल ठाकुर",
       "traffic": "100+",
-      "published_at": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "published_at": "Wed, 30 Dec 2026 19:20:00 -0800",
       "news": [
         {
-          "title": "Chizaram Ezenwata, de 18 anos, é titular do Chelsea contra o Ipswich",
-          "url": "https://www.tufutbolero.com/pt/noticias/chizaram-ezenwata-de-18-anos-e-titular-do-chelsea-contra-o-cdd3d6"
+          "title": "7 मैच, 664 रन... फिर भी बाहर? यशस्वी के हक में गरजे वेंगसरकर, बोले- ये नाइंसाफी है",
+          "url": "https://www.aajtak.in/sports/cricket/story/dilip-vengsarkar-said-yashasvi-jaiswal-is-ignored-it-not-injustice-to-indian-cricket-aksp-dskc-2735140-2026-12-31"
         },
         {
-          "title": "Chelsea domina e goleia por 4 a 0 em noite tranquila",
-          "url": "https://www.goal.com/br/not%C3%ADcias/chelsea-domina-e-goleia-por-4-a-0-em-noite-tranquila/blt3b349dd068c1bc3d"
+          "title": "विजय हजारे ट्रॉफी- यशस्वी जायसवाल सिर्फ क्वार्टर फाइनल खेलेंगे: 5 जनवरी से भारतीय टेस्ट कैंप से जुड़ेंगे; म...",
+          "url": "https://www.bhaskar.com/g/sports/cricket/news/yashasvi-jaiswal-mumbai-uttar-pradesh-vijay-hazare-trophy-test-camp-140144719.html"
         },
         {
-          "title": "Ipswich x Chelsea: palpite, horário e placar provável – Premier League (30/12)",
-          "url": "https://www.footboom1.com/br/news/football/1763258861-ipswich-vs-chelsea-prediction"
+          "title": "सूर्यकुमार और शार्दुल चोट के कारण बाहर, जायसवाल क्वार्टर फाइनल में खेलेंगे",
+          "url": "https://hindi.theprint.in/sports/suryakumar-and-shardul-ruled-out-due-to-injury-jaiswal-to-play-in-quarter-finals/1113859/"
         }
       ]
     },
     {
-      "title": "florian wirtz",
-      "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "news": [
-        {
-          "title": "Pau Torres trifft gegen Liverpool in Villa Park, drei Jahre später",
-          "url": "https://www.tufutbolero.com/de/nachrichten/pau-torres-trifft-gegen-liverpool-in-villa-park-drei-jahre-000c9d"
-        },
-        {
-          "title": "Wirtz trifft und legt vor - FC Liverpool mit Top-Comeback bei Aston Villa",
-          "url": "https://www.sportschau.de/fussball/premier-league/52-nach-02-brutales-foul-ermoeglicht-liverpool-comeback,spielbericht-aston-villa-liverpool-100.html"
-        },
-        {
-          "title": "Mings sieht gegen Liverpool die Rote Karte",
-          "url": "https://sport.sky.de/fussball/artikel/mings-sieht-gegen-liverpool-die-rote-karte/13628713/34357"
-        }
-      ]
-    },
-    {
-      "title": "crystal palace f.c. vs afc bournemouth standings",
-      "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 14:00:00 -0800",
-      "news": [
-        {
-          "title": "‘Challenging but rewarding’: Fermanagh foster couple made MBEs for taking in more than 80 children",
-          "url": "https://www.breakingnews.ie/ireland/challenging-but-rewarding-fermanagh-foster-couple-made-mbes-for-taking-in-more-than-80-children-1162252968.html"
-        },
-        {
-          "title": "Caicedo nets twice and Rogers scores stunner as Chelsea overpower struggling Ipswich",
-          "url": "https://www.breakingnews.ie/soccer/caicedo-nets-twice-and-rogers-scores-stunner-as-chelsea-overpower-struggling-ipswich-1414092488.html"
-        },
-        {
-          "title": "Luke Humphries sends a warning to Ally Pally rivals after reaching last eight",
-          "url": "https://www.breakingnews.ie/soccer/luke-humphries-sends-a-warning-to-ally-pally-rivals-after-reaching-last-eight-1102864381.html"
-        }
-      ]
-    },
-    {
-      "title": "newcastle united f.c. vs nottingham forest standings",
-      "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 13:50:00 -0800",
-      "news": [
-        {
-          "title": "Fulham 1-2 Arsenal (Dec 30, 2026) Player Stats",
-          "url": "https://www.espn.com/soccer/player-stats/_/gameId/401879191"
-        },
-        {
-          "title": "Newcastle 2-2 Nottm Forest (Dec 30, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401879187"
-        },
-        {
-          "title": "Why Stephen A. is worried about Miami's national title chances",
-          "url": "http://www.espn.com/video/clip/_/id/50848968"
-        }
-      ]
-    },
-    {
-      "title": "fpl",
+      "title": "deepak tijori",
       "traffic": "100+",
-      "published_at": "Wed, 30 Dec 2026 13:50:00 -0800",
+      "published_at": "Wed, 30 Dec 2026 19:20:00 -0800",
       "news": [
         {
-          "title": "No FPL for Chelsea players and staff: Club issues diktat after team news leak",
-          "url": "https://sportstar.thehindu.com/football/epl/chelsea-fpl-ban-players-staff-team-news-link-joao-pedro-morgan-rogers/article71873858.ece"
+          "title": "'Greatest Turning Point': Aashiqui Actor Deepak Tijori Announces Second Marriage To Mandeep Kaur Sandhu",
+          "url": "https://www.ndtv.com/entertainment/greatest-turning-point-aashiqui-actor-deepak-tijori-announces-second-marriage-to-mandeep-kaur-sandhu-12532070"
         },
         {
-          "title": "Chelsea BAN players and staff from playing Fantasy Premier League! Xabi Alonso's Blues order immediate shutdown of FPL accounts after Morgan Rogers accidentally leaked Joao Pedro's injury return",
-          "url": "https://www.goal.com/en-in/news/chelsea-ban-fpl-accounts-after-joao-pedro-leak/blt7238b5cecda2950d"
+          "title": "Deepak Tijori announces second marriage; actor weds Mandeep Kaur Sandhu; says, 'Giving myself a second ch",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/deepak-tijori-announces-second-marriage-actor-weds-mandeep-kaur-sandhu-says-giving-myself-a-second-chance-at-marriage/articleshow/137185561.cms"
         },
         {
-          "title": "Chelsea stars ordered to delete Fantasy Football teams after huge team news leak",
-          "url": "https://www.thesun.co.uk/sport/41543509/chelsea-players-ordered-delete-fpl-rogers-leak-pedro/"
+          "title": "Deepak Tijori, 65, announces second marriage to yoga instructor Mandeep Kaur Sandhu | Bollywood",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/deepak-tijori-65-announces-second-marriage-to-yoga-instructor-mandeep-kaur-sandhu-101798685257822.html"
         }
       ]
     },
     {
-      "title": "pl matches",
+      "title": "राजस्थान",
       "traffic": "200+",
-      "published_at": "Wed, 30 Dec 2026 13:50:00 -0800",
+      "published_at": "Wed, 30 Dec 2026 19:10:00 -0800",
       "news": [
         {
-          "title": "Everton 0-0 Man City: Rulli justifies decision to drop Donnarumma",
-          "url": "https://www.bbc.com/sport/football/articles/cw2334r01velo"
+          "title": "इस बार सर्दियों में राजस्थान की इन 2 अनदेखी जगहों पर बनाएं घूमने का प्लान, खूबसूरती देखकर भूल जाएंगे जयपुर-",
+          "url": "https://www.indiatv.in/lifestyle/travel/rajasthan-historical-and-beautiful-hidden-gems-2-best-places-you-must-visit-during-winter-vacation-2026-12-29-1262114"
         },
         {
-          "title": "Key talking points from Tuesday's matches",
-          "url": "https://www.premierleague.com/en/news/4805129/key-talking-points-from-tuesdays-matches"
+          "title": "Rajasthan Hill Station: कश्मीर छोड़ें! नए साल पर परिवार संग घूम आएं राजस्थान का ये हिल स्टेशन, खूब मिलेगा सर्दियों का मजा",
+          "url": "https://www.aajtak.in/travel/story/rajasthan-only-hill-station-mount-abu-freezing-must-visit-with-family-for-winter-new-year-trip-january-2027-tvisx-dskc-2733422-2026-12-29"
         },
         {
-          "title": "David Moyes warns Everton fans: 'Be careful what you wish for'",
-          "url": "https://www.espn.in/football/story/_/id/50918952/david-moyes-everton-man-city-transfer-market"
+          "title": "New Year 2027 Last Minute Plan: बिना प्री-बुकिंग और भीड़भाड़ के, राजस्थान की इन 6 जगहों पर मनाएं नया साल",
+          "url": "https://www.zeenews.com/photos/new-year-2027-last-minute-travel-plan-6-places-in-rajasthan-3432470"
         }
       ]
     },
     {
-      "title": "new year's eve 2027",
+      "title": "jazz vs knicks",
       "traffic": "100+",
-      "published_at": "Wed, 30 Dec 2026 13:20:00 -0800",
+      "published_at": "Wed, 30 Dec 2026 19:10:00 -0800",
       "news": [
         {
-          "title": "What time does Walmart close on New Year’s Eve 2026? Stores to keep regular hours on December 31 and New Y",
-          "url": "https://m.economictimes.com/world/business/walmart-new-years-eve-hours-2026-new-years-day-2027-opening-closing-time/articleshow/137169642.cms"
+          "title": "Knicks vs. Jazz Most Popular Bets & Player Props: Preview & Injury Report",
+          "url": "https://news.bet365.com/en-us/article/knicks-vs-jazz-most-popular-bets-and-props/2026123021162866672"
         },
         {
-          "title": "What's open and closed on New Year's Eve and New Year's Day? Here's what to know",
-          "url": "https://www.scrippsnews.com/life/holidays-and-celebrations/whats-open-and-closed-on-new-years-eve-and-new-years-day-heres-what-to-know"
+          "title": "NBA: New York Knicks at Utah Jazz",
+          "url": "https://www.reutersconnect.com/item/nba-new-york-knicks-at-utah-jazz/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODg3ODg"
         },
         {
-          "title": "Can You Shop Aldi Stores on New Year's Day?",
-          "url": "https://shopping.yahoo.com/home-garden/kitchen/articles/shop-aldi-stores-years-day-090500820.html"
+          "title": "Knicks Jazz Basketball",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/knicks-jazz-basketball/image_8f8538bd-a21f-534b-9358-c9f8751dad5e.html"
+        }
+      ]
+    },
+    {
+      "title": "ನ್ಯಾಯಾಲಯ",
+      "traffic": "100+",
+      "published_at": "Wed, 30 Dec 2026 19:10:00 -0800",
+      "news": [
+        {
+          "title": "ಸೌಜನ್ಯ ಪ್ರಕರಣ: 8 ಜನರ ವೈಜ್ಞಾನಿಕ ಪರೀಕ್ಷೆಗೆ ಕೋರ್ಟ್ ಅನುಮತಿ, ಮೂವರಿಂದ ನಿರಾಕರಣೆ",
+          "url": "https://vijaykarnataka.com/news/mangaluru/sowjanya-case-court-grants-permission-for-scientific-tests/articleshow/137124907.cms"
+        },
+        {
+          "title": "Mangalore: ಸೌಜನ್ಯಾ ಪ್ರಕರಣದಲ್ಲಿ ಮೂವರು ಬ್ರೇನ್ ಮ್ಯಾಪಿಂಗ್ ಪರೀಕ್ಷೆಗೆ ನಿರಾಕರಣೆ ; ಎಂಟು ಮಂದಿಯ ಪರೀಕ್ಷೆಗೆ ಕೋರ್ಟ್ ಅನುಮತಿ",
+          "url": "https://headlinekarnataka.com/news/mangalore/27932/Soujanya-Case:-8-Agree-to-Scientific-Tests,-3-Refuse"
+        },
+        {
+          "title": "ಸೌಜನ್ಯಾ ಪ್ರಕರಣದ ತನಿಖೆಗೆ ಮಹತ್ವದ ತಿರುವು: ಬ್ರೈನ್ ಮ್ಯಾಪಿಂಗ್‌ಗೆ ಅನುಮತಿ",
+          "url": "https://samyuktakarnataka.in/districts/dakshina-kannada/significant-turn-in-the-investigation-of-the-soujanya-case-permission-granted-for-brain-mapping/"
+        }
+      ]
+    },
+    {
+      "title": "సచిన్ టెండుల్కర్",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "Sara Tendulkar : ఫ్రెండ్ పెళ్ళిలో ఎంజాయ్ చేసిన సచిన్ కూతురు.. సారా టెండూల్కర్ ఫొటోలు..",
+          "url": "https://www.10tv.in/telugu-news/photo-gallery/sara-tendulkar-enjoying-in-friend-marriage-photos-sy-1176836.html"
+        },
+        {
+          "title": "బౌన్స‌ర్లు వేసి స‌చిన్ ముక్కు ప‌గ‌ల‌గొట్టా..నా దెబ్బ‌కు బ్యాటింగ్ చేయ‌లేదు",
+          "url": "https://www.bigtvlive.com/sports/waqar-younis-reveals-the-exact-moment-in-sialkot-when-a-16-year-old-sachin-tendulkar-took-a-brutal-blow-to-the-nose.html"
+        }
+      ]
+    },
+    {
+      "title": "కొండా సురేఖ",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "‘మురళీధర్‌రావుకే ఎమ్మెల్సీ పదవి’",
+          "url": "https://www.eenadu.net/telugu-news/districts/warangal-news/697/126239190"
+        },
+        {
+          "title": "RTV Digital. . కొండా మురళికి ఎమ్మెల్సీ ఖాయం.. దొమ్మటి సాంబయ్యకు అర్హత లేదు – మాజీ మంత్రి కొండా సురేఖ\n\n#BJP #Hindavi #MahilaMorcha #Congress #PoliticalClash #TelanganaPolitics #RTV",
+          "url": "https://www.facebook.com/RTVTeluguDigital/videos/%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1%E0%B0%BE-%E0%B0%AE%E0%B1%81%E0%B0%B0%E0%B0%B3%E0%B0%BF%E0%B0%95%E0%B0%BF-%E0%B0%8E%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B1%86%E0%B0%B2%E0%B1%8D%E0%B0%B8%E0%B1%80-%E0%B0%96%E0%B0%BE%E0%B0%AF%E0%B0%82-%E0%B0%A6%E0%B1%8A%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%9F%E0%B0%BF-%E0%B0%B8%E0%B0%BE%E0%B0%82%E0%B0%AC%E0%B0%AF%E0%B1%8D%E0%B0%AF%E0%B0%95%E0%B1%81-%E0%B0%85%E0%B0%B0%E0%B1%8D%E0%B0%B9%E0%B0%A4-%E0%B0%B2%E0%B1%87%E0%B0%A6%E0%B1%81-%E0%B0%AE%E0%B0%BE%E0%B0%9C%E0%B1%80-%E0%B0%AE%E0%B0%82%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%BF-%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1%E0%B0%BE-%E0%B0%B8%E0%B1%81%E0%B0%B0%E0%B1%87/1659147012628641/"
+        },
+        {
+          "title": "కొండా మురళికి గవర్నర్ కోటాలో ఎమ్మెల్సీ వస్తుంది: కొండా సురేఖ",
+          "url": "https://www.dishadaily.com/telangana/warangal/konda-murali-will-get-an-mlc-seat-under-the-governor-quota-611945"
+        }
+      ]
+    },
+    {
+      "title": "31",
+      "traffic": "200+",
+      "published_at": "Wed, 30 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "Gold Rate Today December 30: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+          "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-30-2026/article71871912.ece"
+        },
+        {
+          "title": "Gold, Silver Rate Today Live Updates on December 30, 2026: Yellow metal steadies after one-month low; silver slips",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/137157338.cms"
+        },
+        {
+          "title": "Gold rate today Tanishq vs Malabar vs Kalyan vs Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city",
+          "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-vs-joyalukkas-december-31-new-years-eve-check-22k-gold-cost-in-your-city-11798684846537.html"
         }
       ]
     }
