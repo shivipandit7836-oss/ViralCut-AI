@@ -2,138 +2,188 @@
   "country": "IN",
   "source": "Google Trends",
   "source_url": "https://trends.google.com/trending/rss?geo=IN",
-  "fetched_at": "2027-01-01T18:04:30.105859+00:00",
+  "fetched_at": "2027-01-02T00:00:23.168002+00:00",
   "trends": [
     {
-      "title": "neet pg cut-off lowered",
-      "traffic": "1000+",
-      "published_at": "Fri, 1 Jan 2027 09:50:00 -0800",
-      "news": [
-        {
-          "title": "NEET-PG cut-off lowered, again. Why 20,000 PG medical seats have few takers",
-          "url": "https://theprint.in/india/education/neet-pg-cut-off-lowered-again-why-20000-pg-medical-seats-have-few-takers/3141973/"
-        },
-        {
-          "title": "NEET PG, NEET SS admissions: Expert panel suggests rank-based merit system, Centre informs Rajya Sabha",
-          "url": "https://bestcolleges.indiatoday.in/latest-news/neet-pg-neet-ss-admissions-expert-panel-suggests-rank-based-merit-system-centre-informs-rajya-sabha-13300"
-        },
-        {
-          "title": "NEET PG & SS Admission Rules May Change: Here's What Aspirants Need to Know",
-          "url": "https://medicaldialogues.in/mdtv/healthshorts/neet-pg-ss-admission-rules-may-change-heres-what-aspirants-need-to-know-186432"
-        }
-      ]
-    },
-    {
-      "title": "বাংলাদেশ জাতীয়তাবাদী দল",
-      "traffic": "200+",
-      "published_at": "Fri, 1 Jan 2027 09:40:00 -0800",
-      "news": [
-        {
-          "title": "ছাত্রদলের সমাবেশ কী বললেন প্রধানমন্ত্রী?",
-          "url": "https://www.tbsnews.net/bangla/video/news-details-585761"
-        },
-        {
-          "title": "গোপালগঞ্জজুড়ে ১৪৪ ধারা জারি",
-          "url": "https://www.kalerkantho.com/online/national/2027/01/01/1787507"
-        },
-        {
-          "title": "বাংলাদেশের দিকে একটি দেশ লোভাতুর দৃষ্টি দিয়েছে, ওই দৃষ্টি ছিঁড়ে ফেলতে হবে: দুদু",
-          "url": "https://thedhakadiary.com/news/35091/bangladeser-dike-ekti-des-lovatur-drrishti-diyeche-ooi-drrishti-chinnde-felte-hbe-dudu"
-        }
-      ]
-    },
-    {
-      "title": "who died today",
-      "traffic": "200+",
-      "published_at": "Fri, 1 Jan 2027 09:40:00 -0800",
-      "news": [
-        {
-          "title": "USWNT's Tara Rudd shares heartbreaking post after death of sister",
-          "url": "https://www.usatoday.com/story/sports/soccer/uswnt/2027/01/01/tara-rudd-sister-kaitlyn-death-instagram-tribute/93445168007/"
-        }
-      ]
-    },
-    {
-      "title": "arthur sales",
-      "traffic": "100+",
-      "published_at": "Fri, 1 Jan 2027 09:40:00 -0800",
-      "news": [
-        {
-          "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
-          "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward"
-        },
-        {
-          "title": "Arthur Sales dies aged 24 after suffering serious head injury in training",
-          "url": "https://www.bbc.com/sport/football/articles/cwm223yggr3no?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D"
-        },
-        {
-          "title": "Ouaddou Shares Sales Tribute",
-          "url": "https://www.idiskitimes.co.za/betway-premiership/ouaddou-shares-sales-tribute/"
-        }
-      ]
-    },
-    {
-      "title": "maharashtra bank zero balance",
-      "traffic": "10000+",
-      "published_at": "Fri, 1 Jan 2027 09:30:00 -0800",
-      "news": [
-        {
-          "title": "Some Bank of Marashtra customers complain of 'Zero balance' in their accounts after salary credit; Bank i",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/some-bank-of-marashtra-customers-complain-of-zero-balance-in-their-accounts-after-salary-credit-bank-issues-clarification/articleshow/137222606.cms"
-        },
-        {
-          "title": "10 Minutes After Salary Credit, Maharashtra Employees Find Accounts Empty",
-          "url": "https://www.ndtv.com/india-news/salary-in-money-gone-panic-at-maharashtra-secretariat-over-zero-balances-12538558"
-        },
-        {
-          "title": "Zero balance after salary credit leaves Mantralaya staff anxious",
-          "url": "https://www.rediff.com/news/report/zero-balance-after-salary-credit-leaves-mantralaya-staff-anxious/20270101.htm"
-        }
-      ]
-    },
-    {
-      "title": "bristol city vs west ham standings",
-      "traffic": "2000+",
-      "published_at": "Fri, 1 Jan 2027 09:30:00 -0800",
-      "news": [
-        {
-          "title": "Bristol City 1-2 West Ham: Mohamadou Kante scores late winner",
-          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt"
-        },
-        {
-          "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
-          "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live"
-        },
-        {
-          "title": "Bristol City vs West Ham - Prediction, where to watch, kick-off time and line-ups 01-01-2027",
-          "url": "https://onefootball.com/en/betting/predictions/bristol-city-vs-west-ham-01-01-2027"
-        }
-      ]
-    },
-    {
-      "title": "avengers doomsday movie",
+      "title": "பொங்கல்",
       "traffic": "500+",
-      "published_at": "Fri, 1 Jan 2027 09:30:00 -0800",
+      "published_at": "Fri, 1 Jan 2027 15:40:00 -0800",
       "news": [
         {
-          "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
-          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/"
+          "title": "பொங்கல் பரிசுத் தொகுப்பில் 2 தேங்காய் வழங்க வேண்டும்: அன்புமணி",
+          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/31/two-coconuts-pongal-gift-hamper-anbumani"
         },
         {
-          "title": "Avengers: Doomsday Box Office Collection Day 16",
-          "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_16"
+          "title": "பொங்கல் - கரும்பு கொள்முதலுக்கு அரசு விரைவாக அறிவிப்பு வெளியிட கோரிக்கை..",
+          "url": "https://www.polimernews.com/tamilnadunews/pongal-demand-for-the-government-to-quickly-announce-sugarcane-procurement-12951082"
         },
         {
-          "title": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
-          "url": "https://collider.com/avengers-doomsday-overtakes-avatar-the-way-of-water-black-panther-domestic-box-office-700-million/"
+          "title": "சின்னமனூர் பகுதியில் தைப்பொங்களுக்காக அறுவடைக்கு தயார் நிலையில் கரும்புகள்",
+          "url": "https://www.maalaimalar.com/news/tamilnadu/sugarcane-crops-in-the-chinnamanur-area-are-ready-for-harvest-for-the-thai-pongal-festival"
         }
       ]
     },
     {
-      "title": "kaashvi",
-      "traffic": "200+",
-      "published_at": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "title": "മമിത ബൈജു",
+      "traffic": "1000+",
+      "published_at": "Fri, 1 Jan 2027 15:40:00 -0800",
       "news": [
+        {
+          "title": "‘അമ്മയുടെ പൊന്നേ, നിന്നെയോർത്ത് അഭിമാനിക്കുന്നു’; മമിതയോട് മിനി ബൈജു",
+          "url": "https://www.manoramaonline.com/movies/movie-news/2027/01/01/mamitha-baiju-irandu-vaanam-mini-baiju-viral-comment.html"
+        },
+        {
+          "title": "ഇരണ്ടു വാനം സൂപ്പര്‍ഹിറ്റായതിന്‍റെ പാതി ക്രെഡിറ്റും മമിതയ്ക്ക്; സ്വപ്നസാഫല്യമെന്ന് വിഷ്ണു വിശാല്‍",
+          "url": "https://www.manoramanews.com/entertainment/latest/2026/12/31/mamitha-deserves-50-percent-of-the-credit-vishnu-vishal-celebrates-irandu-vaanams-success.html"
+        },
+        {
+          "title": "ലക്കി ഫാക്ടർ മമിത ബൈജു വീണ്ടും; 101 കോടി പിന്നിട്ട് തമിഴ് ചിത്രം ഇരണ്ടു വാനം",
+          "url": "https://www.reporterlive.com/entertainment/entertainment-news/2027/01/01/mamitha-baiju-vishnu-vishal-starrer-irandu-vaanam-hits-the-100cr-club"
+        }
+      ]
+    },
+    {
+      "title": "భారతీయ రైల్వేలు",
+      "traffic": "100+",
+      "published_at": "Fri, 1 Jan 2027 15:30:00 -0800",
+      "news": [
+        {
+          "title": "New Railway Act: రైళ్లపై రాళ్లేస్తే ₹3వేలు.. దుప్పట్లు పట్టుకెళితే ₹2వేలు ఫైన్‌",
+          "url": "https://www.eenadu.net/telugu-news/india/railway-act-amended-rs-3k-fine-for-stone-pelting-damaging-seats-rs-2k-for-linen-theft/0701/127000586"
+        },
+        {
+          "title": "రైలు ప్రయాణికులకు అలర్ట్... కొత్త రైల్వే రూల్స్... ఈ 24 ప్రశ్నలకు సమాధానాలు తెలుసుకోండి!",
+          "url": "https://telugu.news18.com/news/business/railways-amendment-act-2026-ministry-of-railways-answered-24-key-questions-on-penalties-security-and-high-speed-trains-ss-ws-bkl-3290725.html"
+        },
+        {
+          "title": "Railway Minister | రైళ్ల నుంచి 35 లక్షల బెడ్‌షీట్లు, 64 లక్షల టవల్స్‌ చోరీ: రైల్వే మంత్రి",
+          "url": "https://www.ntnews.com/national/35-lakh-bedsheets-64-lakh-towels-stolen-from-trains-in-4-years-railway-minister-ashwini-vaishnaw-told-the-rajya-sabha-2597374"
+        }
+      ]
+    },
+    {
+      "title": "महंगाई भत्ता",
+      "traffic": "500+",
+      "published_at": "Fri, 1 Jan 2027 15:20:00 -0800",
+      "news": [
+        {
+          "title": "त्रिपुरा में DA/DR में 3% बढ़ोतरी, अब 47% होगा भत्ता | Tap to know more | Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%A4-%E0%A4%B0-%E0%A4%AA-%E0%A4%B0--%E0%A4%AE---da-dr-%E0%A4%AE---3--%E0%A4%AC%E0%A4%A2--%E0%A4%A4%E0%A4%B0---%E0%A4%85%E0%A4%AC-47--%E0%A4%B9-%E0%A4%97--%E0%A4%AD%E0%A4%A4-%E0%A4%A4--1798783335045"
+        },
+        {
+          "title": "असम सरकार ने कर्मचारियों का महंगाई भत्ता तीन प्रतिशत बढ़ाया",
+          "url": "https://hindi.theprint.in/india/economy/assam-government-increased-dearness-allowance-of-employees-by-three-percent/1117856/"
+        },
+        {
+          "title": "DA Hike: कर्मचारियों और पेंशनर्स को नए साल का तोहफा, DA में 3% की बढ़ोतरी, इस राज्य में 63% महंगाई भत्ता",
+          "url": "https://www.prabhatkhabar.com/business/da-hike-assam-govt-hikes-dadr-by-3-percent-to-63-percent-for-employees-and-pensioners"
+        }
+      ]
+    },
+    {
+      "title": "women's super smash",
+      "traffic": "200+",
+      "published_at": "Fri, 1 Jan 2027 15:20:00 -0800",
+      "news": [
+        {
+          "title": "Central Hinds Beat Northern Brave by 60 Runs in Women’s Super Smash 2026-27",
+          "url": "https://femalecricket.com/womens-super-smash-2026-27/102165-central-hinds-beat-northern-brave-by-60-runs-in-womens-super-smash-2026-27.html"
+        },
+        {
+          "title": "Central Districts Women Vs Northern Districts Women - T20 4th Match Cricket Scorecard",
+          "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011949/women-s-super-smash-1"
+        },
+        {
+          "title": "Northern Brave Women vs Central Hinds, 6th Match",
+          "url": "https://womencricket.com/scorecard/130307/womens-super-smash-2026-27/100718/northern-brave-women-vs-central-hinds/"
+        }
+      ]
+    },
+    {
+      "title": "ভারত জাতীয় ক্রিকেট দল",
+      "traffic": "100+",
+      "published_at": "Fri, 1 Jan 2027 15:20:00 -0800",
+      "news": [
+        {
+          "title": "ইডেনে রোহিতকে তাঁরই প্রতিকৃতি তুলে দেবেন সৌরভ, তবে এখনই কোনও অনুষ্ঠান নয় কোহলির জন্য, কেন জানাল সিএবি",
+          "url": "https://www.anandabazar.com/sports/cricket/cab-will-felicitate-rohit-sharma-for-his-300th-odi-at-eden-gardens-on-3rd-january-dgtl/cid/1735398"
+        },
+        {
+          "title": "India vs Zimbabwe Eden Match: রবিবার ইডেনে ম্যাচ, জিম্বাবোয়েকে কি খাটো করে দেখা ঠিক হবে ভারতের? যা জানা জরুরি",
+          "url": "https://bangla.aajtak.in/sports/cricket/story/india-vs-zimbabwe-1st-odi-eden-gardens-2027-rohit-virat-muzarabani-arg-1494500-2027-01-01"
+        },
+        {
+          "title": "ইডেনে ভারত-জিম্বাবোয়ে ম্যাচে লোকাল ম্যানেজার বিজেপির দুই নেতা, দায়িত্ব পেলেন কারা?",
+          "url": "https://www.sangbadpratidin.in/sports/cricket/bjp-leader-and-mla-to-serve-as-local-team-manager-for-the-india-vs-zimbabwe-match/pid/1498021/"
+        }
+      ]
+    },
+    {
+      "title": "tamil",
+      "traffic": "1000+",
+      "published_at": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "news": [
+        {
+          "title": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece"
+        },
+        {
+          "title": "Tamil Nadu CM seeks over ₹8,000 crore advance central aid to tackle drought in all 38 districts",
+          "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-cm-seeks-over-8000-crore-advance-central-aid-to-tackle-drought-in-all-38-districts/137221747"
+        },
+        {
+          "title": "In Perambalur, debt mounts with each acre sown as deficit rain, low-yield trap cripple harvest",
+          "url": "https://theprint.in/india/in-perambalur-debt-mounts-with-each-acre-sown-as-deficit-rain-low-yield-trap-cripple-harvest/3140416/"
+        }
+      ]
+    },
+    {
+      "title": "iran",
+      "traffic": "500+",
+      "published_at": "Fri, 1 Jan 2027 14:20:00 -0800",
+      "news": [
+        {
+          "title": "Live updates: Explosions heard in Tehran and elsewhere, according to Iranian media",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "title": "U.S., Israel Launch New Strikes on Iran",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news"
+        },
+        {
+          "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+        }
+      ]
+    },
+    {
+      "title": "wizards vs spurs",
+      "traffic": "200+",
+      "published_at": "Fri, 1 Jan 2027 14:20:00 -0800",
+      "news": [
+        {
+          "title": "Spurs vs Wizards LIVE, Score Updates, Stats and NBA Play-by-Play (103-76)",
+          "url": "https://www.vavel.com/en-us/nba/2027/01/01/1285751-spurs-vs-wizards-live-score-updates-stats-and-play-by-play-in-nba-regular-season.html"
+        },
+        {
+          "title": "Kalshi Promo Code WCPVIP: Get $55 Bonus for New Year’s Day NBA (Jan. 1)",
+          "url": "https://washingtoncitypaper.com/article/801258/kalshi-promo-code-wcpvip-55-bonus-new-years-day-nba-january-1-2027/"
+        },
+        {
+          "title": "Wizards coach says he hasn't yet spoken with Draymond Green since trade sending him to Washington",
+          "url": "https://www.audacy.com/wben/local-sports/washington-wizards-draymond-green-1f8d00b927fcadce4689452c715a127c"
+        }
+      ]
+    },
+    {
+      "title": "scout op kashvi breakup",
+      "traffic": "2000+",
+      "published_at": "Fri, 1 Jan 2027 14:00:00 -0800",
+      "news": [
+        {
+          "title": "Bigg Boss 20's Scout OP confirms his breakup with fiancée Kaashvi Hiranandani; takes responsibility for h",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20s-scout-op-confirms-his-breakup-with-fiancee-kaashvi-takes-responsibility-for-his-actions-says-meri-galtiyaan-hain-/articleshow/137233396.cms"
+        },
         {
           "title": "ScoutOP announces breakup with Kaashvi, takes responsibility for his actions",
           "url": "https://www.mid-day.com/entertainment/television-news/article/scoutop-announces-breakup-with-kaashvi-takes-responsibility-for-his-actions-23666470"
@@ -141,48 +191,6 @@
         {
           "title": "Scout OP's Rumoured Ex Kaashvi Hiranandani Revisits BB20 House Visit For Him In New Year Clip: 'Some Years Change You'",
           "url": "https://www.outlookindia.com/art-entertainment/television/scout-ops-rumoured-ex-kaashvi-hiranandani-revisits-bb20-house-visit-for-him-in-new-year-clip-some-years-change-you"
-        },
-        {
-          "title": "Meri Galtiyaan Hai: Bigg Boss 20s Scout OP Confirms Breakup With Kaashvi Hiranandani, Says I Take Full",
-          "url": "https://www.freepressjournal.in/entertainment/meri-galtiyaan-hai-bigg-boss-20s-scout-op-confirms-breakup-with-kaashvi-hiranandani-says-i-take-full-responsibility-video"
-        }
-      ]
-    },
-    {
-      "title": "মীনাক্ষী শেষাদ্রি",
-      "traffic": "200+",
-      "published_at": "Fri, 1 Jan 2027 09:20:00 -0800",
-      "news": [
-        {
-          "title": "বছরের প্রথম দিনেই সুখবর দিলেন মীনাক্ষী শেষাদ্রি, ২০২৭ সালে অভিনয়ে ফিরছেন অভিনেত্রী",
-          "url": "https://www.anandabazar.com/entertainment/veteran-star-meenakshi-seshadri-confirms-second-innings-in-acting-from-2027-dgtl/cid/1736903"
-        },
-        {
-          "title": "নতুন বছরের শুরুতেই বড়সড় সুখবর শোনালেন মীনাক্ষী শেষাদ্রি",
-          "url": "https://tv9bangla.com/entertainment/meenakshi-sheshadri-comeback-2027-bollywood-damini-actress-1372813.html"
-        },
-        {
-          "title": "কোন ছবিতে ফিরছেন অভিনেত্রী?\nবিস্তারিত কমেন্টে 👇\n#MeenakshiSeshadri #Bollywood",
-          "url": "https://www.facebook.com/AnandabazarSocial/posts/%E0%A6%95%E0%A7%8B%E0%A6%A8-%E0%A6%9B%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%87-meenakshiseshadri-bollywood/1727111286122893/"
-        }
-      ]
-    },
-    {
-      "title": "burnley vs sheffield united",
-      "traffic": "500+",
-      "published_at": "Fri, 1 Jan 2027 09:10:00 -0800",
-      "news": [
-        {
-          "title": "Burnley v Sheffield United: Championship stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt"
-        },
-        {
-          "title": "Preview: Burnley vs Sheffield United - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/burnley/preview/burnley-vs-sheff-utd-prediction-team-news-lineups_612112.html"
-        },
-        {
-          "title": "Burnley v Blades - confirmed teams",
-          "url": "https://www.sufc.co.uk/news/2027/january/01/burnley-v-blades/"
         }
       ]
     }
